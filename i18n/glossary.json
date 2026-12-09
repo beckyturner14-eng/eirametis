@@ -1,0 +1,122 @@
+[
+  [
+    "Kennismanagement",
+    "Wissensmanagement",
+    "Systematische werkwijzen voor het creëren, delen, onderhouden en toepassen van organisatiekennis.",
+    "Systematische Praktiken zur Erstellung, Weitergabe, Pflege und Anwendung von Organisationswissen."
+  ],
+  [
+    "Impliciete kennis",
+    "Implizites Wissen",
+    "Ervaringskennis die moeilijk onder woorden te brengen kan zijn.",
+    "Erfahrungswissen, das schwer zu artikulieren sein kann."
+  ],
+  [
+    "Expliciete kennis",
+    "Explizites Wissen",
+    "Kennis vastgelegd in documenten, modellen of andere vormen.",
+    "Wissen in Dokumenten, Modellen oder anderen aufgezeichneten Formen."
+  ],
+  [
+    "Taxonomie",
+    "Taxonomie",
+    "Gestructureerde, vaak hiërarchische classificatie van concepten.",
+    "Strukturierte, häufig hierarchische Klassifikation von Konzepten."
+  ],
+  [
+    "Metadata",
+    "Metadaten",
+    "Beschrijvende informatie, zoals eigenaar of reviewdatum.",
+    "Beschreibende Informationen wie Verantwortung oder Prüfdatum."
+  ],
+  [
+    "Ontologie",
+    "Ontologie",
+    "Formele weergave van concepten en relaties.",
+    "Formale Darstellung von Konzepten und Beziehungen."
+  ],
+  [
+    "Kennisaudit",
+    "Wissensaudit",
+    "Gestructureerde beoordeling van kennisobjecten, behoeften en hiaten.",
+    "Strukturierte Prüfung von Wissensobjekten, Bedarf und Lücken."
+  ],
+  [
+    "Praktijkgemeenschap",
+    "Praxisgemeinschaft",
+    "Groep die leert door gedeelde praktijk en expertise.",
+    "Gruppe, die durch gemeinsame Praxis und Expertise lernt."
+  ],
+  [
+    "Kenniscontinuïteit",
+    "Wissenskontinuität",
+    "Toegang tot kritieke expertise behouden bij organisatieverandering.",
+    "Zugang zu kritischem Fachwissen bei organisatorischen Veränderungen erhalten."
+  ],
+  [
+    "Kennisgovernance",
+    "Wissensgovernance",
+    "Verantwoordelijkheid en controles voor kwaliteit, toegang en levenscyclus.",
+    "Verantwortung und Kontrollen für Qualität, Zugang und Lebenszyklus."
+  ],
+  [
+    "RAG",
+    "RAG",
+    "Retrieval-augmented generation: opgehaalde informatie aan een generatief model aanbieden.",
+    "Retrieval-augmented generation: abgerufene Informationen einem generativen Modell bereitstellen."
+  ],
+  [
+    "Embedding",
+    "Embedding",
+    "Numerieke representatie om informatie op geleerde gelijkenis te vergelijken.",
+    "Numerische Repräsentation zum Vergleich anhand erlernter Ähnlichkeit."
+  ],
+  [
+    "Semantisch zoeken",
+    "Semantische Suche",
+    "Zoeken op betekenis of context in plaats van alleen exacte woorden.",
+    "Suche nach Bedeutung oder Kontext statt nur exakten Wörtern."
+  ],
+  [
+    "Kennisgraaf",
+    "Wissensgraph",
+    "Weergave van entiteiten en relaties als graaf.",
+    "Darstellung von Entitäten und Beziehungen als Graph."
+  ],
+  [
+    "Hallucinatie",
+    "Halluzination",
+    "Gegenereerde inhoud die onjuist of niet onderbouwd is.",
+    "Generierte Inhalte, die falsch oder unbelegt sind."
+  ],
+  [
+    "Grounding",
+    "Grounding",
+    "Gegenereerde antwoorden verbinden met relevant bewijs of context.",
+    "Generierte Antworten mit relevanten Nachweisen oder Kontext verbinden."
+  ],
+  [
+    "Promptinjectie",
+    "Prompt-Injection",
+    "Instructies in onbetrouwbare invoer die bedoeld modelgedrag proberen te wijzigen.",
+    "Anweisungen in nicht vertrauenswürdigen Eingaben, die das vorgesehene Modellverhalten verändern sollen."
+  ],
+  [
+    "Menselijk toezicht",
+    "Menschliche Aufsicht",
+    "Menselijke beoordeling, interventie of controle bij AI-ondersteunde beslissingen.",
+    "Menschliche Prüfung, Intervention oder Kontrolle KI-gestützter Entscheidungen."
+  ],
+  [
+    "Evaluatieset",
+    "Evaluationssatz",
+    "Representatieve testgevallen voor beoordeling van systeemgedrag.",
+    "Repräsentative Testfälle zur Bewertung des Systemverhaltens."
+  ],
+  [
+    "Modeladapter",
+    "Modelladapter",
+    "Interface die applicatielogica scheidt van een specifieke model-API.",
+    "Schnittstelle, die Anwendungslogik von einer bestimmten Modell-API trennt."
+  ]
+]
