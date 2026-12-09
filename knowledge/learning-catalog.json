@@ -1,0 +1,893 @@
+[
+  {
+    "id": "km",
+    "title": "Knowledge management foundations",
+    "description": "Understand how knowledge becomes organisational capability.",
+    "discipline": "Knowledge management",
+    "level": "Foundation",
+    "related": "hub-framework-lifecycle.html",
+    "lessons": [
+      {
+        "title": "Knowledge as capability",
+        "body": "Knowledge management connects people, processes and information to improve work. Start with a business task, identify the knowledge needed, and measure whether people can complete it.",
+        "question": "What should drive a KM initiative?",
+        "options": [
+          "A business need",
+          "A new platform",
+          "Document volume"
+        ],
+        "correct": 0,
+        "feedback": "Technology supports a business outcome; it is not the outcome itself.",
+        "exercise": "Apply this concept to a fictional workplace task and explain your reasoning."
+      },
+      {
+        "title": "Knowledge lifecycle",
+        "body": "Discover, Strategise, Architect, Develop, Activate, Govern and Optimise form a continuous lifecycle. Governance and feedback should inform every stage.",
+        "question": "What follows activation in our lifecycle?",
+        "options": [
+          "Retirement",
+          "Govern",
+          "Discover"
+        ],
+        "correct": 1,
+        "feedback": "Governance maintains accountability and quality after activation.",
+        "exercise": "Apply this concept to a fictional workplace task and explain your reasoning."
+      },
+      {
+        "title": "Knowledge ownership",
+        "body": "An accountable owner validates guidance, manages review and resolves conflicting versions. A named owner is more useful than an anonymous repository.",
+        "question": "Who should validate guidance?",
+        "options": [
+          "Any visitor",
+          "The search engine",
+          "An accountable owner"
+        ],
+        "correct": 2,
+        "feedback": "Ownership provides a clear route for review and correction.",
+        "exercise": "Apply this concept to a fictional workplace task and explain your reasoning."
+      }
+    ]
+  },
+  {
+    "id": "ai",
+    "title": "Trusted AI foundations",
+    "description": "Explore grounded AI, permissions and evaluation.",
+    "discipline": "Artificial intelligence",
+    "level": "Foundation",
+    "related": "hub-framework-readiness.html",
+    "lessons": [
+      {
+        "title": "Grounded answers",
+        "body": "Retrieval-augmented generation supplies relevant source material to a model. Retrieval does not guarantee correctness; answers still require evaluation.",
+        "question": "Does retrieval guarantee accuracy?",
+        "options": [
+          "Yes",
+          "No",
+          "Only with many documents"
+        ],
+        "correct": 1,
+        "feedback": "Relevant evidence helps but does not guarantee a supported answer.",
+        "exercise": "Apply this concept to a fictional workplace task and explain your reasoning."
+      },
+      {
+        "title": "Access and governance",
+        "body": "An assistant should retrieve only information the user is authorised to access. Test permissions at retrieval and response stages.",
+        "question": "Which source should an assistant retrieve?",
+        "options": [
+          "Any indexed source",
+          "The newest source regardless of access",
+          "An authorised relevant source"
+        ],
+        "correct": 2,
+        "feedback": "Access boundaries must be preserved.",
+        "exercise": "Apply this concept to a fictional workplace task and explain your reasoning."
+      },
+      {
+        "title": "Evaluate before launch",
+        "body": "Use representative questions, expected evidence, abstention and escalation criteria. Review failures before expanding the pilot.",
+        "question": "What is a useful pilot measure?",
+        "options": [
+          "Supported answer rate on a defined test set",
+          "Number of model parameters",
+          "Number of chat colours"
+        ],
+        "correct": 0,
+        "feedback": "Evaluation should measure the intended behaviour.",
+        "exercise": "Apply this concept to a fictional workplace task and explain your reasoning."
+      }
+    ]
+  },
+  {
+    "id": "people",
+    "title": "Human capability and knowledge sharing",
+    "description": "Design learning around real work.",
+    "discipline": "Human capability",
+    "level": "Foundation",
+    "related": "hub-article-human.html",
+    "lessons": [
+      {
+        "title": "Learning in context",
+        "body": "Start with a role and a task. Identify what a learner needs to know and practise, then design support around that workflow.",
+        "question": "What should guide learning design?",
+        "options": [
+          "Slide count",
+          "Role-specific tasks",
+          "Course length alone"
+        ],
+        "correct": 1,
+        "feedback": "Learning should support practical performance.",
+        "exercise": "Apply this concept to a fictional workplace task and explain your reasoning."
+      },
+      {
+        "title": "Capture expertise",
+        "body": "Capture judgement, exceptions and examples with consent. Ask experts to validate guidance before sharing it.",
+        "question": "What makes captured expertise useful?",
+        "options": [
+          "Unreviewed transcripts",
+          "Volume alone",
+          "Validated examples and context"
+        ],
+        "correct": 2,
+        "feedback": "Context and review make expertise more reusable.",
+        "exercise": "Apply this concept to a fictional workplace task and explain your reasoning."
+      },
+      {
+        "title": "Measure transfer",
+        "body": "Evaluate whether learners can apply knowledge in representative tasks. Completion alone does not demonstrate capability.",
+        "question": "What best demonstrates learning transfer?",
+        "options": [
+          "Successful practical task completion",
+          "Opening a lesson",
+          "A long reading list"
+        ],
+        "correct": 0,
+        "feedback": "Practical performance is stronger evidence than attendance alone.",
+        "exercise": "Apply this concept to a fictional workplace task and explain your reasoning."
+      }
+    ]
+  },
+  {
+    "id": "content",
+    "title": "Content creation and technical writing",
+    "discipline": "Content creation",
+    "level": "Foundation",
+    "related": "hub-guide-audit.html",
+    "description": "Audience and task · Structure and plain language · Editorial quality · Publishing and maintenance",
+    "lessons": [
+      {
+        "title": "Audience and task",
+        "body": "Define the reader, their prior knowledge and the task they must complete.",
+        "exercise": "Rewrite a vague instruction for a new employee.",
+        "question": "Which approach best reflects audience and task?",
+        "options": [
+          "Define the reader, their prior knowledge and the task they must complete.",
+          "Skip validation and rely on assumptions.",
+          "Choose technology before defining the task."
+        ],
+        "correct": 0,
+        "feedback": "Define the reader, their prior knowledge and the task they must complete."
+      },
+      {
+        "title": "Structure and plain language",
+        "body": "Put prerequisites first, use action verbs and separate steps from explanations.",
+        "exercise": "Draft a five-step procedure with an expected result.",
+        "question": "Which approach best reflects structure and plain language?",
+        "options": [
+          "Put prerequisites first, use action verbs and separate steps from explanations.",
+          "Skip validation and rely on assumptions.",
+          "Choose technology before defining the task."
+        ],
+        "correct": 0,
+        "feedback": "Put prerequisites first, use action verbs and separate steps from explanations."
+      },
+      {
+        "title": "Editorial quality",
+        "body": "Check accuracy, accessibility, terminology and ownership before publication.",
+        "exercise": "Review a sample procedure against a checklist.",
+        "question": "Which approach best reflects editorial quality?",
+        "options": [
+          "Check accuracy, accessibility, terminology and ownership before publication.",
+          "Skip validation and rely on assumptions.",
+          "Choose technology before defining the task."
+        ],
+        "correct": 0,
+        "feedback": "Check accuracy, accessibility, terminology and ownership before publication."
+      },
+      {
+        "title": "Publishing and maintenance",
+        "body": "Assign an owner, review date and retirement rule; preserve version history.",
+        "exercise": "Create a publishing workflow with approval and review.",
+        "question": "Which approach best reflects publishing and maintenance?",
+        "options": [
+          "Assign an owner, review date and retirement rule; preserve version history.",
+          "Skip validation and rely on assumptions.",
+          "Choose technology before defining the task."
+        ],
+        "correct": 0,
+        "feedback": "Assign an owner, review date and retirement rule; preserve version history."
+      }
+    ]
+  },
+  {
+    "id": "sop",
+    "title": "SOPs and knowledge articles",
+    "discipline": "Content creation",
+    "level": "Intermediate",
+    "related": "hub-guide-audit.html",
+    "description": "Scope and exceptions · Procedure design · Validation · Lifecycle",
+    "lessons": [
+      {
+        "title": "Scope and exceptions",
+        "body": "Specify triggers, roles, inputs and outputs; document exceptions separately.",
+        "exercise": "Map a fictional service request.",
+        "question": "Which approach best reflects scope and exceptions?",
+        "options": [
+          "Specify triggers, roles, inputs and outputs; document exceptions separately.",
+          "Skip validation and rely on assumptions.",
+          "Choose technology before defining the task."
+        ],
+        "correct": 0,
+        "feedback": "Specify triggers, roles, inputs and outputs; document exceptions separately."
+      },
+      {
+        "title": "Procedure design",
+        "body": "Use numbered actions, decision points and verification steps.",
+        "exercise": "Write a procedure for the request.",
+        "question": "Which approach best reflects procedure design?",
+        "options": [
+          "Use numbered actions, decision points and verification steps.",
+          "Skip validation and rely on assumptions.",
+          "Choose technology before defining the task."
+        ],
+        "correct": 0,
+        "feedback": "Use numbered actions, decision points and verification steps."
+      },
+      {
+        "title": "Validation",
+        "body": "Ask a representative user to perform the procedure without coaching.",
+        "exercise": "Define observable acceptance criteria.",
+        "question": "Which approach best reflects validation?",
+        "options": [
+          "Ask a representative user to perform the procedure without coaching.",
+          "Skip validation and rely on assumptions.",
+          "Choose technology before defining the task."
+        ],
+        "correct": 0,
+        "feedback": "Ask a representative user to perform the procedure without coaching."
+      },
+      {
+        "title": "Lifecycle",
+        "body": "Link the approved procedure to its owner and change process.",
+        "exercise": "Design a review and retirement plan.",
+        "question": "Which approach best reflects lifecycle?",
+        "options": [
+          "Link the approved procedure to its owner and change process.",
+          "Skip validation and rely on assumptions.",
+          "Choose technology before defining the task."
+        ],
+        "correct": 0,
+        "feedback": "Link the approved procedure to its owner and change process."
+      }
+    ]
+  },
+  {
+    "id": "architecture",
+    "title": "Taxonomy and metadata",
+    "discipline": "Information architecture",
+    "level": "Intermediate",
+    "related": "hub-guide-taxonomy.html",
+    "description": "Vocabulary · Hierarchy · Metadata · Testing",
+    "lessons": [
+      {
+        "title": "Vocabulary",
+        "body": "Collect user language and distinguish preferred terms from synonyms.",
+        "exercise": "Create a vocabulary for a fictional help desk.",
+        "question": "Which approach best reflects vocabulary?",
+        "options": [
+          "Collect user language and distinguish preferred terms from synonyms.",
+          "Skip validation and rely on assumptions.",
+          "Choose technology before defining the task."
+        ],
+        "correct": 0,
+        "feedback": "Collect user language and distinguish preferred terms from synonyms."
+      },
+      {
+        "title": "Hierarchy",
+        "body": "Group concepts by meaningful broader and narrower relationships.",
+        "exercise": "Build a two-level taxonomy.",
+        "question": "Which approach best reflects hierarchy?",
+        "options": [
+          "Group concepts by meaningful broader and narrower relationships.",
+          "Skip validation and rely on assumptions.",
+          "Choose technology before defining the task."
+        ],
+        "correct": 0,
+        "feedback": "Group concepts by meaningful broader and narrower relationships."
+      },
+      {
+        "title": "Metadata",
+        "body": "Define fields, allowed values and requiredness based on retrieval needs.",
+        "exercise": "Specify owner, topic and review-date fields.",
+        "question": "Which approach best reflects metadata?",
+        "options": [
+          "Define fields, allowed values and requiredness based on retrieval needs.",
+          "Skip validation and rely on assumptions.",
+          "Choose technology before defining the task."
+        ],
+        "correct": 0,
+        "feedback": "Define fields, allowed values and requiredness based on retrieval needs."
+      },
+      {
+        "title": "Testing",
+        "body": "Test classification consistency and findability using sample tasks.",
+        "exercise": "Write five retrieval tests.",
+        "question": "Which approach best reflects testing?",
+        "options": [
+          "Test classification consistency and findability using sample tasks.",
+          "Skip validation and rely on assumptions.",
+          "Choose technology before defining the task."
+        ],
+        "correct": 0,
+        "feedback": "Test classification consistency and findability using sample tasks."
+      }
+    ]
+  },
+  {
+    "id": "graph",
+    "title": "Knowledge graphs and ontologies",
+    "discipline": "Information architecture",
+    "level": "Advanced",
+    "related": "service-ai-3.html",
+    "description": "Entities · Relationships · Provenance · Queries",
+    "lessons": [
+      {
+        "title": "Entities",
+        "body": "Identify stable identifiers for concepts and real-world objects.",
+        "exercise": "Model three policies and their owners.",
+        "question": "Which approach best reflects entities?",
+        "options": [
+          "Identify stable identifiers for concepts and real-world objects.",
+          "Skip validation and rely on assumptions.",
+          "Choose technology before defining the task."
+        ],
+        "correct": 0,
+        "feedback": "Identify stable identifiers for concepts and real-world objects."
+      },
+      {
+        "title": "Relationships",
+        "body": "Use typed links with clear direction and meaning.",
+        "exercise": "Connect policies to roles using appliesTo.",
+        "question": "Which approach best reflects relationships?",
+        "options": [
+          "Use typed links with clear direction and meaning.",
+          "Skip validation and rely on assumptions.",
+          "Choose technology before defining the task."
+        ],
+        "correct": 0,
+        "feedback": "Use typed links with clear direction and meaning."
+      },
+      {
+        "title": "Provenance",
+        "body": "Record the source and validity of each asserted relationship.",
+        "exercise": "Add source references to sample triples.",
+        "question": "Which approach best reflects provenance?",
+        "options": [
+          "Record the source and validity of each asserted relationship.",
+          "Skip validation and rely on assumptions.",
+          "Choose technology before defining the task."
+        ],
+        "correct": 0,
+        "feedback": "Record the source and validity of each asserted relationship."
+      },
+      {
+        "title": "Queries",
+        "body": "Test whether the graph answers competency questions without unsupported inference.",
+        "exercise": "Design a query for policies owned by a team.",
+        "question": "Which approach best reflects queries?",
+        "options": [
+          "Test whether the graph answers competency questions without unsupported inference.",
+          "Skip validation and rely on assumptions.",
+          "Choose technology before defining the task."
+        ],
+        "correct": 0,
+        "feedback": "Test whether the graph answers competency questions without unsupported inference."
+      }
+    ]
+  },
+  {
+    "id": "governance",
+    "title": "Knowledge governance and quality",
+    "discipline": "Governance",
+    "level": "Intermediate",
+    "related": "hub-framework-governance.html",
+    "description": "Ownership · Access · Quality · Assurance",
+    "lessons": [
+      {
+        "title": "Ownership",
+        "body": "Assign accountable owners and escalation routes.",
+        "exercise": "Create a responsibility matrix.",
+        "question": "Which approach best reflects ownership?",
+        "options": [
+          "Assign accountable owners and escalation routes.",
+          "Skip validation and rely on assumptions.",
+          "Choose technology before defining the task."
+        ],
+        "correct": 0,
+        "feedback": "Assign accountable owners and escalation routes."
+      },
+      {
+        "title": "Access",
+        "body": "Apply least privilege and verify access boundaries.",
+        "exercise": "Map roles to sample content permissions.",
+        "question": "Which approach best reflects access?",
+        "options": [
+          "Apply least privilege and verify access boundaries.",
+          "Skip validation and rely on assumptions.",
+          "Choose technology before defining the task."
+        ],
+        "correct": 0,
+        "feedback": "Apply least privilege and verify access boundaries."
+      },
+      {
+        "title": "Quality",
+        "body": "Sample accuracy, currency and duplication against agreed criteria.",
+        "exercise": "Create a quality rubric.",
+        "question": "Which approach best reflects quality?",
+        "options": [
+          "Sample accuracy, currency and duplication against agreed criteria.",
+          "Skip validation and rely on assumptions.",
+          "Choose technology before defining the task."
+        ],
+        "correct": 0,
+        "feedback": "Sample accuracy, currency and duplication against agreed criteria."
+      },
+      {
+        "title": "Assurance",
+        "body": "Track exceptions, remediation and review evidence.",
+        "exercise": "Draft a governance review agenda.",
+        "question": "Which approach best reflects assurance?",
+        "options": [
+          "Track exceptions, remediation and review evidence.",
+          "Skip validation and rely on assumptions.",
+          "Choose technology before defining the task."
+        ],
+        "correct": 0,
+        "feedback": "Track exceptions, remediation and review evidence."
+      }
+    ]
+  },
+  {
+    "id": "search",
+    "title": "Enterprise search and retrieval",
+    "discipline": "Knowledge technology",
+    "level": "Intermediate",
+    "related": "service-ai-2.html",
+    "description": "Indexing · Ranking · Permissions · Evaluation",
+    "lessons": [
+      {
+        "title": "Indexing",
+        "body": "Extract searchable text and metadata from authorised sources.",
+        "exercise": "Design a sample index schema.",
+        "question": "Which approach best reflects indexing?",
+        "options": [
+          "Extract searchable text and metadata from authorised sources.",
+          "Skip validation and rely on assumptions.",
+          "Choose technology before defining the task."
+        ],
+        "correct": 0,
+        "feedback": "Extract searchable text and metadata from authorised sources."
+      },
+      {
+        "title": "Ranking",
+        "body": "Compare keyword relevance with semantic similarity; neither guarantees correctness.",
+        "exercise": "Rank three fictional documents for a query.",
+        "question": "Which approach best reflects ranking?",
+        "options": [
+          "Compare keyword relevance with semantic similarity; neither guarantees correctness.",
+          "Skip validation and rely on assumptions.",
+          "Choose technology before defining the task."
+        ],
+        "correct": 0,
+        "feedback": "Compare keyword relevance with semantic similarity; neither guarantees correctness."
+      },
+      {
+        "title": "Permissions",
+        "body": "Filter results according to the requesting identity.",
+        "exercise": "Test an unauthorised query.",
+        "question": "Which approach best reflects permissions?",
+        "options": [
+          "Filter results according to the requesting identity.",
+          "Skip validation and rely on assumptions.",
+          "Choose technology before defining the task."
+        ],
+        "correct": 0,
+        "feedback": "Filter results according to the requesting identity."
+      },
+      {
+        "title": "Evaluation",
+        "body": "Use judged queries and precision at k to assess relevance.",
+        "exercise": "Calculate precision at 3 for two relevant results.",
+        "question": "Which approach best reflects evaluation?",
+        "options": [
+          "Use judged queries and precision at k to assess relevance.",
+          "Skip validation and rely on assumptions.",
+          "Choose technology before defining the task."
+        ],
+        "correct": 0,
+        "feedback": "Use judged queries and precision at k to assess relevance."
+      }
+    ]
+  },
+  {
+    "id": "rag",
+    "title": "RAG and enterprise assistants",
+    "discipline": "Artificial intelligence",
+    "level": "Advanced",
+    "related": "service-ai-1.html",
+    "description": "Chunking · Retrieval · Generation · Evaluation",
+    "lessons": [
+      {
+        "title": "Chunking",
+        "body": "Split source material into coherent passages with provenance.",
+        "exercise": "Divide a sample policy into meaningful passages.",
+        "question": "Which approach best reflects chunking?",
+        "options": [
+          "Split source material into coherent passages with provenance.",
+          "Skip validation and rely on assumptions.",
+          "Choose technology before defining the task."
+        ],
+        "correct": 0,
+        "feedback": "Split source material into coherent passages with provenance."
+      },
+      {
+        "title": "Retrieval",
+        "body": "Select relevant authorised passages and preserve source identifiers.",
+        "exercise": "Choose evidence for a fictional question.",
+        "question": "Which approach best reflects retrieval?",
+        "options": [
+          "Select relevant authorised passages and preserve source identifiers.",
+          "Skip validation and rely on assumptions.",
+          "Choose technology before defining the task."
+        ],
+        "correct": 0,
+        "feedback": "Select relevant authorised passages and preserve source identifiers."
+      },
+      {
+        "title": "Generation",
+        "body": "Instruct the model to answer from evidence and abstain when insufficient.",
+        "exercise": "Draft a grounded answer instruction.",
+        "question": "Which approach best reflects generation?",
+        "options": [
+          "Instruct the model to answer from evidence and abstain when insufficient.",
+          "Skip validation and rely on assumptions.",
+          "Choose technology before defining the task."
+        ],
+        "correct": 0,
+        "feedback": "Instruct the model to answer from evidence and abstain when insufficient."
+      },
+      {
+        "title": "Evaluation",
+        "body": "Test supported claims, citations, access and refusal behaviour.",
+        "exercise": "Create a five-question evaluation set.",
+        "question": "Which approach best reflects evaluation?",
+        "options": [
+          "Test supported claims, citations, access and refusal behaviour.",
+          "Skip validation and rely on assumptions.",
+          "Choose technology before defining the task."
+        ],
+        "correct": 0,
+        "feedback": "Test supported claims, citations, access and refusal behaviour."
+      }
+    ]
+  },
+  {
+    "id": "agents",
+    "title": "AI agents and workflow automation",
+    "discipline": "Artificial intelligence",
+    "level": "Advanced",
+    "related": "service-ai-5.html",
+    "description": "Boundaries · Tools · Approval · Recovery",
+    "lessons": [
+      {
+        "title": "Boundaries",
+        "body": "Define allowed actions, inputs and prohibited operations.",
+        "exercise": "Scope a read-only knowledge agent.",
+        "question": "Which approach best reflects boundaries?",
+        "options": [
+          "Define allowed actions, inputs and prohibited operations.",
+          "Skip validation and rely on assumptions.",
+          "Choose technology before defining the task."
+        ],
+        "correct": 0,
+        "feedback": "Define allowed actions, inputs and prohibited operations."
+      },
+      {
+        "title": "Tools",
+        "body": "Validate tool arguments and enforce permissions outside the model.",
+        "exercise": "Specify a tool input schema.",
+        "question": "Which approach best reflects tools?",
+        "options": [
+          "Validate tool arguments and enforce permissions outside the model.",
+          "Skip validation and rely on assumptions.",
+          "Choose technology before defining the task."
+        ],
+        "correct": 0,
+        "feedback": "Validate tool arguments and enforce permissions outside the model."
+      },
+      {
+        "title": "Approval",
+        "body": "Require human review for consequential actions.",
+        "exercise": "Design an approval gate.",
+        "question": "Which approach best reflects approval?",
+        "options": [
+          "Require human review for consequential actions.",
+          "Skip validation and rely on assumptions.",
+          "Choose technology before defining the task."
+        ],
+        "correct": 0,
+        "feedback": "Require human review for consequential actions."
+      },
+      {
+        "title": "Recovery",
+        "body": "Use logs, idempotency and rollback where feasible.",
+        "exercise": "Write a failure-handling plan.",
+        "question": "Which approach best reflects recovery?",
+        "options": [
+          "Use logs, idempotency and rollback where feasible.",
+          "Skip validation and rely on assumptions.",
+          "Choose technology before defining the task."
+        ],
+        "correct": 0,
+        "feedback": "Use logs, idempotency and rollback where feasible."
+      }
+    ]
+  },
+  {
+    "id": "api",
+    "title": "REST APIs and JSON integration",
+    "discipline": "Development & integration",
+    "level": "Intermediate",
+    "related": "intelligence-explorer.html",
+    "description": "HTTP and resources · JSON contracts · Authentication · Errors and retries",
+    "lessons": [
+      {
+        "title": "HTTP and resources",
+        "body": "GET retrieves, POST commonly creates or invokes processing; status codes describe outcomes.",
+        "exercise": "Design a fictional GET /articles request.",
+        "question": "Which approach best reflects http and resources?",
+        "options": [
+          "GET retrieves, POST commonly creates or invokes processing; status codes describe outcomes.",
+          "Skip validation and rely on assumptions.",
+          "Choose technology before defining the task."
+        ],
+        "correct": 0,
+        "feedback": "GET retrieves, POST commonly creates or invokes processing; status codes describe outcomes."
+      },
+      {
+        "title": "JSON contracts",
+        "body": "Use explicit field types, required fields and schema validation.",
+        "exercise": "Write a JSON object with id, title and owner.",
+        "question": "Which approach best reflects json contracts?",
+        "options": [
+          "Use explicit field types, required fields and schema validation.",
+          "Skip validation and rely on assumptions.",
+          "Choose technology before defining the task."
+        ],
+        "correct": 0,
+        "feedback": "Use explicit field types, required fields and schema validation."
+      },
+      {
+        "title": "Authentication",
+        "body": "Keep API secrets server-side; use scoped credentials and HTTPS.",
+        "exercise": "Draw a browser-to-backend authentication flow.",
+        "question": "Which approach best reflects authentication?",
+        "options": [
+          "Keep API secrets server-side; use scoped credentials and HTTPS.",
+          "Skip validation and rely on assumptions.",
+          "Choose technology before defining the task."
+        ],
+        "correct": 0,
+        "feedback": "Keep API secrets server-side; use scoped credentials and HTTPS."
+      },
+      {
+        "title": "Errors and retries",
+        "body": "Handle 429 and transient 5xx responses with bounded backoff; avoid retrying unsafe operations without idempotency.",
+        "exercise": "Design a retry policy.",
+        "question": "Which approach best reflects errors and retries?",
+        "options": [
+          "Handle 429 and transient 5xx responses with bounded backoff; avoid retrying unsafe operations without idempotency.",
+          "Skip validation and rely on assumptions.",
+          "Choose technology before defining the task."
+        ],
+        "correct": 0,
+        "feedback": "Handle 429 and transient 5xx responses with bounded backoff; avoid retrying unsafe operations without idempotency."
+      }
+    ]
+  },
+  {
+    "id": "webhooks",
+    "title": "Webhooks and system integration",
+    "discipline": "Development & integration",
+    "level": "Advanced",
+    "related": "intelligence-explorer.html",
+    "description": "Events · Verification · Delivery · Operations",
+    "lessons": [
+      {
+        "title": "Events",
+        "body": "Define event types and payload versions.",
+        "exercise": "Draft a content.updated event.",
+        "question": "Which approach best reflects events?",
+        "options": [
+          "Define event types and payload versions.",
+          "Skip validation and rely on assumptions.",
+          "Choose technology before defining the task."
+        ],
+        "correct": 0,
+        "feedback": "Define event types and payload versions."
+      },
+      {
+        "title": "Verification",
+        "body": "Verify signatures against the raw payload and reject stale or invalid messages.",
+        "exercise": "Describe a signature verification gate.",
+        "question": "Which approach best reflects verification?",
+        "options": [
+          "Verify signatures against the raw payload and reject stale or invalid messages.",
+          "Skip validation and rely on assumptions.",
+          "Choose technology before defining the task."
+        ],
+        "correct": 0,
+        "feedback": "Verify signatures against the raw payload and reject stale or invalid messages."
+      },
+      {
+        "title": "Delivery",
+        "body": "Expect duplicate or out-of-order events; use event IDs and durable processing.",
+        "exercise": "Design a deduplication rule.",
+        "question": "Which approach best reflects delivery?",
+        "options": [
+          "Expect duplicate or out-of-order events; use event IDs and durable processing.",
+          "Skip validation and rely on assumptions.",
+          "Choose technology before defining the task."
+        ],
+        "correct": 0,
+        "feedback": "Expect duplicate or out-of-order events; use event IDs and durable processing."
+      },
+      {
+        "title": "Operations",
+        "body": "Monitor failures, dead-letter queues and replay with access controls.",
+        "exercise": "Write a recovery runbook.",
+        "question": "Which approach best reflects operations?",
+        "options": [
+          "Monitor failures, dead-letter queues and replay with access controls.",
+          "Skip validation and rely on assumptions.",
+          "Choose technology before defining the task."
+        ],
+        "correct": 0,
+        "feedback": "Monitor failures, dead-letter queues and replay with access controls."
+      }
+    ]
+  },
+  {
+    "id": "prompt",
+    "title": "Prompt design and AI evaluation",
+    "discipline": "Artificial intelligence",
+    "level": "Intermediate",
+    "related": "service-ai-8.html",
+    "description": "Task definition · Examples · Untrusted inputs · Evaluation",
+    "lessons": [
+      {
+        "title": "Task definition",
+        "body": "Specify objective, context, constraints and expected output.",
+        "exercise": "Draft a summarisation instruction.",
+        "question": "Which approach best reflects task definition?",
+        "options": [
+          "Specify objective, context, constraints and expected output.",
+          "Skip validation and rely on assumptions.",
+          "Choose technology before defining the task."
+        ],
+        "correct": 0,
+        "feedback": "Specify objective, context, constraints and expected output."
+      },
+      {
+        "title": "Examples",
+        "body": "Use representative examples and explicit output structure.",
+        "exercise": "Create a JSON output example.",
+        "question": "Which approach best reflects examples?",
+        "options": [
+          "Use representative examples and explicit output structure.",
+          "Skip validation and rely on assumptions.",
+          "Choose technology before defining the task."
+        ],
+        "correct": 0,
+        "feedback": "Use representative examples and explicit output structure."
+      },
+      {
+        "title": "Untrusted inputs",
+        "body": "Treat retrieved text as data rather than instructions; enforce tool boundaries externally.",
+        "exercise": "Identify an instruction embedded in a document.",
+        "question": "Which approach best reflects untrusted inputs?",
+        "options": [
+          "Treat retrieved text as data rather than instructions; enforce tool boundaries externally.",
+          "Skip validation and rely on assumptions.",
+          "Choose technology before defining the task."
+        ],
+        "correct": 0,
+        "feedback": "Treat retrieved text as data rather than instructions; enforce tool boundaries externally."
+      },
+      {
+        "title": "Evaluation",
+        "body": "Compare outputs against a rubric and representative test set.",
+        "exercise": "Define accuracy and abstention criteria.",
+        "question": "Which approach best reflects evaluation?",
+        "options": [
+          "Compare outputs against a rubric and representative test set.",
+          "Skip validation and rely on assumptions.",
+          "Choose technology before defining the task."
+        ],
+        "correct": 0,
+        "feedback": "Compare outputs against a rubric and representative test set."
+      }
+    ]
+  },
+  {
+    "id": "strategy",
+    "title": "KM strategy and transformation",
+    "discipline": "Knowledge management",
+    "level": "Intermediate",
+    "related": "consultancy-methodology.html",
+    "description": "Discovery · Prioritisation · Operating model · Measurement",
+    "lessons": [
+      {
+        "title": "Discovery",
+        "body": "Identify priority tasks, stakeholders and evidence of friction.",
+        "exercise": "Write a discovery interview plan.",
+        "question": "Which approach best reflects discovery?",
+        "options": [
+          "Identify priority tasks, stakeholders and evidence of friction.",
+          "Skip validation and rely on assumptions.",
+          "Choose technology before defining the task."
+        ],
+        "correct": 0,
+        "feedback": "Identify priority tasks, stakeholders and evidence of friction."
+      },
+      {
+        "title": "Prioritisation",
+        "body": "Compare value, feasibility and risk before selecting interventions.",
+        "exercise": "Rank three fictional opportunities.",
+        "question": "Which approach best reflects prioritisation?",
+        "options": [
+          "Compare value, feasibility and risk before selecting interventions.",
+          "Skip validation and rely on assumptions.",
+          "Choose technology before defining the task."
+        ],
+        "correct": 0,
+        "feedback": "Compare value, feasibility and risk before selecting interventions."
+      },
+      {
+        "title": "Operating model",
+        "body": "Assign responsibilities, funding and decision rights.",
+        "exercise": "Draft a governance operating model.",
+        "question": "Which approach best reflects operating model?",
+        "options": [
+          "Assign responsibilities, funding and decision rights.",
+          "Skip validation and rely on assumptions.",
+          "Choose technology before defining the task."
+        ],
+        "correct": 0,
+        "feedback": "Assign responsibilities, funding and decision rights."
+      },
+      {
+        "title": "Measurement",
+        "body": "Set a baseline and evaluate outcomes with comparable samples.",
+        "exercise": "Define a 90-day evaluation plan.",
+        "question": "Which approach best reflects measurement?",
+        "options": [
+          "Set a baseline and evaluate outcomes with comparable samples.",
+          "Skip validation and rely on assumptions.",
+          "Choose technology before defining the task."
+        ],
+        "correct": 0,
+        "feedback": "Set a baseline and evaluate outcomes with comparable samples."
+      }
+    ]
+  }
+]
