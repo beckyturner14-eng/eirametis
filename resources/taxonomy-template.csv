@@ -1,0 +1,3 @@
+Term ID,Preferred term,Parent ID,Definition,Synonyms,Owner role
+T01,Example root,,Example definition,,
+T02,Example child,T01,Example definition,,
