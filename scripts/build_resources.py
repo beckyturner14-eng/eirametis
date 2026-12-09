@@ -46,6 +46,9 @@ for lang,L in labels.items():
         for name in ('Title','Heading 1'):
             d.styles[name].font.color.rgb=RGBColor.from_string('5140B0')
         d.styles['Normal'].font.size=Pt(11)
+        d.styles['Heading 1'].paragraph_format.space_before=Pt(8)
+        d.styles['Heading 1'].paragraph_format.space_after=Pt(3)
+        d.styles['Normal'].paragraph_format.space_after=Pt(5)
         d.save(out/f'{key}-{lang}.docx')
     w=Workbook();w.remove(w.active)
     for key,items,header,limit in [('maturity',L['dims'],L['dimension'],5),('readiness',L['found'],L['foundation'],1)]:
@@ -55,9 +58,9 @@ for lang,L in labels.items():
         if key=='readiness':s['B8'].number_format='0%'
         else:s['B8'].number_format='0.0'
         v=DataValidation(type='whole',operator='between',formula1=1 if key=='maturity' else 0,formula2=limit,allow_blank=True);v.showErrorMessage=True;s.add_data_validation(v);v.add('B2:B7')
-        s['A10']=L['draft']
+        s.merge_cells('A10:E11');s['A10']=L['draft'];s['A10'].alignment=Alignment(wrap_text=True)
         if key=='maturity':
-            chart=RadarChart();chart.title=L[key];chart.add_data(Reference(s,min_col=2,min_row=1,max_row=7),titles_from_data=True);chart.set_categories(Reference(s,min_col=1,min_row=2,max_row=7));chart.y_axis.scaling.min=0;chart.y_axis.scaling.max=5;s.add_chart(chart,'G2')
+            chart=RadarChart();chart.title=L[key];chart.add_data(Reference(s,min_col=2,min_row=1,max_row=7),titles_from_data=True);chart.set_categories(Reference(s,min_col=1,min_row=2,max_row=7));s.add_chart(chart,'G2')
     for key in ('audit','tax'):
         s=w.create_sheet(L[key][0]);s.append(L[key])
         with (out/f'{key}-{lang}.csv').open('w',encoding='utf-8-sig',newline='') as f:csv.writer(f).writerow(L[key])
