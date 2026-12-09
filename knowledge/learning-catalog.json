@@ -889,5 +889,253 @@
         "feedback": "Set a baseline and evaluate outcomes with comparable samples."
       }
     ]
+  },
+  {
+    "id": "knowledge-basics",
+    "title": "What is Knowledge?",
+    "discipline": "Knowledge management",
+    "level": "Foundation",
+    "description": "Meaning of knowledge · Explicit and tacit knowledge · Context and validity · Individual and collective knowledge",
+    "related": "hub-framework-lifecycle.html",
+    "lessons": [
+      {
+        "title": "Meaning of knowledge",
+        "body": "Knowledge involves understanding that can inform judgement and action. A written statement can represent knowledge, but using it appropriately requires context.",
+        "exercise": "A technician adapts a documented procedure to an unusual fault.",
+        "question": "Which example demonstrates applied knowledge?",
+        "options": [
+          "Counting fault records",
+          "Adapting a procedure using experience",
+          "Storing a manual"
+        ],
+        "correct": 1,
+        "feedback": "Knowledge involves understanding that can inform judgement and action. A written statement can represent knowledge, but using it appropriately requires context."
+      },
+      {
+        "title": "Explicit and tacit knowledge",
+        "body": "Explicit knowledge can be articulated in documents or models. Tacit knowledge includes experience and judgement that may be difficult to express fully.",
+        "exercise": "Interview an experienced colleague about exceptions to a procedure.",
+        "question": "Which is an example of tacit knowledge?",
+        "options": [
+          "A published checklist",
+          "A database field",
+          "Recognising a fault from subtle cues"
+        ],
+        "correct": 2,
+        "feedback": "Explicit knowledge can be articulated in documents or models. Tacit knowledge includes experience and judgement that may be difficult to express fully."
+      },
+      {
+        "title": "Context and validity",
+        "body": "Knowledge can become outdated or fail outside its original context. Establish provenance, scope and conditions of applicability.",
+        "exercise": "Compare guidance for two different operating environments.",
+        "question": "What should you verify before reusing guidance?",
+        "options": [
+          "Its applicability and currency",
+          "Its file size",
+          "Its font"
+        ],
+        "correct": 0,
+        "feedback": "Knowledge can become outdated or fail outside its original context. Establish provenance, scope and conditions of applicability."
+      },
+      {
+        "title": "Individual and collective knowledge",
+        "body": "Organisations develop shared knowledge through routines, relationships, records and collaboration. Collective capability is not simply the sum of documents.",
+        "exercise": "Map how a team resolves an unfamiliar issue.",
+        "question": "What supports collective knowledge?",
+        "options": [
+          "Isolated files only",
+          "Shared practices and feedback",
+          "Removing collaboration"
+        ],
+        "correct": 1,
+        "feedback": "Organisations develop shared knowledge through routines, relationships, records and collaboration. Collective capability is not simply the sum of documents."
+      }
+    ]
+  },
+  {
+    "id": "data-information",
+    "title": "Data, Information, Knowledge and Wisdom",
+    "discipline": "Knowledge management",
+    "level": "Foundation",
+    "description": "Data · Information · Knowledge · Wisdom and judgement",
+    "related": "hub-framework-lifecycle.html",
+    "lessons": [
+      {
+        "title": "Data",
+        "body": "Data are recorded observations or symbols. Their meaning depends on definitions, units and context.",
+        "exercise": "A reading of 85 has no clear meaning without a unit.",
+        "question": "What makes a raw reading interpretable?",
+        "options": [
+          "A larger spreadsheet",
+          "A decorative chart",
+          "Units and context"
+        ],
+        "correct": 2,
+        "feedback": "Data are recorded observations or symbols. Their meaning depends on definitions, units and context."
+      },
+      {
+        "title": "Information",
+        "body": "Information is data organised or interpreted to convey meaning. For example, 85°C compared with a 70°C limit indicates a threshold breach.",
+        "exercise": "Turn three temperature readings into a meaningful summary.",
+        "question": "Which is information?",
+        "options": [
+          "Temperature exceeds its defined limit",
+          "85 without units",
+          "An empty table"
+        ],
+        "correct": 0,
+        "feedback": "Information is data organised or interpreted to convey meaning. For example, 85°C compared with a 70°C limit indicates a threshold breach."
+      },
+      {
+        "title": "Knowledge",
+        "body": "Knowledge enables interpretation and action using evidence, experience and understanding. Knowing why a threshold breach matters differs from merely observing it.",
+        "exercise": "Explain how a technician would investigate a threshold breach.",
+        "question": "Which demonstrates knowledge?",
+        "options": [
+          "Recording a number",
+          "Selecting an appropriate investigation using context",
+          "Renaming a file"
+        ],
+        "correct": 1,
+        "feedback": "Knowledge enables interpretation and action using evidence, experience and understanding. Knowing why a threshold breach matters differs from merely observing it."
+      },
+      {
+        "title": "Wisdom and judgement",
+        "body": "The DIKW hierarchy is a useful teaching model, not a universal law. Judgement involves weighing uncertainty, consequences and competing objectives.",
+        "exercise": "Compare stopping equipment immediately with escalating for inspection under an approved procedure.",
+        "question": "What characterises sound judgement?",
+        "options": [
+          "Always acting on the largest number",
+          "Ignoring uncertainty",
+          "Considering evidence, risk and context"
+        ],
+        "correct": 2,
+        "feedback": "The DIKW hierarchy is a useful teaching model, not a universal law. Judgement involves weighing uncertainty, consequences and competing objectives."
+      }
+    ]
+  },
+  {
+    "id": "knowledge-types",
+    "title": "Types and forms of organisational knowledge",
+    "discipline": "Knowledge management",
+    "level": "Foundation",
+    "description": "Procedural and declarative · Experiential knowledge · Relational knowledge · Knowledge assets",
+    "related": "hub-framework-lifecycle.html",
+    "lessons": [
+      {
+        "title": "Procedural and declarative",
+        "body": "Declarative knowledge concerns facts; procedural knowledge concerns how to perform tasks. Both can be explicit or tacit.",
+        "exercise": "Separate facts and steps in a service guide.",
+        "question": "Which is procedural?",
+        "options": [
+          "How to verify a request",
+          "The office address",
+          "A product name"
+        ],
+        "correct": 0,
+        "feedback": "Declarative knowledge concerns facts; procedural knowledge concerns how to perform tasks. Both can be explicit or tacit."
+      },
+      {
+        "title": "Experiential knowledge",
+        "body": "Experience can reveal patterns, exceptions and practical judgement, but personal experience can also introduce bias.",
+        "exercise": "Capture a lesson learned and its limitations.",
+        "question": "How should experiential guidance be treated?",
+        "options": [
+          "As universally true",
+          "Validate it against context and evidence",
+          "Discard it automatically"
+        ],
+        "correct": 1,
+        "feedback": "Experience can reveal patterns, exceptions and practical judgement, but personal experience can also introduce bias."
+      },
+      {
+        "title": "Relational knowledge",
+        "body": "Knowing who has expertise and how teams collaborate helps people locate assistance and resolve problems.",
+        "exercise": "Create an expertise map using fictional roles.",
+        "question": "What does an expertise map help locate?",
+        "options": [
+          "File sizes",
+          "Passwords",
+          "Relevant expertise"
+        ],
+        "correct": 2,
+        "feedback": "Knowing who has expertise and how teams collaborate helps people locate assistance and resolve problems."
+      },
+      {
+        "title": "Knowledge assets",
+        "body": "Assets include procedures, decision records, lessons learned, models and expertise directories. Their value depends on usefulness and stewardship.",
+        "exercise": "Inventory five assets for a fictional team.",
+        "question": "What makes an asset useful?",
+        "options": [
+          "Relevance, trust and accessibility",
+          "Volume alone",
+          "An elaborate title"
+        ],
+        "correct": 0,
+        "feedback": "Assets include procedures, decision records, lessons learned, models and expertise directories. Their value depends on usefulness and stewardship."
+      }
+    ]
+  },
+  {
+    "id": "km-practice",
+    "title": "What is Knowledge Management?",
+    "discipline": "Knowledge management",
+    "level": "Foundation",
+    "description": "Purpose · People, process and technology · Knowledge flow · Value and measurement",
+    "related": "hub-framework-lifecycle.html",
+    "lessons": [
+      {
+        "title": "Purpose",
+        "body": "KM is the coordinated practice of enabling people to create, find, share, apply and improve knowledge in support of organisational objectives.",
+        "exercise": "Identify a recurring workplace knowledge problem.",
+        "question": "What is the primary purpose of KM?",
+        "options": [
+          "Buying software",
+          "Improving organisational capability",
+          "Collecting every document"
+        ],
+        "correct": 1,
+        "feedback": "KM is the coordinated practice of enabling people to create, find, share, apply and improve knowledge in support of organisational objectives."
+      },
+      {
+        "title": "People, process and technology",
+        "body": "KM combines human practices, operating processes and enabling technology. Governance and strategy connect these elements.",
+        "exercise": "Identify one intervention in each area for a fictional team.",
+        "question": "Which approach is balanced?",
+        "options": [
+          "Technology alone",
+          "Training alone",
+          "People, processes and technology aligned to a need"
+        ],
+        "correct": 2,
+        "feedback": "KM combines human practices, operating processes and enabling technology. Governance and strategy connect these elements."
+      },
+      {
+        "title": "Knowledge flow",
+        "body": "Knowledge moves through creation, capture, validation, discovery, application and feedback. Bottlenecks can occur at any point.",
+        "exercise": "Map the journey of a new procedure.",
+        "question": "What helps improve knowledge flow?",
+        "options": [
+          "Identifying and addressing bottlenecks",
+          "Increasing approval steps indiscriminately",
+          "Removing feedback"
+        ],
+        "correct": 0,
+        "feedback": "Knowledge moves through creation, capture, validation, discovery, application and feedback. Bottlenecks can occur at any point."
+      },
+      {
+        "title": "Value and measurement",
+        "body": "Measure outcomes such as task success, time to find approved guidance and reduced rework, using a defined baseline.",
+        "exercise": "Design a baseline for a help desk knowledge initiative.",
+        "question": "Which is an outcome measure?",
+        "options": [
+          "Number of folders",
+          "Successful task completion",
+          "Number of fonts"
+        ],
+        "correct": 1,
+        "feedback": "Measure outcomes such as task success, time to find approved guidance and reduced rework, using a defined baseline."
+      }
+    ]
   }
 ]
