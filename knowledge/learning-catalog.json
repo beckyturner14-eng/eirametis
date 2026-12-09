@@ -1709,5 +1709,293 @@
         "feedback": "Use approved terms consistently and document synonyms where useful."
       }
     ]
+  },
+  {
+    "id": "future-foundations",
+    "title": "Future-proofing Foundations",
+    "level": "Foundation",
+    "discipline": "Future-proofing",
+    "description": "Adaptability · Resilience",
+    "related": "knowledge-hub.html",
+    "lessons": [
+      {
+        "title": "Adaptability",
+        "body": "Future-proofing means designing for foreseeable change and uncertainty, not guaranteeing permanence.",
+        "exercise": "Identify three likely changes affecting a fictional knowledge platform.",
+        "question": "What is a realistic goal?",
+        "options": [
+          "Guarantee no future changes",
+          "Reduce the cost and risk of adapting",
+          "Predict every future technology"
+        ],
+        "correct": 1,
+        "feedback": "Future-proofing means designing for foreseeable change and uncertainty, not guaranteeing permanence."
+      },
+      {
+        "title": "Resilience",
+        "body": "Identify dependencies, failure modes and recovery options before selecting solutions.",
+        "exercise": "Map critical dependencies.",
+        "question": "What supports resilience?",
+        "options": [
+          "Documented recovery options",
+          "One undocumented dependency",
+          "Ignoring failure scenarios"
+        ],
+        "correct": 0,
+        "feedback": "Identify dependencies, failure modes and recovery options before selecting solutions."
+      }
+    ]
+  },
+  {
+    "id": "future-content",
+    "title": "Future-proofing Content",
+    "level": "Foundation",
+    "discipline": "Future-proofing",
+    "description": "Durable content · Content stewardship",
+    "related": "knowledge-hub.html",
+    "lessons": [
+      {
+        "title": "Durable content",
+        "body": "Separate enduring principles from volatile product details, dates and interface instructions.",
+        "exercise": "Mark stable and volatile sections of an article.",
+        "question": "What reduces unnecessary rewriting?",
+        "options": [
+          "Duplicating every article",
+          "Removing all context",
+          "Separating stable and changing content"
+        ],
+        "correct": 2,
+        "feedback": "Separate enduring principles from volatile product details, dates and interface instructions."
+      },
+      {
+        "title": "Content stewardship",
+        "body": "Assign owners, review triggers and retirement criteria to maintain relevance.",
+        "exercise": "Create a review schedule.",
+        "question": "What supports long-term accuracy?",
+        "options": [
+          "Named owners and review triggers",
+          "Publication without review",
+          "File age alone"
+        ],
+        "correct": 0,
+        "feedback": "Assign owners, review triggers and retirement criteria to maintain relevance."
+      }
+    ]
+  },
+  {
+    "id": "future-modular",
+    "title": "Modular and Reusable Content",
+    "level": "Intermediate",
+    "discipline": "Future-proofing",
+    "description": "Content components · Single sourcing",
+    "related": "knowledge-hub.html",
+    "lessons": [
+      {
+        "title": "Content components",
+        "body": "Create meaningful reusable units with explicit context and dependencies.",
+        "exercise": "Split a procedure into reusable components.",
+        "question": "What makes reuse reliable?",
+        "options": [
+          "Hidden assumptions",
+          "Defined scope and context",
+          "Random fragments"
+        ],
+        "correct": 1,
+        "feedback": "Create meaningful reusable units with explicit context and dependencies."
+      },
+      {
+        "title": "Single sourcing",
+        "body": "Maintain authoritative components and assemble them for different audiences or channels.",
+        "exercise": "Design a shared warning component.",
+        "question": "What reduces inconsistent copies?",
+        "options": [
+          "Manual duplication",
+          "Independent uncontrolled versions",
+          "An authoritative reusable source"
+        ],
+        "correct": 2,
+        "feedback": "Maintain authoritative components and assemble them for different audiences or channels."
+      }
+    ]
+  },
+  {
+    "id": "future-ai-content",
+    "title": "Future-proofing Content for AI",
+    "level": "Intermediate",
+    "discipline": "Future-proofing",
+    "description": "Machine-readable knowledge · Grounding and evaluation",
+    "related": "knowledge-hub.html",
+    "lessons": [
+      {
+        "title": "Machine-readable knowledge",
+        "body": "Use semantic structure, meaningful metadata and explicit relationships to support retrieval.",
+        "exercise": "Add metadata to a sample article.",
+        "question": "What helps reliable retrieval?",
+        "options": [
+          "Clear structure and provenance",
+          "Decorative formatting alone",
+          "Unlabelled screenshots"
+        ],
+        "correct": 0,
+        "feedback": "Use semantic structure, meaningful metadata and explicit relationships to support retrieval."
+      },
+      {
+        "title": "Grounding and evaluation",
+        "body": "Maintain approved sources, permissions and representative evaluation questions as content changes.",
+        "exercise": "Create three retrieval test questions.",
+        "question": "What should be checked after content updates?",
+        "options": [
+          "Only file size",
+          "Retrieval accuracy and access controls",
+          "Only colour scheme"
+        ],
+        "correct": 1,
+        "feedback": "Maintain approved sources, permissions and representative evaluation questions as content changes."
+      }
+    ]
+  },
+  {
+    "id": "future-systems",
+    "title": "Future-proofing Systems and Technology",
+    "level": "Intermediate",
+    "discipline": "Future-proofing",
+    "description": "Modular architecture · Maintainability",
+    "related": "knowledge-hub.html",
+    "lessons": [
+      {
+        "title": "Modular architecture",
+        "body": "Separate responsibilities through documented interfaces so components can evolve independently.",
+        "exercise": "Sketch a modular knowledge system.",
+        "question": "What reduces coupling?",
+        "options": [
+          "Shared undocumented internals",
+          "One inseparable component",
+          "Documented interfaces"
+        ],
+        "correct": 2,
+        "feedback": "Separate responsibilities through documented interfaces so components can evolve independently."
+      },
+      {
+        "title": "Maintainability",
+        "body": "Track dependencies, support lifecycles, operational ownership and upgrade paths.",
+        "exercise": "Create a technology dependency register.",
+        "question": "What supports maintainability?",
+        "options": [
+          "Documented upgrade paths",
+          "Ignoring unsupported software",
+          "No operational owner"
+        ],
+        "correct": 0,
+        "feedback": "Track dependencies, support lifecycles, operational ownership and upgrade paths."
+      }
+    ]
+  },
+  {
+    "id": "future-interoperability",
+    "title": "Interoperability and Avoiding Vendor Lock-in",
+    "level": "Intermediate",
+    "discipline": "Future-proofing",
+    "description": "Portability · Integration contracts",
+    "related": "knowledge-hub.html",
+    "lessons": [
+      {
+        "title": "Portability",
+        "body": "Assess export formats, data ownership, migration costs and contractual restrictions.",
+        "exercise": "Compare two fictional platform exit plans.",
+        "question": "What supports portability?",
+        "options": [
+          "Tested exports in documented formats",
+          "No export option",
+          "Proprietary data without access"
+        ],
+        "correct": 0,
+        "feedback": "Assess export formats, data ownership, migration costs and contractual restrictions."
+      },
+      {
+        "title": "Integration contracts",
+        "body": "Use versioned interfaces and compatibility tests to manage system changes.",
+        "exercise": "Draft an API compatibility checklist.",
+        "question": "What helps integrations survive changes?",
+        "options": [
+          "Undocumented endpoints",
+          "Versioned contracts and tests",
+          "Hard-coded assumptions"
+        ],
+        "correct": 1,
+        "feedback": "Use versioned interfaces and compatibility tests to manage system changes."
+      }
+    ]
+  },
+  {
+    "id": "future-migration",
+    "title": "System Migration and Technology Lifecycle",
+    "level": "Advanced",
+    "discipline": "Future-proofing",
+    "description": "Migration planning · Lifecycle governance",
+    "related": "knowledge-hub.html",
+    "lessons": [
+      {
+        "title": "Migration planning",
+        "body": "Inventory assets, map dependencies and define validation and rollback criteria.",
+        "exercise": "Create a migration acceptance checklist.",
+        "question": "What should precede cutover?",
+        "options": [
+          "Deleting backups",
+          "Skipping validation",
+          "Tested migration and rollback plans"
+        ],
+        "correct": 2,
+        "feedback": "Inventory assets, map dependencies and define validation and rollback criteria."
+      },
+      {
+        "title": "Lifecycle governance",
+        "body": "Monitor end-of-support dates, security updates and replacement options.",
+        "exercise": "Build a lifecycle register.",
+        "question": "What triggers a lifecycle review?",
+        "options": [
+          "Approaching end of support",
+          "A new logo",
+          "An unrelated meeting"
+        ],
+        "correct": 0,
+        "feedback": "Monitor end-of-support dates, security updates and replacement options."
+      }
+    ]
+  },
+  {
+    "id": "future-strategy",
+    "title": "Future-proofing Strategy and Governance",
+    "level": "Advanced",
+    "discipline": "Future-proofing",
+    "description": "Scenario planning · Continuous adaptation",
+    "related": "knowledge-hub.html",
+    "lessons": [
+      {
+        "title": "Scenario planning",
+        "body": "Explore plausible changes and evaluate decisions against multiple scenarios.",
+        "exercise": "Compare three future operating scenarios.",
+        "question": "What is scenario planning for?",
+        "options": [
+          "Predicting one certain future",
+          "Testing choices under uncertainty",
+          "Avoiding decisions"
+        ],
+        "correct": 1,
+        "feedback": "Explore plausible changes and evaluate decisions against multiple scenarios."
+      },
+      {
+        "title": "Continuous adaptation",
+        "body": "Use evidence, review triggers and accountable decisions to improve resilience over time.",
+        "exercise": "Define three adaptation indicators.",
+        "question": "What supports ongoing adaptation?",
+        "options": [
+          "A fixed plan never reviewed",
+          "No measurement",
+          "Regular evidence-based review"
+        ],
+        "correct": 2,
+        "feedback": "Use evidence, review triggers and accountable decisions to improve resilience over time."
+      }
+    ]
   }
 ]
