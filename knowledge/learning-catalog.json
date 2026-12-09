@@ -1529,5 +1529,185 @@
         "feedback": "Capture feedback, validate improvements and update approved guidance through change control."
       }
     ]
+  },
+  {
+    "id": "content-types",
+    "title": "Types of Content",
+    "level": "Foundation",
+    "discipline": "Content creation",
+    "description": "Content formats · Choosing formats",
+    "related": "hub-guide-audit.html",
+    "lessons": [
+      {
+        "title": "Content formats",
+        "body": "Distinguish instructional, reference, explanatory and transactional content.",
+        "exercise": "Classify five sample documents.",
+        "question": "Which format teaches a task?",
+        "options": [
+          "Instructional",
+          "Reference",
+          "Promotional"
+        ],
+        "correct": 0,
+        "feedback": "Distinguish instructional, reference, explanatory and transactional content."
+      },
+      {
+        "title": "Choosing formats",
+        "body": "Choose formats based on user tasks, context and maintenance needs.",
+        "exercise": "Match three tasks to formats.",
+        "question": "What drives format selection?",
+        "options": [
+          "File size",
+          "User need",
+          "Author preference"
+        ],
+        "correct": 1,
+        "feedback": "Choose formats based on user tasks, context and maintenance needs."
+      }
+    ]
+  },
+  {
+    "id": "content-audience",
+    "title": "Understanding Your Audience",
+    "level": "Foundation",
+    "discipline": "Content creation",
+    "description": "Audience analysis · Adapting content",
+    "related": "hub-guide-audit.html",
+    "lessons": [
+      {
+        "title": "Audience analysis",
+        "body": "Identify readers' roles, goals, prior knowledge and constraints.",
+        "exercise": "Create two audience profiles.",
+        "question": "What matters most?",
+        "options": [
+          "Font preference",
+          "Author role",
+          "Reader goals and context"
+        ],
+        "correct": 2,
+        "feedback": "Identify readers' roles, goals, prior knowledge and constraints."
+      },
+      {
+        "title": "Adapting content",
+        "body": "Adjust detail, terminology and examples without changing facts.",
+        "exercise": "Rewrite guidance for a novice and an expert.",
+        "question": "What can change?",
+        "options": [
+          "Level of explanation",
+          "Underlying facts",
+          "Safety requirements"
+        ],
+        "correct": 0,
+        "feedback": "Adjust detail, terminology and examples without changing facts."
+      }
+    ]
+  },
+  {
+    "id": "content-micro",
+    "title": "Writing Microcontent",
+    "level": "Intermediate",
+    "discipline": "Content creation",
+    "description": "Standalone content · Interface microcopy",
+    "related": "hub-guide-audit.html",
+    "lessons": [
+      {
+        "title": "Standalone content",
+        "body": "Microcontent is a small meaningful unit designed to meet a specific need.",
+        "exercise": "Write a standalone answer to a common question.",
+        "question": "What makes microcontent useful?",
+        "options": [
+          "Length alone",
+          "Standalone meaning",
+          "Unexplained references"
+        ],
+        "correct": 1,
+        "feedback": "Microcontent is a small meaningful unit designed to meet a specific need."
+      },
+      {
+        "title": "Interface microcopy",
+        "body": "Labels, hints and error messages guide users towards successful actions.",
+        "exercise": "Rewrite an unclear error message.",
+        "question": "What should an error message provide?",
+        "options": [
+          "Blame",
+          "Internal jargon",
+          "A useful next action"
+        ],
+        "correct": 2,
+        "feedback": "Labels, hints and error messages guide users towards successful actions."
+      }
+    ]
+  },
+  {
+    "id": "content-plain",
+    "title": "Writing in Plain Language",
+    "level": "Foundation",
+    "discipline": "Content creation",
+    "description": "Clarity and readability · Actionable instructions",
+    "related": "hub-guide-audit.html",
+    "lessons": [
+      {
+        "title": "Clarity and readability",
+        "body": "Use familiar words, direct sentences and clear structure without sacrificing precision.",
+        "exercise": "Rewrite a dense paragraph.",
+        "question": "What is the goal?",
+        "options": [
+          "Reader understanding",
+          "Removing all technical terms",
+          "Shortness at any cost"
+        ],
+        "correct": 0,
+        "feedback": "Use familiar words, direct sentences and clear structure without sacrificing precision."
+      },
+      {
+        "title": "Actionable instructions",
+        "body": "Put actions and relevant conditions where readers can find them.",
+        "exercise": "Rewrite a passive instruction.",
+        "question": "Which is clearest?",
+        "options": [
+          "Saving may be undertaken",
+          "Select Save to confirm",
+          "Confirmation is possible"
+        ],
+        "correct": 1,
+        "feedback": "Put actions and relevant conditions where readers can find them."
+      }
+    ]
+  },
+  {
+    "id": "content-technical",
+    "title": "Technical Language and Terminology",
+    "level": "Intermediate",
+    "discipline": "Content creation",
+    "description": "Technical precision · Terminology consistency",
+    "related": "hub-guide-audit.html",
+    "lessons": [
+      {
+        "title": "Technical precision",
+        "body": "Use domain-specific terms when necessary and define unfamiliar terms.",
+        "exercise": "Build a five-term glossary.",
+        "question": "When is technical language useful?",
+        "options": [
+          "To sound impressive",
+          "To hide uncertainty",
+          "To convey necessary precision"
+        ],
+        "correct": 2,
+        "feedback": "Use domain-specific terms when necessary and define unfamiliar terms."
+      },
+      {
+        "title": "Terminology consistency",
+        "body": "Use approved terms consistently and document synonyms where useful.",
+        "exercise": "Identify inconsistent terminology in a sample.",
+        "question": "What supports consistency?",
+        "options": [
+          "A maintained glossary",
+          "Random synonyms",
+          "Unexplained acronyms"
+        ],
+        "correct": 0,
+        "feedback": "Use approved terms consistently and document synonyms where useful."
+      }
+    ]
   }
 ]
