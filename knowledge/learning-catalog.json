@@ -1997,5 +1997,365 @@
         "feedback": "Use evidence, review triggers and accountable decisions to improve resilience over time."
       }
     ]
+  },
+  {
+    "id": "key-process",
+    "title": "Business Process Mapping for Key Users",
+    "level": "Foundation",
+    "discipline": "Key user training",
+    "description": "Process mapping · Process exceptions",
+    "related": "knowledge-hub.html",
+    "lessons": [
+      {
+        "title": "Process mapping",
+        "body": "Map triggers, roles, activities, decisions and outputs to understand how work flows.",
+        "exercise": "Map a purchase request from submission to approval.",
+        "question": "What identifies a process boundary?",
+        "options": [
+          "Trigger and outcome",
+          "Screen colour",
+          "File size"
+        ],
+        "correct": 0,
+        "feedback": "Map triggers, roles, activities, decisions and outputs to understand how work flows."
+      },
+      {
+        "title": "Process exceptions",
+        "body": "Document alternative paths, handoffs and escalation conditions.",
+        "exercise": "Map a rejected request.",
+        "question": "What should an exception path specify?",
+        "options": [
+          "Only the happy path",
+          "A response and responsible role",
+          "An unrelated task"
+        ],
+        "correct": 1,
+        "feedback": "Document alternative paths, handoffs and escalation conditions."
+      }
+    ]
+  },
+  {
+    "id": "key-requirements",
+    "title": "Business Requirements and Fit-Gap Analysis",
+    "level": "Intermediate",
+    "discipline": "Key user training",
+    "description": "Requirements · Fit-gap analysis",
+    "related": "knowledge-hub.html",
+    "lessons": [
+      {
+        "title": "Requirements",
+        "body": "Describe business needs and measurable acceptance criteria independently of preferred screens.",
+        "exercise": "Write a requirement for an approval workflow.",
+        "question": "What makes a requirement testable?",
+        "options": [
+          "A vague preference",
+          "Observable acceptance criteria",
+          "A product logo"
+        ],
+        "correct": 1,
+        "feedback": "Describe business needs and measurable acceptance criteria independently of preferred screens."
+      },
+      {
+        "title": "Fit-gap analysis",
+        "body": "Compare requirements against available capabilities and assess configuration, process change or enhancement options.",
+        "exercise": "Classify three fictional gaps.",
+        "question": "What should a gap decision consider?",
+        "options": [
+          "Only personal preference",
+          "Ignoring constraints",
+          "Business impact and alternatives"
+        ],
+        "correct": 2,
+        "feedback": "Compare requirements against available capabilities and assess configuration, process change or enhancement options."
+      }
+    ]
+  },
+  {
+    "id": "key-data",
+    "title": "Master Data and Data Quality for Key Users",
+    "level": "Intermediate",
+    "discipline": "Key user training",
+    "description": "Master data · Data validation",
+    "related": "knowledge-hub.html",
+    "lessons": [
+      {
+        "title": "Master data",
+        "body": "Master data describes shared business entities such as products, customers and suppliers; ownership and definitions matter.",
+        "exercise": "Define required fields for a fictional product record.",
+        "question": "What supports consistent master data?",
+        "options": [
+          "Uncontrolled duplicates",
+          "Random identifiers",
+          "Shared definitions and ownership"
+        ],
+        "correct": 2,
+        "feedback": "Master data describes shared business entities such as products, customers and suppliers; ownership and definitions matter."
+      },
+      {
+        "title": "Data validation",
+        "body": "Check completeness, validity, uniqueness and consistency against agreed rules.",
+        "exercise": "Design three validation checks.",
+        "question": "What should happen to a suspected duplicate?",
+        "options": [
+          "Review against matching rules",
+          "Delete automatically",
+          "Ignore it"
+        ],
+        "correct": 0,
+        "feedback": "Check completeness, validity, uniqueness and consistency against agreed rules."
+      }
+    ]
+  },
+  {
+    "id": "key-config",
+    "title": "System Configuration and Change Requests",
+    "level": "Intermediate",
+    "discipline": "Key user training",
+    "description": "Configuration boundaries · Change requests",
+    "related": "knowledge-hub.html",
+    "lessons": [
+      {
+        "title": "Configuration boundaries",
+        "body": "Distinguish authorised configuration from development and operational use; follow role permissions.",
+        "exercise": "Classify three proposed system changes.",
+        "question": "What should precede a configuration change?",
+        "options": [
+          "Authorisation and impact assessment",
+          "Direct production experimentation",
+          "Sharing administrator credentials"
+        ],
+        "correct": 0,
+        "feedback": "Distinguish authorised configuration from development and operational use; follow role permissions."
+      },
+      {
+        "title": "Change requests",
+        "body": "Record business rationale, affected processes, acceptance criteria and approval requirements.",
+        "exercise": "Draft a change request.",
+        "question": "What supports a useful change request?",
+        "options": [
+          "A vague complaint",
+          "Clear need and expected outcome",
+          "No acceptance criteria"
+        ],
+        "correct": 1,
+        "feedback": "Record business rationale, affected processes, acceptance criteria and approval requirements."
+      }
+    ]
+  },
+  {
+    "id": "key-test-design",
+    "title": "Test Script Design and Execution",
+    "level": "Intermediate",
+    "discipline": "Key user training",
+    "description": "Test scripts · Regression testing",
+    "related": "knowledge-hub.html",
+    "lessons": [
+      {
+        "title": "Test scripts",
+        "body": "Specify prerequisites, test data, steps and expected results using approved test environments.",
+        "exercise": "Write a test script for an approval process.",
+        "question": "What makes a test repeatable?",
+        "options": [
+          "Unrecorded assumptions",
+          "Defined steps and expected results",
+          "A verbal impression"
+        ],
+        "correct": 1,
+        "feedback": "Specify prerequisites, test data, steps and expected results using approved test environments."
+      },
+      {
+        "title": "Regression testing",
+        "body": "Recheck affected existing functionality after changes, prioritising business risk.",
+        "exercise": "Select regression tests for a changed approval rule.",
+        "question": "What should regression testing cover?",
+        "options": [
+          "Only new screens",
+          "Unrelated visual preferences",
+          "Affected existing workflows"
+        ],
+        "correct": 2,
+        "feedback": "Recheck affected existing functionality after changes, prioritising business risk."
+      }
+    ]
+  },
+  {
+    "id": "key-documentation",
+    "title": "Creating User Guides and Work Instructions",
+    "level": "Intermediate",
+    "discipline": "Key user training",
+    "description": "Task-based documentation · Documentation maintenance",
+    "related": "knowledge-hub.html",
+    "lessons": [
+      {
+        "title": "Task-based documentation",
+        "body": "Organise guidance around user goals, prerequisites, steps and expected outcomes.",
+        "exercise": "Draft a short task guide.",
+        "question": "What should a user guide prioritise?",
+        "options": [
+          "Every menu item regardless of need",
+          "Author biography",
+          "Successful task completion"
+        ],
+        "correct": 2,
+        "feedback": "Organise guidance around user goals, prerequisites, steps and expected outcomes."
+      },
+      {
+        "title": "Documentation maintenance",
+        "body": "Assign ownership and update guidance when approved processes or systems change.",
+        "exercise": "Define a review trigger for a guide.",
+        "question": "When should guidance be reviewed?",
+        "options": [
+          "After relevant system or process changes",
+          "Never after publication",
+          "Only when the logo changes"
+        ],
+        "correct": 0,
+        "feedback": "Assign ownership and update guidance when approved processes or systems change."
+      }
+    ]
+  },
+  {
+    "id": "key-support",
+    "title": "First-Line Support and Troubleshooting",
+    "level": "Intermediate",
+    "discipline": "Key user training",
+    "description": "Triage · Troubleshooting",
+    "related": "knowledge-hub.html",
+    "lessons": [
+      {
+        "title": "Triage",
+        "body": "Identify symptoms, impact, urgency and affected users before routing an issue.",
+        "exercise": "Triage three fictional support tickets.",
+        "question": "What should triage establish?",
+        "options": [
+          "Impact and appropriate routing",
+          "User blame",
+          "Passwords"
+        ],
+        "correct": 0,
+        "feedback": "Identify symptoms, impact, urgency and affected users before routing an issue."
+      },
+      {
+        "title": "Troubleshooting",
+        "body": "Use approved guidance, reproduce safely and document evidence; escalate beyond authorised scope.",
+        "exercise": "Write a troubleshooting record.",
+        "question": "What is appropriate when authority is exceeded?",
+        "options": [
+          "Bypass access controls",
+          "Escalate through approved support",
+          "Make unapproved production changes"
+        ],
+        "correct": 1,
+        "feedback": "Use approved guidance, reproduce safely and document evidence; escalate beyond authorised scope."
+      }
+    ]
+  },
+  {
+    "id": "key-access",
+    "title": "Roles, Permissions and System Security",
+    "level": "Foundation",
+    "discipline": "Key user training",
+    "description": "Role-based access · Access governance",
+    "related": "knowledge-hub.html",
+    "lessons": [
+      {
+        "title": "Role-based access",
+        "body": "Assign permissions according to business responsibilities and least privilege.",
+        "exercise": "Map permissions for three fictional roles.",
+        "question": "What is least privilege?",
+        "options": [
+          "Everyone gets administrator access",
+          "Only access necessary for assigned duties",
+          "Shared accounts"
+        ],
+        "correct": 1,
+        "feedback": "Assign permissions according to business responsibilities and least privilege."
+      },
+      {
+        "title": "Access governance",
+        "body": "Use approved request, approval, review and removal processes; report suspected inappropriate access.",
+        "exercise": "Design an access review checklist.",
+        "question": "What should happen when a user changes roles?",
+        "options": [
+          "Keep all access indefinitely",
+          "Share credentials",
+          "Review and adjust permissions"
+        ],
+        "correct": 2,
+        "feedback": "Use approved request, approval, review and removal processes; report suspected inappropriate access."
+      }
+    ]
+  },
+  {
+    "id": "key-adoption",
+    "title": "User Adoption and Change Champions",
+    "level": "Intermediate",
+    "discipline": "Key user training",
+    "description": "Change champion role · Adoption measurement",
+    "related": "knowledge-hub.html",
+    "lessons": [
+      {
+        "title": "Change champion role",
+        "body": "Support two-way communication, demonstrate approved practices and surface barriers to adoption.",
+        "exercise": "Create a feedback plan for a rollout.",
+        "question": "What supports adoption?",
+        "options": [
+          "Ignoring user concerns",
+          "Counting emails alone",
+          "Listening and addressing barriers"
+        ],
+        "correct": 2,
+        "feedback": "Support two-way communication, demonstrate approved practices and surface barriers to adoption."
+      },
+      {
+        "title": "Adoption measurement",
+        "body": "Measure task success, appropriate usage and support trends against a baseline.",
+        "exercise": "Choose three adoption indicators.",
+        "question": "Which is an outcome indicator?",
+        "options": [
+          "Successful completion of real tasks",
+          "Number of posters",
+          "Number of meetings"
+        ],
+        "correct": 0,
+        "feedback": "Measure task success, appropriate usage and support trends against a baseline."
+      }
+    ]
+  },
+  {
+    "id": "key-network",
+    "title": "Managing a Key User Network",
+    "level": "Advanced",
+    "discipline": "Key user training",
+    "description": "Network operating model · Continuous improvement",
+    "related": "knowledge-hub.html",
+    "lessons": [
+      {
+        "title": "Network operating model",
+        "body": "Define coverage, responsibilities, escalation routes, capacity and coordination across business units.",
+        "exercise": "Design a key user coverage map.",
+        "question": "What makes a network sustainable?",
+        "options": [
+          "Clear responsibilities and allocated capacity",
+          "Reliance on unpaid overtime",
+          "No escalation routes"
+        ],
+        "correct": 0,
+        "feedback": "Define coverage, responsibilities, escalation routes, capacity and coordination across business units."
+      },
+      {
+        "title": "Continuous improvement",
+        "body": "Consolidate feedback, prioritise improvements and share validated lessons across the network.",
+        "exercise": "Design a monthly improvement review.",
+        "question": "What should guide prioritisation?",
+        "options": [
+          "Loudest request alone",
+          "Business value, risk and evidence",
+          "Random selection"
+        ],
+        "correct": 1,
+        "feedback": "Consolidate feedback, prioritise improvements and share validated lessons across the network."
+      }
+    ]
   }
 ]
