@@ -1,0 +1,338 @@
+[
+  {
+    "id": "service-km-1",
+    "nl": {
+      "title": "Strategie en transformatie",
+      "challenge": "Versnipperde initiatieven en onduidelijke prioriteiten",
+      "deliverables": [
+        "Volwassenheidsanalyse",
+        "businesscase",
+        "gefaseerde routekaart"
+      ]
+    },
+    "de": {
+      "title": "Strategie und Transformation",
+      "challenge": "Fragmentierte Initiativen und unklare Prioritäten",
+      "deliverables": [
+        "Reifegradanalyse",
+        "Business Case",
+        "stufenweise Roadmap"
+      ]
+    }
+  },
+  {
+    "id": "service-km-2",
+    "nl": {
+      "title": "Kennisarchitectuur",
+      "challenge": "Informatie is moeilijk vindbaar",
+      "deliverables": [
+        "Bronneninventaris",
+        "taxonomie",
+        "doelarchitectuur"
+      ]
+    },
+    "de": {
+      "title": "Wissensarchitektur",
+      "challenge": "Informationen sind schwer auffindbar",
+      "deliverables": [
+        "Quelleninventar",
+        "Taxonomie",
+        "Zielarchitektur"
+      ]
+    }
+  },
+  {
+    "id": "service-km-3",
+    "nl": {
+      "title": "Contentbeheer",
+      "challenge": "Verouderde en dubbele inhoud",
+      "deliverables": [
+        "Contentaudit",
+        "redactieproces",
+        "verbeterlijst"
+      ]
+    },
+    "de": {
+      "title": "Content-Management",
+      "challenge": "Veraltete und doppelte Inhalte",
+      "deliverables": [
+        "Content-Audit",
+        "Redaktionsprozess",
+        "Maßnahmenliste"
+      ]
+    }
+  },
+  {
+    "id": "service-km-4",
+    "nl": {
+      "title": "Kennisvastlegging en behoud",
+      "challenge": "Kritieke expertise dreigt verloren te gaan",
+      "deliverables": [
+        "Risicoregister",
+        "interviews",
+        "overdrachtsplan"
+      ]
+    },
+    "de": {
+      "title": "Wissenserfassung und Wissenserhalt",
+      "challenge": "Kritisches Fachwissen droht verloren zu gehen",
+      "deliverables": [
+        "Risikoregister",
+        "Interviews",
+        "Übergabeplan"
+      ]
+    }
+  },
+  {
+    "id": "service-km-5",
+    "nl": {
+      "title": "Technologie en platforms",
+      "challenge": "Versnipperde systemen",
+      "deliverables": [
+        "Eisenmatrix",
+        "integratieontwerp",
+        "pilottest"
+      ]
+    },
+    "de": {
+      "title": "Technologie und Plattformen",
+      "challenge": "Fragmentierte Systeme",
+      "deliverables": [
+        "Anforderungsmatrix",
+        "Integrationsdesign",
+        "Pilottest"
+      ]
+    }
+  },
+  {
+    "id": "service-km-6",
+    "nl": {
+      "title": "Governance en beheerd kennismanagement",
+      "challenge": "Onduidelijk eigenaarschap",
+      "deliverables": [
+        "Rollenmatrix",
+        "reviewproces",
+        "controleregister"
+      ]
+    },
+    "de": {
+      "title": "Governance und betreutes Wissensmanagement",
+      "challenge": "Unklare Verantwortlichkeiten",
+      "deliverables": [
+        "Rollenmatrix",
+        "Prüfprozess",
+        "Kontrollregister"
+      ]
+    }
+  },
+  {
+    "id": "service-km-7",
+    "nl": {
+      "title": "Cultuur en leren",
+      "challenge": "Beperkte kennisdeling",
+      "deliverables": [
+        "Stakeholderanalyse",
+        "leerplan",
+        "adoptiemeting"
+      ]
+    },
+    "de": {
+      "title": "Kultur und Lernen",
+      "challenge": "Begrenzter Wissensaustausch",
+      "deliverables": [
+        "Stakeholderanalyse",
+        "Lernplan",
+        "Akzeptanzmessung"
+      ]
+    }
+  },
+  {
+    "id": "service-km-8",
+    "nl": {
+      "title": "Meting en optimalisatie",
+      "challenge": "Onvoldoende inzicht in resultaten",
+      "deliverables": [
+        "Meetdefinities",
+        "rapportage",
+        "verbeterlijst"
+      ]
+    },
+    "de": {
+      "title": "Messung und Optimierung",
+      "challenge": "Unzureichende Ergebnistransparenz",
+      "deliverables": [
+        "Messdefinitionen",
+        "Berichterstattung",
+        "Maßnahmenliste"
+      ]
+    }
+  },
+  {
+    "id": "service-ai-1",
+    "nl": {
+      "title": "Bedrijfsassistenten",
+      "challenge": "Moeilijke toegang tot betrouwbare antwoorden",
+      "deliverables": [
+        "Gebruiksdoel",
+        "retrievalontwerp",
+        "evaluatie"
+      ]
+    },
+    "de": {
+      "title": "Unternehmensassistenten",
+      "challenge": "Schwieriger Zugang zu verlässlichen Antworten",
+      "deliverables": [
+        "Anwendungsfall",
+        "Retrieval-Design",
+        "Evaluation"
+      ]
+    }
+  },
+  {
+    "id": "service-ai-2",
+    "nl": {
+      "title": "Intelligent zoeken",
+      "challenge": "Zoekresultaten missen context",
+      "deliverables": [
+        "Zoekbaseline",
+        "indexontwerp",
+        "relevantietest"
+      ]
+    },
+    "de": {
+      "title": "Intelligente Suche",
+      "challenge": "Suchergebnisse ohne Kontext",
+      "deliverables": [
+        "Suchbaseline",
+        "Indexdesign",
+        "Relevanztest"
+      ]
+    }
+  },
+  {
+    "id": "service-ai-3",
+    "nl": {
+      "title": "Kennisgrafen",
+      "challenge": "Verbanden tussen kennisbronnen ontbreken",
+      "deliverables": [
+        "Entiteitenmodel",
+        "bronmapping",
+        "kwaliteitscontrole"
+      ]
+    },
+    "de": {
+      "title": "Wissensgraphen",
+      "challenge": "Zusammenhänge zwischen Wissensquellen fehlen",
+      "deliverables": [
+        "Entitätenmodell",
+        "Quellenzuordnung",
+        "Qualitätsprüfung"
+      ]
+    }
+  },
+  {
+    "id": "service-ai-4",
+    "nl": {
+      "title": "Contentintelligentie",
+      "challenge": "Handmatige classificatie kost tijd",
+      "deliverables": [
+        "Extractie-eisen",
+        "reviewproces",
+        "testset"
+      ]
+    },
+    "de": {
+      "title": "Content-Intelligenz",
+      "challenge": "Manuelle Klassifikation kostet Zeit",
+      "deliverables": [
+        "Extraktionsanforderungen",
+        "Prüfprozess",
+        "Testdatensatz"
+      ]
+    }
+  },
+  {
+    "id": "service-ai-5",
+    "nl": {
+      "title": "Kennisagenten",
+      "challenge": "Repetitieve kennisprocessen",
+      "deliverables": [
+        "Begrensde workflow",
+        "goedkeuring",
+        "terugvalplan"
+      ]
+    },
+    "de": {
+      "title": "Wissensagenten",
+      "challenge": "Wiederkehrende Wissensprozesse",
+      "deliverables": [
+        "Begrenzter Workflow",
+        "Freigabe",
+        "Rückfallplan"
+      ]
+    }
+  },
+  {
+    "id": "service-ai-6",
+    "nl": {
+      "title": "Kennisvastlegging met AI",
+      "challenge": "Expertise is onvoldoende gestructureerd",
+      "deliverables": [
+        "Vastleggingsproces",
+        "extractiesjablonen",
+        "validatie"
+      ]
+    },
+    "de": {
+      "title": "KI-gestützte Wissenserfassung",
+      "challenge": "Fachwissen ist unzureichend strukturiert",
+      "deliverables": [
+        "Erfassungsprozess",
+        "Extraktionsvorlagen",
+        "Validierung"
+      ]
+    }
+  },
+  {
+    "id": "service-ai-7",
+    "nl": {
+      "title": "Intelligent leren",
+      "challenge": "Leerinhoud sluit onvoldoende aan op werk",
+      "deliverables": [
+        "Leerdoelen",
+        "prototype",
+        "evaluatierubriek"
+      ]
+    },
+    "de": {
+      "title": "Intelligentes Lernen",
+      "challenge": "Lerninhalte passen unzureichend zur Arbeit",
+      "deliverables": [
+        "Lernziele",
+        "Prototyp",
+        "Bewertungsraster"
+      ]
+    }
+  },
+  {
+    "id": "service-ai-8",
+    "nl": {
+      "title": "Betrouwbare AI",
+      "challenge": "Onvoldoende toezicht en controle",
+      "deliverables": [
+        "Risico-inventaris",
+        "controleregister",
+        "incidentproces"
+      ]
+    },
+    "de": {
+      "title": "Vertrauenswürdige KI",
+      "challenge": "Unzureichende Aufsicht und Kontrolle",
+      "deliverables": [
+        "Risikoinventar",
+        "Kontrollregister",
+        "Vorfallprozess"
+      ]
+    }
+  }
+]
