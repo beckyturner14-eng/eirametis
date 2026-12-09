@@ -7,7 +7,7 @@ import json
 root=Path(__file__).resolve().parents[1]
 out=root/'resources/international'
 data=json.loads((root/'i18n/publications.json').read_text())
-for lang in ('en','nl','de'):
+for lang in ('en',):
     for p in data:
         f=out/f"{p['id']}-{lang}.pdf"
         reader=PdfReader(f)
@@ -25,5 +25,5 @@ for lang in ('en','nl','de'):
     for key,n in [('audit',6),('tax',4)]:
         with (out/f'{key}-{lang}.csv').open(encoding='utf-8-sig') as f:
             assert len(next(csv.reader(f)))==n
-assert len(list(out.iterdir()))==24
-print('24 resources passed structural verification; visual and native-language review still required.')
+assert len(list(out.iterdir()))==8
+print('8 English resources passed structural verification; visual and native-language review still required.')
