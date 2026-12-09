@@ -1,6 +1,10 @@
 name: Build professional resources
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/build-resources.yml'
 permissions:
   contents: write
 jobs:
