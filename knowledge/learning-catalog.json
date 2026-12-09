@@ -1137,5 +1137,397 @@
         "feedback": "Measure outcomes such as task success, time to find approved guidance and reduced rework, using a defined baseline."
       }
     ]
+  },
+  {
+    "id": "pm-foundations",
+    "title": "Project Management Foundations",
+    "discipline": "Project management",
+    "level": "Foundation",
+    "description": "Projects and operations · Scope and objectives · Project lifecycle",
+    "related": "knowledge-hub.html",
+    "lessons": [
+      {
+        "title": "Projects and operations",
+        "body": "A project is a temporary endeavour with a defined outcome; operations sustain ongoing services.",
+        "exercise": "Identify a project and an operational activity.",
+        "question": "Which is a project?",
+        "options": [
+          "Daily ticket handling",
+          "Implementing a new knowledge platform",
+          "Routine weekly reporting"
+        ],
+        "correct": 1,
+        "feedback": "A project is a temporary endeavour with a defined outcome; operations sustain ongoing services."
+      },
+      {
+        "title": "Scope and objectives",
+        "body": "Define outcomes, boundaries, acceptance criteria and constraints before committing resources.",
+        "exercise": "Write a scope statement for a knowledge portal.",
+        "question": "What defines successful delivery?",
+        "options": [
+          "Agreed acceptance criteria",
+          "Number of meetings",
+          "Team size"
+        ],
+        "correct": 0,
+        "feedback": "Define outcomes, boundaries, acceptance criteria and constraints before committing resources."
+      },
+      {
+        "title": "Project lifecycle",
+        "body": "Initiation, planning, delivery, monitoring and closure are common activities; their sequencing varies by approach.",
+        "exercise": "Map a fictional project lifecycle.",
+        "question": "What should closure include?",
+        "options": [
+          "Ignoring outstanding risks",
+          "Deleting all records",
+          "Handover and lessons learned"
+        ],
+        "correct": 2,
+        "feedback": "Initiation, planning, delivery, monitoring and closure are common activities; their sequencing varies by approach."
+      }
+    ]
+  },
+  {
+    "id": "pm-planning",
+    "title": "Project Planning and Delivery",
+    "discipline": "Project management",
+    "level": "Intermediate",
+    "description": "Work breakdown · Dependencies and milestones · Risk and change",
+    "related": "knowledge-hub.html",
+    "lessons": [
+      {
+        "title": "Work breakdown",
+        "body": "Decompose deliverables into manageable work packages with clear ownership.",
+        "exercise": "Create a work breakdown for a training rollout.",
+        "question": "What should a work package have?",
+        "options": [
+          "An accountable owner",
+          "An arbitrary deadline only",
+          "No defined output"
+        ],
+        "correct": 0,
+        "feedback": "Decompose deliverables into manageable work packages with clear ownership."
+      },
+      {
+        "title": "Dependencies and milestones",
+        "body": "Identify sequencing constraints and measurable checkpoints; update the plan when assumptions change.",
+        "exercise": "Map dependencies for a pilot.",
+        "question": "What is a dependency?",
+        "options": [
+          "A team name",
+          "A relationship between activities",
+          "A completed invoice"
+        ],
+        "correct": 1,
+        "feedback": "Identify sequencing constraints and measurable checkpoints; update the plan when assumptions change."
+      },
+      {
+        "title": "Risk and change",
+        "body": "Record uncertainty, assess impact and likelihood, assign responses and evaluate scope changes.",
+        "exercise": "Create a three-item risk register.",
+        "question": "What should happen before approving a scope change?",
+        "options": [
+          "Ignore cost",
+          "Delete the baseline",
+          "Assess impact and obtain approval"
+        ],
+        "correct": 2,
+        "feedback": "Record uncertainty, assess impact and likelihood, assign responses and evaluate scope changes."
+      }
+    ]
+  },
+  {
+    "id": "pm-agile",
+    "title": "Agile and Hybrid Project Delivery",
+    "discipline": "Project management",
+    "level": "Intermediate",
+    "description": "Iterative delivery · Backlog and prioritisation · Hybrid governance",
+    "related": "knowledge-hub.html",
+    "lessons": [
+      {
+        "title": "Iterative delivery",
+        "body": "Deliver small increments, gather feedback and adapt priorities while maintaining a clear objective.",
+        "exercise": "Define a useful first increment.",
+        "question": "What supports iterative delivery?",
+        "options": [
+          "Feedback on working increments",
+          "Waiting until all work is complete",
+          "Avoiding stakeholders"
+        ],
+        "correct": 0,
+        "feedback": "Deliver small increments, gather feedback and adapt priorities while maintaining a clear objective."
+      },
+      {
+        "title": "Backlog and prioritisation",
+        "body": "Order work by value, risk and dependencies; refine items with acceptance criteria.",
+        "exercise": "Prioritise five fictional backlog items.",
+        "question": "What makes a backlog item actionable?",
+        "options": [
+          "A vague title",
+          "Clear outcome and acceptance criteria",
+          "No owner or context"
+        ],
+        "correct": 1,
+        "feedback": "Order work by value, risk and dependencies; refine items with acceptance criteria."
+      },
+      {
+        "title": "Hybrid governance",
+        "body": "Combine iterative delivery with appropriate budget, risk and approval controls.",
+        "exercise": "Design a pilot review gate.",
+        "question": "What is a useful hybrid approach?",
+        "options": [
+          "No controls",
+          "Fixed scope regardless of learning",
+          "Iterative delivery with proportionate governance"
+        ],
+        "correct": 2,
+        "feedback": "Combine iterative delivery with appropriate budget, risk and approval controls."
+      }
+    ]
+  },
+  {
+    "id": "pm-stakeholders",
+    "title": "Stakeholder and Change Management",
+    "discipline": "Project management",
+    "level": "Intermediate",
+    "description": "Stakeholder analysis · Communication · Adoption and benefits",
+    "related": "knowledge-hub.html",
+    "lessons": [
+      {
+        "title": "Stakeholder analysis",
+        "body": "Identify affected groups, their needs, influence and likely concerns.",
+        "exercise": "Create a stakeholder map.",
+        "question": "Who should be considered?",
+        "options": [
+          "Only sponsors",
+          "People affected by the change",
+          "Only developers"
+        ],
+        "correct": 1,
+        "feedback": "Identify affected groups, their needs, influence and likely concerns."
+      },
+      {
+        "title": "Communication",
+        "body": "Tailor messages to audience needs and establish two-way feedback.",
+        "exercise": "Draft a communication plan.",
+        "question": "What supports effective communication?",
+        "options": [
+          "Feedback channels",
+          "One generic announcement",
+          "No follow-up"
+        ],
+        "correct": 0,
+        "feedback": "Tailor messages to audience needs and establish two-way feedback."
+      },
+      {
+        "title": "Adoption and benefits",
+        "body": "Measure use, task success and realised outcomes against a baseline.",
+        "exercise": "Define adoption and benefit measures.",
+        "question": "Which indicates adoption?",
+        "options": [
+          "Number of emails sent",
+          "Number of slides",
+          "Successful use in real tasks"
+        ],
+        "correct": 2,
+        "feedback": "Measure use, task success and realised outcomes against a baseline."
+      }
+    ]
+  },
+  {
+    "id": "key-role",
+    "title": "Key User Foundations and Responsibilities",
+    "discipline": "Key user training",
+    "level": "Foundation",
+    "description": "The key user role · Business process knowledge · Support and escalation",
+    "related": "knowledge-hub.html",
+    "lessons": [
+      {
+        "title": "The key user role",
+        "body": "A key user connects business teams and system specialists, supporting adoption and feedback within agreed authority.",
+        "exercise": "Define role boundaries for a fictional system.",
+        "question": "What is a key user responsibility?",
+        "options": [
+          "Unrestricted administrator access",
+          "Supporting users and escalating issues",
+          "Approving every business change"
+        ],
+        "correct": 1,
+        "feedback": "A key user connects business teams and system specialists, supporting adoption and feedback within agreed authority."
+      },
+      {
+        "title": "Business process knowledge",
+        "body": "Understand end-to-end workflows, roles, inputs, outputs and exceptions.",
+        "exercise": "Map a purchase request process.",
+        "question": "What helps explain a workflow?",
+        "options": [
+          "Roles and decision points",
+          "Only screen colours",
+          "Passwords"
+        ],
+        "correct": 0,
+        "feedback": "Understand end-to-end workflows, roles, inputs, outputs and exceptions."
+      },
+      {
+        "title": "Support and escalation",
+        "body": "Distinguish guidance, defects and access requests; route issues through approved support channels.",
+        "exercise": "Classify three support requests.",
+        "question": "What should happen to a suspected security issue?",
+        "options": [
+          "Share credentials",
+          "Ignore it",
+          "Escalate through the approved channel"
+        ],
+        "correct": 2,
+        "feedback": "Distinguish guidance, defects and access requests; route issues through approved support channels."
+      }
+    ]
+  },
+  {
+    "id": "key-uat",
+    "title": "Key User Testing and UAT",
+    "discipline": "Key user training",
+    "level": "Intermediate",
+    "description": "Acceptance criteria · Test scenarios · Defects and sign-off",
+    "related": "knowledge-hub.html",
+    "lessons": [
+      {
+        "title": "Acceptance criteria",
+        "body": "Translate business requirements into observable expected outcomes.",
+        "exercise": "Write acceptance criteria for a fictional approval workflow.",
+        "question": "What makes a test objective useful?",
+        "options": [
+          "Observable expected result",
+          "A vague opinion",
+          "No defined outcome"
+        ],
+        "correct": 0,
+        "feedback": "Translate business requirements into observable expected outcomes."
+      },
+      {
+        "title": "Test scenarios",
+        "body": "Cover normal, exception and permission scenarios using approved non-sensitive test data.",
+        "exercise": "Create three UAT scenarios.",
+        "question": "What should a permission test verify?",
+        "options": [
+          "Screen size",
+          "Authorised and unauthorised behaviour",
+          "Only response colour"
+        ],
+        "correct": 1,
+        "feedback": "Cover normal, exception and permission scenarios using approved non-sensitive test data."
+      },
+      {
+        "title": "Defects and sign-off",
+        "body": "Record reproducible steps, expected and actual outcomes, severity and evidence; sign-off follows agreed authority.",
+        "exercise": "Draft a defect report.",
+        "question": "What supports defect reproduction?",
+        "options": [
+          "A screenshot alone always",
+          "A vague complaint",
+          "Steps and expected versus actual results"
+        ],
+        "correct": 2,
+        "feedback": "Record reproducible steps, expected and actual outcomes, severity and evidence; sign-off follows agreed authority."
+      }
+    ]
+  },
+  {
+    "id": "key-training",
+    "title": "Train the Trainer for Key Users",
+    "discipline": "Key user training",
+    "level": "Intermediate",
+    "description": "Learning needs · Demonstration and practice · Feedback and reinforcement",
+    "related": "knowledge-hub.html",
+    "lessons": [
+      {
+        "title": "Learning needs",
+        "body": "Identify role-specific tasks and common errors before designing training.",
+        "exercise": "Define objectives for a new user group.",
+        "question": "What should training objectives describe?",
+        "options": [
+          "Observable task performance",
+          "Slide count",
+          "Room size"
+        ],
+        "correct": 0,
+        "feedback": "Identify role-specific tasks and common errors before designing training."
+      },
+      {
+        "title": "Demonstration and practice",
+        "body": "Demonstrate a workflow, provide guided practice and allow independent application.",
+        "exercise": "Design a practice exercise.",
+        "question": "What demonstrates understanding?",
+        "options": [
+          "Attendance alone",
+          "Completing a representative task",
+          "Watching a video only"
+        ],
+        "correct": 1,
+        "feedback": "Demonstrate a workflow, provide guided practice and allow independent application."
+      },
+      {
+        "title": "Feedback and reinforcement",
+        "body": "Use feedback, job aids and follow-up practice to support transfer into daily work.",
+        "exercise": "Create a reinforcement plan.",
+        "question": "What supports sustained learning?",
+        "options": [
+          "One announcement",
+          "Removing job aids",
+          "Practice and feedback in context"
+        ],
+        "correct": 2,
+        "feedback": "Use feedback, job aids and follow-up practice to support transfer into daily work."
+      }
+    ]
+  },
+  {
+    "id": "key-release",
+    "title": "Key User Go-Live and Continuous Improvement",
+    "discipline": "Key user training",
+    "level": "Intermediate",
+    "description": "Readiness · Hypercare · Continuous improvement",
+    "related": "knowledge-hub.html",
+    "lessons": [
+      {
+        "title": "Readiness",
+        "body": "Confirm training, access, support routes and operational procedures before go-live.",
+        "exercise": "Draft a readiness checklist.",
+        "question": "What is a readiness criterion?",
+        "options": [
+          "Verified role access",
+          "A launch poster",
+          "An arbitrary date alone"
+        ],
+        "correct": 0,
+        "feedback": "Confirm training, access, support routes and operational procedures before go-live."
+      },
+      {
+        "title": "Hypercare",
+        "body": "Provide time-limited enhanced support, triage issues and monitor recurring problems.",
+        "exercise": "Design a hypercare triage process.",
+        "question": "What should recurring issues trigger?",
+        "options": [
+          "Ignoring them",
+          "Root-cause investigation",
+          "Sharing passwords"
+        ],
+        "correct": 1,
+        "feedback": "Provide time-limited enhanced support, triage issues and monitor recurring problems."
+      },
+      {
+        "title": "Continuous improvement",
+        "body": "Capture feedback, validate improvements and update approved guidance through change control.",
+        "exercise": "Create a feedback-to-improvement workflow.",
+        "question": "What should precede publishing changed guidance?",
+        "options": [
+          "Deleting evidence",
+          "Skipping review",
+          "Validation and approval"
+        ],
+        "correct": 2,
+        "feedback": "Capture feedback, validate improvements and update approved guidance through change control."
+      }
+    ]
   }
 ]
