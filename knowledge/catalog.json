@@ -1,0 +1,592 @@
+{
+  "version": "1.0.0",
+  "mode": "development-preview",
+  "records": [
+    {
+      "id": "KM-1",
+      "category": "km",
+      "title": "Strategy & transformation",
+      "answer": "Maturity assessments, business cases, roadmaps and operating models.",
+      "keys": [
+        "Strategy & transformation",
+        "strategy",
+        "transformation"
+      ],
+      "link": "#km",
+      "source": "Strategy & transformation",
+      "ownerRole": "Eirametis content owner",
+      "version": 1,
+      "language": "en",
+      "visibility": "public",
+      "status": "published-preview",
+      "reviewer": null,
+      "reviewedAt": null
+    },
+    {
+      "id": "KM-2",
+      "category": "km",
+      "title": "Knowledge architecture",
+      "answer": "Taxonomies, metadata, ontologies and information architecture.",
+      "keys": [
+        "Knowledge architecture",
+        "knowledge architecture"
+      ],
+      "link": "#km",
+      "source": "Knowledge architecture",
+      "ownerRole": "Eirametis content owner",
+      "version": 1,
+      "language": "en",
+      "visibility": "public",
+      "status": "published-preview",
+      "reviewer": null,
+      "reviewedAt": null
+    },
+    {
+      "id": "KM-3",
+      "category": "km",
+      "title": "Content operations",
+      "answer": "Audits, migration, authoring, quality and lifecycle management.",
+      "keys": [
+        "Content operations",
+        "content operations"
+      ],
+      "link": "#km",
+      "source": "Content operations",
+      "ownerRole": "Eirametis content owner",
+      "version": 1,
+      "language": "en",
+      "visibility": "public",
+      "status": "published-preview",
+      "reviewer": null,
+      "reviewedAt": null
+    },
+    {
+      "id": "KM-4",
+      "category": "km",
+      "title": "Capture & retention",
+      "answer": "Expert interviews, succession, lessons learned and knowledge continuity.",
+      "keys": [
+        "Capture & retention",
+        "capture",
+        "retention"
+      ],
+      "link": "#km",
+      "source": "Capture & retention",
+      "ownerRole": "Eirametis content owner",
+      "version": 1,
+      "language": "en",
+      "visibility": "public",
+      "status": "published-preview",
+      "reviewer": null,
+      "reviewedAt": null
+    },
+    {
+      "id": "KM-5",
+      "category": "km",
+      "title": "Technology & platforms",
+      "answer": "Platform selection, enterprise search and digital workplace integration.",
+      "keys": [
+        "Technology & platforms",
+        "technology",
+        "platforms"
+      ],
+      "link": "#km",
+      "source": "Technology & platforms",
+      "ownerRole": "Eirametis content owner",
+      "version": 1,
+      "language": "en",
+      "visibility": "public",
+      "status": "published-preview",
+      "reviewer": null,
+      "reviewedAt": null
+    },
+    {
+      "id": "KM-6",
+      "category": "km",
+      "title": "Governance & managed KM",
+      "answer": "Ownership, standards, review cycles and operational support.",
+      "keys": [
+        "Governance & managed KM",
+        "governance",
+        "managed km"
+      ],
+      "link": "#km",
+      "source": "Governance & managed KM",
+      "ownerRole": "Eirametis content owner",
+      "version": 1,
+      "language": "en",
+      "visibility": "public",
+      "status": "published-preview",
+      "reviewer": null,
+      "reviewedAt": null
+    },
+    {
+      "id": "KM-7",
+      "category": "km",
+      "title": "Culture & learning",
+      "answer": "Knowledge sharing, communities and capability development.",
+      "keys": [
+        "Culture & learning",
+        "culture",
+        "learning"
+      ],
+      "link": "#km",
+      "source": "Culture & learning",
+      "ownerRole": "Eirametis content owner",
+      "version": 1,
+      "language": "en",
+      "visibility": "public",
+      "status": "published-preview",
+      "reviewer": null,
+      "reviewedAt": null
+    },
+    {
+      "id": "KM-8",
+      "category": "km",
+      "title": "Measurement & optimisation",
+      "answer": "Outcome measurement, knowledge gaps and continuous improvement.",
+      "keys": [
+        "Measurement & optimisation",
+        "measurement",
+        "optimisation"
+      ],
+      "link": "#km",
+      "source": "Measurement & optimisation",
+      "ownerRole": "Eirametis content owner",
+      "version": 1,
+      "language": "en",
+      "visibility": "public",
+      "status": "published-preview",
+      "reviewer": null,
+      "reviewedAt": null
+    },
+    {
+      "id": "AI-1",
+      "category": "ai",
+      "title": "Enterprise assistants",
+      "answer": "Source-grounded conversational access to organisational knowledge.",
+      "keys": [
+        "Enterprise assistants",
+        "enterprise assistants"
+      ],
+      "link": "#ai",
+      "source": "Enterprise assistants",
+      "ownerRole": "Eirametis content owner",
+      "version": 1,
+      "language": "en",
+      "visibility": "public",
+      "status": "published-preview",
+      "reviewer": null,
+      "reviewedAt": null
+    },
+    {
+      "id": "AI-2",
+      "category": "ai",
+      "title": "Intelligent search",
+      "answer": "Semantic retrieval and contextual discovery.",
+      "keys": [
+        "Intelligent search",
+        "intelligent search"
+      ],
+      "link": "#ai",
+      "source": "Intelligent search",
+      "ownerRole": "Eirametis content owner",
+      "version": 1,
+      "language": "en",
+      "visibility": "public",
+      "status": "published-preview",
+      "reviewer": null,
+      "reviewedAt": null
+    },
+    {
+      "id": "AI-3",
+      "category": "ai",
+      "title": "Knowledge graphs",
+      "answer": "Connect concepts, people, content and processes.",
+      "keys": [
+        "Knowledge graphs",
+        "knowledge graphs"
+      ],
+      "link": "#ai",
+      "source": "Knowledge graphs",
+      "ownerRole": "Eirametis content owner",
+      "version": 1,
+      "language": "en",
+      "visibility": "public",
+      "status": "published-preview",
+      "reviewer": null,
+      "reviewedAt": null
+    },
+    {
+      "id": "AI-4",
+      "category": "ai",
+      "title": "Content intelligence",
+      "answer": "Assist classification, summarisation and quality review.",
+      "keys": [
+        "Content intelligence",
+        "content intelligence"
+      ],
+      "link": "#ai",
+      "source": "Content intelligence",
+      "ownerRole": "Eirametis content owner",
+      "version": 1,
+      "language": "en",
+      "visibility": "public",
+      "status": "published-preview",
+      "reviewer": null,
+      "reviewedAt": null
+    },
+    {
+      "id": "AI-5",
+      "category": "ai",
+      "title": "Knowledge agents",
+      "answer": "Support repetitive knowledge-intensive workflows with oversight.",
+      "keys": [
+        "Knowledge agents",
+        "knowledge agents"
+      ],
+      "link": "#ai",
+      "source": "Knowledge agents",
+      "ownerRole": "Eirametis content owner",
+      "version": 1,
+      "language": "en",
+      "visibility": "public",
+      "status": "published-preview",
+      "reviewer": null,
+      "reviewedAt": null
+    },
+    {
+      "id": "AI-6",
+      "category": "ai",
+      "title": "AI knowledge capture",
+      "answer": "Extract and structure expertise from approved sources.",
+      "keys": [
+        "AI knowledge capture",
+        "ai knowledge capture"
+      ],
+      "link": "#ai",
+      "source": "AI knowledge capture",
+      "ownerRole": "Eirametis content owner",
+      "version": 1,
+      "language": "en",
+      "visibility": "public",
+      "status": "published-preview",
+      "reviewer": null,
+      "reviewedAt": null
+    },
+    {
+      "id": "AI-7",
+      "category": "ai",
+      "title": "Intelligent learning",
+      "answer": "Contextual guidance and personalised learning pathways.",
+      "keys": [
+        "Intelligent learning",
+        "intelligent learning"
+      ],
+      "link": "#ai",
+      "source": "Intelligent learning",
+      "ownerRole": "Eirametis content owner",
+      "version": 1,
+      "language": "en",
+      "visibility": "public",
+      "status": "published-preview",
+      "reviewer": null,
+      "reviewedAt": null
+    },
+    {
+      "id": "AI-8",
+      "category": "ai",
+      "title": "Trusted AI",
+      "answer": "Access controls, evaluation, source traceability and governance.",
+      "keys": [
+        "Trusted AI",
+        "trusted ai"
+      ],
+      "link": "#ai",
+      "source": "Trusted AI",
+      "ownerRole": "Eirametis content owner",
+      "version": 1,
+      "language": "en",
+      "visibility": "public",
+      "status": "published-preview",
+      "reviewer": null,
+      "reviewedAt": null
+    },
+    {
+      "id": "LC-1",
+      "category": "lifecycle",
+      "title": "Discover",
+      "answer": "Assess knowledge needs, maturity, risks and opportunities. Deliverable: Assessment and baseline",
+      "keys": [
+        "Discover",
+        "Discover phase"
+      ],
+      "link": "#approach",
+      "source": "Discover",
+      "ownerRole": "Eirametis content owner",
+      "version": 1,
+      "language": "en",
+      "visibility": "public",
+      "status": "published-preview",
+      "reviewer": null,
+      "reviewedAt": null
+    },
+    {
+      "id": "LC-2",
+      "category": "lifecycle",
+      "title": "Strategise",
+      "answer": "Define objectives, governance, priorities and investment. Deliverable: Strategy and business case",
+      "keys": [
+        "Strategise",
+        "Strategise phase"
+      ],
+      "link": "#approach",
+      "source": "Strategise",
+      "ownerRole": "Eirametis content owner",
+      "version": 1,
+      "language": "en",
+      "visibility": "public",
+      "status": "published-preview",
+      "reviewer": null,
+      "reviewedAt": null
+    },
+    {
+      "id": "LC-3",
+      "category": "lifecycle",
+      "title": "Architect",
+      "answer": "Design information structures, operating model and technology. Deliverable: Knowledge blueprint",
+      "keys": [
+        "Architect",
+        "Architect phase"
+      ],
+      "link": "#approach",
+      "source": "Architect",
+      "ownerRole": "Eirametis content owner",
+      "version": 1,
+      "language": "en",
+      "visibility": "public",
+      "status": "published-preview",
+      "reviewer": null,
+      "reviewedAt": null
+    },
+    {
+      "id": "LC-4",
+      "category": "lifecycle",
+      "title": "Develop",
+      "answer": "Capture expertise, create content, configure and migrate. Deliverable: Operational ecosystem",
+      "keys": [
+        "Develop",
+        "Develop phase"
+      ],
+      "link": "#approach",
+      "source": "Develop",
+      "ownerRole": "Eirametis content owner",
+      "version": 1,
+      "language": "en",
+      "visibility": "public",
+      "status": "published-preview",
+      "reviewer": null,
+      "reviewedAt": null
+    },
+    {
+      "id": "LC-5",
+      "category": "lifecycle",
+      "title": "Activate",
+      "answer": "Embed knowledge in workflows and support adoption. Deliverable: Enablement plan",
+      "keys": [
+        "Activate",
+        "Activate phase"
+      ],
+      "link": "#approach",
+      "source": "Activate",
+      "ownerRole": "Eirametis content owner",
+      "version": 1,
+      "language": "en",
+      "visibility": "public",
+      "status": "published-preview",
+      "reviewer": null,
+      "reviewedAt": null
+    },
+    {
+      "id": "LC-6",
+      "category": "lifecycle",
+      "title": "Govern",
+      "answer": "Maintain quality, ownership, compliance and review cycles. Deliverable: Sustainable operations",
+      "keys": [
+        "Govern",
+        "Govern phase"
+      ],
+      "link": "#approach",
+      "source": "Govern",
+      "ownerRole": "Eirametis content owner",
+      "version": 1,
+      "language": "en",
+      "visibility": "public",
+      "status": "published-preview",
+      "reviewer": null,
+      "reviewedAt": null
+    },
+    {
+      "id": "LC-7",
+      "category": "lifecycle",
+      "title": "Optimise",
+      "answer": "Measure outcomes, identify gaps and improve. Deliverable: Improvement roadmap",
+      "keys": [
+        "Optimise",
+        "Optimise phase"
+      ],
+      "link": "#approach",
+      "source": "Optimise",
+      "ownerRole": "Eirametis content owner",
+      "version": 1,
+      "language": "en",
+      "visibility": "public",
+      "status": "published-preview",
+      "reviewer": null,
+      "reviewedAt": null
+    },
+    {
+      "id": "ORG-1",
+      "category": "overview",
+      "title": "Eirametis",
+      "answer": "Eirametis connects knowledge foundations, intelligent ecosystems and human capability.",
+      "keys": [
+        "eirametis",
+        "about",
+        "pillars"
+      ],
+      "link": "#home",
+      "source": "Eirametis",
+      "ownerRole": "Eirametis content owner",
+      "version": 1,
+      "language": "en",
+      "visibility": "public",
+      "status": "published-preview",
+      "reviewer": null,
+      "reviewedAt": null
+    },
+    {
+      "id": "ORG-2",
+      "category": "overview",
+      "title": "KM services",
+      "answer": "Strategy & transformation; Knowledge architecture; Content operations; Capture & retention; Technology & platforms; Governance & managed KM; Culture & learning; Measurement & optimisation.",
+      "keys": [
+        "km services",
+        "knowledge management",
+        "consultancy"
+      ],
+      "link": "#km",
+      "source": "KM services",
+      "ownerRole": "Eirametis content owner",
+      "version": 1,
+      "language": "en",
+      "visibility": "public",
+      "status": "published-preview",
+      "reviewer": null,
+      "reviewedAt": null
+    },
+    {
+      "id": "ORG-3",
+      "category": "overview",
+      "title": "AI solutions",
+      "answer": "Enterprise assistants; Intelligent search; Knowledge graphs; Content intelligence; Knowledge agents; AI knowledge capture; Intelligent learning; Trusted AI.",
+      "keys": [
+        "ai solutions",
+        "artificial intelligence",
+        "rag"
+      ],
+      "link": "#ai",
+      "source": "AI solutions",
+      "ownerRole": "Eirametis content owner",
+      "version": 1,
+      "language": "en",
+      "visibility": "public",
+      "status": "published-preview",
+      "reviewer": null,
+      "reviewedAt": null
+    },
+    {
+      "id": "ORG-4",
+      "category": "overview",
+      "title": "Knowledge lifecycle",
+      "answer": "Discover → Strategise → Architect → Develop → Activate → Govern → Optimise.",
+      "keys": [
+        "knowledge lifecycle",
+        "lifecycle",
+        "methodology"
+      ],
+      "link": "#approach",
+      "source": "Knowledge lifecycle",
+      "ownerRole": "Eirametis content owner",
+      "version": 1,
+      "language": "en",
+      "visibility": "public",
+      "status": "published-preview",
+      "reviewer": null,
+      "reviewedAt": null
+    },
+    {
+      "id": "ORG-5",
+      "category": "overview",
+      "title": "Maturity assessment",
+      "answer": "The indicative self-assessment covers strategy, governance, content, people, technology and AI, and measurement. It is not a validated diagnostic.",
+      "keys": [
+        "maturity assessment",
+        "maturity",
+        "diagnostic"
+      ],
+      "link": "#lab",
+      "source": "Maturity assessment",
+      "ownerRole": "Eirametis content owner",
+      "version": 1,
+      "language": "en",
+      "visibility": "public",
+      "status": "published-preview",
+      "reviewer": null,
+      "reviewedAt": null
+    },
+    {
+      "id": "ORG-6",
+      "category": "overview",
+      "title": "Contact",
+      "answer": "Contact details and pricing are not yet confirmed in this preview.",
+      "keys": [
+        "contact",
+        "pricing",
+        "cost",
+        "quote",
+        "email"
+      ],
+      "link": "#contact",
+      "source": "Contact",
+      "ownerRole": "Eirametis content owner",
+      "version": 1,
+      "language": "en",
+      "visibility": "public",
+      "status": "published-preview",
+      "reviewer": null,
+      "reviewedAt": null
+    },
+    {
+      "id": "ORG-7",
+      "category": "overview",
+      "title": "Learning and enablement",
+      "answer": "Knowledge culture, AI literacy, change and adoption.",
+      "keys": [
+        "learning and enablement",
+        "training",
+        "adoption",
+        "literacy"
+      ],
+      "link": "#learning",
+      "source": "Learning and enablement",
+      "ownerRole": "Eirametis content owner",
+      "version": 1,
+      "language": "en",
+      "visibility": "public",
+      "status": "published-preview",
+      "reviewer": null,
+      "reviewedAt": null
+    }
+  ]
+}
