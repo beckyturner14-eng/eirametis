@@ -1,0 +1,1 @@
+document.getElementById("print-publication")?.addEventListener("click",()=>window.print());
