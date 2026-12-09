@@ -1,0 +1,83 @@
+[
+  {
+    "id": "trusted-knowledge",
+    "en": [
+      "The architecture of trusted knowledge",
+      "Executive perspective|Organisations should treat knowledge as an operational capability rather than a collection of documents. The design question is whether a person can obtain reliable guidance at the moment of need, understand its provenance and act within their authority.",
+      "Diagnose the work|Select a recurring decision or process. Observe the actual workflow and record questions, sources, handoffs and exceptions. Distinguish missing knowledge from poor discoverability, conflicting guidance and unclear ownership. Establish a baseline using representative tasks rather than counting files.",
+      "Design the foundations|Define authoritative sources, ownership, metadata and review cadence. Use a taxonomy based on user tasks and concepts. Keep permissions attached to sources and document exceptions. A migration should retire obsolete duplicates rather than simply move them.",
+      "Connect intelligence|Choose search or an assistant only after the knowledge foundations are understood. Evaluate retrieval with representative questions, including those without an answer. Separate retrieval quality from generation quality and require evidence for consequential answers.",
+      "Operate and improve|Assign a service owner and agree review, incident and feedback processes. Track time to find approved guidance, task completion and unresolved questions. Compare against the baseline and investigate unintended consequences.",
+      "Illustrative application|A hypothetical service desk with three conflicting procedure libraries first identifies the authoritative owner for each procedure, then tests a curated search experience against real support tasks. Expansion depends on demonstrated quality, not on the number of indexed documents.",
+      "Decision checklist|Agree the business outcome, source owners, access rules, evaluation set, operational responsibilities and stop criteria. These proposed practices are not a validated benchmark or a guarantee of results."
+    ],
+    "nl": [
+      "De architectuur van betrouwbare kennis",
+      "Managementperspectief|Behandel kennis als operationeel vermogen, niet als verzameling documenten. Kan iemand op het juiste moment betrouwbare instructies vinden, de herkomst begrijpen en binnen de eigen bevoegdheid handelen?",
+      "Diagnose van het werk|Kies een terugkerend besluit of proces. Observeer het werk en registreer vragen, bronnen, overdrachten en uitzonderingen. Onderscheid ontbrekende kennis van slechte vindbaarheid, tegenstrijdige instructies en onduidelijk eigenaarschap. Meet representatieve taken in plaats van bestanden te tellen.",
+      "Ontwerp de fundamenten|Definieer gezaghebbende bronnen, eigenaarschap, metadata en reviewfrequentie. Baseer de taxonomie op gebruikerstaken en concepten. Behoud bronrechten en documenteer uitzonderingen. Verwijder verouderde duplicaten bij migratie.",
+      "Verbind intelligentie|Kies zoeken of een assistent pas na inzicht in de fundamenten. Evalueer retrieval met representatieve en onbeantwoordbare vragen. Scheid retrievalkwaliteit van generatiekwaliteit en vereis bewijs voor ingrijpende antwoorden.",
+      "Beheer en verbeter|Benoem een service-eigenaar en spreek review-, incident- en feedbackprocessen af. Meet zoektijd naar goedgekeurde instructies, taakvoltooiing en open vragen. Vergelijk met de nulmeting en onderzoek ongewenste gevolgen.",
+      "Illustratieve toepassing|Een fictieve servicedesk met drie tegenstrijdige procedurebibliotheken benoemt eerst per procedure een gezaghebbende eigenaar en test vervolgens een gecureerde zoekervaring met echte ondersteuningstaken. Uitbreiding hangt af van aangetoonde kwaliteit, niet van documentaantallen.",
+      "Beslischecklist|Spreek bedrijfsresultaat, broneigenaren, toegangsregels, evaluatieset, operationele verantwoordelijkheden en stopcriteria af. Deze voorgestelde werkwijzen zijn geen gevalideerde benchmark of resultaatgarantie."
+    ],
+    "de": [
+      "Die Architektur vertrauenswürdigen Wissens",
+      "Managementperspektive|Behandeln Sie Wissen als operative Fähigkeit statt als Dokumentensammlung. Können Menschen zum richtigen Zeitpunkt verlässliche Hinweise finden, deren Herkunft verstehen und innerhalb ihrer Befugnisse handeln?",
+      "Arbeit diagnostizieren|Wählen Sie eine wiederkehrende Entscheidung oder einen Prozess. Beobachten Sie Abläufe und erfassen Sie Fragen, Quellen, Übergaben und Ausnahmen. Unterscheiden Sie fehlendes Wissen von schlechter Auffindbarkeit, widersprüchlichen Hinweisen und unklarer Verantwortung. Erheben Sie Ausgangswerte anhand repräsentativer Aufgaben statt Dateizahlen.",
+      "Grundlagen gestalten|Definieren Sie maßgebliche Quellen, Verantwortung, Metadaten und Prüfintervalle. Richten Sie die Taxonomie an Nutzeraufgaben und Konzepten aus. Erhalten Sie Quellenberechtigungen und dokumentieren Sie Ausnahmen. Sondern Sie veraltete Duplikate bei Migrationen aus.",
+      "Intelligenz verbinden|Wählen Sie Suche oder Assistenten erst nach Klärung der Wissensgrundlagen. Evaluieren Sie Retrieval mit repräsentativen und unbeantwortbaren Fragen. Trennen Sie Retrieval- und Generierungsqualität und verlangen Sie Nachweise für folgenreiche Antworten.",
+      "Betreiben und verbessern|Benennen Sie eine Serviceverantwortung und vereinbaren Sie Prüf-, Vorfall- und Feedbackprozesse. Messen Sie Suchzeit nach freigegebenen Hinweisen, Aufgabenerfüllung und offene Fragen. Vergleichen Sie mit der Ausgangslage und untersuchen Sie unbeabsichtigte Folgen.",
+      "Illustrative Anwendung|Ein fiktiver Service-Desk mit drei widersprüchlichen Verfahrensbibliotheken benennt zunächst je Verfahren eine maßgebliche Verantwortung und testet anschließend eine kuratierte Suche anhand realer Supportaufgaben. Erweiterung hängt von nachgewiesener Qualität statt Dokumentenzahl ab.",
+      "Entscheidungscheckliste|Vereinbaren Sie Geschäftsergebnis, Quellenverantwortung, Zugriffsregeln, Evaluationssatz, Betriebsverantwortung und Abbruchkriterien. Diese vorgeschlagenen Praktiken sind kein validierter Benchmark und keine Ergebnisgarantie."
+    ]
+  },
+  {
+    "id": "knowledge-continuity",
+    "en": [
+      "Knowledge continuity in practice",
+      "Scope|Choose one critical process and identify the roles whose absence could disrupt it. Assess impact, availability of substitutes and the quality of existing guidance.",
+      "Capture|Use scenario-based interviews to uncover judgement, exceptions and escalation routes. Obtain consent and avoid recording confidential material in public tools. Ask a second practitioner to validate the captured guidance.",
+      "Transfer|Pair written guidance with observation, mentoring and practice. Have the receiving practitioner perform a representative task and record remaining gaps.",
+      "Maintain|Assign a named owner, review date and feedback channel. Revisit the guidance after process changes. Measure successful task transfer rather than interview volume."
+    ],
+    "nl": [
+      "Kenniscontinuïteit in de praktijk",
+      "Scope|Kies een kritiek proces en identificeer rollen waarvan afwezigheid het proces kan verstoren. Beoordeel impact, vervangbaarheid en kwaliteit van bestaande instructies.",
+      "Vastleggen|Gebruik scenariogebaseerde interviews om oordeelsvermogen, uitzonderingen en escalatieroutes te achterhalen. Vraag toestemming en leg geen vertrouwelijk materiaal vast in publieke hulpmiddelen. Laat een tweede deskundige de instructies valideren.",
+      "Overdragen|Combineer schriftelijke instructies met observatie, mentoring en oefening. Laat de ontvanger een representatieve taak uitvoeren en registreer resterende hiaten.",
+      "Onderhouden|Benoem een eigenaar, reviewdatum en feedbackkanaal. Herzie instructies na proceswijzigingen. Meet succesvolle taakoverdracht in plaats van interviewaantallen."
+    ],
+    "de": [
+      "Wissenskontinuität in der Praxis",
+      "Umfang|Wählen Sie einen kritischen Prozess und identifizieren Sie Rollen, deren Abwesenheit ihn stören könnte. Bewerten Sie Auswirkungen, Vertretbarkeit und Qualität bestehender Hinweise.",
+      "Erfassen|Nutzen Sie szenariobasierte Interviews, um Urteilsvermögen, Ausnahmen und Eskalationswege zu erfassen. Holen Sie Einwilligung ein und erfassen Sie keine vertraulichen Inhalte in öffentlichen Werkzeugen. Lassen Sie die Hinweise durch eine zweite Fachkraft validieren.",
+      "Übertragen|Verbinden Sie schriftliche Hinweise mit Beobachtung, Mentoring und Übung. Lassen Sie die empfangende Fachkraft eine repräsentative Aufgabe ausführen und dokumentieren Sie verbleibende Lücken.",
+      "Pflegen|Benennen Sie Verantwortung, Prüftermin und Feedbackkanal. Überarbeiten Sie Hinweise nach Prozessänderungen. Messen Sie erfolgreiche Aufgabenübertragung statt Interviewanzahl."
+    ]
+  },
+  {
+    "id": "controlled-ai-pilot",
+    "en": [
+      "A controlled AI pilot",
+      "Define|Choose a bounded use case with an accountable owner and measurable benefit. Identify prohibited actions and the consequences of incorrect answers.",
+      "Prepare|Verify source authority, access permissions and content quality. Create a test set with expected answers, citations, unanswerable questions and adversarial inputs.",
+      "Evaluate|Test retrieval and generated answers separately. Record unsupported claims, access failures, abstentions, latency and cost. Set acceptance thresholds before testing.",
+      "Operate|Use human review for consequential tasks. Agree monitoring, incident response, budget limits and rollback. Expand only after a documented decision."
+    ],
+    "nl": [
+      "Een gecontroleerde AI-pilot",
+      "Definiëren|Kies een afgebakend gebruiksdoel met verantwoordelijke eigenaar en meetbare waarde. Bepaal verboden acties en gevolgen van onjuiste antwoorden.",
+      "Voorbereiden|Verifieer brongezag, toegangsrechten en inhoudskwaliteit. Maak een testset met verwachte antwoorden, bronverwijzingen, onbeantwoordbare vragen en adversariële invoer.",
+      "Evalueren|Test retrieval en gegenereerde antwoorden afzonderlijk. Registreer ongefundeerde claims, toegangsfouten, onthoudingen, responstijd en kosten. Stel acceptatiedrempels vooraf vast.",
+      "Beheren|Gebruik menselijke beoordeling bij ingrijpende taken. Spreek monitoring, incidentrespons, budgetlimieten en rollback af. Breid alleen uit na een gedocumenteerd besluit."
+    ],
+    "de": [
+      "Ein kontrollierter KI-Pilot",
+      "Definieren|Wählen Sie einen begrenzten Anwendungsfall mit Verantwortung und messbarem Nutzen. Identifizieren Sie verbotene Aktionen und Folgen falscher Antworten.",
+      "Vorbereiten|Prüfen Sie Quellenautorität, Berechtigungen und Inhaltsqualität. Erstellen Sie einen Testsatz mit erwarteten Antworten, Quellenangaben, unbeantwortbaren Fragen und adversarialen Eingaben.",
+      "Evaluieren|Testen Sie Retrieval und generierte Antworten getrennt. Erfassen Sie unbelegte Aussagen, Zugriffsfehler, Antwortverzicht, Latenz und Kosten. Legen Sie Akzeptanzschwellen vorab fest.",
+      "Betreiben|Nutzen Sie menschliche Prüfung bei folgenreichen Aufgaben. Vereinbaren Sie Monitoring, Vorfallreaktion, Budgetgrenzen und Rückabwicklung. Erweitern Sie nur nach dokumentierter Entscheidung."
+    ]
+  }
+]
