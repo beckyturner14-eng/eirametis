@@ -22,6 +22,6 @@ jobs:
       - run: |
           git config user.name "Eirametis resource builder"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add resources/international publishing-en.html publishing-nl.html publishing-de.html
+          git add resources/international publishing-en.html
           git diff --cached --quiet || git commit -m "Publish verified international resources"
           git push origin HEAD:main
