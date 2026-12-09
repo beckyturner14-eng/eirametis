@@ -1,0 +1,194 @@
+[
+  {
+    "id": "article-km-value",
+    "topic": "KM",
+    "nl": [
+      "Kennismanagement is een organisatievermogen, geen platform",
+      "Begin bij beslissingen en taken die afhankelijk zijn van kennis. Een platform maakt informatie beschikbaar, maar bepaalt niet welke informatie betrouwbaar is of wie deze onderhoudt.",
+      "Breng een terugkerende taak en de benodigde kennis in kaart. Interview uitvoerders en bronbeheerders. Onderscheid toegangsproblemen van problemen met kwaliteit, eigenaarschap en gedrag.",
+      "Kies een meetbaar resultaat, bijvoorbeeld de zoektijd naar een goedgekeurde procedure. Meet de uitgangssituatie, test een kleine interventie en bespreek het resultaat met gebruikers. Documentaantallen bewijzen geen bedrijfswaarde."
+    ],
+    "de": [
+      "Wissensmanagement ist eine organisatorische Fähigkeit, keine Plattform",
+      "Beginnen Sie mit wissensabhängigen Entscheidungen und Aufgaben. Eine Plattform stellt Informationen bereit, entscheidet aber nicht über deren Vertrauenswürdigkeit oder Pflege.",
+      "Erfassen Sie eine wiederkehrende Aufgabe und das benötigte Wissen. Befragen Sie Ausführende und Quellenverantwortliche. Unterscheiden Sie Zugangsprobleme von Qualität, Verantwortung und Verhalten.",
+      "Wählen Sie ein messbares Ergebnis, etwa die Suchzeit nach einer freigegebenen Anweisung. Erheben Sie den Ausgangswert, testen Sie eine kleine Maßnahme und besprechen Sie das Ergebnis mit Nutzenden. Dokumentenzahlen belegen keinen Geschäftswert."
+    ]
+  },
+  {
+    "id": "article-ai-trust",
+    "topic": "AI",
+    "nl": [
+      "Betrouwbare kennis vormt de basis van nuttige AI",
+      "Een vloeiend antwoord is niet noodzakelijk betrouwbaar. Kennisgedreven AI vereist gezaghebbende bronnen, toegangsrechten en een expliciete omgang met onzekerheid.",
+      "Bepaal vóór modelselectie welke vragen en bronnen zijn toegestaan. Verwijder verouderde duplicaten en documenteer toegangsregels. Test retrieval afzonderlijk van generatie.",
+      "Maak een representatieve evaluatieset met dubbelzinnige vragen, verouderde inhoud en onbeantwoordbare vragen. Vereis menselijke beoordeling bij ingrijpende beslissingen en meet zowel fouten als successen."
+    ],
+    "de": [
+      "Vertrauenswürdiges Wissen ist die Grundlage nützlicher KI",
+      "Eine flüssige Antwort ist nicht unbedingt verlässlich. Wissensbasierte KI benötigt maßgebliche Quellen, Berechtigungen und einen expliziten Umgang mit Unsicherheit.",
+      "Bestimmen Sie vor der Modellauswahl zulässige Fragen und Quellen. Entfernen Sie veraltete Duplikate und dokumentieren Sie Zugriffsregeln. Testen Sie Retrieval getrennt von Generierung.",
+      "Erstellen Sie einen repräsentativen Evaluationssatz mit mehrdeutigen Fragen, veralteten Inhalten und unbeantwortbaren Fragen. Verlangen Sie menschliche Prüfung bei folgenreichen Entscheidungen und messen Sie Fehler wie Erfolge."
+    ]
+  },
+  {
+    "id": "article-memory",
+    "topic": "KM",
+    "nl": [
+      "Organisatiegeheugen behouden voordat expertise verdwijnt",
+      "Kenniscontinuïteit is risicobeheer, niet alleen een exitgesprek. Kritieke expertise omvat vaak oordeelsvermogen, uitzonderingen en relaties die niet gedocumenteerd zijn.",
+      "Identificeer rollen waarbij kennisverlies processen verstoort. Laat experts beslissingen uitleggen aan de hand van realistische scenario’s en laat een collega de vastgelegde instructies toepassen. Noteer onzekerheden en uitzonderingen.",
+      "Combineer documentatie met mentoring en oefening. Wijs een eigenaar aan en herzie de inhoud wanneer het proces verandert."
+    ],
+    "de": [
+      "Organisationsgedächtnis bewahren, bevor Fachwissen verloren geht",
+      "Wissenskontinuität ist Risikomanagement, nicht nur ein Austrittsgespräch. Kritisches Fachwissen umfasst häufig Urteilsvermögen, Ausnahmen und Beziehungen, die nicht dokumentiert sind.",
+      "Identifizieren Sie Rollen, deren Wissensverlust Prozesse stören würde. Lassen Sie Fachleute Entscheidungen anhand realistischer Szenarien erläutern und andere Praktiker die erfassten Hinweise anwenden. Dokumentieren Sie Unsicherheiten und Ausnahmen.",
+      "Verbinden Sie Dokumentation mit Mentoring und Übung. Benennen Sie Verantwortliche und prüfen Sie Inhalte bei Prozessänderungen."
+    ]
+  },
+  {
+    "id": "article-human",
+    "topic": "Human",
+    "nl": [
+      "Kennissystemen ontwerpen rond menselijk werk",
+      "Kennisdeling concurreert met dagelijkse taken. Een systeem dat extra inspanning vraagt zonder zichtbaar voordeel wordt zelden routine.",
+      "Observeer waar mensen vragen stellen, beslissen en taken overdragen. Bied daar relevante instructies en geef bijdragers feedback over het gebruik van hun kennis.",
+      "Meet of mensen taken met meer vertrouwen en nauwkeurigheid uitvoeren. Zie adoptie als ontwerpresultaat, niet alleen als trainingsdeelname."
+    ],
+    "de": [
+      "Wissenssysteme an menschlicher Arbeit ausrichten",
+      "Wissensaustausch konkurriert mit täglichen Aufgaben. Ein System mit zusätzlichem Aufwand ohne sichtbaren Nutzen wird selten zur Routine.",
+      "Beobachten Sie, wo Menschen Fragen stellen, entscheiden und Aufgaben übergeben. Stellen Sie dort relevante Hinweise bereit und geben Sie Beitragenden Rückmeldung zur Nutzung ihres Wissens.",
+      "Messen Sie, ob Aufgaben sicherer und genauer erledigt werden. Betrachten Sie Akzeptanz als Gestaltungsergebnis, nicht nur als Schulungsteilnahme."
+    ]
+  },
+  {
+    "id": "framework-lifecycle",
+    "topic": "KM",
+    "nl": [
+      "Eirametis kennislevenscyclus",
+      "Een voorgesteld raamwerk met zeven fasen voor duurzaam kennisbeheer.",
+      "Ontdekken: behoeften en uitgangssituatie. Strategie bepalen: doelen en routekaart. Architectuur ontwerpen: structuren en organisatiemodel. Ontwikkelen: inhoud vastleggen en systemen configureren. Activeren: integreren in werkprocessen. Beheren: eigenaarschap en controles. Optimaliseren: meten en verbeteren.",
+      "Beoordeel AI-kansen en risico’s in elke fase. Gebruik resultaten als beslisbewijs, niet als starre lineaire volgorde."
+    ],
+    "de": [
+      "Eirametis Wissenslebenszyklus",
+      "Ein vorgeschlagenes Rahmenwerk mit sieben Phasen für nachhaltiges Wissensmanagement.",
+      "Entdecken: Bedarf und Ausgangslage. Strategie entwickeln: Ziele und Roadmap. Architektur entwerfen: Strukturen und Betriebsmodell. Entwickeln: Inhalte erfassen und Systeme konfigurieren. Aktivieren: in Arbeitsabläufe integrieren. Steuern: Verantwortung und Kontrollen. Optimieren: messen und verbessern.",
+      "Prüfen Sie KI-Chancen und Risiken in jeder Phase. Nutzen Sie Ergebnisse als Entscheidungsnachweise statt einer starren linearen Abfolge."
+    ]
+  },
+  {
+    "id": "framework-maturity",
+    "topic": "KM",
+    "nl": [
+      "KM-volwassenheidsraamwerk",
+      "Zes dimensies: strategie, governance, inhoud, mensen, technologie en AI, en meting.",
+      "Beoordeel elke dimensie van 1 ad hoc tot 5 optimaliserend, met 2 in ontwikkeling, 3 gedefinieerd en 4 beheerst. Verzamel bewijs van eigenaarschap, reviewplanningen en resultaatmetingen.",
+      "Gebruik het gelijkgewogen gemiddelde als indicatief gesprekspunt, niet als benchmark. Prioriteer lage scores naar bedrijfsrisico en valideer met belanghebbenden."
+    ],
+    "de": [
+      "KM-Reifegradrahmen",
+      "Sechs Dimensionen: Strategie, Governance, Inhalte, Menschen, Technologie und KI sowie Messung.",
+      "Bewerten Sie jede Dimension von 1 ad hoc bis 5 optimierend, mit 2 im Aufbau, 3 definiert und 4 gesteuert. Sammeln Sie Nachweise zu Verantwortung, Prüfplänen und Ergebnismessung.",
+      "Nutzen Sie den gleichgewichteten Mittelwert als Gesprächsgrundlage, nicht als Benchmark. Priorisieren Sie niedrige Werte nach Geschäftsrisiko und validieren Sie mit Beteiligten."
+    ]
+  },
+  {
+    "id": "framework-architecture",
+    "topic": "AI",
+    "nl": [
+      "Intelligente kennisarchitectuur",
+      "Verbind bronnen met bedrijfsresultaten via vijf lagen.",
+      "Bronnen: mensen, inhoud en systemen. Fundamenten: vastleggen, structureren en beheren. Intelligentie: retrieval, grafen en modellen. Oplossingen: assistenten, zoeken en agenten. Waarde: beslissingen, productiviteit en innovatie.",
+      "Pas beveiliging, menselijk toezicht en evaluatie toe in alle lagen. Houd modelselectie gescheiden van kenniseigenaarschap en toegangsbesluiten."
+    ],
+    "de": [
+      "Intelligente Wissensarchitektur",
+      "Verbinden Sie Quellen und Geschäftsergebnisse über fünf Ebenen.",
+      "Quellen: Menschen, Inhalte und Systeme. Grundlagen: erfassen, strukturieren und steuern. Intelligenz: Retrieval, Graphen und Modelle. Lösungen: Assistenten, Suche und Agenten. Wert: Entscheidungen, Produktivität und Innovation.",
+      "Wenden Sie Sicherheit, menschliche Aufsicht und Evaluation auf allen Ebenen an. Trennen Sie Modellauswahl von Wissensverantwortung und Zugriffsentscheidungen."
+    ]
+  },
+  {
+    "id": "framework-readiness",
+    "topic": "AI",
+    "nl": [
+      "AI-gereedheidsraamwerk",
+      "Een voorgestelde beoordeling van fundamenten voor een gecontroleerde kennisgedreven AI-pilot.",
+      "Controleer het geprioriteerde gebruiksdoel, benoemde kenniseigenaren, betrouwbare broninhoud, gedocumenteerde rechten, evaluatiecriteria en operationele ondersteuning en adoptie.",
+      "Registreer ontbrekend bewijs als hiaten, wijs eigenaren aan en prioriteer herstel. Een ingevulde checklist is geen productiegoedkeuring."
+    ],
+    "de": [
+      "KI-Bereitschaftsrahmen",
+      "Eine vorgeschlagene Bewertung der Grundlagen für einen kontrollierten wissensbasierten KI-Piloten.",
+      "Prüfen Sie priorisierten Anwendungsfall, benannte Wissensverantwortliche, verlässliche Quelleninhalte, dokumentierte Berechtigungen, Evaluationskriterien sowie Betriebsunterstützung und Akzeptanz.",
+      "Erfassen Sie fehlende Nachweise als Lücken, benennen Sie Verantwortliche und priorisieren Sie Maßnahmen. Eine ausgefüllte Checkliste ist keine Produktivfreigabe."
+    ]
+  },
+  {
+    "id": "framework-governance",
+    "topic": "KM",
+    "nl": [
+      "Raamwerk voor kennisgovernance",
+      "Maak verantwoordelijkheid en kwaliteitscontroles expliciet gedurende de kennislevenscyclus.",
+      "Wijs verantwoordelijke eigenaren aan, registreer herkomst, bepaal reviewfrequentie, handhaaf toegangscontroles, stel criteria voor uitfasering vast en bied een feedbackkanaal.",
+      "Herzie controles bij wijzigingen in bronnen of processen. Registreer uitzonderingen en escalatiebesluiten; behoud verouderde inhoud niet als gezaghebbend."
+    ],
+    "de": [
+      "Rahmenwerk für Wissensgovernance",
+      "Machen Sie Verantwortung und Qualitätskontrollen im gesamten Wissenslebenszyklus explizit.",
+      "Benennen Sie Verantwortliche, dokumentieren Sie Herkunft, definieren Sie Prüfintervalle, setzen Sie Zugriffskontrollen durch, legen Sie Aussonderungskriterien fest und bieten Sie einen Feedbackkanal.",
+      "Prüfen Sie Kontrollen bei Änderungen von Quellen oder Prozessen. Dokumentieren Sie Ausnahmen und Eskalationsentscheidungen; behandeln Sie veraltete Inhalte nicht als maßgeblich."
+    ]
+  },
+  {
+    "id": "guide-audit",
+    "topic": "KM",
+    "nl": [
+      "Een praktische kennisaudit uitvoeren",
+      "Begin met een afgebakend bedrijfsproces en bepaal het auditdoel.",
+      "Inventariseer kennisobjecten met niet-gevoelige identificatoren. Registreer eigenaar, bron, kwaliteit, kriticiteit en reviewdatum. Controleer een steekproef met gebruikers en identificeer duplicaten, hiaten en verouderde instructies.",
+      "Prioriteer kritieke hiaten, wijs verantwoordelijken aan en bepaal reviewdata. Herhaal de audit na wijzigingen en vergelijk met de uitgangssituatie."
+    ],
+    "de": [
+      "Ein praktisches Wissensaudit durchführen",
+      "Beginnen Sie mit einem abgegrenzten Geschäftsprozess und vereinbaren Sie das Auditziel.",
+      "Inventarisieren Sie Wissensobjekte mit nicht sensiblen Kennungen. Erfassen Sie Verantwortung, Quelle, Qualität, Kritikalität und Prüfdatum. Prüfen Sie eine Stichprobe mit Nutzenden und identifizieren Sie Duplikate, Lücken und veraltete Hinweise.",
+      "Priorisieren Sie kritische Lücken, benennen Sie Verantwortliche und vereinbaren Sie Prüftermine. Wiederholen Sie das Audit nach Änderungen und vergleichen Sie mit der Ausgangslage."
+    ]
+  },
+  {
+    "id": "guide-taxonomy",
+    "topic": "KM",
+    "nl": [
+      "Een bruikbare bedrijfstaxonomie ontwerpen",
+      "Een taxonomie ondersteunt echte zoek- en classificatietaken in plaats van standaard het organigram te kopiëren.",
+      "Verzamel representatieve inhoud en zoektaken. Identificeer concepten, voorkeurstermen, definities en hiërarchische relaties. Test dubbelzinnige termen en documenteer synoniemen afzonderlijk.",
+      "Test classificatie met gebruikers, meet overeenstemming en herzie de structuur. Wijs een beheerder aan en definieer een wijzigingsproces."
+    ],
+    "de": [
+      "Eine nutzbare Unternehmenstaxonomie entwerfen",
+      "Eine Taxonomie sollte reale Such- und Klassifikationsaufgaben unterstützen statt standardmäßig das Organigramm abzubilden.",
+      "Sammeln Sie repräsentative Inhalte und Suchaufgaben. Identifizieren Sie Konzepte, Vorzugsbegriffe, Definitionen und hierarchische Beziehungen. Testen Sie mehrdeutige Begriffe und dokumentieren Sie Synonyme getrennt.",
+      "Erproben Sie Klassifikation mit Nutzenden, messen Sie Übereinstimmung und überarbeiten Sie die Struktur. Benennen Sie eine Pflegeverantwortung und definieren Sie einen Änderungsprozess."
+    ]
+  },
+  {
+    "id": "guide-ai-pilot",
+    "topic": "AI",
+    "nl": [
+      "Een gecontroleerde kennis-AI-pilot plannen",
+      "Kies een beperkt gebruiksdoel met laag risico, een verantwoordelijke eigenaar en meetbare succescriteria.",
+      "Bevestig bronkwaliteit en toegangsrechten, bereid representatieve vragen en verwachte antwoorden voor en test retrieval en generatie afzonderlijk. Neem onbeantwoordbare en adversariële vragen op.",
+      "Spreek menselijk toezicht, stopcriteria, incidentafhandeling en kostenlimieten af vóór de pilot. Beoordeel resultaten voordat toegang wordt uitgebreid."
+    ],
+    "de": [
+      "Einen kontrollierten Wissens-KI-Piloten planen",
+      "Wählen Sie einen eng begrenzten, risikoarmen Anwendungsfall mit Verantwortung und messbaren Erfolgskriterien.",
+      "Bestätigen Sie Quellenqualität und Berechtigungen, bereiten Sie repräsentative Fragen und erwartete Antworten vor und testen Sie Retrieval und Generierung getrennt. Berücksichtigen Sie unbeantwortbare und adversariale Fragen.",
+      "Vereinbaren Sie vor dem Piloten menschliche Aufsicht, Abbruchkriterien, Vorfallbehandlung und Kostengrenzen. Prüfen Sie Ergebnisse vor einer Zugriffserweiterung."
+    ]
+  }
+]
