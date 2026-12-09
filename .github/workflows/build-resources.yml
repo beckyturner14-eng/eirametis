@@ -1,0 +1,23 @@
+name: Build professional resources
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -r scripts/requirements-resources.txt pypdf
+      - run: python scripts/build_resources.py
+      - run: python scripts/verify_resources.py
+      - run: python scripts/link_resources.py
+      - run: |
+          git config user.name "Eirametis resource builder"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add resources/international publishing-en.html publishing-nl.html publishing-de.html
+          git diff --cached --quiet || git commit -m "Publish verified international resources"
+          git push origin HEAD:main
