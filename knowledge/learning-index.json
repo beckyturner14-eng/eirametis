@@ -2,11 +2,11 @@
   {
     "id": "km",
     "title": "Knowledge management foundations",
-    "description": "Understand how knowledge becomes organisational capability.",
+    "description": "Apply knowledge strategy, the seven-stage lifecycle, ownership, architecture, adoption and measurement.",
     "discipline": "Knowledge management",
     "level": "Foundation",
     "related": "hub-framework-lifecycle.html",
-    "lessonCount": 3,
+    "lessonCount": 7,
     "preview": true
   },
   {
@@ -182,11 +182,11 @@
   {
     "id": "km-practice",
     "title": "What is Knowledge Management?",
-    "description": "Purpose · People, process and technology · Knowledge flow · Value and measurement",
+    "description": "Explore the purpose of KM, knowledge types, people, processes, technology and a practical Noventra case study.",
     "discipline": "Knowledge management",
     "level": "Foundation",
-    "related": "hub-framework-lifecycle.html",
-    "lessonCount": 4,
+    "related": "knowledge-hub.html",
+    "lessonCount": 7,
     "preview": true
   },
   {
