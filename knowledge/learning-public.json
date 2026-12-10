@@ -1,0 +1,113 @@
+[
+  {
+    "id": "km",
+    "title": "Knowledge management foundations",
+    "description": "Understand how knowledge becomes organisational capability.",
+    "discipline": "Knowledge management",
+    "level": "Foundation",
+    "related": "hub-framework-lifecycle.html",
+    "lessons": [
+      {
+        "title": "Knowledge as capability",
+        "body": "Knowledge management connects people, processes and information to improve work. Start with a business task, identify the knowledge needed, and measure whether people can complete it.",
+        "question": "What should drive a KM initiative?",
+        "options": [
+          "A business need",
+          "A new platform",
+          "Document volume"
+        ],
+        "correct": 0,
+        "feedback": "Technology supports a business outcome; it is not the outcome itself.",
+        "exercise": "Apply this concept to a fictional workplace task and explain your reasoning."
+      },
+      {
+        "title": "Knowledge lifecycle",
+        "body": "Discover, Strategise, Architect, Develop, Activate, Govern and Optimise form a continuous lifecycle. Governance and feedback should inform every stage.",
+        "question": "What follows activation in our lifecycle?",
+        "options": [
+          "Retirement",
+          "Govern",
+          "Discover"
+        ],
+        "correct": 1,
+        "feedback": "Governance maintains accountability and quality after activation.",
+        "exercise": "Apply this concept to a fictional workplace task and explain your reasoning."
+      },
+      {
+        "title": "Knowledge ownership",
+        "body": "An accountable owner validates guidance, manages review and resolves conflicting versions. A named owner is more useful than an anonymous repository.",
+        "question": "Who should validate guidance?",
+        "options": [
+          "Any visitor",
+          "The search engine",
+          "An accountable owner"
+        ],
+        "correct": 2,
+        "feedback": "Ownership provides a clear route for review and correction.",
+        "exercise": "Apply this concept to a fictional workplace task and explain your reasoning."
+      }
+    ]
+  },
+  {
+    "id": "km-practice",
+    "title": "What is Knowledge Management?",
+    "discipline": "Knowledge management",
+    "level": "Foundation",
+    "description": "Purpose · People, process and technology · Knowledge flow · Value and measurement",
+    "related": "hub-framework-lifecycle.html",
+    "lessons": [
+      {
+        "title": "Purpose",
+        "body": "KM is the coordinated practice of enabling people to create, find, share, apply and improve knowledge in support of organisational objectives.",
+        "exercise": "Identify a recurring workplace knowledge problem.",
+        "question": "What is the primary purpose of KM?",
+        "options": [
+          "Buying software",
+          "Improving organisational capability",
+          "Collecting every document"
+        ],
+        "correct": 1,
+        "feedback": "KM is the coordinated practice of enabling people to create, find, share, apply and improve knowledge in support of organisational objectives."
+      },
+      {
+        "title": "People, process and technology",
+        "body": "KM combines human practices, operating processes and enabling technology. Governance and strategy connect these elements.",
+        "exercise": "Identify one intervention in each area for a fictional team.",
+        "question": "Which approach is balanced?",
+        "options": [
+          "Technology alone",
+          "Training alone",
+          "People, processes and technology aligned to a need"
+        ],
+        "correct": 2,
+        "feedback": "KM combines human practices, operating processes and enabling technology. Governance and strategy connect these elements."
+      },
+      {
+        "title": "Knowledge flow",
+        "body": "Knowledge moves through creation, capture, validation, discovery, application and feedback. Bottlenecks can occur at any point.",
+        "exercise": "Map the journey of a new procedure.",
+        "question": "What helps improve knowledge flow?",
+        "options": [
+          "Identifying and addressing bottlenecks",
+          "Increasing approval steps indiscriminately",
+          "Removing feedback"
+        ],
+        "correct": 0,
+        "feedback": "Knowledge moves through creation, capture, validation, discovery, application and feedback. Bottlenecks can occur at any point."
+      },
+      {
+        "title": "Value and measurement",
+        "body": "Measure outcomes such as task success, time to find approved guidance and reduced rework, using a defined baseline.",
+        "exercise": "Design a baseline for a help desk knowledge initiative.",
+        "question": "Which is an outcome measure?",
+        "options": [
+          "Number of folders",
+          "Successful task completion",
+          "Number of fonts"
+        ],
+        "correct": 1,
+        "feedback": "Measure outcomes such as task success, time to find approved guidance and reduced rework, using a defined baseline."
+      }
+    ]
+  }
+]
