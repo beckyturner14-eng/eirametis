@@ -1,0 +1,502 @@
+[
+  {
+    "id": "km",
+    "title": "Knowledge management foundations",
+    "description": "Understand how knowledge becomes organisational capability.",
+    "discipline": "Knowledge management",
+    "level": "Foundation",
+    "related": "hub-framework-lifecycle.html",
+    "lessonCount": 3,
+    "preview": true
+  },
+  {
+    "id": "ai",
+    "title": "Trusted AI foundations",
+    "description": "Explore grounded AI, permissions and evaluation.",
+    "discipline": "Artificial intelligence",
+    "level": "Foundation",
+    "related": "hub-framework-readiness.html",
+    "lessonCount": 3,
+    "preview": false
+  },
+  {
+    "id": "people",
+    "title": "Human capability and knowledge sharing",
+    "description": "Design learning around real work.",
+    "discipline": "Human capability",
+    "level": "Foundation",
+    "related": "hub-article-human.html",
+    "lessonCount": 3,
+    "preview": false
+  },
+  {
+    "id": "content",
+    "title": "Content creation and technical writing",
+    "description": "Audience and task · Structure and plain language · Editorial quality · Publishing and maintenance",
+    "discipline": "Content creation",
+    "level": "Foundation",
+    "related": "hub-guide-audit.html",
+    "lessonCount": 4,
+    "preview": false
+  },
+  {
+    "id": "sop",
+    "title": "SOPs and knowledge articles",
+    "description": "Scope and exceptions · Procedure design · Validation · Lifecycle",
+    "discipline": "Content creation",
+    "level": "Intermediate",
+    "related": "hub-guide-audit.html",
+    "lessonCount": 4,
+    "preview": false
+  },
+  {
+    "id": "architecture",
+    "title": "Taxonomy and metadata",
+    "description": "Vocabulary · Hierarchy · Metadata · Testing",
+    "discipline": "Information architecture",
+    "level": "Intermediate",
+    "related": "hub-guide-taxonomy.html",
+    "lessonCount": 4,
+    "preview": false
+  },
+  {
+    "id": "graph",
+    "title": "Knowledge graphs and ontologies",
+    "description": "Entities · Relationships · Provenance · Queries",
+    "discipline": "Information architecture",
+    "level": "Advanced",
+    "related": "service-ai-3.html",
+    "lessonCount": 4,
+    "preview": false
+  },
+  {
+    "id": "governance",
+    "title": "Knowledge governance and quality",
+    "description": "Ownership · Access · Quality · Assurance",
+    "discipline": "Governance",
+    "level": "Intermediate",
+    "related": "hub-framework-governance.html",
+    "lessonCount": 4,
+    "preview": false
+  },
+  {
+    "id": "search",
+    "title": "Enterprise search and retrieval",
+    "description": "Indexing · Ranking · Permissions · Evaluation",
+    "discipline": "Knowledge technology",
+    "level": "Intermediate",
+    "related": "service-ai-2.html",
+    "lessonCount": 4,
+    "preview": false
+  },
+  {
+    "id": "rag",
+    "title": "RAG and enterprise assistants",
+    "description": "Chunking · Retrieval · Generation · Evaluation",
+    "discipline": "Artificial intelligence",
+    "level": "Advanced",
+    "related": "service-ai-1.html",
+    "lessonCount": 4,
+    "preview": false
+  },
+  {
+    "id": "agents",
+    "title": "AI agents and workflow automation",
+    "description": "Boundaries · Tools · Approval · Recovery",
+    "discipline": "Artificial intelligence",
+    "level": "Advanced",
+    "related": "service-ai-5.html",
+    "lessonCount": 4,
+    "preview": false
+  },
+  {
+    "id": "api",
+    "title": "REST APIs and JSON integration",
+    "description": "HTTP and resources · JSON contracts · Authentication · Errors and retries",
+    "discipline": "Development & integration",
+    "level": "Intermediate",
+    "related": "intelligence-explorer.html",
+    "lessonCount": 4,
+    "preview": false
+  },
+  {
+    "id": "webhooks",
+    "title": "Webhooks and system integration",
+    "description": "Events · Verification · Delivery · Operations",
+    "discipline": "Development & integration",
+    "level": "Advanced",
+    "related": "intelligence-explorer.html",
+    "lessonCount": 4,
+    "preview": false
+  },
+  {
+    "id": "prompt",
+    "title": "Prompt design and AI evaluation",
+    "description": "Task definition · Examples · Untrusted inputs · Evaluation",
+    "discipline": "Artificial intelligence",
+    "level": "Intermediate",
+    "related": "service-ai-8.html",
+    "lessonCount": 4,
+    "preview": false
+  },
+  {
+    "id": "strategy",
+    "title": "KM strategy and transformation",
+    "description": "Discovery · Prioritisation · Operating model · Measurement",
+    "discipline": "Knowledge management",
+    "level": "Intermediate",
+    "related": "consultancy-methodology.html",
+    "lessonCount": 4,
+    "preview": false
+  },
+  {
+    "id": "knowledge-basics",
+    "title": "What is Knowledge?",
+    "description": "Meaning of knowledge · Explicit and tacit knowledge · Context and validity · Individual and collective knowledge",
+    "discipline": "Knowledge management",
+    "level": "Foundation",
+    "related": "hub-framework-lifecycle.html",
+    "lessonCount": 4,
+    "preview": false
+  },
+  {
+    "id": "data-information",
+    "title": "Data, Information, Knowledge and Wisdom",
+    "description": "Data · Information · Knowledge · Wisdom and judgement",
+    "discipline": "Knowledge management",
+    "level": "Foundation",
+    "related": "hub-framework-lifecycle.html",
+    "lessonCount": 4,
+    "preview": false
+  },
+  {
+    "id": "knowledge-types",
+    "title": "Types and forms of organisational knowledge",
+    "description": "Procedural and declarative · Experiential knowledge · Relational knowledge · Knowledge assets",
+    "discipline": "Knowledge management",
+    "level": "Foundation",
+    "related": "hub-framework-lifecycle.html",
+    "lessonCount": 4,
+    "preview": false
+  },
+  {
+    "id": "km-practice",
+    "title": "What is Knowledge Management?",
+    "description": "Purpose · People, process and technology · Knowledge flow · Value and measurement",
+    "discipline": "Knowledge management",
+    "level": "Foundation",
+    "related": "hub-framework-lifecycle.html",
+    "lessonCount": 4,
+    "preview": true
+  },
+  {
+    "id": "pm-foundations",
+    "title": "Project Management Foundations",
+    "description": "Projects and operations · Scope and objectives · Project lifecycle",
+    "discipline": "Project management",
+    "level": "Foundation",
+    "related": "knowledge-hub.html",
+    "lessonCount": 3,
+    "preview": false
+  },
+  {
+    "id": "pm-planning",
+    "title": "Project Planning and Delivery",
+    "description": "Work breakdown · Dependencies and milestones · Risk and change",
+    "discipline": "Project management",
+    "level": "Intermediate",
+    "related": "knowledge-hub.html",
+    "lessonCount": 3,
+    "preview": false
+  },
+  {
+    "id": "pm-agile",
+    "title": "Agile and Hybrid Project Delivery",
+    "description": "Iterative delivery · Backlog and prioritisation · Hybrid governance",
+    "discipline": "Project management",
+    "level": "Intermediate",
+    "related": "knowledge-hub.html",
+    "lessonCount": 3,
+    "preview": false
+  },
+  {
+    "id": "pm-stakeholders",
+    "title": "Stakeholder and Change Management",
+    "description": "Stakeholder analysis · Communication · Adoption and benefits",
+    "discipline": "Project management",
+    "level": "Intermediate",
+    "related": "knowledge-hub.html",
+    "lessonCount": 3,
+    "preview": false
+  },
+  {
+    "id": "key-role",
+    "title": "Key User Foundations and Responsibilities",
+    "description": "The key user role · Business process knowledge · Support and escalation",
+    "discipline": "Key user training",
+    "level": "Foundation",
+    "related": "knowledge-hub.html",
+    "lessonCount": 3,
+    "preview": false
+  },
+  {
+    "id": "key-uat",
+    "title": "Key User Testing and UAT",
+    "description": "Acceptance criteria · Test scenarios · Defects and sign-off",
+    "discipline": "Key user training",
+    "level": "Intermediate",
+    "related": "knowledge-hub.html",
+    "lessonCount": 3,
+    "preview": false
+  },
+  {
+    "id": "key-training",
+    "title": "Train the Trainer for Key Users",
+    "description": "Learning needs · Demonstration and practice · Feedback and reinforcement",
+    "discipline": "Key user training",
+    "level": "Intermediate",
+    "related": "knowledge-hub.html",
+    "lessonCount": 3,
+    "preview": false
+  },
+  {
+    "id": "key-release",
+    "title": "Key User Go-Live and Continuous Improvement",
+    "description": "Readiness · Hypercare · Continuous improvement",
+    "discipline": "Key user training",
+    "level": "Intermediate",
+    "related": "knowledge-hub.html",
+    "lessonCount": 3,
+    "preview": false
+  },
+  {
+    "id": "content-types",
+    "title": "Types of Content",
+    "description": "Content formats · Choosing formats",
+    "discipline": "Content creation",
+    "level": "Foundation",
+    "related": "hub-guide-audit.html",
+    "lessonCount": 2,
+    "preview": false
+  },
+  {
+    "id": "content-audience",
+    "title": "Understanding Your Audience",
+    "description": "Audience analysis · Adapting content",
+    "discipline": "Content creation",
+    "level": "Foundation",
+    "related": "hub-guide-audit.html",
+    "lessonCount": 2,
+    "preview": false
+  },
+  {
+    "id": "content-micro",
+    "title": "Writing Microcontent",
+    "description": "Standalone content · Interface microcopy",
+    "discipline": "Content creation",
+    "level": "Intermediate",
+    "related": "hub-guide-audit.html",
+    "lessonCount": 2,
+    "preview": false
+  },
+  {
+    "id": "content-plain",
+    "title": "Writing in Plain Language",
+    "description": "Clarity and readability · Actionable instructions",
+    "discipline": "Content creation",
+    "level": "Foundation",
+    "related": "hub-guide-audit.html",
+    "lessonCount": 2,
+    "preview": false
+  },
+  {
+    "id": "content-technical",
+    "title": "Technical Language and Terminology",
+    "description": "Technical precision · Terminology consistency",
+    "discipline": "Content creation",
+    "level": "Intermediate",
+    "related": "hub-guide-audit.html",
+    "lessonCount": 2,
+    "preview": false
+  },
+  {
+    "id": "future-foundations",
+    "title": "Future-proofing Foundations",
+    "description": "Adaptability · Resilience",
+    "discipline": "Future-proofing",
+    "level": "Foundation",
+    "related": "knowledge-hub.html",
+    "lessonCount": 2,
+    "preview": false
+  },
+  {
+    "id": "future-content",
+    "title": "Future-proofing Content",
+    "description": "Durable content · Content stewardship",
+    "discipline": "Future-proofing",
+    "level": "Foundation",
+    "related": "knowledge-hub.html",
+    "lessonCount": 2,
+    "preview": false
+  },
+  {
+    "id": "future-modular",
+    "title": "Modular and Reusable Content",
+    "description": "Content components · Single sourcing",
+    "discipline": "Future-proofing",
+    "level": "Intermediate",
+    "related": "knowledge-hub.html",
+    "lessonCount": 2,
+    "preview": false
+  },
+  {
+    "id": "future-ai-content",
+    "title": "Future-proofing Content for AI",
+    "description": "Machine-readable knowledge · Grounding and evaluation",
+    "discipline": "Future-proofing",
+    "level": "Intermediate",
+    "related": "knowledge-hub.html",
+    "lessonCount": 2,
+    "preview": false
+  },
+  {
+    "id": "future-systems",
+    "title": "Future-proofing Systems and Technology",
+    "description": "Modular architecture · Maintainability",
+    "discipline": "Future-proofing",
+    "level": "Intermediate",
+    "related": "knowledge-hub.html",
+    "lessonCount": 2,
+    "preview": false
+  },
+  {
+    "id": "future-interoperability",
+    "title": "Interoperability and Avoiding Vendor Lock-in",
+    "description": "Portability · Integration contracts",
+    "discipline": "Future-proofing",
+    "level": "Intermediate",
+    "related": "knowledge-hub.html",
+    "lessonCount": 2,
+    "preview": false
+  },
+  {
+    "id": "future-migration",
+    "title": "System Migration and Technology Lifecycle",
+    "description": "Migration planning · Lifecycle governance",
+    "discipline": "Future-proofing",
+    "level": "Advanced",
+    "related": "knowledge-hub.html",
+    "lessonCount": 2,
+    "preview": false
+  },
+  {
+    "id": "future-strategy",
+    "title": "Future-proofing Strategy and Governance",
+    "description": "Scenario planning · Continuous adaptation",
+    "discipline": "Future-proofing",
+    "level": "Advanced",
+    "related": "knowledge-hub.html",
+    "lessonCount": 2,
+    "preview": false
+  },
+  {
+    "id": "key-process",
+    "title": "Business Process Mapping for Key Users",
+    "description": "Process mapping · Process exceptions",
+    "discipline": "Key user training",
+    "level": "Foundation",
+    "related": "knowledge-hub.html",
+    "lessonCount": 2,
+    "preview": false
+  },
+  {
+    "id": "key-requirements",
+    "title": "Business Requirements and Fit-Gap Analysis",
+    "description": "Requirements · Fit-gap analysis",
+    "discipline": "Key user training",
+    "level": "Intermediate",
+    "related": "knowledge-hub.html",
+    "lessonCount": 2,
+    "preview": false
+  },
+  {
+    "id": "key-data",
+    "title": "Master Data and Data Quality for Key Users",
+    "description": "Master data · Data validation",
+    "discipline": "Key user training",
+    "level": "Intermediate",
+    "related": "knowledge-hub.html",
+    "lessonCount": 2,
+    "preview": false
+  },
+  {
+    "id": "key-config",
+    "title": "System Configuration and Change Requests",
+    "description": "Configuration boundaries · Change requests",
+    "discipline": "Key user training",
+    "level": "Intermediate",
+    "related": "knowledge-hub.html",
+    "lessonCount": 2,
+    "preview": false
+  },
+  {
+    "id": "key-test-design",
+    "title": "Test Script Design and Execution",
+    "description": "Test scripts · Regression testing",
+    "discipline": "Key user training",
+    "level": "Intermediate",
+    "related": "knowledge-hub.html",
+    "lessonCount": 2,
+    "preview": false
+  },
+  {
+    "id": "key-documentation",
+    "title": "Creating User Guides and Work Instructions",
+    "description": "Task-based documentation · Documentation maintenance",
+    "discipline": "Key user training",
+    "level": "Intermediate",
+    "related": "knowledge-hub.html",
+    "lessonCount": 2,
+    "preview": false
+  },
+  {
+    "id": "key-support",
+    "title": "First-Line Support and Troubleshooting",
+    "description": "Triage · Troubleshooting",
+    "discipline": "Key user training",
+    "level": "Intermediate",
+    "related": "knowledge-hub.html",
+    "lessonCount": 2,
+    "preview": false
+  },
+  {
+    "id": "key-access",
+    "title": "Roles, Permissions and System Security",
+    "description": "Role-based access · Access governance",
+    "discipline": "Key user training",
+    "level": "Foundation",
+    "related": "knowledge-hub.html",
+    "lessonCount": 2,
+    "preview": false
+  },
+  {
+    "id": "key-adoption",
+    "title": "User Adoption and Change Champions",
+    "description": "Change champion role · Adoption measurement",
+    "discipline": "Key user training",
+    "level": "Intermediate",
+    "related": "knowledge-hub.html",
+    "lessonCount": 2,
+    "preview": false
+  },
+  {
+    "id": "key-network",
+    "title": "Managing a Key User Network",
+    "description": "Network operating model · Continuous improvement",
+    "discipline": "Key user training",
+    "level": "Advanced",
+    "related": "knowledge-hub.html",
+    "lessonCount": 2,
+    "preview": false
+  }
+]
