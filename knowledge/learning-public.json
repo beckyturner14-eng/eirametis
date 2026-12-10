@@ -2,7 +2,7 @@
   {
     "id": "km",
     "title": "Knowledge management foundations",
-    "description": "Understand how knowledge becomes organisational capability.",
+    "description": "Apply knowledge strategy, the seven-stage lifecycle, ownership, architecture, adoption and measurement.",
     "discipline": "Knowledge management",
     "level": "Foundation",
     "related": "hub-framework-lifecycle.html",
@@ -45,6 +45,58 @@
         "correct": 2,
         "feedback": "Ownership provides a clear route for review and correction.",
         "exercise": "Apply this concept to a fictional workplace task and explain your reasoning."
+      },
+      {
+        "title": "Strategy and discovery",
+        "body": "Start with a business outcome and investigate the current experience. Interview users, observe tasks and sample existing guidance. Distinguish missing knowledge from poor search, unclear ownership or a broken process. Prioritise by impact, frequency and risk. At Noventra, a new application rollout makes accurate guidance for critical transactions more urgent than rewriting every legacy article.",
+        "exercise": "Create a discovery brief with three questions, two evidence sources and one measurable outcome.",
+        "question": "What should discovery establish first?",
+        "options": [
+          "A preferred vendor",
+          "User needs and evidence of gaps",
+          "A target document count"
+        ],
+        "correct": 1,
+        "feedback": "Discovery establishes evidence before selecting interventions."
+      },
+      {
+        "title": "Architecture and development",
+        "body": "Architecture defines content types, vocabulary, metadata and relationships. Develop task-based articles with prerequisites, steps, exceptions and escalation routes. Validate with a subject expert and representative user. For Noventra, distinguish application access requests from troubleshooting and tag both with the application and audience.",
+        "exercise": "Design an article template and five metadata fields for a new application.",
+        "question": "Which design best supports reuse?",
+        "options": [
+          "One huge manual",
+          "Unlabelled screenshots",
+          "Consistent task-based articles with metadata"
+        ],
+        "correct": 2,
+        "feedback": "Consistent structures support discovery and reuse."
+      },
+      {
+        "title": "Activation and adoption",
+        "body": "Publish guidance where people work, communicate changes and train key users. Test whether a new employee can complete a task using the guidance alone. Provide an accessible feedback route and ensure restricted information remains restricted. Publishing is an output; adoption is an outcome.",
+        "exercise": "Plan a launch with a pilot group, communication channel and feedback mechanism.",
+        "question": "What demonstrates adoption?",
+        "options": [
+          "Users successfully complete tasks using guidance",
+          "A launch email was sent",
+          "The portal has a new logo"
+        ],
+        "correct": 0,
+        "feedback": "Successful use is stronger evidence than publication alone."
+      },
+      {
+        "title": "Optimisation and measurement",
+        "body": "Define a baseline, measurement period and comparable tasks. Track successful completion, time to find approved guidance, repeated support requests and accuracy. Combine metrics with qualitative feedback; changes may reflect other factors. At Noventra, review recurring failed searches monthly and assign owners to investigate.",
+        "exercise": "Create a 90-day measurement plan with baseline, target, owner and review cadence.",
+        "question": "Which measure is most meaningful?",
+        "options": [
+          "Total pages",
+          "Task success compared with baseline",
+          "Number of categories"
+        ],
+        "correct": 1,
+        "feedback": "Outcome measures connect KM to business performance."
       }
     ]
   },
@@ -53,8 +105,8 @@
     "title": "What is Knowledge Management?",
     "discipline": "Knowledge management",
     "level": "Foundation",
-    "description": "Purpose · People, process and technology · Knowledge flow · Value and measurement",
-    "related": "hub-framework-lifecycle.html",
+    "description": "Explore the purpose of KM, knowledge types, people, processes, technology and a practical Noventra case study.",
+    "related": "knowledge-hub.html",
     "lessons": [
       {
         "title": "Purpose",
@@ -107,6 +159,45 @@
         ],
         "correct": 1,
         "feedback": "Measure outcomes such as task success, time to find approved guidance and reduced rework, using a defined baseline."
+      },
+      {
+        "title": "Explicit and tacit knowledge",
+        "body": "Explicit knowledge can be expressed in documents, diagrams and instructions. Tacit knowledge includes experience, judgement and skills that are difficult to articulate fully. An experienced support specialist may recognise a pattern that a novice misses. Combine approved documentation with mentoring, demonstrations and practice; not every aspect of expertise can be captured in text.",
+        "exercise": "Identify two examples of each form of knowledge and propose a transfer method.",
+        "question": "How can tacit expertise best be shared?",
+        "options": [
+          "Delete old notes",
+          "Require every insight to fit a template",
+          "Combine mentoring, practice and documentation"
+        ],
+        "correct": 2,
+        "feedback": "Tacit knowledge often requires interaction and experience."
+      },
+      {
+        "title": "Noventra case study",
+        "body": "Noventra Technologies is a fictional technology services organisation. Its support team repeatedly answers account access questions. Specialists capture the approved procedure, an accountable owner validates it, and employees find it in the demo knowledge base. Feedback reveals unclear instructions and triggers review. This transforms individual expertise into shared capability without bypassing security checks.",
+        "exercise": "Open the Noventra demo knowledge base and review the password reset article. Identify the audience, owner, task and one improvement.",
+        "question": "What makes this more than document creation?",
+        "options": [
+          "Validation, discovery, application and feedback",
+          "A longer article",
+          "A new folder"
+        ],
+        "correct": 0,
+        "feedback": "A managed knowledge flow creates sustainable capability."
+      },
+      {
+        "title": "Putting KM into practice",
+        "body": "Choose a recurring task where people struggle to find reliable answers. Identify the audience, existing knowledge, gaps and risk. Select a small intervention: validate a procedure, improve findability or arrange peer learning. Assign an owner and agree how to evaluate results. Start small and improve based on evidence.",
+        "exercise": "Write a one-page KM proposal with problem, audience, intervention, owner and success measure.",
+        "question": "Which is the strongest first step?",
+        "options": [
+          "Buy an AI assistant immediately",
+          "Identify a specific task and knowledge gap",
+          "Capture all documents"
+        ],
+        "correct": 1,
+        "feedback": "A focused business need guides the intervention."
       }
     ]
   }
