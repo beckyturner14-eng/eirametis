@@ -1,0 +1,391 @@
+{
+  "version": 1,
+  "updated": "2026-12-11",
+  "summary": "Public lesson outlines for member-only KM courses, not gated lesson material.",
+  "courses": [
+    {
+      "id": "km-audit",
+      "title": "Knowledge Audits and Knowledge Mapping",
+      "level": "Intermediate",
+      "description": "Assess critical knowledge, map expertise and information flows, identify gaps and prioritise action.",
+      "lessons": [
+        {
+          "number": 1,
+          "title": "Scoping a knowledge audit",
+          "outcome": "Apply scoping a knowledge audit to a practical organisational knowledge challenge.",
+          "exerciseBrief": "Create a short Noventra Technologies worked example, decision record or operational checklist that demonstrates the topic."
+        },
+        {
+          "number": 2,
+          "title": "Inventorying knowledge assets and expertise",
+          "outcome": "Apply inventorying knowledge assets and expertise to a practical organisational knowledge challenge.",
+          "exerciseBrief": "Create a short Noventra Technologies worked example, decision record or operational checklist that demonstrates the topic."
+        },
+        {
+          "number": 3,
+          "title": "Mapping knowledge flows and dependencies",
+          "outcome": "Apply mapping knowledge flows and dependencies to a practical organisational knowledge challenge.",
+          "exerciseBrief": "Create a short Noventra Technologies worked example, decision record or operational checklist that demonstrates the topic."
+        },
+        {
+          "number": 4,
+          "title": "Identifying critical knowledge gaps and risk",
+          "outcome": "Apply identifying critical knowledge gaps and risk to a practical organisational knowledge challenge.",
+          "exerciseBrief": "Create a short Noventra Technologies worked example, decision record or operational checklist that demonstrates the topic."
+        },
+        {
+          "number": 5,
+          "title": "Prioritising findings and actions",
+          "outcome": "Apply prioritising findings and actions to a practical organisational knowledge challenge.",
+          "exerciseBrief": "Create a short Noventra Technologies worked example, decision record or operational checklist that demonstrates the topic."
+        }
+      ]
+    },
+    {
+      "id": "km-capture",
+      "title": "Knowledge Capture, Transfer and Retention",
+      "level": "Intermediate",
+      "description": "Identify expertise at risk, interview specialists, preserve decisions and plan validated handovers.",
+      "lessons": [
+        {
+          "number": 1,
+          "title": "Identifying critical knowledge at risk",
+          "outcome": "Apply identifying critical knowledge at risk to a practical organisational knowledge challenge.",
+          "exerciseBrief": "Create a short Noventra Technologies worked example, decision record or operational checklist that demonstrates the topic."
+        },
+        {
+          "number": 2,
+          "title": "Interviewing subject matter experts",
+          "outcome": "Apply interviewing subject matter experts to a practical organisational knowledge challenge.",
+          "exerciseBrief": "Create a short Noventra Technologies worked example, decision record or operational checklist that demonstrates the topic."
+        },
+        {
+          "number": 3,
+          "title": "Capturing decisions, exceptions and context",
+          "outcome": "Apply capturing decisions, exceptions and context to a practical organisational knowledge challenge.",
+          "exerciseBrief": "Create a short Noventra Technologies worked example, decision record or operational checklist that demonstrates the topic."
+        },
+        {
+          "number": 4,
+          "title": "Creating knowledge handovers and learning plans",
+          "outcome": "Apply creating knowledge handovers and learning plans to a practical organisational knowledge challenge.",
+          "exerciseBrief": "Create a short Noventra Technologies worked example, decision record or operational checklist that demonstrates the topic."
+        },
+        {
+          "number": 5,
+          "title": "Validating and publishing captured knowledge",
+          "outcome": "Apply validating and publishing captured knowledge to a practical organisational knowledge challenge.",
+          "exerciseBrief": "Create a short Noventra Technologies worked example, decision record or operational checklist that demonstrates the topic."
+        },
+        {
+          "number": 6,
+          "title": "Measuring retention and knowledge continuity",
+          "outcome": "Apply measuring retention and knowledge continuity to a practical organisational knowledge challenge.",
+          "exerciseBrief": "Create a short Noventra Technologies worked example, decision record or operational checklist that demonstrates the topic."
+        }
+      ]
+    },
+    {
+      "id": "km-sharing",
+      "title": "Knowledge Sharing, Communities and Culture",
+      "level": "Intermediate",
+      "description": "Remove sharing barriers, build trust, run communities of practice and support peer learning.",
+      "lessons": [
+        {
+          "number": 1,
+          "title": "Why knowledge sharing succeeds or fails",
+          "outcome": "Apply why knowledge sharing succeeds or fails to a practical organisational knowledge challenge.",
+          "exerciseBrief": "Create a short Noventra Technologies worked example, decision record or operational checklist that demonstrates the topic."
+        },
+        {
+          "number": 2,
+          "title": "Building psychological safety and trust",
+          "outcome": "Apply building psychological safety and trust to a practical organisational knowledge challenge.",
+          "exerciseBrief": "Create a short Noventra Technologies worked example, decision record or operational checklist that demonstrates the topic."
+        },
+        {
+          "number": 3,
+          "title": "Designing a community of practice",
+          "outcome": "Apply designing a community of practice to a practical organisational knowledge challenge.",
+          "exerciseBrief": "Create a short Noventra Technologies worked example, decision record or operational checklist that demonstrates the topic."
+        },
+        {
+          "number": 4,
+          "title": "Peer learning and mentoring",
+          "outcome": "Apply peer learning and mentoring to a practical organisational knowledge challenge.",
+          "exerciseBrief": "Create a short Noventra Technologies worked example, decision record or operational checklist that demonstrates the topic."
+        },
+        {
+          "number": 5,
+          "title": "Embedding knowledge sharing into everyday work",
+          "outcome": "Apply embedding knowledge sharing into everyday work to a practical organisational knowledge challenge.",
+          "exerciseBrief": "Create a short Noventra Technologies worked example, decision record or operational checklist that demonstrates the topic."
+        },
+        {
+          "number": 6,
+          "title": "Measuring participation and practical value",
+          "outcome": "Apply measuring participation and practical value to a practical organisational knowledge challenge.",
+          "exerciseBrief": "Create a short Noventra Technologies worked example, decision record or operational checklist that demonstrates the topic."
+        }
+      ]
+    },
+    {
+      "id": "km-governance",
+      "title": "Knowledge Governance, Ownership and Quality",
+      "level": "Intermediate",
+      "description": "Assign decision rights and owners, maintain knowledge quality, manage access and review cycles.",
+      "lessons": [
+        {
+          "number": 1,
+          "title": "Defining governance scope and principles",
+          "outcome": "Apply defining governance scope and principles to a practical organisational knowledge challenge.",
+          "exerciseBrief": "Create a short Noventra Technologies worked example, decision record or operational checklist that demonstrates the topic."
+        },
+        {
+          "number": 2,
+          "title": "Assigning knowledge owners and stewards",
+          "outcome": "Apply assigning knowledge owners and stewards to a practical organisational knowledge challenge.",
+          "exerciseBrief": "Create a short Noventra Technologies worked example, decision record or operational checklist that demonstrates the topic."
+        },
+        {
+          "number": 3,
+          "title": "Setting content standards and quality controls",
+          "outcome": "Apply setting content standards and quality controls to a practical organisational knowledge challenge.",
+          "exerciseBrief": "Create a short Noventra Technologies worked example, decision record or operational checklist that demonstrates the topic."
+        },
+        {
+          "number": 4,
+          "title": "Managing access, confidentiality and compliance",
+          "outcome": "Apply managing access, confidentiality and compliance to a practical organisational knowledge challenge.",
+          "exerciseBrief": "Create a short Noventra Technologies worked example, decision record or operational checklist that demonstrates the topic."
+        },
+        {
+          "number": 5,
+          "title": "Establishing review, change and retirement cycles",
+          "outcome": "Apply establishing review, change and retirement cycles to a practical organisational knowledge challenge.",
+          "exerciseBrief": "Create a short Noventra Technologies worked example, decision record or operational checklist that demonstrates the topic."
+        },
+        {
+          "number": 6,
+          "title": "Running a knowledge quality improvement programme",
+          "outcome": "Apply running a knowledge quality improvement programme to a practical organisational knowledge challenge.",
+          "exerciseBrief": "Create a short Noventra Technologies worked example, decision record or operational checklist that demonstrates the topic."
+        }
+      ]
+    },
+    {
+      "id": "km-operations",
+      "title": "Knowledge Base Design and Operations",
+      "level": "Intermediate",
+      "description": "Design findable task-based knowledge, article structures, metadata, publishing and feedback operations.",
+      "lessons": [
+        {
+          "number": 1,
+          "title": "Defining users, tasks and findability goals",
+          "outcome": "Apply defining users, tasks and findability goals to a practical organisational knowledge challenge.",
+          "exerciseBrief": "Create a short Noventra Technologies worked example, decision record or operational checklist that demonstrates the topic."
+        },
+        {
+          "number": 2,
+          "title": "Designing article templates and information structure",
+          "outcome": "Apply designing article templates and information structure to a practical organisational knowledge challenge.",
+          "exerciseBrief": "Create a short Noventra Technologies worked example, decision record or operational checklist that demonstrates the topic."
+        },
+        {
+          "number": 3,
+          "title": "Creating categories, tags and metadata",
+          "outcome": "Apply creating categories, tags and metadata to a practical organisational knowledge challenge.",
+          "exerciseBrief": "Create a short Noventra Technologies worked example, decision record or operational checklist that demonstrates the topic."
+        },
+        {
+          "number": 4,
+          "title": "Improving search and retrieval quality",
+          "outcome": "Apply improving search and retrieval quality to a practical organisational knowledge challenge.",
+          "exerciseBrief": "Create a short Noventra Technologies worked example, decision record or operational checklist that demonstrates the topic."
+        },
+        {
+          "number": 5,
+          "title": "Establishing the publishing and support workflow",
+          "outcome": "Apply establishing the publishing and support workflow to a practical organisational knowledge challenge.",
+          "exerciseBrief": "Create a short Noventra Technologies worked example, decision record or operational checklist that demonstrates the topic."
+        },
+        {
+          "number": 6,
+          "title": "Measuring knowledge base health",
+          "outcome": "Apply measuring knowledge base health to a practical organisational knowledge challenge.",
+          "exerciseBrief": "Create a short Noventra Technologies worked example, decision record or operational checklist that demonstrates the topic."
+        }
+      ]
+    },
+    {
+      "id": "km-implementation",
+      "title": "Implementing KM: Pilots, Adoption and Change",
+      "level": "Intermediate",
+      "description": "Move from KM strategy to pilots, launch waves, user adoption and sustainable operations.",
+      "lessons": [
+        {
+          "number": 1,
+          "title": "Translating KM strategy into an implementation plan",
+          "outcome": "Apply translating km strategy into an implementation plan to a practical organisational knowledge challenge.",
+          "exerciseBrief": "Create a short Noventra Technologies worked example, decision record or operational checklist that demonstrates the topic."
+        },
+        {
+          "number": 2,
+          "title": "Selecting and scoping a meaningful pilot",
+          "outcome": "Apply selecting and scoping a meaningful pilot to a practical organisational knowledge challenge.",
+          "exerciseBrief": "Create a short Noventra Technologies worked example, decision record or operational checklist that demonstrates the topic."
+        },
+        {
+          "number": 3,
+          "title": "Preparing people, process and technology",
+          "outcome": "Apply preparing people, process and technology to a practical organisational knowledge challenge.",
+          "exerciseBrief": "Create a short Noventra Technologies worked example, decision record or operational checklist that demonstrates the topic."
+        },
+        {
+          "number": 4,
+          "title": "Enabling staff and change champions",
+          "outcome": "Apply enabling staff and change champions to a practical organisational knowledge challenge.",
+          "exerciseBrief": "Create a short Noventra Technologies worked example, decision record or operational checklist that demonstrates the topic."
+        },
+        {
+          "number": 5,
+          "title": "Running adoption feedback and improvement loops",
+          "outcome": "Apply running adoption feedback and improvement loops to a practical organisational knowledge challenge.",
+          "exerciseBrief": "Create a short Noventra Technologies worked example, decision record or operational checklist that demonstrates the topic."
+        },
+        {
+          "number": 6,
+          "title": "Scaling, transitioning and sustaining KM",
+          "outcome": "Apply scaling, transitioning and sustaining km to a practical organisational knowledge challenge.",
+          "exerciseBrief": "Create a short Noventra Technologies worked example, decision record or operational checklist that demonstrates the topic."
+        }
+      ]
+    },
+    {
+      "id": "km-measure",
+      "title": "KM Measurement, Value and Maturity",
+      "level": "Advanced",
+      "description": "Set credible KPIs and baselines, assess maturity and demonstrate KM impact responsibly.",
+      "lessons": [
+        {
+          "number": 1,
+          "title": "Choosing KM outcomes and a baseline",
+          "outcome": "Apply choosing km outcomes and a baseline to a practical organisational knowledge challenge.",
+          "exerciseBrief": "Create a short Noventra Technologies worked example, decision record or operational checklist that demonstrates the topic."
+        },
+        {
+          "number": 2,
+          "title": "Designing meaningful KM metrics",
+          "outcome": "Apply designing meaningful km metrics to a practical organisational knowledge challenge.",
+          "exerciseBrief": "Create a short Noventra Technologies worked example, decision record or operational checklist that demonstrates the topic."
+        },
+        {
+          "number": 3,
+          "title": "Evaluating knowledge quality and findability",
+          "outcome": "Apply evaluating knowledge quality and findability to a practical organisational knowledge challenge.",
+          "exerciseBrief": "Create a short Noventra Technologies worked example, decision record or operational checklist that demonstrates the topic."
+        },
+        {
+          "number": 4,
+          "title": "Assessing KM maturity and capability gaps",
+          "outcome": "Apply assessing km maturity and capability gaps to a practical organisational knowledge challenge.",
+          "exerciseBrief": "Create a short Noventra Technologies worked example, decision record or operational checklist that demonstrates the topic."
+        },
+        {
+          "number": 5,
+          "title": "Demonstrating impact and avoiding weak attribution",
+          "outcome": "Apply demonstrating impact and avoiding weak attribution to a practical organisational knowledge challenge.",
+          "exerciseBrief": "Create a short Noventra Technologies worked example, decision record or operational checklist that demonstrates the topic."
+        },
+        {
+          "number": 6,
+          "title": "Building a continuous improvement roadmap",
+          "outcome": "Apply building a continuous improvement roadmap to a practical organisational knowledge challenge.",
+          "exerciseBrief": "Create a short Noventra Technologies worked example, decision record or operational checklist that demonstrates the topic."
+        }
+      ]
+    },
+    {
+      "id": "km-ai-ready",
+      "title": "AI-Ready Knowledge and Responsible Retrieval",
+      "level": "Advanced",
+      "description": "Prepare trustworthy knowledge for AI retrieval, test grounded answers and govern improvement.",
+      "lessons": [
+        {
+          "number": 1,
+          "title": "What makes knowledge usable by AI systems?",
+          "outcome": "Apply what makes knowledge usable by ai systems? to a practical organisational knowledge challenge.",
+          "exerciseBrief": "Create a short Noventra Technologies worked example, decision record or operational checklist that demonstrates the topic."
+        },
+        {
+          "number": 2,
+          "title": "Preparing content, metadata and access",
+          "outcome": "Apply preparing content, metadata and access to a practical organisational knowledge challenge.",
+          "exerciseBrief": "Create a short Noventra Technologies worked example, decision record or operational checklist that demonstrates the topic."
+        },
+        {
+          "number": 3,
+          "title": "Understanding retrieval and grounded answers",
+          "outcome": "Apply understanding retrieval and grounded answers to a practical organisational knowledge challenge.",
+          "exerciseBrief": "Create a short Noventra Technologies worked example, decision record or operational checklist that demonstrates the topic."
+        },
+        {
+          "number": 4,
+          "title": "Testing reliability, citations and failure modes",
+          "outcome": "Apply testing reliability, citations and failure modes to a practical organisational knowledge challenge.",
+          "exerciseBrief": "Create a short Noventra Technologies worked example, decision record or operational checklist that demonstrates the topic."
+        },
+        {
+          "number": 5,
+          "title": "Designing governance and human escalation",
+          "outcome": "Apply designing governance and human escalation to a practical organisational knowledge challenge.",
+          "exerciseBrief": "Create a short Noventra Technologies worked example, decision record or operational checklist that demonstrates the topic."
+        },
+        {
+          "number": 6,
+          "title": "Operating an evaluation and feedback loop",
+          "outcome": "Apply operating an evaluation and feedback loop to a practical organisational knowledge challenge.",
+          "exerciseBrief": "Create a short Noventra Technologies worked example, decision record or operational checklist that demonstrates the topic."
+        }
+      ]
+    },
+    {
+      "id": "km-lessons",
+      "title": "Lessons Learned and Organisational Learning",
+      "level": "Intermediate",
+      "description": "Facilitate learning reviews, capture decisions and turn experiences into repeatable improvement.",
+      "lessons": [
+        {
+          "number": 1,
+          "title": "Lessons observed vs lessons learned",
+          "outcome": "Apply lessons observed vs lessons learned to a practical organisational knowledge challenge.",
+          "exerciseBrief": "Create a short Noventra Technologies worked example, decision record or operational checklist that demonstrates the topic."
+        },
+        {
+          "number": 2,
+          "title": "Facilitating constructive retrospectives",
+          "outcome": "Apply facilitating constructive retrospectives to a practical organisational knowledge challenge.",
+          "exerciseBrief": "Create a short Noventra Technologies worked example, decision record or operational checklist that demonstrates the topic."
+        },
+        {
+          "number": 3,
+          "title": "Capturing decisions, causes and conditions",
+          "outcome": "Apply capturing decisions, causes and conditions to a practical organisational knowledge challenge.",
+          "exerciseBrief": "Create a short Noventra Technologies worked example, decision record or operational checklist that demonstrates the topic."
+        },
+        {
+          "number": 4,
+          "title": "Turning insights into owned improvements",
+          "outcome": "Apply turning insights into owned improvements to a practical organisational knowledge challenge.",
+          "exerciseBrief": "Create a short Noventra Technologies worked example, decision record or operational checklist that demonstrates the topic."
+        },
+        {
+          "number": 5,
+          "title": "Spreading learning across teams and projects",
+          "outcome": "Apply spreading learning across teams and projects to a practical organisational knowledge challenge.",
+          "exerciseBrief": "Create a short Noventra Technologies worked example, decision record or operational checklist that demonstrates the topic."
+        }
+      ]
+    }
+  ]
+}
