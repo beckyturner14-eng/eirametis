@@ -1,0 +1,65 @@
+{
+  "discipline": "Development & integration",
+  "slug": "development-integration",
+  "description": "Build safe, maintainable integrations, API contracts, event flows and operational troubleshooting skills.",
+  "existing": {
+    "api": "HTTP verbs and response semantics|Resource-oriented API design|Request and response validation|JSON schemas and field contracts|Authentication versus authorisation|Safe pagination and filtering|Rate limiting and client backoff|Handling errors and idempotency|API contract documentation|Testing a Noventra knowledge API",
+    "webhooks": "Choosing event-driven versus polling integration|Defining event names and payload versions|Verifying authenticity of incoming events|Deduplication and idempotency keys|Out-of-order and delayed event delivery|Retry schedules and dead-letter handling|Protecting sensitive event data|Monitoring delivery failures|Replaying events safely|Designing a Noventra content-update workflow"
+  },
+  "newCourses": [
+    [
+      "dev-foundations",
+      "System Integration Fundamentals",
+      "Foundation",
+      "Understand integration concepts, dependencies, data exchange and safe design.",
+      "knowledge-hub.html",
+      "Integration foundations",
+      "Systems and business workflows|Synchronous versus asynchronous exchange|Understanding data contracts|APIs files and message queues|Data mapping and field transformation|Designing integration boundaries|Identifying failure scenarios|Choosing integration patterns|Documenting interfaces and ownership|Integration architecture review"
+    ],
+    [
+      "dev-apidesign",
+      "Practical API Design and Documentation",
+      "Intermediate",
+      "Design understandable API contracts, validation and developer-facing documentation.",
+      "knowledge-hub.html",
+      "API implementation",
+      "Defining user tasks and API resources|Designing request and response models|Writing JSON schema constraints|Planning pagination and filters|Designing errors and status codes|Versioning contracts compatibly|Writing API reference documentation|Providing safe example requests|Designing API testing collections|Peer reviewing an API contract"
+    ],
+    [
+      "dev-security",
+      "Integration Authentication and Security",
+      "Advanced",
+      "Apply sound authentication and authorisation boundaries for integrations.",
+      "hub-article-ai-trust.html",
+      "Security and trust",
+      "Threat modelling an integration|Understanding OAuth and service identities|Access tokens and token lifetimes|Scopes permissions and least privilege|Secret storage and rotation principles|Transport security and validation|Input validation and injection boundaries|Rate limits and abuse prevention|Audit trails and incident response|Integration security review"
+    ],
+    [
+      "dev-testing",
+      "Integration Testing and Observability",
+      "Advanced",
+      "Test contracts and failure paths, monitor service health and diagnose issues.",
+      "intelligence-explorer.html",
+      "Quality and operations",
+      "Defining integration acceptance criteria|Contract and schema validation tests|Building controlled test data|Simulating timeouts and errors|Testing idempotent retries|Monitoring logs traces and metrics|Handling alert fatigue and escalation|Tracing end-to-end business transactions|Designing incident troubleshooting runbooks|Release regression and service review"
+    ],
+    [
+      "dev-events",
+      "Event-Driven Architecture and Reliable Messaging",
+      "Advanced",
+      "Design consistent event contracts and robust asynchronous integration workflows.",
+      "knowledge-hub.html",
+      "Event-driven systems",
+      "Identifying meaningful business events|Event producers and consumers|Defining message schemas|Message ordering and delivery guarantees|Deduplication and replay safety|Designing queues and subscriptions|Poison messages and dead-letter queues|Managing schema evolution|Monitoring event delivery and lag|Event-driven integration case study"
+    ],
+    [
+      "dev-data",
+      "Data Integration and Transformation Pipelines",
+      "Intermediate",
+      "Design transparent, verifiable transformations across systems.",
+      "hub-framework-architecture.html",
+      "Data flow and stewardship",
+      "Understanding source and target data|Mapping fields and controlled values|Planning extract transform load workflows|Validating mandatory and optional fields|Detecting duplicate and conflicting records|Handling incremental updates and deletions|Protecting personal and confidential data|Reconciling counts and business meaning|Managing data pipeline failures|Data transformation acceptance test"
+    ]
+  ]
+}
