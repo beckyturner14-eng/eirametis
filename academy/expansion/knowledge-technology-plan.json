@@ -1,0 +1,64 @@
+{
+  "discipline": "Knowledge technology",
+  "slug": "knowledge-technology",
+  "description": "Plan, select, integrate and operate digital knowledge platforms, enterprise search and retrieval systems.",
+  "existing": {
+    "search": "How enterprise search differs from web search|Collecting and indexing sources|Designing relevance and ranking signals|Using filters facets and synonyms|Securing search with source permissions|Measuring query success and failure|Evaluating precision and recall on sample queries|Managing stale and duplicate sources|Improving search based on feedback|Search incident troubleshooting workshop"
+  },
+  "newCourses": [
+    [
+      "kt-platform",
+      "Knowledge Platforms and CMS Selection",
+      "Intermediate",
+      "Compare platform capabilities against knowledge tasks and operating needs.",
+      "knowledge-hub.html",
+      "Platform strategy",
+      "Defining knowledge platform user needs|Evaluating authoring and approval workflows|Assessing search and navigation features|Comparing metadata and access capabilities|Reviewing integrations and portability|Assessing accessibility and usability|Understanding hosting and service risks|Evaluating costs and operational capacity|Designing platform evaluation scenarios|Preparing a platform recommendation"
+    ],
+    [
+      "kt-searchops",
+      "Search Indexing, Ranking and Operations",
+      "Advanced",
+      "Understand and improve the operational components of enterprise search.",
+      "knowledge-hub.html",
+      "Retrieval engineering",
+      "Planning search source connectors|Index schemas and field mapping|Crawling update frequency and freshness|Tokenisation and language processing|Ranking signals and relevance tuning|Synonyms stemming and query expansion|Handling duplicates and canonical sources|Permission-aware indexing and filtering|Monitoring query latency and failures|Production search operations runbook"
+    ],
+    [
+      "kt-retrieval",
+      "Enterprise Retrieval and RAG Infrastructure",
+      "Advanced",
+      "Design reliable retrieval layers for knowledge-enabled AI assistants.",
+      "hub-article-ai-trust.html",
+      "AI retrieval systems",
+      "Knowledge ingestion and content readiness|Text segmentation and chunk boundaries|Keyword vector and hybrid retrieval|Metadata filtering and access checks|Reranking and evidence selection|Source freshness and cache invalidation|Grounded answer traceability|Evaluating retrieval quality|Observability and incident analysis|Retrieval service architecture review"
+    ],
+    [
+      "kt-analytics",
+      "Knowledge Analytics and Feedback Systems",
+      "Intermediate",
+      "Measure platform performance, search gaps, knowledge quality and task outcomes.",
+      "hub-framework-maturity.html",
+      "Analytics and improvement",
+      "Defining task-based analytics requirements|Collecting privacy-aware interaction data|Analysing common searches and questions|Identifying zero-result and abandonment patterns|Evaluating answer and article feedback|Tracking content freshness and ownership|Comparing task success over time|Building a knowledge service dashboard|Prioritising improvements from evidence|Monthly knowledge analytics review"
+    ],
+    [
+      "kt-migration",
+      "Knowledge System Migration and Lifecycle",
+      "Advanced",
+      "Plan safe content, metadata and access migration between platforms.",
+      "hub-framework-lifecycle.html",
+      "Migration and stewardship",
+      "Scoping content and source dependencies|Auditing content before migration|Mapping metadata and taxonomy|Preserving access and confidentiality|Planning redirects and canonical URLs|Designing migration transformations|Validating migrated content and links|Testing retrieval and user journeys|Planning rollback and cutover|Post-migration quality assurance"
+    ],
+    [
+      "kt-service",
+      "Knowledge Technology Service Management",
+      "Intermediate",
+      "Operate knowledge systems as sustainable services with owners, change control and support.",
+      "hub-framework-governance.html",
+      "Service operations",
+      "Defining service owners and support boundaries|Designing request and incident workflows|Monitoring availability and search performance|Managing source connection failures|Release and configuration control|Access reviews and administration|User training and operational guidance|Managing platform supplier dependencies|Capacity and continuity planning|Quarterly service improvement review"
+    ]
+  ]
+}
