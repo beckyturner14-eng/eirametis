@@ -1,0 +1,371 @@
+{
+  "version": 1,
+  "updated": "2026-12-11",
+  "summary": "Knowledge Management video-production roadmap. These are planned topics, not published videos.",
+  "courseOrder": [
+    "knowledge-basics",
+    "km-practice",
+    "km",
+    "data-information",
+    "knowledge-types",
+    "strategy"
+  ],
+  "courses": [
+    {
+      "id": "knowledge-basics",
+      "title": "What is Knowledge?",
+      "level": "Foundation",
+      "access": "free",
+      "videos": [
+        {
+          "id": "knowledge-basics-v01",
+          "title": "What is Knowledge? Meaning and Everyday Examples",
+          "targetMinutes": 7,
+          "lessonIndex": 0,
+          "status": "planned"
+        },
+        {
+          "id": "knowledge-basics-v02",
+          "title": "Data, Information and Knowledge: Understanding the Differences",
+          "targetMinutes": 8,
+          "lessonIndex": 0,
+          "status": "planned"
+        },
+        {
+          "id": "knowledge-basics-v03",
+          "title": "Explicit and Tacit Knowledge",
+          "targetMinutes": 8,
+          "lessonIndex": 1,
+          "status": "planned"
+        },
+        {
+          "id": "knowledge-basics-v04",
+          "title": "Why Context, Accuracy and Validity Matter",
+          "targetMinutes": 7,
+          "lessonIndex": 2,
+          "status": "planned"
+        },
+        {
+          "id": "knowledge-basics-v05",
+          "title": "Individual Knowledge vs Collective Knowledge",
+          "targetMinutes": 7,
+          "lessonIndex": 3,
+          "status": "planned"
+        },
+        {
+          "id": "knowledge-basics-v06",
+          "title": "How Knowledge Is Created, Learned and Shared",
+          "targetMinutes": 8,
+          "lessonIndex": 3,
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "id": "km-practice",
+      "title": "What is Knowledge Management?",
+      "level": "Foundation",
+      "access": "free",
+      "videos": [
+        {
+          "id": "km-practice-v01",
+          "title": "What is Knowledge Management?",
+          "targetMinutes": 7,
+          "lessonIndex": 0,
+          "status": "planned"
+        },
+        {
+          "id": "km-practice-v02",
+          "title": "Why Organisations Need Knowledge Management",
+          "targetMinutes": 8,
+          "lessonIndex": 0,
+          "status": "planned"
+        },
+        {
+          "id": "km-practice-v03",
+          "title": "People, Processes and Technology",
+          "targetMinutes": 8,
+          "lessonIndex": 1,
+          "status": "planned"
+        },
+        {
+          "id": "km-practice-v04",
+          "title": "How Knowledge Flows Through an Organisation",
+          "targetMinutes": 8,
+          "lessonIndex": 2,
+          "status": "planned"
+        },
+        {
+          "id": "km-practice-v05",
+          "title": "What Makes a Knowledge Base Effective?",
+          "targetMinutes": 8,
+          "lessonIndex": 2,
+          "status": "planned"
+        },
+        {
+          "id": "km-practice-v06",
+          "title": "Benefits and Business Value of KM",
+          "targetMinutes": 7,
+          "lessonIndex": 3,
+          "status": "planned"
+        },
+        {
+          "id": "km-practice-v07",
+          "title": "Measuring the Success of Knowledge Management",
+          "targetMinutes": 8,
+          "lessonIndex": 3,
+          "status": "planned"
+        },
+        {
+          "id": "km-practice-v08",
+          "title": "Knowledge Management in Practice: Noventra Case Study",
+          "targetMinutes": 10,
+          "lessonIndex": 5,
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "id": "km",
+      "title": "Knowledge management foundations",
+      "level": "Foundation",
+      "access": "free",
+      "videos": [
+        {
+          "id": "km-v01",
+          "title": "Building the Foundations of Knowledge Management",
+          "targetMinutes": 7,
+          "lessonIndex": 0,
+          "status": "planned"
+        },
+        {
+          "id": "km-v02",
+          "title": "Knowledge Strategy and Business Alignment",
+          "targetMinutes": 8,
+          "lessonIndex": 3,
+          "status": "planned"
+        },
+        {
+          "id": "km-v03",
+          "title": "Understanding the Seven-Stage Knowledge Lifecycle",
+          "targetMinutes": 10,
+          "lessonIndex": 1,
+          "status": "planned"
+        },
+        {
+          "id": "km-v04",
+          "title": "Discover and Strategise",
+          "targetMinutes": 8,
+          "lessonIndex": 3,
+          "status": "planned"
+        },
+        {
+          "id": "km-v05",
+          "title": "Architect and Develop",
+          "targetMinutes": 8,
+          "lessonIndex": 4,
+          "status": "planned"
+        },
+        {
+          "id": "km-v06",
+          "title": "Activate and Govern",
+          "targetMinutes": 8,
+          "lessonIndex": 5,
+          "status": "planned"
+        },
+        {
+          "id": "km-v07",
+          "title": "Optimise and Improve",
+          "targetMinutes": 7,
+          "lessonIndex": 6,
+          "status": "planned"
+        },
+        {
+          "id": "km-v08",
+          "title": "Knowledge Ownership, Roles and Responsibilities",
+          "targetMinutes": 8,
+          "lessonIndex": 2,
+          "status": "planned"
+        },
+        {
+          "id": "km-v09",
+          "title": "Building a Sustainable KM Operating Model",
+          "targetMinutes": 9,
+          "lessonIndex": 2,
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "id": "data-information",
+      "title": "Data, Information, Knowledge and Wisdom",
+      "level": "Foundation",
+      "access": "member",
+      "videos": [
+        {
+          "id": "data-information-v01",
+          "title": "Understanding Data",
+          "targetMinutes": 7,
+          "lessonIndex": 0,
+          "status": "planned"
+        },
+        {
+          "id": "data-information-v02",
+          "title": "Turning Data into Information",
+          "targetMinutes": 7,
+          "lessonIndex": 1,
+          "status": "planned"
+        },
+        {
+          "id": "data-information-v03",
+          "title": "From Information to Actionable Knowledge",
+          "targetMinutes": 8,
+          "lessonIndex": 2,
+          "status": "planned"
+        },
+        {
+          "id": "data-information-v04",
+          "title": "Wisdom, Judgement and Decision-Making",
+          "targetMinutes": 8,
+          "lessonIndex": 3,
+          "status": "planned"
+        },
+        {
+          "id": "data-information-v05",
+          "title": "Understanding the DIKW Model and Its Limitations",
+          "targetMinutes": 8,
+          "lessonIndex": 3,
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "id": "knowledge-types",
+      "title": "Types and forms of organisational knowledge",
+      "level": "Foundation",
+      "access": "member",
+      "videos": [
+        {
+          "id": "knowledge-types-v01",
+          "title": "Understanding Different Types of Knowledge",
+          "targetMinutes": 7,
+          "lessonIndex": 0,
+          "status": "planned"
+        },
+        {
+          "id": "knowledge-types-v02",
+          "title": "Declarative vs Procedural Knowledge",
+          "targetMinutes": 8,
+          "lessonIndex": 0,
+          "status": "planned"
+        },
+        {
+          "id": "knowledge-types-v03",
+          "title": "Experiential Knowledge and Professional Judgement",
+          "targetMinutes": 8,
+          "lessonIndex": 1,
+          "status": "planned"
+        },
+        {
+          "id": "knowledge-types-v04",
+          "title": "Relational and Collaborative Knowledge",
+          "targetMinutes": 8,
+          "lessonIndex": 2,
+          "status": "planned"
+        },
+        {
+          "id": "knowledge-types-v05",
+          "title": "Knowledge Assets: Procedures, Decisions and Lessons Learned",
+          "targetMinutes": 9,
+          "lessonIndex": 3,
+          "status": "planned"
+        },
+        {
+          "id": "knowledge-types-v06",
+          "title": "Choosing the Right Knowledge Capture Method",
+          "targetMinutes": 9,
+          "lessonIndex": 3,
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "id": "strategy",
+      "title": "KM strategy and transformation",
+      "level": "Intermediate",
+      "access": "member",
+      "videos": [
+        {
+          "id": "strategy-v01",
+          "title": "Understanding KM Strategy",
+          "targetMinutes": 8,
+          "lessonIndex": 0,
+          "status": "planned"
+        },
+        {
+          "id": "strategy-v02",
+          "title": "Conducting a Knowledge Management Assessment",
+          "targetMinutes": 10,
+          "lessonIndex": 0,
+          "status": "planned"
+        },
+        {
+          "id": "strategy-v03",
+          "title": "Identifying Knowledge Gaps and Risks",
+          "targetMinutes": 9,
+          "lessonIndex": 0,
+          "status": "planned"
+        },
+        {
+          "id": "strategy-v04",
+          "title": "Stakeholder Analysis and Business Requirements",
+          "targetMinutes": 9,
+          "lessonIndex": 0,
+          "status": "planned"
+        },
+        {
+          "id": "strategy-v05",
+          "title": "Prioritising KM Initiatives",
+          "targetMinutes": 8,
+          "lessonIndex": 1,
+          "status": "planned"
+        },
+        {
+          "id": "strategy-v06",
+          "title": "Designing a KM Operating Model",
+          "targetMinutes": 10,
+          "lessonIndex": 2,
+          "status": "planned"
+        },
+        {
+          "id": "strategy-v07",
+          "title": "Building a KM Roadmap",
+          "targetMinutes": 10,
+          "lessonIndex": 2,
+          "status": "planned"
+        },
+        {
+          "id": "strategy-v08",
+          "title": "Change Management and KM Adoption",
+          "targetMinutes": 9,
+          "lessonIndex": 2,
+          "status": "planned"
+        },
+        {
+          "id": "strategy-v09",
+          "title": "Measuring KM Performance and Business Value",
+          "targetMinutes": 9,
+          "lessonIndex": 3,
+          "status": "planned"
+        },
+        {
+          "id": "strategy-v10",
+          "title": "Building a KM Business Case",
+          "targetMinutes": 10,
+          "lessonIndex": 3,
+          "status": "planned"
+        }
+      ]
+    }
+  ]
+}
