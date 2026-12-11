@@ -785,8 +785,8 @@
     "lessons": [
       {
         "title": "Meaning of knowledge",
-        "body": "Knowledge involves understanding that can inform judgement and action. A written statement can represent knowledge, but using it appropriately requires context.",
-        "exercise": "A technician adapts a documented procedure to an unusual fault.",
+        "body": "Knowledge is understanding that enables people to interpret evidence, exercise judgement and act appropriately. Organisations may possess extensive information without having the capability to apply it. This lesson explores how knowledge develops and why it matters.",
+        "exercise": "Complete the six-part knowledge mapping workbook: activity, information, understanding, judgement, risks and improvements. Include an authorised escalation route and a way to demonstrate competency.",
         "question": "Which example demonstrates applied knowledge?",
         "options": [
           "Counting fault records",
@@ -798,35 +798,55 @@
         "objective": "Explain knowledge as understanding used to interpret situations, exercise judgement and support action.",
         "sections": [
           {
-            "heading": "Understand the concept",
-            "text": "Knowledge is not simply a stored answer. It combines meaning, understanding, experience and context in ways that help people make appropriate decisions. A written instruction can represent knowledge, but applying it correctly requires knowing when it applies and when to ask for help."
+            "heading": "Learning objectives",
+            "text": "Explain knowledge in an organisational context; distinguish information from applied understanding; recognise the roles of experience, context and judgement; identify organisational value and knowledge continuity risks."
           },
           {
-            "heading": "Data, Information and Knowledge",
-            "text": "A temperature reading is data. Interpreting that reading against an approved limit creates meaningful information. Knowing why the reading matters and what action is permitted requires validated procedures, understanding and judgement. These distinctions are useful teaching aids, not an automatic conversion process."
+            "heading": "Understanding knowledge",
+            "text": "Knowledge develops through education, observation, experience, investigation, collaboration and reflection. Information provides evidence; experience helps recognise patterns; context establishes relevance; understanding supports interpretation; judgement helps select an appropriate action. These factors interact rather than form a fixed sequence. Knowledge is fallible: evidence, uncertainty and authority must still be checked."
           },
           {
-            "heading": "Apply it at work",
-            "text": "Choose a familiar workplace task. List what someone can look up, what they must understand and what they need to practise. Identify where a wrong assumption or incomplete context could lead to a mistake."
+            "heading": "Information is not necessarily knowledge",
+            "text": "A technician who receives a manual has access to information but may not yet understand the equipment or recognise unusual faults. Studying the manual, observing a demonstration, practising under supervision and receiving feedback develop capability. The manual remains valuable as a reference. A document repository alone cannot substitute for learning, practice or organisational support."
           },
           {
-            "heading": "Noventra example",
-            "text": "At fictional Noventra Technologies, a support adviser has incident records and a technical manual, but an experienced colleague helps interpret the signs and choose a safe, authorised response."
+            "heading": "Knowledge in organisations",
+            "text": "Knowledge resides in people, documented guidance, routines, systems, relationships and organisational memory. A procedure may describe what to do, while decision records explain why it was chosen and experienced colleagues recognise exceptions. When a specialist leaves without transferring expertise, the organisation may retain documents but lose important understanding. This is a knowledge continuity risk."
           },
           {
-            "heading": "Common mistake to avoid",
-            "text": "Do not assume that access to information is enough, or that knowledge automatically guarantees a correct decision. Evidence, uncertainty and context still matter."
+            "heading": "Business value",
+            "text": "Reliable knowledge can reduce repeated work, improve service consistency, support decisions, strengthen risk controls, accelerate employee development and enable innovation. It also provides useful context for AI-supported retrieval. These benefits depend on currency, relevance, authorised access and appropriate application; they are not automatic outcomes of storing more information."
+          },
+          {
+            "heading": "Noventra case study",
+            "text": "At fictional Noventra Technologies, service desk advisers repeatedly escalate routine incidents despite having manuals and incident histories. Management proposes more documentation. Investigation reveals that advisers cannot reliably interpret symptoms, select the applicable procedure or recognise escalation conditions. Noventra combines reviewed guidance, coached demonstrations, supervised practice and feedback. It evaluates whether advisers can explain their reasoning and resolve suitable cases without bypassing security controls."
+          },
+          {
+            "heading": "Worked example: from observation to action",
+            "text": "A log records a denied sign-in. This observation does not establish a password problem. An adviser checks the application, account status, relevant policy and other evidence, distinguishes facts from assumptions, and selects an authorised response or escalates. The adviser documents the reasoning so others can learn from the case."
+          },
+          {
+            "heading": "Practical workbook",
+            "text": "Choose a workplace task or the Noventra service desk. Record the activity, available information, required understanding, experience and judgement, continuity risks and improvement opportunities. Identify one documented source and one skill that needs practice. Explain how a colleague could demonstrate successful application and when they should escalate."
+          },
+          {
+            "heading": "Self-check and reflection",
+            "text": "Explain why a manual alone does not establish competency. Identify a continuity risk. Describe how Noventra should improve capability. Explain why experience does not guarantee a correct decision. Compare your answers with the principles above: practice and feedback, transfer of expertise, validated guidance, and checking evidence and context."
+          },
+          {
+            "heading": "Further reading",
+            "text": "Suggested background reading: Davenport and Prusak, Working Knowledge (1998); Nonaka and Takeuchi, The Knowledge-Creating Company (1995); Polanyi, The Tacit Dimension (1966); ISO 30401:2018, Knowledge management systems — Requirements. These are background references, not direct quotations or claims of compliance."
           }
         ],
-        "estimatedMinutes": 16,
+        "estimatedMinutes": 40,
         "prerequisites": "No prior specialist knowledge is required.",
         "workedExample": "A novice sees a support log marked 'login denied' and treats it as proof of a password error. An experienced colleague checks the application, account status and policy before deciding what evidence is missing.",
         "reflectionPrompt": "Ask which interpretation is supported, what context is absent, and who is authorised to act.",
         "successCriteria": "A useful explanation must distinguish an observation from a justified conclusion and identify its limits.",
         "keyTakeaways": [
-          "Explain knowledge as understanding used to interpret situations, exercise judgement and support action.",
-          "Do not assume that access to information is enough, or that knowledge automatically guarantees a correct decision. Evidence, uncertainty and context still matter.",
-          "Use the Noventra exercise to produce a reviewable, task-focused output."
+          "Knowledge enables interpretation and action; information access alone does not establish competency.",
+          "Experience, context, evidence and judgement interact, and conclusions remain open to validation.",
+          "Organisations should combine reliable guidance with practice, knowledge transfer and feedback."
         ]
       },
       {
