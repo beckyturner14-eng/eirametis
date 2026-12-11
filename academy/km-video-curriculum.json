@@ -1,14 +1,23 @@
 {
-  "version": 1,
+  "version": 2,
   "updated": "2026-12-11",
-  "summary": "Knowledge Management video-production roadmap. These are planned topics, not published videos.",
+  "summary": "Knowledge Management production roadmap: 15 courses with planned video lessons. Published course videos and protected member lessons are not included.",
   "courseOrder": [
     "knowledge-basics",
     "km-practice",
     "km",
     "data-information",
     "knowledge-types",
-    "strategy"
+    "strategy",
+    "km-audit",
+    "km-capture",
+    "km-sharing",
+    "km-governance",
+    "km-operations",
+    "km-implementation",
+    "km-measure",
+    "km-ai-ready",
+    "km-lessons"
   ],
   "courses": [
     {
@@ -57,6 +66,20 @@
           "title": "How Knowledge Is Created, Learned and Shared",
           "targetMinutes": 8,
           "lessonIndex": 3,
+          "status": "planned"
+        },
+        {
+          "id": "knowledge-basics-v07",
+          "title": "Data, Information, Knowledge and Judgement",
+          "targetMinutes": 8,
+          "lessonIndex": 4,
+          "status": "planned"
+        },
+        {
+          "id": "knowledge-basics-v08",
+          "title": "Creating, Learning and Sharing Knowledge",
+          "targetMinutes": 8,
+          "lessonIndex": 5,
           "status": "planned"
         }
       ]
@@ -121,6 +144,20 @@
           "title": "Knowledge Management in Practice: Noventra Case Study",
           "targetMinutes": 10,
           "lessonIndex": 5,
+          "status": "planned"
+        },
+        {
+          "id": "km-practice-v09",
+          "title": "Building a Trustworthy Knowledge Base",
+          "targetMinutes": 8,
+          "lessonIndex": 7,
+          "status": "planned"
+        },
+        {
+          "id": "km-practice-v10",
+          "title": "From KM Pilot to Everyday Practice",
+          "targetMinutes": 9,
+          "lessonIndex": 8,
           "status": "planned"
         }
       ]
@@ -192,6 +229,20 @@
           "title": "Building a Sustainable KM Operating Model",
           "targetMinutes": 9,
           "lessonIndex": 2,
+          "status": "planned"
+        },
+        {
+          "id": "km-v10",
+          "title": "Knowledge Governance and Quality",
+          "targetMinutes": 9,
+          "lessonIndex": 7,
+          "status": "planned"
+        },
+        {
+          "id": "km-v11",
+          "title": "Sustaining a KM Operating Model",
+          "targetMinutes": 9,
+          "lessonIndex": 8,
           "status": "planned"
         }
       ]
@@ -363,6 +414,442 @@
           "title": "Building a KM Business Case",
           "targetMinutes": 10,
           "lessonIndex": 3,
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "id": "km-audit",
+      "title": "Knowledge Audits and Knowledge Mapping",
+      "level": "Intermediate",
+      "access": "member",
+      "videos": [
+        {
+          "id": "km-audit-v01",
+          "title": "Scoping a knowledge audit",
+          "targetMinutes": 8,
+          "lessonIndex": 0,
+          "status": "planned"
+        },
+        {
+          "id": "km-audit-v02",
+          "title": "Inventorying knowledge assets and expertise",
+          "targetMinutes": 8,
+          "lessonIndex": 1,
+          "status": "planned"
+        },
+        {
+          "id": "km-audit-v03",
+          "title": "Mapping knowledge flows and dependencies",
+          "targetMinutes": 8,
+          "lessonIndex": 2,
+          "status": "planned"
+        },
+        {
+          "id": "km-audit-v04",
+          "title": "Identifying critical knowledge gaps and risk",
+          "targetMinutes": 9,
+          "lessonIndex": 3,
+          "status": "planned"
+        },
+        {
+          "id": "km-audit-v05",
+          "title": "Prioritising findings and actions",
+          "targetMinutes": 8,
+          "lessonIndex": 4,
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "id": "km-capture",
+      "title": "Knowledge Capture, Transfer and Retention",
+      "level": "Intermediate",
+      "access": "member",
+      "videos": [
+        {
+          "id": "km-capture-v01",
+          "title": "Identifying critical knowledge at risk",
+          "targetMinutes": 9,
+          "lessonIndex": 0,
+          "status": "planned"
+        },
+        {
+          "id": "km-capture-v02",
+          "title": "Interviewing subject matter experts",
+          "targetMinutes": 8,
+          "lessonIndex": 1,
+          "status": "planned"
+        },
+        {
+          "id": "km-capture-v03",
+          "title": "Capturing decisions, exceptions and context",
+          "targetMinutes": 8,
+          "lessonIndex": 2,
+          "status": "planned"
+        },
+        {
+          "id": "km-capture-v04",
+          "title": "Creating knowledge handovers and learning plans",
+          "targetMinutes": 8,
+          "lessonIndex": 3,
+          "status": "planned"
+        },
+        {
+          "id": "km-capture-v05",
+          "title": "Validating and publishing captured knowledge",
+          "targetMinutes": 8,
+          "lessonIndex": 4,
+          "status": "planned"
+        },
+        {
+          "id": "km-capture-v06",
+          "title": "Measuring retention and knowledge continuity",
+          "targetMinutes": 9,
+          "lessonIndex": 5,
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "id": "km-sharing",
+      "title": "Knowledge Sharing, Communities and Culture",
+      "level": "Intermediate",
+      "access": "member",
+      "videos": [
+        {
+          "id": "km-sharing-v01",
+          "title": "Why knowledge sharing succeeds or fails",
+          "targetMinutes": 9,
+          "lessonIndex": 0,
+          "status": "planned"
+        },
+        {
+          "id": "km-sharing-v02",
+          "title": "Building psychological safety and trust",
+          "targetMinutes": 8,
+          "lessonIndex": 1,
+          "status": "planned"
+        },
+        {
+          "id": "km-sharing-v03",
+          "title": "Designing a community of practice",
+          "targetMinutes": 8,
+          "lessonIndex": 2,
+          "status": "planned"
+        },
+        {
+          "id": "km-sharing-v04",
+          "title": "Peer learning and mentoring",
+          "targetMinutes": 8,
+          "lessonIndex": 3,
+          "status": "planned"
+        },
+        {
+          "id": "km-sharing-v05",
+          "title": "Embedding knowledge sharing into everyday work",
+          "targetMinutes": 8,
+          "lessonIndex": 4,
+          "status": "planned"
+        },
+        {
+          "id": "km-sharing-v06",
+          "title": "Measuring participation and practical value",
+          "targetMinutes": 8,
+          "lessonIndex": 5,
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "id": "km-governance",
+      "title": "Knowledge Governance, Ownership and Quality",
+      "level": "Intermediate",
+      "access": "member",
+      "videos": [
+        {
+          "id": "km-governance-v01",
+          "title": "Defining governance scope and principles",
+          "targetMinutes": 9,
+          "lessonIndex": 0,
+          "status": "planned"
+        },
+        {
+          "id": "km-governance-v02",
+          "title": "Assigning knowledge owners and stewards",
+          "targetMinutes": 8,
+          "lessonIndex": 1,
+          "status": "planned"
+        },
+        {
+          "id": "km-governance-v03",
+          "title": "Setting content standards and quality controls",
+          "targetMinutes": 9,
+          "lessonIndex": 2,
+          "status": "planned"
+        },
+        {
+          "id": "km-governance-v04",
+          "title": "Managing access, confidentiality and compliance",
+          "targetMinutes": 8,
+          "lessonIndex": 3,
+          "status": "planned"
+        },
+        {
+          "id": "km-governance-v05",
+          "title": "Establishing review, change and retirement cycles",
+          "targetMinutes": 8,
+          "lessonIndex": 4,
+          "status": "planned"
+        },
+        {
+          "id": "km-governance-v06",
+          "title": "Running a knowledge quality improvement programme",
+          "targetMinutes": 9,
+          "lessonIndex": 5,
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "id": "km-operations",
+      "title": "Knowledge Base Design and Operations",
+      "level": "Intermediate",
+      "access": "member",
+      "videos": [
+        {
+          "id": "km-operations-v01",
+          "title": "Defining users, tasks and findability goals",
+          "targetMinutes": 8,
+          "lessonIndex": 0,
+          "status": "planned"
+        },
+        {
+          "id": "km-operations-v02",
+          "title": "Designing article templates and information structure",
+          "targetMinutes": 8,
+          "lessonIndex": 1,
+          "status": "planned"
+        },
+        {
+          "id": "km-operations-v03",
+          "title": "Creating categories, tags and metadata",
+          "targetMinutes": 8,
+          "lessonIndex": 2,
+          "status": "planned"
+        },
+        {
+          "id": "km-operations-v04",
+          "title": "Improving search and retrieval quality",
+          "targetMinutes": 9,
+          "lessonIndex": 3,
+          "status": "planned"
+        },
+        {
+          "id": "km-operations-v05",
+          "title": "Establishing the publishing and support workflow",
+          "targetMinutes": 8,
+          "lessonIndex": 4,
+          "status": "planned"
+        },
+        {
+          "id": "km-operations-v06",
+          "title": "Measuring knowledge base health",
+          "targetMinutes": 8,
+          "lessonIndex": 5,
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "id": "km-implementation",
+      "title": "Implementing KM: Pilots, Adoption and Change",
+      "level": "Intermediate",
+      "access": "member",
+      "videos": [
+        {
+          "id": "km-implementation-v01",
+          "title": "Translating KM strategy into an implementation plan",
+          "targetMinutes": 9,
+          "lessonIndex": 0,
+          "status": "planned"
+        },
+        {
+          "id": "km-implementation-v02",
+          "title": "Selecting and scoping a meaningful pilot",
+          "targetMinutes": 8,
+          "lessonIndex": 1,
+          "status": "planned"
+        },
+        {
+          "id": "km-implementation-v03",
+          "title": "Preparing people, process and technology",
+          "targetMinutes": 8,
+          "lessonIndex": 2,
+          "status": "planned"
+        },
+        {
+          "id": "km-implementation-v04",
+          "title": "Enabling staff and change champions",
+          "targetMinutes": 8,
+          "lessonIndex": 3,
+          "status": "planned"
+        },
+        {
+          "id": "km-implementation-v05",
+          "title": "Running adoption feedback and improvement loops",
+          "targetMinutes": 9,
+          "lessonIndex": 4,
+          "status": "planned"
+        },
+        {
+          "id": "km-implementation-v06",
+          "title": "Scaling, transitioning and sustaining KM",
+          "targetMinutes": 9,
+          "lessonIndex": 5,
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "id": "km-measure",
+      "title": "KM Measurement, Value and Maturity",
+      "level": "Advanced",
+      "access": "member",
+      "videos": [
+        {
+          "id": "km-measure-v01",
+          "title": "Choosing KM outcomes and a baseline",
+          "targetMinutes": 8,
+          "lessonIndex": 0,
+          "status": "planned"
+        },
+        {
+          "id": "km-measure-v02",
+          "title": "Designing meaningful KM metrics",
+          "targetMinutes": 8,
+          "lessonIndex": 1,
+          "status": "planned"
+        },
+        {
+          "id": "km-measure-v03",
+          "title": "Evaluating knowledge quality and findability",
+          "targetMinutes": 9,
+          "lessonIndex": 2,
+          "status": "planned"
+        },
+        {
+          "id": "km-measure-v04",
+          "title": "Assessing KM maturity and capability gaps",
+          "targetMinutes": 9,
+          "lessonIndex": 3,
+          "status": "planned"
+        },
+        {
+          "id": "km-measure-v05",
+          "title": "Demonstrating impact and avoiding weak attribution",
+          "targetMinutes": 8,
+          "lessonIndex": 4,
+          "status": "planned"
+        },
+        {
+          "id": "km-measure-v06",
+          "title": "Building a continuous improvement roadmap",
+          "targetMinutes": 9,
+          "lessonIndex": 5,
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "id": "km-ai-ready",
+      "title": "AI-Ready Knowledge and Responsible Retrieval",
+      "level": "Advanced",
+      "access": "member",
+      "videos": [
+        {
+          "id": "km-ai-ready-v01",
+          "title": "What makes knowledge usable by AI systems?",
+          "targetMinutes": 9,
+          "lessonIndex": 0,
+          "status": "planned"
+        },
+        {
+          "id": "km-ai-ready-v02",
+          "title": "Preparing content, metadata and access",
+          "targetMinutes": 8,
+          "lessonIndex": 1,
+          "status": "planned"
+        },
+        {
+          "id": "km-ai-ready-v03",
+          "title": "Understanding retrieval and grounded answers",
+          "targetMinutes": 9,
+          "lessonIndex": 2,
+          "status": "planned"
+        },
+        {
+          "id": "km-ai-ready-v04",
+          "title": "Testing reliability, citations and failure modes",
+          "targetMinutes": 9,
+          "lessonIndex": 3,
+          "status": "planned"
+        },
+        {
+          "id": "km-ai-ready-v05",
+          "title": "Designing governance and human escalation",
+          "targetMinutes": 9,
+          "lessonIndex": 4,
+          "status": "planned"
+        },
+        {
+          "id": "km-ai-ready-v06",
+          "title": "Operating an evaluation and feedback loop",
+          "targetMinutes": 9,
+          "lessonIndex": 5,
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "id": "km-lessons",
+      "title": "Lessons Learned and Organisational Learning",
+      "level": "Intermediate",
+      "access": "member",
+      "videos": [
+        {
+          "id": "km-lessons-v01",
+          "title": "Lessons observed vs lessons learned",
+          "targetMinutes": 8,
+          "lessonIndex": 0,
+          "status": "planned"
+        },
+        {
+          "id": "km-lessons-v02",
+          "title": "Facilitating constructive retrospectives",
+          "targetMinutes": 8,
+          "lessonIndex": 1,
+          "status": "planned"
+        },
+        {
+          "id": "km-lessons-v03",
+          "title": "Capturing decisions, causes and conditions",
+          "targetMinutes": 8,
+          "lessonIndex": 2,
+          "status": "planned"
+        },
+        {
+          "id": "km-lessons-v04",
+          "title": "Turning insights into owned improvements",
+          "targetMinutes": 9,
+          "lessonIndex": 3,
+          "status": "planned"
+        },
+        {
+          "id": "km-lessons-v05",
+          "title": "Spreading learning across teams and projects",
+          "targetMinutes": 8,
+          "lessonIndex": 4,
           "status": "planned"
         }
       ]
