@@ -90,7 +90,7 @@ try{
  accordion.append(ol);card.append(accordion);
  }
  const route=make("a",c.free?"Open free course ↗":"Membership access ↗","course-access");
- route.href=c.free?"../learning-hub.html?course="+encodeURIComponent(c.id):"../academy-access.html?course="+encodeURIComponent(c.id);
+ route.href="../learning-hub.html?course="+encodeURIComponent(c.id);
  card.append(route);grid.append(card);
  }
  if(data.capstone){
