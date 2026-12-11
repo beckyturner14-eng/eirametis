@@ -157,7 +157,7 @@
     "level": "Foundation",
     "related": "hub-framework-lifecycle.html",
     "lessonCount": 4,
-    "preview": false
+    "preview": true
   },
   {
     "id": "data-information",
