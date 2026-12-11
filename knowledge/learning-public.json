@@ -37,6 +37,16 @@
             "heading": "Common mistake to avoid",
             "text": "Do not assume more articles means better KM. Quality and use matter more than volume."
           }
+        ],
+        "estimatedMinutes": 16,
+        "prerequisites": "No prior specialist knowledge is required.",
+        "workedExample": "Noventra believes a new knowledge portal will solve onboarding delays. A task study finds the real issue is conflicting versions of the access procedure.",
+        "reflectionPrompt": "Reframe a technology request as a capability and task-success objective.",
+        "successCriteria": "Describe the user task, trusted asset, owner and success measure.",
+        "keyTakeaways": [
+          "Explain knowledge as a capability, rather than a collection of files.",
+          "Do not assume more articles means better KM. Quality and use matter more than volume.",
+          "Use the Noventra exercise to produce a reviewable, task-focused output."
         ]
       },
       {
@@ -69,6 +79,16 @@
             "heading": "Common mistake to avoid",
             "text": "The lifecycle is a decision aid, not a rigid waterfall or a substitute for user research."
           }
+        ],
+        "estimatedMinutes": 19,
+        "prerequisites": "Complete or review the preceding lesson; return to its example if you need context.",
+        "workedExample": "A draft onboarding guide moves from discovery through architecture, development, activation, governance and improvement, with feedback triggering earlier stages again.",
+        "reflectionPrompt": "Map a knowledge asset through the organisation's seven-stage lifecycle.",
+        "successCriteria": "Show how user feedback can restart discovery, content review or redesign.",
+        "keyTakeaways": [
+          "Describe the seven stages and their continuous nature.",
+          "The lifecycle is a decision aid, not a rigid waterfall or a substitute for user research.",
+          "Use the Noventra exercise to produce a reviewable, task-focused output."
         ]
       },
       {
@@ -101,6 +121,16 @@
             "heading": "Common mistake to avoid",
             "text": "Ownership must be meaningful: a name without time, authority or review routines is insufficient."
           }
+        ],
+        "estimatedMinutes": 22,
+        "prerequisites": "Complete or review the preceding lesson; return to its example if you need context.",
+        "workedExample": "A support team can author account recovery guidance, but IT security approves the security-sensitive steps and the service manager controls publishing.",
+        "reflectionPrompt": "Draft accountable, responsible and consulted roles for the knowledge article.",
+        "successCriteria": "Make approval and review authority explicit without assigning conflicting rights.",
+        "keyTakeaways": [
+          "Identify owners, contributors and reviewers for guidance.",
+          "Ownership must be meaningful: a name without time, authority or review routines is insufficient.",
+          "Use the Noventra exercise to produce a reviewable, task-focused output."
         ]
       },
       {
@@ -133,6 +163,16 @@
             "heading": "Common mistake to avoid",
             "text": "Avoid choosing a platform or promising organisation-wide content migration before the underlying need is understood."
           }
+        ],
+        "estimatedMinutes": 16,
+        "prerequisites": "Complete or review the preceding lesson; return to its example if you need context.",
+        "workedExample": "Noventra has multiple knowledge problems. Interviews and support data show onboarding access guidance affects many users and offers a bounded first improvement.",
+        "reflectionPrompt": "Write a short discovery and prioritisation brief.",
+        "successCriteria": "Use at least two evidence sources, one user task and an outcome baseline.",
+        "keyTakeaways": [
+          "Plan a KM initiative using evidence and business priorities.",
+          "Avoid choosing a platform or promising organisation-wide content migration before the underlying need is understood.",
+          "Use the Noventra exercise to produce a reviewable, task-focused output."
         ]
       },
       {
@@ -165,6 +205,16 @@
             "heading": "Common mistake to avoid",
             "text": "A large manual with poor headings and no task structure may be technically complete but hard to reuse."
           }
+        ],
+        "estimatedMinutes": 19,
+        "prerequisites": "Complete or review the preceding lesson; return to its example if you need context.",
+        "workedExample": "Staff call the same issue 'account lockout', 'cannot sign in' and 'credential blocked'. Noventra structures the article to work across user language and approved definitions.",
+        "reflectionPrompt": "Sketch an article template, navigation terms and metadata.",
+        "successCriteria": "Show user vocabulary, owner, review trigger and how someone retrieves the answer.",
+        "keyTakeaways": [
+          "Design structured, reusable, user-centred knowledge content.",
+          "A large manual with poor headings and no task structure may be technically complete but hard to reuse.",
+          "Use the Noventra exercise to produce a reviewable, task-focused output."
         ]
       },
       {
@@ -197,6 +247,16 @@
             "heading": "Common mistake to avoid",
             "text": "Publishing a page is an output; successful use and improved performance are outcomes."
           }
+        ],
+        "estimatedMinutes": 22,
+        "prerequisites": "Complete or review the preceding lesson; return to its example if you need context.",
+        "workedExample": "Noventra publishes better guidance, but agents keep using old saved copies. An activation plan adds in-workflow links, short demos and feedback.",
+        "reflectionPrompt": "Build a staged launch and adoption plan.",
+        "successCriteria": "Include pilot audience, communication, practice, feedback and named follow-up ownership.",
+        "keyTakeaways": [
+          "Move published guidance into real use.",
+          "Publishing a page is an output; successful use and improved performance are outcomes.",
+          "Use the Noventra exercise to produce a reviewable, task-focused output."
         ]
       },
       {
@@ -229,6 +289,16 @@
             "heading": "Common mistake to avoid",
             "text": "Metrics need interpretation: an increase in page views may reflect adoption, confusion or a new problem."
           }
+        ],
+        "estimatedMinutes": 16,
+        "prerequisites": "Complete or review the preceding lesson; return to its example if you need context.",
+        "workedExample": "A knowledge dashboard shows page views growing, but help desk task success remains flat. Noventra runs a practical task test before declaring success.",
+        "reflectionPrompt": "Propose a balanced knowledge improvement scorecard.",
+        "successCriteria": "Use outcome and quality measures, define baselines and avoid unsupported attribution.",
+        "keyTakeaways": [
+          "Measure KM outcomes and improve over time.",
+          "Metrics need interpretation: an increase in page views may reflect adoption, confusion or a new problem.",
+          "Use the Noventra exercise to produce a reviewable, task-focused output."
         ]
       },
       {
@@ -261,7 +331,17 @@
           "Giving everyone edit rights to sensitive content"
         ],
         "correct": 0,
-        "feedback": "Ownership, controlled updates and review processes sustain reliable guidance."
+        "feedback": "Ownership, controlled updates and review processes sustain reliable guidance.",
+        "estimatedMinutes": 19,
+        "prerequisites": "Complete or review the preceding lesson; return to its example if you need context.",
+        "workedExample": "A runbook has no named reviewer after a product release; users discover its screenshots no longer match their environment. The governance process needs a triggered review.",
+        "reflectionPrompt": "Write a governance check for a changed procedure.",
+        "successCriteria": "Cover accountability, access, evidence, applicability, review and retirement.",
+        "keyTakeaways": [
+          "Explain how ownership, review standards and permissions support trustworthy knowledge over time.",
+          "Apply relevant confidentiality and access controls. Ensure sensitive knowledge is available only through authorised channels.",
+          "Use the Noventra exercise to produce a reviewable, task-focused output."
+        ]
       },
       {
         "title": "Sustaining a KM Operating Model",
@@ -293,7 +373,17 @@
           "Stop gathering feedback once the knowledge base launches"
         ],
         "correct": 1,
-        "feedback": "Sustained KM requires accountable routines embedded in everyday operations."
+        "feedback": "Sustained KM requires accountable routines embedded in everyday operations.",
+        "estimatedMinutes": 22,
+        "prerequisites": "Complete or review the preceding lesson; return to its example if you need context.",
+        "workedExample": "A team delivers a successful KM pilot, then the content owner moves roles. Without defined handover and operating cadence, the service begins to drift.",
+        "reflectionPrompt": "Prepare a monthly operating review with decisions and owners.",
+        "successCriteria": "Include resource continuity, content changes, support feedback and a measurable improvement backlog.",
+        "keyTakeaways": [
+          "Connect roles, routines, resources and improvement measures into an ongoing KM service.",
+          "Check the evidence and applicability before putting guidance into practice.",
+          "Use the Noventra exercise to produce a reviewable, task-focused output."
+        ]
       }
     ]
   },
@@ -335,6 +425,16 @@
             "heading": "Common mistake to avoid",
             "text": "Do not treat KM as software procurement or a project to capture every document."
           }
+        ],
+        "estimatedMinutes": 16,
+        "prerequisites": "No prior specialist knowledge is required.",
+        "workedExample": "A new help centre has hundreds of articles but still produces repeated calls. Noventra reframes success from the number of pages published to the number of tasks completed safely.",
+        "reflectionPrompt": "State a task-level business problem rather than a technology purchase request.",
+        "successCriteria": "Identify a specific user, task, barrier, owner and observable outcome.",
+        "keyTakeaways": [
+          "Define KM in relation to a practical workplace problem.",
+          "Do not treat KM as software procurement or a project to capture every document.",
+          "Use the Noventra exercise to produce a reviewable, task-focused output."
         ]
       },
       {
@@ -367,6 +467,16 @@
             "heading": "Common mistake to avoid",
             "text": "More advanced technology does not compensate for inaccurate guidance."
           }
+        ],
+        "estimatedMinutes": 19,
+        "prerequisites": "Complete or review the preceding lesson; return to its example if you need context.",
+        "workedExample": "A good search interface links to an access article. The service owner must still approve its content and the team must build review into the release process.",
+        "reflectionPrompt": "Draw three connected interventions: people, process and technology.",
+        "successCriteria": "Explain how all three depend on each other and who has accountability.",
+        "keyTakeaways": [
+          "Connect people, processes and technology to a shared goal.",
+          "More advanced technology does not compensate for inaccurate guidance.",
+          "Use the Noventra exercise to produce a reviewable, task-focused output."
         ]
       },
       {
@@ -399,6 +509,16 @@
             "heading": "Common mistake to avoid",
             "text": "Do not remove necessary validation steps merely to increase publishing speed."
           }
+        ],
+        "estimatedMinutes": 22,
+        "prerequisites": "Complete or review the preceding lesson; return to its example if you need context.",
+        "workedExample": "An incident is resolved in a private chat, but the next shift cannot find the explanation. The knowledge flow breaks between problem-solving and reusable guidance.",
+        "reflectionPrompt": "Map the lifecycle of the answer across roles and systems.",
+        "successCriteria": "Include creation, verification, publishing, retrieval, feedback and escalation points.",
+        "keyTakeaways": [
+          "Trace the journey from knowledge creation to feedback.",
+          "Do not remove necessary validation steps merely to increase publishing speed.",
+          "Use the Noventra exercise to produce a reviewable, task-focused output."
         ]
       },
       {
@@ -431,6 +551,16 @@
             "heading": "Common mistake to avoid",
             "text": "A single metric cannot prove causation and a high page count is not evidence of impact."
           }
+        ],
+        "estimatedMinutes": 16,
+        "prerequisites": "Complete or review the preceding lesson; return to its example if you need context.",
+        "workedExample": "Search clicks rise after a new knowledge portal launches, yet repeat support contacts do not fall. Usage alone cannot establish task-level improvement.",
+        "reflectionPrompt": "Propose a baseline and two outcome measures that test work performance.",
+        "successCriteria": "Explain how to avoid confusing more activity with actual business value.",
+        "keyTakeaways": [
+          "Distinguish measures of activity from measures of value.",
+          "A single metric cannot prove causation and a high page count is not evidence of impact.",
+          "Use the Noventra exercise to produce a reviewable, task-focused output."
         ]
       },
       {
@@ -463,6 +593,16 @@
             "heading": "Common mistake to avoid",
             "text": "Not every form of tacit expertise can be fully documented or converted into a simple rule."
           }
+        ],
+        "estimatedMinutes": 19,
+        "prerequisites": "Complete or review the preceding lesson; return to its example if you need context.",
+        "workedExample": "A support specialist follows a formal recovery procedure while watching for signs of an account compromise. The checklist and situational judgement need different learning approaches.",
+        "reflectionPrompt": "Design a blended knowledge-transfer approach for one tricky case.",
+        "successCriteria": "Name the documented steps, judgement calls, coaching method and review gate.",
+        "keyTakeaways": [
+          "Identify explicit and tacit knowledge and suitable transfer methods.",
+          "Not every form of tacit expertise can be fully documented or converted into a simple rule.",
+          "Use the Noventra exercise to produce a reviewable, task-focused output."
         ]
       },
       {
@@ -495,6 +635,16 @@
             "heading": "Common mistake to avoid",
             "text": "Never suggest bypassing identity verification or sharing credentials as a shortcut to faster support."
           }
+        ],
+        "estimatedMinutes": 22,
+        "prerequisites": "Complete or review the preceding lesson; return to its example if you need context.",
+        "workedExample": "A new Noventra starter uses the account-recovery article but cannot interpret a conditional instruction. The issue is flagged to the owner rather than edited without permission.",
+        "reflectionPrompt": "Review a help article from a specific user's perspective.",
+        "successCriteria": "Identify the journey, missing context, appropriate feedback and an accountable owner.",
+        "keyTakeaways": [
+          "Analyse a fictional KM case from problem through improvement.",
+          "Never suggest bypassing identity verification or sharing credentials as a shortcut to faster support.",
+          "Use the Noventra exercise to produce a reviewable, task-focused output."
         ]
       },
       {
@@ -527,6 +677,16 @@
             "heading": "Common mistake to avoid",
             "text": "Begin with a manageable problem and iterate rather than launching a broad, unsupported content transformation."
           }
+        ],
+        "estimatedMinutes": 16,
+        "prerequisites": "Complete or review the preceding lesson; return to its example if you need context.",
+        "workedExample": "Noventra pilots a revised article with five employees before making it the default. The project includes a known problem, training, a baseline and a decision date.",
+        "reflectionPrompt": "Write a concise action proposal for one user task.",
+        "successCriteria": "Set a success test, owner, limited audience, feedback loop and stop/change/scale decision.",
+        "keyTakeaways": [
+          "Propose a small KM intervention with a success measure.",
+          "Begin with a manageable problem and iterate rather than launching a broad, unsupported content transformation.",
+          "Use the Noventra exercise to produce a reviewable, task-focused output."
         ]
       },
       {
@@ -559,7 +719,17 @@
           "How many colours appear in the article"
         ],
         "correct": 1,
-        "feedback": "Task success and correct application are more meaningful than content volume or decoration."
+        "feedback": "Task success and correct application are more meaningful than content volume or decoration.",
+        "estimatedMinutes": 19,
+        "prerequisites": "Complete or review the preceding lesson; return to its example if you need context.",
+        "workedExample": "A user searches 'cannot sign in' but the only article is titled 'credential remediation procedure'. Noventra improves language and adds an escalation step for suspicious cases.",
+        "reflectionPrompt": "Create a task-based knowledge article structure and test findability.",
+        "successCriteria": "Include descriptive title, prerequisites, steps, exceptions, owner and feedback channel.",
+        "keyTakeaways": [
+          "Describe the qualities of knowledge content that people can find, trust and use.",
+          "Check the evidence and applicability before putting guidance into practice.",
+          "Use the Noventra exercise to produce a reviewable, task-focused output."
+        ]
       },
       {
         "title": "From KM Pilot to Everyday Practice",
@@ -591,7 +761,17 @@
           "Publish hundreds of pages before interviewing users"
         ],
         "correct": 1,
-        "feedback": "A bounded, measurable business need helps the pilot demonstrate practical value."
+        "feedback": "A bounded, measurable business need helps the pilot demonstrate practical value.",
+        "estimatedMinutes": 22,
+        "prerequisites": "Complete or review the preceding lesson; return to its example if you need context.",
+        "workedExample": "A pilot produces fewer repeated queries for a selected service task, but one access exception remains confusing. Noventra records it as an open risk before scaling.",
+        "reflectionPrompt": "Create a 30-day pilot review with evidence and action owners.",
+        "successCriteria": "Compare results against baseline, note risks and make a justified rollout recommendation.",
+        "keyTakeaways": [
+          "Plan the first steps of a manageable KM improvement initiative.",
+          "Check the evidence and applicability before putting guidance into practice.",
+          "Use the Noventra exercise to produce a reviewable, task-focused output."
+        ]
       }
     ]
   },
@@ -637,6 +817,16 @@
             "heading": "Common mistake to avoid",
             "text": "Do not assume that access to information is enough, or that knowledge automatically guarantees a correct decision. Evidence, uncertainty and context still matter."
           }
+        ],
+        "estimatedMinutes": 16,
+        "prerequisites": "No prior specialist knowledge is required.",
+        "workedExample": "A novice sees a support log marked 'login denied' and treats it as proof of a password error. An experienced colleague checks the application, account status and policy before deciding what evidence is missing.",
+        "reflectionPrompt": "Ask which interpretation is supported, what context is absent, and who is authorised to act.",
+        "successCriteria": "A useful explanation must distinguish an observation from a justified conclusion and identify its limits.",
+        "keyTakeaways": [
+          "Explain knowledge as understanding used to interpret situations, exercise judgement and support action.",
+          "Do not assume that access to information is enough, or that knowledge automatically guarantees a correct decision. Evidence, uncertainty and context still matter.",
+          "Use the Noventra exercise to produce a reviewable, task-focused output."
         ]
       },
       {
@@ -673,6 +863,16 @@
             "heading": "Common mistake to avoid",
             "text": "Do not treat every skill as something that can be captured completely in a document or assume personal experience is always accurate."
           }
+        ],
+        "estimatedMinutes": 19,
+        "prerequisites": "Complete or review the preceding lesson; return to its example if you need context.",
+        "workedExample": "Two colleagues can follow the same approved step list, but only one recognises when a security exception requires escalation. The procedure is explicit; recognition of the unusual pattern has an experiential component.",
+        "reflectionPrompt": "Pair a written procedure with coached practice covering an unusual case.",
+        "successCriteria": "Show one explicit asset, one tacit judgement and a realistic way to transfer each.",
+        "keyTakeaways": [
+          "Distinguish explicit and tacit knowledge and select appropriate methods for sharing each.",
+          "Do not treat every skill as something that can be captured completely in a document or assume personal experience is always accurate.",
+          "Use the Noventra exercise to produce a reviewable, task-focused output."
         ]
       },
       {
@@ -709,6 +909,16 @@
             "heading": "Common mistake to avoid",
             "text": "Do not equate an answer's search ranking, confident tone or polished formatting with accuracy or authorisation."
           }
+        ],
+        "estimatedMinutes": 22,
+        "prerequisites": "Complete or review the preceding lesson; return to its example if you need context.",
+        "workedExample": "Noventra finds a correct access guide from last year, but it refers to an application version that has since changed. The title alone does not establish current validity.",
+        "reflectionPrompt": "Check audience, version, effective date, owner, evidence and escalation route.",
+        "successCriteria": "A sound validity check must record both the source and the context in which it applies.",
+        "keyTakeaways": [
+          "Evaluate whether knowledge is trustworthy, current and applicable in a specific situation.",
+          "Do not equate an answer's search ranking, confident tone or polished formatting with accuracy or authorisation.",
+          "Use the Noventra exercise to produce a reviewable, task-focused output."
         ]
       },
       {
@@ -745,6 +955,16 @@
             "heading": "Common mistake to avoid",
             "text": "Do not assume publishing a repository automatically creates shared understanding or a culture in which people are comfortable asking questions."
           }
+        ],
+        "estimatedMinutes": 16,
+        "prerequisites": "Complete or review the preceding lesson; return to its example if you need context.",
+        "workedExample": "A senior administrator leaves after years of being the only person who knows why a configuration was chosen. The team has documents but no decision history or trained deputy.",
+        "reflectionPrompt": "Design a small team knowledge map and a handover plan.",
+        "successCriteria": "Cover people, approved records, transfer opportunities and continuity after a departure.",
+        "keyTakeaways": [
+          "Explain how individuals and teams build collective knowledge and reduce reliance on single experts.",
+          "Do not assume publishing a repository automatically creates shared understanding or a culture in which people are comfortable asking questions.",
+          "Use the Noventra exercise to produce a reviewable, task-focused output."
         ]
       },
       {
@@ -777,7 +997,17 @@
           "A dashboard is always more reliable than an expert"
         ],
         "correct": 1,
-        "feedback": "Responsible application involves context, evidence, judgement and appropriate authority."
+        "feedback": "Responsible application involves context, evidence, judgement and appropriate authority.",
+        "estimatedMinutes": 19,
+        "prerequisites": "Complete or review the preceding lesson; return to its example if you need context.",
+        "workedExample": "Three failed sign-ins in one minute are data. A pattern across a new user group is information. Diagnosing the cause requires knowledge, evidence and authorised judgement.",
+        "reflectionPrompt": "Create a four-column observation–context–interpretation–next step worksheet.",
+        "successCriteria": "Separate what was measured from assumptions; include a safer alternative if evidence is uncertain.",
+        "keyTakeaways": [
+          "Distinguish observations, contextualised information and applied understanding without treating DIKW as a rigid law.",
+          "Check the evidence and applicability before putting guidance into practice.",
+          "Use the Noventra exercise to produce a reviewable, task-focused output."
+        ]
       },
       {
         "title": "Creating, Learning and Sharing Knowledge",
@@ -809,7 +1039,17 @@
           "Ask learners to memorise every exception without context"
         ],
         "correct": 1,
-        "feedback": "Combining verified instructions with practice, coaching and feedback supports stronger learning."
+        "feedback": "Combining verified instructions with practice, coaching and feedback supports stronger learning.",
+        "estimatedMinutes": 22,
+        "prerequisites": "Complete or review the preceding lesson; return to its example if you need context.",
+        "workedExample": "Noventra staff repeatedly ask how to restore access. A senior adviser demonstrates the approved process, learners practise it and an owner publishes validated guidance.",
+        "reflectionPrompt": "Design a 20-minute sharing session with a demonstration and retrieval check.",
+        "successCriteria": "Include preparation, participation, review ownership and evidence of successful application.",
+        "keyTakeaways": [
+          "Identify ways knowledge develops through practice, reflection, collaboration and validated documentation.",
+          "Check the evidence and applicability before putting guidance into practice.",
+          "Use the Noventra exercise to produce a reviewable, task-focused output."
+        ]
       }
     ]
   }
