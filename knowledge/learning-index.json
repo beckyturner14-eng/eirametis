@@ -261,7 +261,8 @@
     "related": "knowledge-hub.html",
     "lessonCount": 13,
     "preview": false,
-    "courseOrder": 1
+    "courseOrder": 1,
+    "contentStatus": "written_v1"
   },
   {
     "id": "key-uat",
@@ -305,7 +306,8 @@
     "related": "hub-guide-audit.html",
     "lessonCount": 12,
     "preview": false,
-    "courseOrder": 1
+    "courseOrder": 1,
+    "contentStatus": "written_v1"
   },
   {
     "id": "content-audience",
@@ -558,7 +560,8 @@
     "related": "hub-guide-audit.html",
     "lessonCount": 5,
     "preview": false,
-    "courseOrder": 7
+    "courseOrder": 7,
+    "contentStatus": "written_v1"
   },
   {
     "id": "km-capture",
