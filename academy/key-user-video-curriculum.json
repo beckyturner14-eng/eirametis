@@ -1,0 +1,761 @@
+{
+  "version": 1,
+  "updated": "2026-12-11",
+  "summary": "System-independent Key User Training curriculum and planned production map. Video content and member lessons are not published in this file.",
+  "deliveryModel": "Motion-graphics lessons with British-English female narration, task-based demonstrations, Noventra scenario, written learning notes, knowledge checks and applied templates.",
+  "minimumVideoMinutes": 5,
+  "coreScenario": "Fictional Noventra Technologies implements a new business application. Each course contributes a practical artefact to the rollout.",
+  "phases": [
+    "Role & business foundations",
+    "Analyse & prepare",
+    "Test & validate",
+    "Enable & support",
+    "Launch & improve",
+    "Leadership & continuous improvement"
+  ],
+  "courseOrder": [
+    "key-role",
+    "key-process",
+    "key-access",
+    "key-requirements",
+    "key-data",
+    "key-config",
+    "key-uat",
+    "key-test-design",
+    "key-documentation",
+    "key-training",
+    "key-support",
+    "key-release",
+    "key-adoption",
+    "key-network"
+  ],
+  "courses": [
+    {
+      "id": "key-role",
+      "order": 1,
+      "phase": "Role & business foundations",
+      "focus": "Key user role definition and boundaries",
+      "scenario": "Noventra business application rollout",
+      "deliverable": "Key user responsibility and escalation matrix",
+      "videos": [
+        {
+          "id": "key-role-v01",
+          "title": "Who Is a Key User? Responsibilities and Boundaries",
+          "targetMinutes": 7,
+          "lessonIndex": 0,
+          "status": "planned"
+        },
+        {
+          "id": "key-role-v02",
+          "title": "Key Users, Super Users, Product Owners and IT: Who Does What?",
+          "targetMinutes": 8,
+          "lessonIndex": 0,
+          "status": "planned"
+        },
+        {
+          "id": "key-role-v03",
+          "title": "Understanding End-to-End Business Processes",
+          "targetMinutes": 9,
+          "lessonIndex": 1,
+          "status": "planned"
+        },
+        {
+          "id": "key-role-v04",
+          "title": "Listening to Users and Translating Business Needs",
+          "targetMinutes": 8,
+          "lessonIndex": 1,
+          "status": "planned"
+        },
+        {
+          "id": "key-role-v05",
+          "title": "Support, Triage and Escalation Responsibilities",
+          "targetMinutes": 8,
+          "lessonIndex": 2,
+          "status": "planned"
+        },
+        {
+          "id": "key-role-v06",
+          "title": "A Day in the Life of a Noventra Key User",
+          "targetMinutes": 8,
+          "lessonIndex": 2,
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "id": "key-process",
+      "order": 2,
+      "phase": "Role & business foundations",
+      "focus": "Visualising workflows and exceptions",
+      "scenario": "Noventra purchase request and approval process",
+      "deliverable": "Current-state process map with exception paths",
+      "videos": [
+        {
+          "id": "key-process-v01",
+          "title": "Process Mapping Fundamentals for Key Users",
+          "targetMinutes": 8,
+          "lessonIndex": 0,
+          "status": "planned"
+        },
+        {
+          "id": "key-process-v02",
+          "title": "Identifying Triggers, Inputs, Roles and Outputs",
+          "targetMinutes": 8,
+          "lessonIndex": 0,
+          "status": "planned"
+        },
+        {
+          "id": "key-process-v03",
+          "title": "Drawing Workflow Decisions and Handoffs",
+          "targetMinutes": 9,
+          "lessonIndex": 0,
+          "status": "planned"
+        },
+        {
+          "id": "key-process-v04",
+          "title": "Mapping Exceptions, Rework and Escalations",
+          "targetMinutes": 9,
+          "lessonIndex": 1,
+          "status": "planned"
+        },
+        {
+          "id": "key-process-v05",
+          "title": "Validating an As-Is Process with Stakeholders",
+          "targetMinutes": 8,
+          "lessonIndex": 1,
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "id": "key-access",
+      "order": 3,
+      "phase": "Role & business foundations",
+      "focus": "Permissions and responsible system use",
+      "scenario": "Noventra procurement role access",
+      "deliverable": "Role-to-permission matrix and access review checklist",
+      "videos": [
+        {
+          "id": "key-access-v01",
+          "title": "Understanding Roles, Permissions and Least Privilege",
+          "targetMinutes": 8,
+          "lessonIndex": 0,
+          "status": "planned"
+        },
+        {
+          "id": "key-access-v02",
+          "title": "Role-Based Access in Everyday Business Processes",
+          "targetMinutes": 9,
+          "lessonIndex": 0,
+          "status": "planned"
+        },
+        {
+          "id": "key-access-v03",
+          "title": "Segregation of Duties and Sensitive Actions",
+          "targetMinutes": 8,
+          "lessonIndex": 0,
+          "status": "planned"
+        },
+        {
+          "id": "key-access-v04",
+          "title": "How to Request, Approve and Remove Access",
+          "targetMinutes": 9,
+          "lessonIndex": 1,
+          "status": "planned"
+        },
+        {
+          "id": "key-access-v05",
+          "title": "Access Reviews, Evidence and Escalating Concerns",
+          "targetMinutes": 9,
+          "lessonIndex": 1,
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "id": "key-requirements",
+      "order": 4,
+      "phase": "Analyse & prepare",
+      "focus": "Business requirements and system fit",
+      "scenario": "Noventra approval process changes",
+      "deliverable": "Requirements register and fit-gap decision log",
+      "videos": [
+        {
+          "id": "key-requirements-v01",
+          "title": "From Business Problems to Clear Requirements",
+          "targetMinutes": 8,
+          "lessonIndex": 0,
+          "status": "planned"
+        },
+        {
+          "id": "key-requirements-v02",
+          "title": "Writing Testable Requirements and Acceptance Criteria",
+          "targetMinutes": 9,
+          "lessonIndex": 0,
+          "status": "planned"
+        },
+        {
+          "id": "key-requirements-v03",
+          "title": "Stakeholder Workshops and Process Walkthroughs",
+          "targetMinutes": 8,
+          "lessonIndex": 0,
+          "status": "planned"
+        },
+        {
+          "id": "key-requirements-v04",
+          "title": "Fit-Gap Analysis: Standard, Configure or Change?",
+          "targetMinutes": 10,
+          "lessonIndex": 1,
+          "status": "planned"
+        },
+        {
+          "id": "key-requirements-v05",
+          "title": "Prioritising Gaps and Recording Decisions",
+          "targetMinutes": 8,
+          "lessonIndex": 1,
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "id": "key-data",
+      "order": 5,
+      "phase": "Analyse & prepare",
+      "focus": "Business data ownership and quality",
+      "scenario": "Noventra product and supplier records",
+      "deliverable": "Master-data quality checklist and validation rules",
+      "videos": [
+        {
+          "id": "key-data-v01",
+          "title": "Master Data, Transaction Data and Ownership",
+          "targetMinutes": 8,
+          "lessonIndex": 0,
+          "status": "planned"
+        },
+        {
+          "id": "key-data-v02",
+          "title": "Defining Data Fields, Standards and Responsibilities",
+          "targetMinutes": 8,
+          "lessonIndex": 0,
+          "status": "planned"
+        },
+        {
+          "id": "key-data-v03",
+          "title": "Completeness, Validity, Uniqueness and Consistency",
+          "targetMinutes": 9,
+          "lessonIndex": 1,
+          "status": "planned"
+        },
+        {
+          "id": "key-data-v04",
+          "title": "Identifying and Reporting Data Quality Issues",
+          "targetMinutes": 8,
+          "lessonIndex": 1,
+          "status": "planned"
+        },
+        {
+          "id": "key-data-v05",
+          "title": "Preparing Business Data for Testing and Go-Live",
+          "targetMinutes": 9,
+          "lessonIndex": 1,
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "id": "key-config",
+      "order": 6,
+      "phase": "Analyse & prepare",
+      "focus": "Configuration, boundaries and controlled change",
+      "scenario": "Noventra change to an approval threshold",
+      "deliverable": "Documented change request with impact assessment",
+      "videos": [
+        {
+          "id": "key-config-v01",
+          "title": "Understanding Standard Features and Configuration",
+          "targetMinutes": 8,
+          "lessonIndex": 0,
+          "status": "planned"
+        },
+        {
+          "id": "key-config-v02",
+          "title": "What a Key User May and May Not Change",
+          "targetMinutes": 8,
+          "lessonIndex": 0,
+          "status": "planned"
+        },
+        {
+          "id": "key-config-v03",
+          "title": "Documenting a Change Request and Business Rationale",
+          "targetMinutes": 9,
+          "lessonIndex": 1,
+          "status": "planned"
+        },
+        {
+          "id": "key-config-v04",
+          "title": "Assessing Process, Data, Security and Training Impact",
+          "targetMinutes": 9,
+          "lessonIndex": 1,
+          "status": "planned"
+        },
+        {
+          "id": "key-config-v05",
+          "title": "Approvals, Testing and Change Control",
+          "targetMinutes": 9,
+          "lessonIndex": 1,
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "id": "key-uat",
+      "order": 7,
+      "phase": "Test & validate",
+      "focus": "User acceptance testing",
+      "scenario": "Noventra order approval workflow",
+      "deliverable": "UAT coverage matrix and sign-off evidence pack",
+      "videos": [
+        {
+          "id": "key-uat-v01",
+          "title": "What UAT Is and Who Owns Acceptance",
+          "targetMinutes": 8,
+          "lessonIndex": 0,
+          "status": "planned"
+        },
+        {
+          "id": "key-uat-v02",
+          "title": "Turning Business Needs into Acceptance Criteria",
+          "targetMinutes": 9,
+          "lessonIndex": 0,
+          "status": "planned"
+        },
+        {
+          "id": "key-uat-v03",
+          "title": "Designing Happy-Path, Exception and Permission Scenarios",
+          "targetMinutes": 10,
+          "lessonIndex": 1,
+          "status": "planned"
+        },
+        {
+          "id": "key-uat-v04",
+          "title": "Defects, Evidence, Severity and Reproducibility",
+          "targetMinutes": 9,
+          "lessonIndex": 2,
+          "status": "planned"
+        },
+        {
+          "id": "key-uat-v05",
+          "title": "UAT Readiness, Exit Criteria and Formal Sign-Off",
+          "targetMinutes": 10,
+          "lessonIndex": 2,
+          "status": "planned"
+        },
+        {
+          "id": "key-uat-v06",
+          "title": "Noventra UAT Walkthrough: From Scenario to Decision",
+          "targetMinutes": 10,
+          "lessonIndex": 2,
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "id": "key-test-design",
+      "order": 8,
+      "phase": "Test & validate",
+      "focus": "Practical test execution and regression",
+      "scenario": "Noventra procurement transaction tests",
+      "deliverable": "Executable test script and regression selection matrix",
+      "videos": [
+        {
+          "id": "key-test-design-v01",
+          "title": "Writing Test Cases with Clear Expected Results",
+          "targetMinutes": 9,
+          "lessonIndex": 0,
+          "status": "planned"
+        },
+        {
+          "id": "key-test-design-v02",
+          "title": "Test Preconditions, Data and Safe Test Environments",
+          "targetMinutes": 8,
+          "lessonIndex": 0,
+          "status": "planned"
+        },
+        {
+          "id": "key-test-design-v03",
+          "title": "Running Tests and Capturing Reproducible Evidence",
+          "targetMinutes": 9,
+          "lessonIndex": 0,
+          "status": "planned"
+        },
+        {
+          "id": "key-test-design-v04",
+          "title": "Regression Testing After a Business Rule Change",
+          "targetMinutes": 9,
+          "lessonIndex": 1,
+          "status": "planned"
+        },
+        {
+          "id": "key-test-design-v05",
+          "title": "Traceability, Retests and Test Execution Reporting",
+          "targetMinutes": 9,
+          "lessonIndex": 1,
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "id": "key-documentation",
+      "order": 9,
+      "phase": "Enable & support",
+      "focus": "Accessible task-based guidance",
+      "scenario": "Noventra request creation and approval instructions",
+      "deliverable": "Reviewed user guide and maintenance checklist",
+      "videos": [
+        {
+          "id": "key-documentation-v01",
+          "title": "Turning Workflows into Task-Based User Guides",
+          "targetMinutes": 9,
+          "lessonIndex": 0,
+          "status": "planned"
+        },
+        {
+          "id": "key-documentation-v02",
+          "title": "Plain Language, Screenshots and Accessibility",
+          "targetMinutes": 9,
+          "lessonIndex": 0,
+          "status": "planned"
+        },
+        {
+          "id": "key-documentation-v03",
+          "title": "Writing Steps, Exceptions and Escalation Guidance",
+          "targetMinutes": 9,
+          "lessonIndex": 0,
+          "status": "planned"
+        },
+        {
+          "id": "key-documentation-v04",
+          "title": "Validating Instructions with Real Users",
+          "targetMinutes": 8,
+          "lessonIndex": 1,
+          "status": "planned"
+        },
+        {
+          "id": "key-documentation-v05",
+          "title": "Ownership, Version Control and Review Triggers",
+          "targetMinutes": 8,
+          "lessonIndex": 1,
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "id": "key-training",
+      "order": 10,
+      "phase": "Enable & support",
+      "focus": "Train-the-trainer capability",
+      "scenario": "Noventra role-specific application training",
+      "deliverable": "30-minute training plan, practice task and feedback form",
+      "videos": [
+        {
+          "id": "key-training-v01",
+          "title": "Defining Learning Needs and Role-Based Objectives",
+          "targetMinutes": 9,
+          "lessonIndex": 0,
+          "status": "planned"
+        },
+        {
+          "id": "key-training-v02",
+          "title": "Structuring a Business System Training Session",
+          "targetMinutes": 9,
+          "lessonIndex": 0,
+          "status": "planned"
+        },
+        {
+          "id": "key-training-v03",
+          "title": "Demonstrate, Practise and Verify",
+          "targetMinutes": 10,
+          "lessonIndex": 1,
+          "status": "planned"
+        },
+        {
+          "id": "key-training-v04",
+          "title": "Managing Questions, Different Skill Levels and Accessibility",
+          "targetMinutes": 9,
+          "lessonIndex": 1,
+          "status": "planned"
+        },
+        {
+          "id": "key-training-v05",
+          "title": "Creating Job Aids and Reinforcement Activities",
+          "targetMinutes": 9,
+          "lessonIndex": 2,
+          "status": "planned"
+        },
+        {
+          "id": "key-training-v06",
+          "title": "Evaluating Learning Transfer and Updating Training",
+          "targetMinutes": 9,
+          "lessonIndex": 2,
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "id": "key-support",
+      "order": 11,
+      "phase": "Enable & support",
+      "focus": "Support triage and troubleshooting",
+      "scenario": "Noventra first-line support queue",
+      "deliverable": "Triage decision tree and troubleshooting record",
+      "videos": [
+        {
+          "id": "key-support-v01",
+          "title": "The Key User's Place in the Support Model",
+          "targetMinutes": 8,
+          "lessonIndex": 0,
+          "status": "planned"
+        },
+        {
+          "id": "key-support-v02",
+          "title": "Assessing Impact, Urgency and Business Priority",
+          "targetMinutes": 9,
+          "lessonIndex": 0,
+          "status": "planned"
+        },
+        {
+          "id": "key-support-v03",
+          "title": "Separating How-To Questions, Incidents and Access Requests",
+          "targetMinutes": 9,
+          "lessonIndex": 0,
+          "status": "planned"
+        },
+        {
+          "id": "key-support-v04",
+          "title": "Safe, Repeatable Troubleshooting and Evidence Capture",
+          "targetMinutes": 10,
+          "lessonIndex": 1,
+          "status": "planned"
+        },
+        {
+          "id": "key-support-v05",
+          "title": "Escalation, Knowledge Base Feedback and Resolution",
+          "targetMinutes": 9,
+          "lessonIndex": 1,
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "id": "key-release",
+      "order": 12,
+      "phase": "Launch & improve",
+      "focus": "Readiness and hypercare",
+      "scenario": "Noventra new application go-live",
+      "deliverable": "Go-live checklist and hypercare operating plan",
+      "videos": [
+        {
+          "id": "key-release-v01",
+          "title": "What Go-Live Readiness Means for Key Users",
+          "targetMinutes": 9,
+          "lessonIndex": 0,
+          "status": "planned"
+        },
+        {
+          "id": "key-release-v02",
+          "title": "Final Checks: Access, Data, Training and Work Instructions",
+          "targetMinutes": 10,
+          "lessonIndex": 0,
+          "status": "planned"
+        },
+        {
+          "id": "key-release-v03",
+          "title": "Cutover Communications and Supporting Business Teams",
+          "targetMinutes": 9,
+          "lessonIndex": 0,
+          "status": "planned"
+        },
+        {
+          "id": "key-release-v04",
+          "title": "Hypercare: Triage, Issue Tracking and Escalation",
+          "targetMinutes": 10,
+          "lessonIndex": 1,
+          "status": "planned"
+        },
+        {
+          "id": "key-release-v05",
+          "title": "Moving from Hypercare to Business-as-Usual Support",
+          "targetMinutes": 9,
+          "lessonIndex": 1,
+          "status": "planned"
+        },
+        {
+          "id": "key-release-v06",
+          "title": "Turning Early Feedback into Controlled Improvements",
+          "targetMinutes": 9,
+          "lessonIndex": 2,
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "id": "key-adoption",
+      "order": 13,
+      "phase": "Launch & improve",
+      "focus": "Adoption and behaviour change",
+      "scenario": "Noventra employee adoption after rollout",
+      "deliverable": "Change champion communication and adoption measurement plan",
+      "videos": [
+        {
+          "id": "key-adoption-v01",
+          "title": "Key Users as Change Champions",
+          "targetMinutes": 8,
+          "lessonIndex": 0,
+          "status": "planned"
+        },
+        {
+          "id": "key-adoption-v02",
+          "title": "Understanding User Concerns and Resistance",
+          "targetMinutes": 9,
+          "lessonIndex": 0,
+          "status": "planned"
+        },
+        {
+          "id": "key-adoption-v03",
+          "title": "Communicating Changes by Role and Task",
+          "targetMinutes": 9,
+          "lessonIndex": 0,
+          "status": "planned"
+        },
+        {
+          "id": "key-adoption-v04",
+          "title": "Helping Colleagues Through Practice and Peer Support",
+          "targetMinutes": 9,
+          "lessonIndex": 0,
+          "status": "planned"
+        },
+        {
+          "id": "key-adoption-v05",
+          "title": "Measuring Adoption and Identifying Barriers",
+          "targetMinutes": 10,
+          "lessonIndex": 1,
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "id": "key-network",
+      "order": 14,
+      "phase": "Leadership & continuous improvement",
+      "focus": "Coordinating key users across departments",
+      "scenario": "Noventra international key user network",
+      "deliverable": "Key user network charter and monthly improvement agenda",
+      "videos": [
+        {
+          "id": "key-network-v01",
+          "title": "Designing a Key User Network Operating Model",
+          "targetMinutes": 10,
+          "lessonIndex": 0,
+          "status": "planned"
+        },
+        {
+          "id": "key-network-v02",
+          "title": "Coverage, Capacity, Responsibilities and Deputies",
+          "targetMinutes": 9,
+          "lessonIndex": 0,
+          "status": "planned"
+        },
+        {
+          "id": "key-network-v03",
+          "title": "Governance, Decision Rights and Escalation Routes",
+          "targetMinutes": 10,
+          "lessonIndex": 0,
+          "status": "planned"
+        },
+        {
+          "id": "key-network-v04",
+          "title": "Running Communities of Practice and Knowledge Sharing",
+          "targetMinutes": 9,
+          "lessonIndex": 1,
+          "status": "planned"
+        },
+        {
+          "id": "key-network-v05",
+          "title": "Collecting, Prioritising and Closing Improvement Feedback",
+          "targetMinutes": 10,
+          "lessonIndex": 1,
+          "status": "planned"
+        },
+        {
+          "id": "key-network-v06",
+          "title": "Measuring Network Effectiveness and Sustainability",
+          "targetMinutes": 9,
+          "lessonIndex": 1,
+          "status": "planned"
+        }
+      ]
+    }
+  ],
+  "capstone": {
+    "title": "Noventra Key User Implementation Portfolio",
+    "description": "A realistic end-to-end simulated application rollout with role matrix, process map, requirements, data controls, UAT evidence, training materials, support plan, go-live readiness review and improvement programme.",
+    "deliverables": [
+      {
+        "courseId": "key-role",
+        "deliverable": "Key user responsibility and escalation matrix"
+      },
+      {
+        "courseId": "key-process",
+        "deliverable": "Current-state process map with exception paths"
+      },
+      {
+        "courseId": "key-access",
+        "deliverable": "Role-to-permission matrix and access review checklist"
+      },
+      {
+        "courseId": "key-requirements",
+        "deliverable": "Requirements register and fit-gap decision log"
+      },
+      {
+        "courseId": "key-data",
+        "deliverable": "Master-data quality checklist and validation rules"
+      },
+      {
+        "courseId": "key-config",
+        "deliverable": "Documented change request with impact assessment"
+      },
+      {
+        "courseId": "key-uat",
+        "deliverable": "UAT coverage matrix and sign-off evidence pack"
+      },
+      {
+        "courseId": "key-test-design",
+        "deliverable": "Executable test script and regression selection matrix"
+      },
+      {
+        "courseId": "key-documentation",
+        "deliverable": "Reviewed user guide and maintenance checklist"
+      },
+      {
+        "courseId": "key-training",
+        "deliverable": "30-minute training plan, practice task and feedback form"
+      },
+      {
+        "courseId": "key-support",
+        "deliverable": "Triage decision tree and troubleshooting record"
+      },
+      {
+        "courseId": "key-release",
+        "deliverable": "Go-live checklist and hypercare operating plan"
+      },
+      {
+        "courseId": "key-adoption",
+        "deliverable": "Change champion communication and adoption measurement plan"
+      },
+      {
+        "courseId": "key-network",
+        "deliverable": "Key user network charter and monthly improvement agenda"
+      }
+    ]
+  }
+}
