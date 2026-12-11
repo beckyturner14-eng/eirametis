@@ -486,7 +486,30 @@
           "Storing a manual"
         ],
         "correct": 1,
-        "feedback": "Knowledge involves understanding that can inform judgement and action. A written statement can represent knowledge, but using it appropriately requires context."
+        "feedback": "Knowledge involves understanding that can inform judgement and action. A written statement can represent knowledge, but using it appropriately requires context.",
+        "objective": "Explain knowledge as understanding used to interpret situations, exercise judgement and support action.",
+        "sections": [
+          {
+            "heading": "Understand the concept",
+            "text": "Knowledge is not simply a stored answer. It combines meaning, understanding, experience and context in ways that help people make appropriate decisions. A written instruction can represent knowledge, but applying it correctly requires knowing when it applies and when to ask for help."
+          },
+          {
+            "heading": "Data, Information and Knowledge",
+            "text": "A temperature reading is data. Interpreting that reading against an approved limit creates meaningful information. Knowing why the reading matters and what action is permitted requires validated procedures, understanding and judgement. These distinctions are useful teaching aids, not an automatic conversion process."
+          },
+          {
+            "heading": "Apply it at work",
+            "text": "Choose a familiar workplace task. List what someone can look up, what they must understand and what they need to practise. Identify where a wrong assumption or incomplete context could lead to a mistake."
+          },
+          {
+            "heading": "Noventra example",
+            "text": "At fictional Noventra Technologies, a support adviser has incident records and a technical manual, but an experienced colleague helps interpret the signs and choose a safe, authorised response."
+          },
+          {
+            "heading": "Common mistake to avoid",
+            "text": "Do not assume that access to information is enough, or that knowledge automatically guarantees a correct decision. Evidence, uncertainty and context still matter."
+          }
+        ]
       },
       {
         "title": "Explicit and tacit knowledge",
@@ -499,7 +522,30 @@
           "Recognising a fault from subtle cues"
         ],
         "correct": 2,
-        "feedback": "Explicit knowledge can be articulated in documents or models. Tacit knowledge includes experience and judgement that may be difficult to express fully."
+        "feedback": "Explicit knowledge can be articulated in documents or models. Tacit knowledge includes experience and judgement that may be difficult to express fully.",
+        "objective": "Distinguish explicit and tacit knowledge and select appropriate methods for sharing each.",
+        "sections": [
+          {
+            "heading": "Explicit knowledge",
+            "text": "Explicit knowledge can be recorded and communicated through documents, diagrams, procedures, policies, checklists and models. Good documentation includes scope, prerequisites, steps, exceptions and ownership."
+          },
+          {
+            "heading": "Tacit knowledge",
+            "text": "Tacit knowledge is more difficult to express fully. It often involves pattern recognition, practical skill, experience and judgement. People develop it through practice, observation, mentoring and reflection."
+          },
+          {
+            "heading": "Apply it at work",
+            "text": "Identify one repeatable step that should be documented and one judgement that requires practical coaching. Choose a method for each and explain how learners will demonstrate understanding."
+          },
+          {
+            "heading": "Noventra example",
+            "text": "Noventra documents an approved account recovery process, while experienced specialists coach new advisers on identifying unusual cases that require escalation."
+          },
+          {
+            "heading": "Common mistake to avoid",
+            "text": "Do not treat every skill as something that can be captured completely in a document or assume personal experience is always accurate."
+          }
+        ]
       },
       {
         "title": "Context and validity",
@@ -512,7 +558,30 @@
           "Its font"
         ],
         "correct": 0,
-        "feedback": "Knowledge can become outdated or fail outside its original context. Establish provenance, scope and conditions of applicability."
+        "feedback": "Knowledge can become outdated or fail outside its original context. Establish provenance, scope and conditions of applicability.",
+        "objective": "Evaluate whether knowledge is trustworthy, current and applicable in a specific situation.",
+        "sections": [
+          {
+            "heading": "Knowledge depends on context",
+            "text": "A correct answer in one setting may be unsafe in another. Audience, location, process version, system configuration and applicable rules can change which guidance is appropriate."
+          },
+          {
+            "heading": "Validity and reliability",
+            "text": "Check who created or approved guidance, what evidence supports it, when it was reviewed, and whether the conditions of use have changed. Record uncertainty and provide an escalation route."
+          },
+          {
+            "heading": "Apply it at work",
+            "text": "Compare two procedures with different dates or operating environments. Identify which one applies to the current task and what further verification is needed."
+          },
+          {
+            "heading": "Noventra example",
+            "text": "An access procedure written for the previous application version must be reviewed before staff use it after a migration."
+          },
+          {
+            "heading": "Common mistake to avoid",
+            "text": "Do not equate an answer's search ranking, confident tone or polished formatting with accuracy or authorisation."
+          }
+        ]
       },
       {
         "title": "Individual and collective knowledge",
@@ -525,7 +594,30 @@
           "Removing collaboration"
         ],
         "correct": 1,
-        "feedback": "Organisations develop shared knowledge through routines, relationships, records and collaboration. Collective capability is not simply the sum of documents."
+        "feedback": "Organisations develop shared knowledge through routines, relationships, records and collaboration. Collective capability is not simply the sum of documents.",
+        "objective": "Explain how individuals and teams build collective knowledge and reduce reliance on single experts.",
+        "sections": [
+          {
+            "heading": "Individual and collective knowledge",
+            "text": "Individuals develop expertise through learning and experience. Teams develop collective knowledge through shared routines, relationships, records, conversations and coordinated practice. The collective capability is more than the sum of documents."
+          },
+          {
+            "heading": "Sharing and continuity",
+            "text": "Document repeatable guidance, use mentoring and shadowing for judgement-based work, and establish review and feedback practices. Identify critical expertise that is concentrated in one person."
+          },
+          {
+            "heading": "Apply it at work",
+            "text": "Map how a team handles an unfamiliar problem: who notices it, who has expertise, where approved guidance lives, how the answer is validated, and how others learn from the outcome."
+          },
+          {
+            "heading": "Noventra example",
+            "text": "After a specialist leaves, Noventra uses validated runbooks, peer learning, accessible expertise directories and incident reviews to maintain continuity."
+          },
+          {
+            "heading": "Common mistake to avoid",
+            "text": "Do not assume publishing a repository automatically creates shared understanding or a culture in which people are comfortable asking questions."
+          }
+        ]
       }
     ]
   }
