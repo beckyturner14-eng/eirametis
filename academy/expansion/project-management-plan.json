@@ -1,0 +1,67 @@
+{
+  "discipline": "Project management",
+  "slug": "project-management",
+  "description": "Plan, lead and close responsible projects using realistic delivery, governance, stakeholder and benefits practices.",
+  "existing": {
+    "pm-foundations": "Defining project outcomes and success criteria|Understanding sponsor and delivery roles|Scoping deliverables and exclusions|Developing a project charter|Selecting a suitable delivery approach|Recognising constraints and assumptions|Building an initial stakeholder map|Tracking decisions and open issues|Defining quality and acceptance|Foundation project initiation workshop",
+    "pm-planning": "Estimating work and effort responsibly|Developing a realistic delivery schedule|Mapping dependencies and critical activities|Capacity and resource planning|Building a cost and budget baseline|Identifying risks and response owners|Planning communication and reporting|Establishing change control|Monitoring milestones and variance|Practical Noventra delivery planning clinic",
+    "pm-agile": "Defining increments and value hypotheses|Writing useful backlog items|Estimating and sizing without false precision|Sprint or iteration planning|Running effective reviews and retrospectives|Visualising flow and work in progress|Handling changing priorities|Combining delivery approaches responsibly|Integrating governance and assurance gates|Hybrid delivery scenario workshop",
+    "pm-stakeholders": "Identifying stakeholders and influence|Understanding support and resistance|Planning two-way communication|Facilitating sponsor decisions|Designing user participation|Coordinating change champions|Managing disagreement and expectations|Supporting training and adoption|Measuring benefits and feedback|Stakeholder engagement case review"
+  },
+  "newCourses": [
+    [
+      "pm-initiation",
+      "Business Cases and Project Initiation",
+      "Foundation",
+      "Frame problems, options, value and governance before committing to delivery.",
+      "consultancy-methodology.html",
+      "Initiation and strategy",
+      "Understanding project opportunity and need|Defining measurable benefits and outcomes|Exploring delivery alternatives|Evaluating feasibility and constraints|Identifying early risks and dependencies|Defining sponsor and governance roles|Creating a high-level scope statement|Estimating initial investment ranges|Making a go or no-go recommendation|Presenting a project initiation business case"
+    ],
+    [
+      "pm-risk",
+      "Project Risk, Issues and Governance",
+      "Intermediate",
+      "Govern change and delivery uncertainty through practical control and assurance.",
+      "consultancy-roadmap.html",
+      "Governance and assurance",
+      "Defining risk issue and assumption records|Identifying uncertainty in workshops|Scoring likelihood and impact carefully|Planning proportional responses|Assigning risk and issue owners|Designing escalation thresholds|Maintaining decision and action logs|Managing delivery changes and approvals|Reviewing assurance and delivery confidence|Running a project risk review"
+    ],
+    [
+      "pm-delivery",
+      "Advanced Project Planning and Control",
+      "Advanced",
+      "Coordinate realistic schedules, resources, quality, dependencies and change.",
+      "consultancy-roadmap.html",
+      "Planning and execution",
+      "Building a deliverable-based work breakdown|Estimating with uncertainty and ranges|Planning resource capacity and skills|Mapping dependencies and milestones|Understanding critical path assumptions|Managing baseline and forecast differences|Tracking quality and acceptance evidence|Replanning after a supplier delay|Reporting status without vanity indicators|Integrated delivery control workshop"
+    ],
+    [
+      "pm-communication",
+      "Project Leadership and Stakeholder Communication",
+      "Intermediate",
+      "Support teams, decisions and clear communication through delivery pressures.",
+      "hub-article-human.html",
+      "People and communication",
+      "Understanding project leadership behaviours|Planning stakeholder engagement by impact|Facilitating difficult conversations|Preparing actionable decision papers|Managing expectations and trade-offs|Communicating risk and uncertainty|Supporting distributed delivery teams|Resolving role and responsibility conflicts|Running effective sponsor reviews|Leadership communication simulation"
+    ],
+    [
+      "pm-close",
+      "Project Closure, Handover and Benefits Realisation",
+      "Intermediate",
+      "Transfer project outcomes into sustainable operations and evaluate benefits over time.",
+      "consultancy-engagements.html",
+      "Transition and value",
+      "Defining closure and operational readiness|Confirming acceptance and outstanding issues|Handing over knowledge and system ownership|Preparing support and warranty arrangements|Completing financial and contract closure|Running constructive lessons learned reviews|Measuring early business adoption|Tracking benefits after project handover|Closing risks and archiving records|Final project portfolio and benefits review"
+    ],
+    [
+      "pm-transformation",
+      "Digital Transformation Programme Delivery",
+      "Advanced",
+      "Coordinate cross-functional change across platforms, process, knowledge and people.",
+      "consultancy-roadmap.html",
+      "Programme delivery",
+      "Connecting strategy to programme outcomes|Managing multiple interdependent workstreams|Designing programme governance and roles|Coordinating technology and process change|Managing cross-team dependencies|Planning data migration and readiness|Coordinating training and adoption|Monitoring risks across initiatives|Reporting programme value and uncertainty|Noventra transformation steering review"
+    ]
+  ]
+}
