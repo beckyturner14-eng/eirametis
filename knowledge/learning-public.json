@@ -230,6 +230,70 @@
             "text": "Metrics need interpretation: an increase in page views may reflect adoption, confusion or a new problem."
           }
         ]
+      },
+      {
+        "title": "Knowledge Governance and Quality",
+        "objective": "Explain how ownership, review standards and permissions support trustworthy knowledge over time.",
+        "body": "Knowledge governance defines who may create, approve, update and retire guidance, what evidence is required and how users can report concerns.",
+        "sections": [
+          {
+            "heading": "Clear accountability",
+            "text": "Assign owners for important knowledge areas. Separate contribution from formal approval where the impact of errors warrants it."
+          },
+          {
+            "heading": "Content quality",
+            "text": "Define expectations for accuracy, clarity, findability, currency and audience fit, then test them with real user tasks."
+          },
+          {
+            "heading": "Access and risk",
+            "text": "Apply relevant confidentiality and access controls. Ensure sensitive knowledge is available only through authorised channels."
+          },
+          {
+            "heading": "Review and retirement",
+            "text": "Use periodic and event-triggered reviews, change records and an archive process to prevent outdated answers from remaining active."
+          }
+        ],
+        "exercise": "Create a Noventra governance checklist covering owner, approval, applicable audience, last review, access and retirement triggers.",
+        "question": "What most strengthens long-term trust in a knowledge base?",
+        "options": [
+          "An assigned owner and reliable review process",
+          "Never changing published articles",
+          "Giving everyone edit rights to sensitive content"
+        ],
+        "correct": 0,
+        "feedback": "Ownership, controlled updates and review processes sustain reliable guidance."
+      },
+      {
+        "title": "Sustaining a KM Operating Model",
+        "objective": "Connect roles, routines, resources and improvement measures into an ongoing KM service.",
+        "body": "A sustainable KM operating model makes knowledge work part of normal operations instead of a one-off project. It specifies ownership, support routines, improvement decisions and performance reviews.",
+        "sections": [
+          {
+            "heading": "Roles and decision rights",
+            "text": "Define who funds the capability, owns content areas, reviews changes, supports users and resolves policy or access conflicts."
+          },
+          {
+            "heading": "Operating routines",
+            "text": "Link content updates to service changes, incident reviews, staff onboarding, improvement requests and product releases."
+          },
+          {
+            "heading": "Resources and handover",
+            "text": "Provide time, training, tooling and succession arrangements; do not rely indefinitely on one enthusiastic contributor."
+          },
+          {
+            "heading": "Continuous improvement",
+            "text": "Review examples of failed searches, stale content, task success and feedback to prioritise the next cycle of changes."
+          }
+        ],
+        "exercise": "Design a lightweight monthly KM operating review agenda for Noventra, including participants, inputs, decisions and action owners.",
+        "question": "Which practice is most likely to sustain KM after its initial rollout?",
+        "options": [
+          "Treat KM as a temporary documentation project",
+          "Include ownership, review and improvement in business-as-usual work",
+          "Stop gathering feedback once the knowledge base launches"
+        ],
+        "correct": 1,
+        "feedback": "Sustained KM requires accountable routines embedded in everyday operations."
       }
     ]
   },
@@ -464,6 +528,70 @@
             "text": "Begin with a manageable problem and iterate rather than launching a broad, unsupported content transformation."
           }
         ]
+      },
+      {
+        "title": "Building a Trustworthy Knowledge Base",
+        "objective": "Describe the qualities of knowledge content that people can find, trust and use.",
+        "body": "A knowledge base works well when content solves real tasks, is easy to find, has clear ownership and remains valid as systems and processes change.",
+        "sections": [
+          {
+            "heading": "Start with user tasks",
+            "text": "Identify the questions and decisions people face at the moment of need; write content that supports those tasks rather than mirroring an organisation chart."
+          },
+          {
+            "heading": "Structure useful guidance",
+            "text": "Provide a clear title, audience, prerequisites, steps, exceptions, escalation route and expected result, as appropriate."
+          },
+          {
+            "heading": "Build trust",
+            "text": "Use named owners, review triggers, approved sources and accessible ways to flag outdated or confusing information."
+          },
+          {
+            "heading": "Measure findability",
+            "text": "Test whether representative users can find and correctly apply the answer, not merely whether the article has views."
+          }
+        ],
+        "exercise": "Draft an outline for a Noventra password-recovery knowledge article, including prerequisites, decision points, escalation and owner.",
+        "question": "Which measure most directly tests whether a knowledge article works?",
+        "options": [
+          "Number of files uploaded",
+          "Whether users can find and apply the right guidance to a task",
+          "How many colours appear in the article"
+        ],
+        "correct": 1,
+        "feedback": "Task success and correct application are more meaningful than content volume or decoration."
+      },
+      {
+        "title": "From KM Pilot to Everyday Practice",
+        "objective": "Plan the first steps of a manageable KM improvement initiative.",
+        "body": "A practical KM initiative starts with a real business problem, a limited pilot, accountable owners, realistic user support and evidence of improvement.",
+        "sections": [
+          {
+            "heading": "Define a problem",
+            "text": "Choose a recurring issue such as slow onboarding or inconsistent support responses. Agree what better performance would look like."
+          },
+          {
+            "heading": "Choose a bounded pilot",
+            "text": "Select one workflow and user group, establish an outcome baseline and ensure the necessary experts can validate the knowledge."
+          },
+          {
+            "heading": "Support adoption",
+            "text": "Demonstrate the revised process, invite feedback, provide job aids and maintain an escalation route."
+          },
+          {
+            "heading": "Review and decide",
+            "text": "Compare the pilot against its baseline while considering other changes. Record improvements, unresolved risks and the decision to stop, adjust or scale."
+          }
+        ],
+        "exercise": "Write a one-page Noventra pilot plan containing the problem, users, content owners, two measures, risks and a review date.",
+        "question": "What is the best first step for a KM pilot?",
+        "options": [
+          "Purchase the most expensive platform",
+          "Choose a specific business task and define a measurable problem",
+          "Publish hundreds of pages before interviewing users"
+        ],
+        "correct": 1,
+        "feedback": "A bounded, measurable business need helps the pilot demonstrate practical value."
       }
     ]
   },
@@ -618,6 +746,70 @@
             "text": "Do not assume publishing a repository automatically creates shared understanding or a culture in which people are comfortable asking questions."
           }
         ]
+      },
+      {
+        "title": "Data, Information, Knowledge and Judgement",
+        "objective": "Distinguish observations, contextualised information and applied understanding without treating DIKW as a rigid law.",
+        "body": "A recorded observation becomes more useful when we know what it refers to and why it matters. Knowledge enables interpretation and action, while professional judgement must weigh uncertainty, risks and organisational rules.",
+        "sections": [
+          {
+            "heading": "Observations and meaning",
+            "text": "A temperature value on its own is data. Its meaning depends on units, operating conditions, thresholds and reliable sources. An observed deviation provides information but does not automatically specify a safe response."
+          },
+          {
+            "heading": "Applied understanding",
+            "text": "Someone with relevant expertise examines the situation, checks approved guidance, and decides or escalates appropriately. Their understanding connects evidence, experience and context."
+          },
+          {
+            "heading": "Limitations of simple hierarchies",
+            "text": "The data–information–knowledge–wisdom model can support discussion, but real learning is not always linear; information and interpretation often evolve together."
+          },
+          {
+            "heading": "Noventra application",
+            "text": "A support dashboard shows a surge in failed sign-ins. The team must determine whether the cause is training, a system issue or a security concern before taking action."
+          }
+        ],
+        "exercise": "Choose one Noventra support metric and explain what it measures, what context it requires, what further evidence is needed, and which actions would need approval.",
+        "question": "Which statement best reflects knowledge applied responsibly?",
+        "options": [
+          "A metric automatically proves which action to take",
+          "A person checks context and evidence before choosing an authorised response",
+          "A dashboard is always more reliable than an expert"
+        ],
+        "correct": 1,
+        "feedback": "Responsible application involves context, evidence, judgement and appropriate authority."
+      },
+      {
+        "title": "Creating, Learning and Sharing Knowledge",
+        "objective": "Identify ways knowledge develops through practice, reflection, collaboration and validated documentation.",
+        "body": "Knowledge can grow through observing others, performing tasks, reflecting on outcomes, questioning assumptions and documenting repeatable guidance. Different forms require different methods to learn and share.",
+        "sections": [
+          {
+            "heading": "Learning through experience",
+            "text": "Deliberate practice, coaching, shadowing and feedback help people develop judgement that no checklist can capture completely."
+          },
+          {
+            "heading": "Sharing in teams",
+            "text": "Teams can share knowledge through demonstrations, project reviews, communities of practice, mentoring and accessible, approved guidance."
+          },
+          {
+            "heading": "Validating what is shared",
+            "text": "Before publishing an answer, check evidence and applicability, identify an owner and define how future changes or errors will be reported."
+          },
+          {
+            "heading": "Noventra application",
+            "text": "A team converts recurring service questions into a reviewed knowledge article, then practices unusual exceptions with a senior colleague."
+          }
+        ],
+        "exercise": "Plan a short knowledge-sharing activity that combines a practical demonstration, one reusable job aid and a feedback step.",
+        "question": "Which approach best shares a task that requires both a procedure and judgement?",
+        "options": [
+          "Publish an unreviewed document only",
+          "Use mentoring or practice alongside a validated procedure",
+          "Ask learners to memorise every exception without context"
+        ],
+        "correct": 1,
+        "feedback": "Combining verified instructions with practice, coaching and feedback supports stronger learning."
       }
     ]
   }
