@@ -915,7 +915,7 @@
       },
       {
         "title": "Explicit and tacit knowledge",
-        "body": "Explicit knowledge can be articulated in documents or models. Tacit knowledge includes experience and judgement that may be difficult to express fully.",
+        "body": "Explicit knowledge can be articulated and communicated through language, diagrams and other representations. Tacit knowledge includes embodied skill, pattern recognition and judgement that can be difficult to express fully. Effective knowledge transfer combines suitable documentation with opportunities to learn through experience.",
         "exercise": "Interview an experienced colleague about exceptions to a procedure.",
         "question": "Which is an example of tacit knowledge?",
         "options": [
@@ -928,36 +928,106 @@
         "objective": "Distinguish explicit and tacit knowledge and select appropriate methods for sharing each.",
         "sections": [
           {
+            "heading": "Learning objectives",
+            "text": "Distinguish explicit and tacit knowledge; recognise their interaction; select appropriate transfer methods; evaluate transfer effectiveness and identify risks."
+          },
+          {
             "heading": "Explicit knowledge",
-            "text": "Explicit knowledge can be recorded and communicated through documents, diagrams, procedures, policies, checklists and models. Good documentation includes scope, prerequisites, steps, exceptions and ownership."
+            "text": "A procedure, decision record, checklist or technical diagram can communicate articulated knowledge. To be useful, it should identify its purpose, audience, owner, scope, prerequisites, exceptions and review date. A document represents knowledge but does not guarantee that its reader understands it. A reviewed checklist can support consistent execution, while a decision record preserves the reasoning behind a choice."
           },
           {
             "heading": "Tacit knowledge",
-            "text": "Tacit knowledge is more difficult to express fully. It often involves pattern recognition, practical skill, experience and judgement. People develop it through practice, observation, mentoring and reflection."
+            "text": "Tacit knowledge includes practical skill and judgement developed through experience. A specialist may recognise a recurring problem from several weak signals without immediately being able to explain every cue. Some of this understanding can be articulated through interviews and reflection, but some requires observation and practice. Tacit knowledge is not necessarily correct: habits and biases must be challenged against evidence."
           },
           {
-            "heading": "Apply it at work",
-            "text": "Identify one repeatable step that should be documented and one judgement that requires practical coaching. Choose a method for each and explain how learners will demonstrate understanding."
+            "heading": "How the two forms interact",
+            "text": "A new adviser studies an approved procedure, observes a colleague applying it, practises with feedback and reflects on exceptions. The team then improves the procedure using validated insights. Documentation and experiential learning reinforce each other. Nonaka and Takeuchi describe knowledge creation through interactions between tacit and explicit knowledge; their SECI model is a conceptual framework, not a guarantee that every skill can be fully codified."
           },
           {
-            "heading": "Noventra example",
-            "text": "Noventra documents an approved account recovery process, while experienced specialists coach new advisers on identifying unusual cases that require escalation."
+            "heading": "Selecting transfer methods",
+            "text": "Use reviewed job aids and demonstrations for repeatable tasks. For judgement-intensive work, combine mentoring, shadowing, simulations and supervised practice. Use structured interviews and after-action reviews to capture reasoning and lessons. Match the method to task complexity, risk, learner experience and available time. Never use coaching as a substitute for required authorisation."
           },
           {
-            "heading": "Common mistake to avoid",
-            "text": "Do not treat every skill as something that can be captured completely in a document or assume personal experience is always accurate."
+            "heading": "Noventra case study",
+            "text": "Noventra has an approved account recovery procedure, but experienced advisers recognise unusual requests that may require security escalation. A knowledge manager interviews specialists about decision cues, checks their explanations with the security owner and updates the job aid. New advisers then practise fictional routine and exceptional cases under supervision. The team assesses whether learners can explain the applicable policy, recognise uncertainty and escalate appropriately."
+          },
+          {
+            "heading": "Evaluating knowledge transfer",
+            "text": "Document publication and training attendance are activity measures, not proof of competency. Ask learners to demonstrate a task, explain their reasoning, locate approved guidance and recognise when to seek assistance. Review errors and feedback to improve the learning method. Protect confidential information when recording examples or interviewing experts."
+          },
+          {
+            "heading": "Practical exercise",
+            "text": "Choose a workplace task. Identify two explicit knowledge assets and two judgement-based skills. For each, record the intended learner, transfer method, owner, risk and evidence of successful application. Design a short coached practice session with one routine and one exceptional scenario."
+          },
+          {
+            "heading": "Further reading",
+            "text": "Suggested background: Michael Polanyi, The Tacit Dimension (1966); Nonaka and Takeuchi, The Knowledge-Creating Company (1995); Davenport and Prusak, Working Knowledge (1998). These are background references, not direct quotations."
           }
         ],
-        "estimatedMinutes": 19,
+        "estimatedMinutes": 40,
         "prerequisites": "Complete or review the preceding lesson; return to its example if you need context.",
         "workedExample": "Two colleagues can follow the same approved step list, but only one recognises when a security exception requires escalation. The procedure is explicit; recognition of the unusual pattern has an experiential component.",
         "reflectionPrompt": "Pair a written procedure with coached practice covering an unusual case.",
         "successCriteria": "Show one explicit asset, one tacit judgement and a realistic way to transfer each.",
         "keyTakeaways": [
-          "Distinguish explicit and tacit knowledge and select appropriate methods for sharing each.",
-          "Do not treat every skill as something that can be captured completely in a document or assume personal experience is always accurate.",
-          "Use the Noventra exercise to produce a reviewable, task-focused output."
-        ]
+          "Explicit knowledge can be articulated; tacit knowledge includes experience and skill that may resist full articulation.",
+          "Combine validated guidance with coached practice and feedback.",
+          "Evaluate demonstrated capability rather than document counts or attendance."
+        ],
+        "assessment": {
+          "questions": [
+            {
+              "question": "Which is an example of tacit knowledge?",
+              "options": [
+                "A published checklist",
+                "A database field",
+                "Recognising a fault from subtle cues"
+              ],
+              "correct": 2,
+              "feedback": "Explicit knowledge can be articulated in documents or models. Tacit knowledge includes experience and judgement that may be difficult to express fully."
+            },
+            {
+              "question": "Which method best transfers judgement-intensive work?",
+              "options": [
+                "Document publication alone",
+                "Coached practice with feedback",
+                "Counting documents"
+              ],
+              "correct": 1,
+              "feedback": "Practice and feedback help learners develop and demonstrate judgement."
+            },
+            {
+              "question": "What makes an explicit procedure useful?",
+              "options": [
+                "Clear scope, ownership and exceptions",
+                "Length alone",
+                "An attractive cover"
+              ],
+              "correct": 0,
+              "feedback": "Context and ownership support appropriate application."
+            },
+            {
+              "question": "How should Noventra validate expert advice?",
+              "options": [
+                "Accept all habits",
+                "Ignore exceptions",
+                "Check evidence and approved policy"
+              ],
+              "correct": 2,
+              "feedback": "Experience must be validated against evidence and authority."
+            },
+            {
+              "question": "Which demonstrates successful transfer?",
+              "options": [
+                "Attendance alone",
+                "Correct application and explanation in a realistic scenario",
+                "Number of downloaded files"
+              ],
+              "correct": 1,
+              "feedback": "Demonstrated capability is stronger evidence than activity counts."
+            }
+          ]
+        }
       },
       {
         "title": "Context and validity",
