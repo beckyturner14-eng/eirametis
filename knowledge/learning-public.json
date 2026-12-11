@@ -1027,7 +1027,17 @@
               "feedback": "Demonstrated capability is stronger evidence than activity counts."
             }
           ]
-        }
+        },
+        "resources": [
+          {
+            "label": "Lesson 2 printable workbook",
+            "href": "academy/resources/km-01-02-workbook.html"
+          },
+          {
+            "label": "Lesson 2 educational presentation",
+            "href": "academy/resources/km-01-02-presentation.html"
+          }
+        ]
       },
       {
         "title": "Context and validity",
