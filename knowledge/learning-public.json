@@ -18,7 +18,26 @@
         ],
         "correct": 0,
         "feedback": "Technology supports a business outcome; it is not the outcome itself.",
-        "exercise": "Apply this concept to a fictional workplace task and explain your reasoning."
+        "exercise": "Using the Noventra example, propose one concrete improvement and explain who would own it and how to measure success.",
+        "objective": "Explain knowledge as a capability, rather than a collection of files.",
+        "sections": [
+          {
+            "heading": "Understand the concept",
+            "text": "A knowledge asset only becomes valuable when someone can apply it to a task. Organisational capability depends on finding a trusted answer, understanding its context and using it appropriately."
+          },
+          {
+            "heading": "Apply it at work",
+            "text": "Begin with a real decision or task. Name the user, the moment of need, the risk of a wrong answer and the evidence of successful performance."
+          },
+          {
+            "heading": "Noventra example",
+            "text": "At fictional Noventra Technologies, a new support adviser can find the correct password-reset procedure and use it without escalating every routine query."
+          },
+          {
+            "heading": "Common mistake to avoid",
+            "text": "Do not assume more articles means better KM. Quality and use matter more than volume."
+          }
+        ]
       },
       {
         "title": "Knowledge lifecycle",
@@ -31,7 +50,26 @@
         ],
         "correct": 1,
         "feedback": "Governance maintains accountability and quality after activation.",
-        "exercise": "Apply this concept to a fictional workplace task and explain your reasoning."
+        "exercise": "Using the Noventra example, propose one concrete improvement and explain who would own it and how to measure success.",
+        "objective": "Describe the seven stages and their continuous nature.",
+        "sections": [
+          {
+            "heading": "Understand the concept",
+            "text": "Discover identifies user needs and knowledge gaps; Strategise chooses outcomes and priorities; Architect defines structure and relationships; Develop creates and validates guidance."
+          },
+          {
+            "heading": "Apply it at work",
+            "text": "Activate delivers knowledge where it is needed; Govern assigns ownership and quality controls; Optimise uses evidence and feedback to improve. Governance is relevant throughout, and teams may revisit earlier stages."
+          },
+          {
+            "heading": "Noventra example",
+            "text": "Noventra spots failed searches after launching an article, revisits discovery and architecture, and then updates the guidance."
+          },
+          {
+            "heading": "Common mistake to avoid",
+            "text": "The lifecycle is a decision aid, not a rigid waterfall or a substitute for user research."
+          }
+        ]
       },
       {
         "title": "Knowledge ownership",
@@ -44,7 +82,26 @@
         ],
         "correct": 2,
         "feedback": "Ownership provides a clear route for review and correction.",
-        "exercise": "Apply this concept to a fictional workplace task and explain your reasoning."
+        "exercise": "Using the Noventra example, propose one concrete improvement and explain who would own it and how to measure success.",
+        "objective": "Identify owners, contributors and reviewers for guidance.",
+        "sections": [
+          {
+            "heading": "Understand the concept",
+            "text": "A knowledge owner is accountable for the accuracy and continued relevance of an asset or domain. A subject expert supplies technical knowledge; a writer improves usability; a reviewer checks the article against policy and reality."
+          },
+          {
+            "heading": "Apply it at work",
+            "text": "Assign explicit responsibility, review triggers and escalation routes. Record who approves changes and when an article should be revised after system or policy changes."
+          },
+          {
+            "heading": "Noventra example",
+            "text": "At Noventra, IT security approves the account-recovery procedure while the service desk tests whether ordinary employees understand the steps."
+          },
+          {
+            "heading": "Common mistake to avoid",
+            "text": "Ownership must be meaningful: a name without time, authority or review routines is insufficient."
+          }
+        ]
       },
       {
         "title": "Strategy and discovery",
@@ -57,7 +114,26 @@
           "A target document count"
         ],
         "correct": 1,
-        "feedback": "Discovery establishes evidence before selecting interventions."
+        "feedback": "Discovery establishes evidence before selecting interventions.",
+        "objective": "Plan a KM initiative using evidence and business priorities.",
+        "sections": [
+          {
+            "heading": "Understand the concept",
+            "text": "Start by observing user tasks, collecting questions and analysing where knowledge work fails. Distinguish an unavailable answer from an outdated answer, poor navigation or a process defect."
+          },
+          {
+            "heading": "Apply it at work",
+            "text": "Turn evidence into a focused objective, priority order and baseline. Consider frequency, user impact and risk. Define what you will not tackle in the first phase."
+          },
+          {
+            "heading": "Noventra example",
+            "text": "Noventra prioritises access requests for its new application because they affect most new users during launch week."
+          },
+          {
+            "heading": "Common mistake to avoid",
+            "text": "Avoid choosing a platform or promising organisation-wide content migration before the underlying need is understood."
+          }
+        ]
       },
       {
         "title": "Architecture and development",
@@ -70,7 +146,26 @@
           "Consistent task-based articles with metadata"
         ],
         "correct": 2,
-        "feedback": "Consistent structures support discovery and reuse."
+        "feedback": "Consistent structures support discovery and reuse.",
+        "objective": "Design structured, reusable, user-centred knowledge content.",
+        "sections": [
+          {
+            "heading": "Understand the concept",
+            "text": "Architecture decides which content types exist and how they relate. A taxonomy groups topics; metadata records attributes such as audience, owner, system, version and review date."
+          },
+          {
+            "heading": "Apply it at work",
+            "text": "Develop articles for user tasks. Provide prerequisites, numbered actions, expected results, exceptions and escalation. Validate accuracy with experts and clarity with representative users."
+          },
+          {
+            "heading": "Noventra example",
+            "text": "Noventra uses separate article templates for 'request access' and 'fix an access problem', both tagged with the relevant application."
+          },
+          {
+            "heading": "Common mistake to avoid",
+            "text": "A large manual with poor headings and no task structure may be technically complete but hard to reuse."
+          }
+        ]
       },
       {
         "title": "Activation and adoption",
@@ -83,7 +178,26 @@
           "The portal has a new logo"
         ],
         "correct": 0,
-        "feedback": "Successful use is stronger evidence than publication alone."
+        "feedback": "Successful use is stronger evidence than publication alone.",
+        "objective": "Move published guidance into real use.",
+        "sections": [
+          {
+            "heading": "Understand the concept",
+            "text": "Activation means delivering guidance where people already work and supporting adoption through communication, embedded links, training and key-user networks."
+          },
+          {
+            "heading": "Apply it at work",
+            "text": "Pilot the material with real learners. Ask users to complete a task using only the guidance. Provide a feedback route and respect role-based access controls."
+          },
+          {
+            "heading": "Noventra example",
+            "text": "Noventra places help links inside the new application and trains key users to identify unclear steps."
+          },
+          {
+            "heading": "Common mistake to avoid",
+            "text": "Publishing a page is an output; successful use and improved performance are outcomes."
+          }
+        ]
       },
       {
         "title": "Optimisation and measurement",
@@ -96,7 +210,26 @@
           "Number of categories"
         ],
         "correct": 1,
-        "feedback": "Outcome measures connect KM to business performance."
+        "feedback": "Outcome measures connect KM to business performance.",
+        "objective": "Measure KM outcomes and improve over time.",
+        "sections": [
+          {
+            "heading": "Understand the concept",
+            "text": "A baseline captures performance before an intervention. Useful indicators include task success, search time, repeated support contacts and the proportion of guidance that passes quality checks."
+          },
+          {
+            "heading": "Apply it at work",
+            "text": "Compare like-for-like tasks after rollout and combine numbers with feedback. Establish an owner and review cadence; investigate search failures and content that is out of date."
+          },
+          {
+            "heading": "Noventra example",
+            "text": "Noventra checks monthly whether employees complete three critical application tasks unaided and records reasons when they cannot."
+          },
+          {
+            "heading": "Common mistake to avoid",
+            "text": "Metrics need interpretation: an increase in page views may reflect adoption, confusion or a new problem."
+          }
+        ]
       }
     ]
   },
@@ -119,7 +252,26 @@
           "Collecting every document"
         ],
         "correct": 1,
-        "feedback": "KM is the coordinated practice of enabling people to create, find, share, apply and improve knowledge in support of organisational objectives."
+        "feedback": "KM is the coordinated practice of enabling people to create, find, share, apply and improve knowledge in support of organisational objectives.",
+        "objective": "Define KM in relation to a practical workplace problem.",
+        "sections": [
+          {
+            "heading": "Understand the concept",
+            "text": "Knowledge management is a coordinated way to enable people to create, find, share, apply and improve knowledge in support of organisational outcomes."
+          },
+          {
+            "heading": "Apply it at work",
+            "text": "The important distinction is between possessing information and enabling action. A knowledge base is one tool. A well-managed practice also needs people, ownership, processes and feedback."
+          },
+          {
+            "heading": "Noventra example",
+            "text": "Noventra receives recurring access questions, but the useful outcome is not publishing an article: it is enabling employees to resolve approved tasks safely."
+          },
+          {
+            "heading": "Common mistake to avoid",
+            "text": "Do not treat KM as software procurement or a project to capture every document."
+          }
+        ]
       },
       {
         "title": "People, process and technology",
@@ -132,7 +284,26 @@
           "People, processes and technology aligned to a need"
         ],
         "correct": 2,
-        "feedback": "KM combines human practices, operating processes and enabling technology. Governance and strategy connect these elements."
+        "feedback": "KM combines human practices, operating processes and enabling technology. Governance and strategy connect these elements.",
+        "objective": "Connect people, processes and technology to a shared goal.",
+        "sections": [
+          {
+            "heading": "Understand the concept",
+            "text": "People contribute expertise and decide how to use it. Processes define how an answer is validated, published, reviewed and changed. Technology makes it findable and available."
+          },
+          {
+            "heading": "Apply it at work",
+            "text": "Test each dimension separately: can users interpret the guidance, is there an accountable review process, and does the system surface the right content? A weakness in any one can undermine the others."
+          },
+          {
+            "heading": "Noventra example",
+            "text": "Noventra's search can locate the reset article, but only a knowledgeable owner can ensure it matches the current security process."
+          },
+          {
+            "heading": "Common mistake to avoid",
+            "text": "More advanced technology does not compensate for inaccurate guidance."
+          }
+        ]
       },
       {
         "title": "Knowledge flow",
@@ -145,7 +316,26 @@
           "Removing feedback"
         ],
         "correct": 0,
-        "feedback": "Knowledge moves through creation, capture, validation, discovery, application and feedback. Bottlenecks can occur at any point."
+        "feedback": "Knowledge moves through creation, capture, validation, discovery, application and feedback. Bottlenecks can occur at any point.",
+        "objective": "Trace the journey from knowledge creation to feedback.",
+        "sections": [
+          {
+            "heading": "Understand the concept",
+            "text": "A useful knowledge flow moves from a question or experience to capture, validation, organisation, discovery, application and improvement."
+          },
+          {
+            "heading": "Apply it at work",
+            "text": "Look for breaks in the journey. An answer may be accurate but labelled with words nobody searches; people may apply it but have no way to report errors. Repair the bottleneck, not just the visible symptom."
+          },
+          {
+            "heading": "Noventra example",
+            "text": "Noventra tracks unsuccessful searches such as 'cannot get into account' and links them to the approved account-recovery guidance."
+          },
+          {
+            "heading": "Common mistake to avoid",
+            "text": "Do not remove necessary validation steps merely to increase publishing speed."
+          }
+        ]
       },
       {
         "title": "Value and measurement",
@@ -158,7 +348,26 @@
           "Number of fonts"
         ],
         "correct": 1,
-        "feedback": "Measure outcomes such as task success, time to find approved guidance and reduced rework, using a defined baseline."
+        "feedback": "Measure outcomes such as task success, time to find approved guidance and reduced rework, using a defined baseline.",
+        "objective": "Distinguish measures of activity from measures of value.",
+        "sections": [
+          {
+            "heading": "Understand the concept",
+            "text": "Activity metrics count what the team produces: articles written, workshops held, or visits recorded. Outcome metrics describe whether users can achieve a goal more successfully."
+          },
+          {
+            "heading": "Apply it at work",
+            "text": "Choose a starting measure, a time period and a comparison method. Use task completion, time to approved answer, avoidable rework and staff feedback; look for unintended consequences."
+          },
+          {
+            "heading": "Noventra example",
+            "text": "Noventra compares the proportion of password requests solved safely without repeat contact before and after the improved guidance."
+          },
+          {
+            "heading": "Common mistake to avoid",
+            "text": "A single metric cannot prove causation and a high page count is not evidence of impact."
+          }
+        ]
       },
       {
         "title": "Explicit and tacit knowledge",
@@ -171,7 +380,26 @@
           "Combine mentoring, practice and documentation"
         ],
         "correct": 2,
-        "feedback": "Tacit knowledge often requires interaction and experience."
+        "feedback": "Tacit knowledge often requires interaction and experience.",
+        "objective": "Identify explicit and tacit knowledge and suitable transfer methods.",
+        "sections": [
+          {
+            "heading": "Understand the concept",
+            "text": "Explicit knowledge can be written or represented: procedures, checklists, diagrams and policies. Tacit knowledge includes experience and judgement built through practice."
+          },
+          {
+            "heading": "Apply it at work",
+            "text": "Choose the transfer method to fit the form of knowledge. Write stable repeatable steps; use shadowing, peer coaching, demonstrations and reflection to share judgement. Encourage people to explain why an exception occurs."
+          },
+          {
+            "heading": "Noventra example",
+            "text": "A Noventra support specialist documents the approved steps, then mentors new colleagues on recognising unusual cases that require escalation."
+          },
+          {
+            "heading": "Common mistake to avoid",
+            "text": "Not every form of tacit expertise can be fully documented or converted into a simple rule."
+          }
+        ]
       },
       {
         "title": "Noventra case study",
@@ -184,7 +412,26 @@
           "A new folder"
         ],
         "correct": 0,
-        "feedback": "A managed knowledge flow creates sustainable capability."
+        "feedback": "A managed knowledge flow creates sustainable capability.",
+        "objective": "Analyse a fictional KM case from problem through improvement.",
+        "sections": [
+          {
+            "heading": "Understand the concept",
+            "text": "Noventra Technologies is a fictional technology services business. Support advisers repeatedly answer access questions using inconsistent personal notes."
+          },
+          {
+            "heading": "Apply it at work",
+            "text": "The team confirms the authorised security process, creates a clear task-based article, assigns an owner, publishes the guidance in an accessible knowledge base and collects user feedback. This is a managed knowledge flow rather than a one-off upload."
+          },
+          {
+            "heading": "Noventra example",
+            "text": "A new employee searches for 'reset password', follows the article and reports a confusing step, which the owner corrects."
+          },
+          {
+            "heading": "Common mistake to avoid",
+            "text": "Never suggest bypassing identity verification or sharing credentials as a shortcut to faster support."
+          }
+        ]
       },
       {
         "title": "Putting KM into practice",
@@ -197,7 +444,26 @@
           "Capture all documents"
         ],
         "correct": 1,
-        "feedback": "A focused business need guides the intervention."
+        "feedback": "A focused business need guides the intervention.",
+        "objective": "Propose a small KM intervention with a success measure.",
+        "sections": [
+          {
+            "heading": "Understand the concept",
+            "text": "Start with one recurring task and a clear audience. Describe what is going wrong, what approved knowledge already exists and what needs to change."
+          },
+          {
+            "heading": "Apply it at work",
+            "text": "Choose an intervention small enough to test: update a guide, improve its structure, create a mentoring session or add a feedback path. Assign an owner and decide what success will look like before launch."
+          },
+          {
+            "heading": "Noventra example",
+            "text": "For Noventra's new starters, a pilot might test a revised account-help article with five employees and compare successful completion against the baseline."
+          },
+          {
+            "heading": "Common mistake to avoid",
+            "text": "Begin with a manageable problem and iterate rather than launching a broad, unsupported content transformation."
+          }
+        ]
       }
     ]
   }
