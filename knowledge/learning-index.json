@@ -259,7 +259,7 @@
     "discipline": "Key user training",
     "level": "Foundation",
     "related": "knowledge-hub.html",
-    "lessonCount": 3,
+    "lessonCount": 13,
     "preview": false,
     "courseOrder": 1
   },
@@ -270,7 +270,7 @@
     "discipline": "Key user training",
     "level": "Intermediate",
     "related": "knowledge-hub.html",
-    "lessonCount": 3,
+    "lessonCount": 13,
     "preview": false,
     "courseOrder": 7
   },
@@ -281,7 +281,7 @@
     "discipline": "Key user training",
     "level": "Intermediate",
     "related": "knowledge-hub.html",
-    "lessonCount": 3,
+    "lessonCount": 13,
     "preview": false,
     "courseOrder": 10
   },
@@ -292,7 +292,7 @@
     "discipline": "Key user training",
     "level": "Intermediate",
     "related": "knowledge-hub.html",
-    "lessonCount": 3,
+    "lessonCount": 13,
     "preview": false,
     "courseOrder": 12
   },
@@ -446,7 +446,7 @@
     "discipline": "Key user training",
     "level": "Foundation",
     "related": "knowledge-hub.html",
-    "lessonCount": 2,
+    "lessonCount": 12,
     "preview": false,
     "courseOrder": 2
   },
@@ -457,7 +457,7 @@
     "discipline": "Key user training",
     "level": "Intermediate",
     "related": "knowledge-hub.html",
-    "lessonCount": 2,
+    "lessonCount": 12,
     "preview": false,
     "courseOrder": 4
   },
@@ -468,7 +468,7 @@
     "discipline": "Key user training",
     "level": "Intermediate",
     "related": "knowledge-hub.html",
-    "lessonCount": 2,
+    "lessonCount": 12,
     "preview": false,
     "courseOrder": 5
   },
@@ -479,7 +479,7 @@
     "discipline": "Key user training",
     "level": "Intermediate",
     "related": "knowledge-hub.html",
-    "lessonCount": 2,
+    "lessonCount": 12,
     "preview": false,
     "courseOrder": 6
   },
@@ -490,7 +490,7 @@
     "discipline": "Key user training",
     "level": "Intermediate",
     "related": "knowledge-hub.html",
-    "lessonCount": 2,
+    "lessonCount": 12,
     "preview": false,
     "courseOrder": 8
   },
@@ -501,7 +501,7 @@
     "discipline": "Key user training",
     "level": "Intermediate",
     "related": "knowledge-hub.html",
-    "lessonCount": 2,
+    "lessonCount": 12,
     "preview": false,
     "courseOrder": 9
   },
@@ -512,7 +512,7 @@
     "discipline": "Key user training",
     "level": "Intermediate",
     "related": "knowledge-hub.html",
-    "lessonCount": 2,
+    "lessonCount": 12,
     "preview": false,
     "courseOrder": 11
   },
@@ -523,7 +523,7 @@
     "discipline": "Key user training",
     "level": "Foundation",
     "related": "knowledge-hub.html",
-    "lessonCount": 2,
+    "lessonCount": 12,
     "preview": false,
     "courseOrder": 3
   },
@@ -534,7 +534,7 @@
     "discipline": "Key user training",
     "level": "Intermediate",
     "related": "knowledge-hub.html",
-    "lessonCount": 2,
+    "lessonCount": 12,
     "preview": false,
     "courseOrder": 13
   },
@@ -545,7 +545,7 @@
     "discipline": "Key user training",
     "level": "Advanced",
     "related": "knowledge-hub.html",
-    "lessonCount": 2,
+    "lessonCount": 12,
     "preview": false,
     "courseOrder": 14
   },
