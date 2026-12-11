@@ -123,3 +123,29 @@
 #classroom #lesson .academy-resource:focus-visible{outline:3px solid #49C9E8;outline-offset:3px}
 
 .academy-professional-link{margin:18px 0 0;font-size:13px;font-weight:700}.academy-professional-link a{color:#413092;text-decoration:underline;text-underline-offset:3px}.academy-professional-link a:focus-visible{outline:3px solid #49C9E8;outline-offset:3px}
+
+/* Unified Academy inline membership and course selector */
+.academy-member-gate{margin:20px 0 24px;padding:22px clamp(19px,3vw,30px);border:1px solid #dfe0ef;border-top:4px solid #7865E8;border-radius:13px;background:#fff;color:#101322}
+.academy-member-gate-heading{display:flex;align-items:center;justify-content:space-between;gap:14px 28px;flex-wrap:wrap}
+.academy-member-gate-heading>div:first-child{flex:1 1 330px;max-width:760px}
+.academy-member-kicker{color:#5140B0;font-size:11px;font-weight:800;letter-spacing:.13em;margin:0 0 7px}
+.academy-member-gate h3{color:#101322;font-size:clamp(19px,2.25vw,25px);line-height:1.26;margin:0 0 7px}
+.academy-member-gate-heading p:not(.academy-member-kicker){font-size:13px;color:#414A65;line-height:1.6;margin:0}
+.academy-member-gate-actions{display:flex;flex-wrap:wrap;gap:9px}
+.academy-member-gate-actions button,.academy-inline-signin button{min-height:44px;background:#5140B0;color:#fff;padding:11px 17px;border:none;border-radius:9px;cursor:pointer;font:inherit;font-weight:700;font-size:13px}
+.academy-member-gate-actions button#academy-member-signout{background:#e2dffc;color:#332c67}
+.academy-member-gate-actions button:focus-visible,.academy-inline-signin button:focus-visible{outline:3px solid #49C9E8;outline-offset:3px}
+.academy-inline-signin{display:grid;grid-template-columns:repeat(2,minmax(0,1fr)) auto;gap:12px;align-items:end;margin-top:18px;padding-top:18px;border-top:1px solid #dfe0ef}
+.academy-inline-signin[hidden]{display:none}
+.academy-inline-signin label{font-size:12px;color:#414A65;font-weight:750;display:grid;gap:6px;min-width:0}
+.academy-inline-signin input{width:100%;min-height:44px;padding:10px 12px;border:1px solid #cbd4e6;border-radius:8px;font:inherit;background:#fff;color:#101322;box-sizing:border-box}
+.academy-inline-signin button:disabled{opacity:.6;cursor:not-allowed}
+#academy-inline-status:not([hidden]){margin:16px 0 0;border-radius:8px;padding:12px 15px;background:#f2f1ff;color:#413092;font-size:13px;line-height:1.5}
+#academy-inline-status[data-state="error"]{background:#ffedf1;color:#752237}
+#academy-inline-status[data-state="success"]{background:#ecf8f6;color:#175e57}
+.academy-course-picker{display:grid;gap:8px;margin:0 0 21px}
+.academy-course-picker label{font-size:12px;font-weight:750;color:#414A65}
+.academy-course-picker select{width:100%;min-height:46px;padding:10px 13px;border:1px solid #bdb9df;border-radius:8px;color:#101322;background:#f7f6fe;font:inherit;font-size:13px;font-weight:650}
+.academy-course-picker select:focus-visible{outline:3px solid #49C9E8;outline-offset:3px}
+@media(max-width:850px){.academy-inline-signin{grid-template-columns:1fr 1fr}.academy-inline-signin button{grid-column:1/-1}}
+@media(max-width:550px){.academy-inline-signin{grid-template-columns:1fr}.academy-member-gate-actions{width:100%}.academy-member-gate-actions button{flex:1}}
