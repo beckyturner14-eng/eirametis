@@ -162,7 +162,8 @@
     "related": "consultancy-methodology.html",
     "lessonCount": 4,
     "preview": false,
-    "courseOrder": 6
+    "courseOrder": 6,
+    "contentStatus": "written_v1"
   },
   {
     "id": "knowledge-basics",
@@ -184,7 +185,8 @@
     "related": "hub-framework-lifecycle.html",
     "lessonCount": 4,
     "preview": false,
-    "courseOrder": 4
+    "courseOrder": 4,
+    "contentStatus": "written_v1"
   },
   {
     "id": "knowledge-types",
@@ -195,7 +197,8 @@
     "related": "hub-framework-lifecycle.html",
     "lessonCount": 4,
     "preview": false,
-    "courseOrder": 5
+    "courseOrder": 5,
+    "contentStatus": "written_v1"
   },
   {
     "id": "km-practice",
