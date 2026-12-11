@@ -65,7 +65,7 @@ try{
  const lessons=courses.reduce((n,c)=>n+c.lessonCount,0);
  const videos=courses.reduce((n,c)=>n+c.videos.length||c.lessonCount,0);
  const free=courses.filter(c=>c.free).length;
- stats.textContent=courses.length+" courses  ·  "+lessons+" lessons  ·  "+videos+" planned video topics";
+ stats.textContent=courses.length+" courses  ·  "+lessons+" lessons  ·  "+videos+" video curriculum topics";
  notice.textContent=free?
  "Three introductory courses are free to study. Other courses currently require membership approval. The lesson and video outlines are for curriculum planning; narrated videos and protected member teaching materials are not yet published.":
  "These are detailed public curriculum outlines. The courses remain member-only, and membership setup is not yet complete. Narrated videos and protected teaching materials are not published here.";
@@ -78,7 +78,7 @@ try{
  if(c.description)card.append(make("p",c.description,"official"));
  if(c.scenario)card.append(make("p","Scenario: "+c.scenario,"scenario"));
  if(c.deliverable){const p=make("p",null,"artifact");p.append(make("strong","Portfolio activity: "),document.createTextNode(c.deliverable));card.append(p)}
- const intro=make("p",c.lessonCount+" lessons · "+(c.videos.length||c.lessonCount)+" planned video topics","course-stat");
+ const intro=make("p",c.lessonCount+" lessons · "+(c.videos.length||c.lessonCount)+" video curriculum topics","course-stat");
  if(c.free)intro.append(make("span"," · Free access","free-pill"));
  card.append(intro);
  const list=c.lessons.length?c.lessons:c.videos;
