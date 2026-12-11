@@ -95,10 +95,19 @@
 .content-pathway-promo>a{display:inline-block;background:#49C9E8;border-radius:9px;color:#101322;font-weight:750;padding:13px 18px;text-decoration:none}
 .content-pathway-promo>a:focus-visible{outline:3px solid #fff;outline-offset:3px}
 
-/* Additional Academy pathways: compact navigation to eight extended disciplines */
-.academy-other-pathways{margin:18px 0 28px;background:#fff;border:1px solid #dfe1ef;border-radius:16px;padding:24px;color:#101322}
-.academy-other-pathways h3{margin:0 0 17px;font-size:clamp(19px,2.4vw,25px)}
-.academy-pathway-links{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:10px}
-.academy-pathway-links a{display:flex;align-items:center;min-height:44px;background:#f2f1ff;border:1px solid #d8d1f6;border-radius:9px;padding:11px 14px;color:#413092;text-decoration:none;font-size:14px;font-weight:700}
-.academy-pathway-links a:hover,.academy-pathway-links a:focus-visible{background:#e8e4ff;border-color:#7865E8;color:#2e216f}
-.academy-pathway-links a:focus-visible{outline:3px solid #49C9E8;outline-offset:2px}
+/* Editorial Academy pathway navigation */
+.academy-other-pathways{margin:10px 0 34px;padding:24px 0 5px;color:#101322;border-top:1px solid #cbd4e6;background:transparent}
+.academy-pathways-heading{display:flex;align-items:end;justify-content:space-between;flex-wrap:wrap;gap:12px 26px;margin:0 0 18px}
+.academy-pathways-kicker{color:#5140B0;font-size:11px;font-weight:800;letter-spacing:.14em;margin:0 0 3px;text-transform:uppercase}
+.academy-pathways-heading h3{margin:0;font-size:clamp(22px,2.4vw,28px);line-height:1.2;letter-spacing:-.03em;color:#101322}
+.academy-pathways-heading>p{margin:0;color:#414A65;line-height:1.45;font-size:13px;max-width:380px}
+.academy-pathway-links{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.academy-pathway-links a{min-width:0;min-height:64px;display:flex;align-items:center;gap:12px;background:#fff;border:1px solid #dfe4f2;border-radius:11px;padding:13px 15px;text-decoration:none;color:#162037;box-shadow:0 2px 9px #11162b06;transition:box-shadow .16s ease,border-color .16s ease,transform .16s ease}
+.academy-pathway-links .pathway-index{flex:none;color:#7865E8;font-weight:800;font-size:12px;font-variant-numeric:tabular-nums}
+.academy-pathway-links .pathway-name{font-weight:680;line-height:1.3;font-size:13px;flex:1}
+.academy-pathway-links .pathway-arrow{color:#5140B0;font-size:16px;flex:none}
+.academy-pathway-links a:hover{border-color:#7865E8;box-shadow:0 5px 16px #211a6230;transform:translateY(-1px);color:#32256e}
+.academy-pathway-links a:focus-visible{outline:3px solid #49C9E8;outline-offset:3px}
+@media(max-width:1100px){.academy-pathway-links{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.academy-other-pathways{padding-top:18px}.academy-pathway-links{grid-template-columns:1fr;gap:8px}.academy-pathway-links a{min-height:52px;padding:11px 13px}.academy-pathways-heading>p{font-size:12px}}
+@media(prefers-reduced-motion:reduce){.academy-pathway-links a{transition:none}.academy-pathway-links a:hover{transform:none}}
