@@ -111,3 +111,13 @@
 @media(max-width:1100px){.academy-pathway-links{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:520px){.academy-other-pathways{padding-top:18px}.academy-pathway-links{grid-template-columns:1fr;gap:8px}.academy-pathway-links a{min-height:52px;padding:11px 13px}.academy-pathways-heading>p{font-size:12px}}
 @media(prefers-reduced-motion:reduce){.academy-pathway-links a{transition:none}.academy-pathway-links a:hover{transform:none}}
+
+/* Expanded free-course lesson experience */
+#classroom #lesson .academy-lesson-time{display:inline-block;font-size:12px;font-weight:700;color:#413092;background:#eeeaff;border-radius:8px;padding:7px 11px;margin:6px 0 18px}
+#classroom #lesson .academy-success-criteria{border-left:3px solid #7865E8;background:#f5f4fe;padding:14px 17px;border-radius:0 8px 8px 0;line-height:1.55}
+#classroom #lesson .academy-takeaways{padding-left:24px;margin:12px 0 20px}
+#classroom #lesson .academy-takeaways li{margin:8px 0;line-height:1.55}
+#classroom #lesson .academy-materials{display:flex;flex-direction:column;gap:10px;margin:22px 0 10px;padding:18px;border:1px solid #dfe0ef;background:#f7f6fe;border-radius:12px}
+#classroom #lesson .academy-materials h3{margin:0 0 5px}
+#classroom #lesson .academy-resource{display:block;color:#403095;font-weight:700;text-decoration:underline;text-underline-offset:3px;font-size:14px}
+#classroom #lesson .academy-resource:focus-visible{outline:3px solid #49C9E8;outline-offset:3px}
