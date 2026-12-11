@@ -1,0 +1,64 @@
+{
+  "discipline": "Governance",
+  "slug": "governance",
+  "description": "Build accountable knowledge, content and information governance with quality, risk, access and improvement controls.",
+  "existing": {
+    "governance": "Defining governance purpose and scope|Assigning accountable owners and stewards|Designing a governance RACI|Planning quality checks and editorial standards|Understanding access and classification|Reviewing policy compliance without oversharing|Setting version and retention rules|Managing governance exceptions|Reporting risks and corrective actions|Running a governance review board"
+  },
+  "newCourses": [
+    [
+      "gov-operating",
+      "Governance Operating Models and Roles",
+      "Intermediate",
+      "Create a sustainable decision and stewardship model for business knowledge.",
+      "hub-framework-governance.html",
+      "Operating model",
+      "Defining governance scope and principles|Sponsorship and decision rights|Content owners and expert contributors|Designing governance councils|Building a responsibility matrix|Funding and operational capacity|Working across departments|Escalating ownership disputes|Monitoring governance effectiveness|Operational governance charter"
+    ],
+    [
+      "gov-policy",
+      "Policies, Standards and Control Design",
+      "Intermediate",
+      "Translate requirements into practical policies, standards and working controls.",
+      "hub-framework-governance.html",
+      "Rules and standards",
+      "Distinguishing policies standards and procedures|Identifying applicable obligations|Writing implementable control objectives|Creating content quality standards|Setting review and approval rules|Designing exceptions with accountability|Testing controls against scenarios|Making guidance easy to find|Maintaining standards after change|Reviewing policy and control effectiveness"
+    ],
+    [
+      "gov-risk",
+      "Information Risk, Privacy and Access",
+      "Advanced",
+      "Handle information risk through classification, access and responsible escalation.",
+      "hub-article-ai-trust.html",
+      "Risk and protection",
+      "Understanding knowledge and information risks|Classifying content by sensitivity|Applying least-privilege access|Managing personal and confidential data|Recognising security and privacy incidents|Defining retention and disposal controls|Working with authorised specialists|Reviewing third-party information sharing|Documenting residual risks and approvals|Risk control assessment workshop"
+    ],
+    [
+      "gov-quality",
+      "Knowledge and Content Quality Assurance",
+      "Intermediate",
+      "Develop quality standards, sampling, remediation and feedback programmes.",
+      "hub-framework-governance.html",
+      "Quality assurance",
+      "Defining quality from user needs|Accuracy and evidence criteria|Clarity and accessibility standards|Ownership and publication checks|Designing representative quality sampling|Running peer and expert reviews|Handling corrections and disputes|Tracking quality trends fairly|Prioritising remediation work|Quality improvement programme portfolio"
+    ],
+    [
+      "gov-audit",
+      "Governance Audit, Evidence and Compliance",
+      "Advanced",
+      "Evaluate whether practical governance controls operate as intended.",
+      "hub-framework-governance.html",
+      "Assurance and audit",
+      "Scoping a governance review|Documenting controls and evidence needs|Testing ownership and approval trails|Checking review and lifecycle controls|Inspecting access and classification records|Interviewing accountable participants|Reporting gaps and corrective actions|Monitoring remediation without blame|Presenting assurance limitations|Building an annual assurance plan"
+    ],
+    [
+      "gov-lifecycle",
+      "Lifecycle, Retention and Records Stewardship",
+      "Intermediate",
+      "Manage information from creation through review, archival and authorised disposal.",
+      "hub-framework-lifecycle.html",
+      "Lifecycle stewardship",
+      "Identifying information lifecycle stages|Assigning retention and review ownership|Designing version control and traceability|Handling superseded procedures|Maintaining records with context|Planning controlled archival|Identifying disposal requirements|Documenting exceptions and legal holds|Testing retrieval of historical records|Operating a lifecycle stewardship review"
+    ]
+  ]
+}
