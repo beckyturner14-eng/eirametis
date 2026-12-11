@@ -41,10 +41,12 @@ function gateMessage(text,state="info"){
 function memberGate(){
  const title=$("academy-member-gate-title"),msg=$("academy-member-gate-message"),toggle=$("academy-member-toggle"),signout=$("academy-member-signout"),form=$("academy-inline-signin");
  if(authUser){
+  $("academy-member-gate").classList.toggle("is-approved",memberStatus==="approved");
   form.hidden=true;toggle.hidden=true;signout.hidden=false;
-  title.textContent=memberStatus==="approved"?"Approved Academy member":memberStatus==="pending"?"Awaiting administrator approval":"Academy membership status";
-  msg.textContent=(authUser.email||"Signed-in learner")+" · "+(memberStatus==="approved"?"Member lessons unlock within this page.":memberStatus==="pending"?"Your account is awaiting manual approval. Free courses remain available.":memberStatus==="suspended"?"Your member access is suspended.":"Member course access is not available.");
+  title.textContent=memberStatus==="approved"?"Member access active":memberStatus==="pending"?"Awaiting administrator approval":"Academy membership status";
+  msg.textContent=(authUser.email||"Signed-in learner")+" · "+(memberStatus==="approved"?"Select your member courses or free lessons directly from the classroom below.":memberStatus==="pending"?"Your account is awaiting manual approval. Free courses remain available.":memberStatus==="suspended"?"Your member access is suspended.":"Member course access is not available.");
  }else{
+  $("academy-member-gate").classList.remove("is-approved");
   title.textContent="Sign in to unlock your approved courses";
   msg.textContent="The three introductory Knowledge Management courses are free. Approved members can study released courses here without leaving the catalogue.";
   toggle.hidden=false;toggle.textContent="Member sign in";signout.hidden=true;
@@ -102,17 +104,28 @@ function renderStats(){
  $("percent").textContent=(freeTotal()?Math.round(freeLessons/freeTotal()*100):0)+"%";
 }
 function picker(){
- const select=$("academy-course-select"),disciplines=[...new Set(courses.map(c=>c.discipline))].sort();
+ const select=$("academy-course-select"),current=courses[ci],memberReady=courses.filter(c=>!c.preview&&c.contentStatus==="written_v1").sort((a,b)=>a.discipline.localeCompare(b.discipline)||a.courseOrder-b.courseOrder);
+ const free=courses.filter(c=>c.preview).sort((a,b)=>a.courseOrder-b.courseOrder);
  select.replaceChildren();
- for(const d of disciplines){
-  const group=document.createElement("optgroup");group.label=displayDiscipline(d);
-  for(const c of courses.filter(c=>c.discipline===d).sort((a,b)=>a.courseOrder-b.courseOrder)){
-   const option=el("option",String(c.courseOrder||"").padStart(2,"0")+" · "+c.title+(c.preview?" · Free":c.contentStatus==="written_v1"?" · Member lessons":" · Member syllabus"));
-   option.value=c.id;group.append(option);
+ function group(label,items){
+  if(!items.length)return;
+  const node=document.createElement("optgroup");node.label=label;
+  for(const c of items){
+   const o=el("option",String(c.courseOrder||"").padStart(2,"0")+" · "+c.title);
+   o.value=c.id;node.append(o)
   }
-  select.append(group);
+  select.append(node)
  }
- select.value=courses[ci]?.id||"";
+ if(memberStatus==="approved")group("MEMBER COURSES · READY TO STUDY",memberReady);
+ // Keep the three free courses together at the bottom, as in the original course selector.
+ group("FREE KNOWLEDGE MANAGEMENT COURSES",free);
+ // A catalogue course without published lessons may still be selected from its catalogue card.
+ if(current&&!current.preview&&current.contentStatus!=="written_v1"){
+  const pending=document.createElement("optgroup");pending.label="COURSE IN DEVELOPMENT";
+  const option=el("option",current.title+" · Syllabus only");option.value=current.id;
+  pending.append(option);select.prepend(pending)
+ }
+ select.value=current?.id||free[0]?.id||"";
 }
 function catalogue(){
  const q=$("course-search").value.toLowerCase(),d=$("discipline").value,l=$("level").value,items=[];
@@ -127,7 +140,7 @@ function catalogue(){
   const available=!c.preview&&c.contentStatus==="written_v1";
   card.append(el("p",c.preview?count(i)+"/"+c.lessons.length+" lessons passed":c.lessonCount+" lessons · "+(available?(memberStatus==="approved"?"Available to study":"Approved members"):"Member syllabus · Lessons in development")));
   const bar=document.createElement("progress");bar.max=c.lessonCount||1;bar.value=c.preview||memberStatus==="approved"?count(i):0;bar.hidden=!c.preview&&!(available&&memberStatus==="approved");bar.setAttribute("aria-label",c.title+" study progress");card.append(bar);
-  const title=c.preview?(count(i)?"Continue course":"Start learning"):memberStatus==="approved"?(available?"Start course":"View course status"):memberStatus==="pending"?"Awaiting approval":"Sign in to study";
+  const title=c.preview?(count(i)?"Continue course":"Start learning"):!available?"View course status":memberStatus==="approved"?(count(i)?"Continue course":"Start learning"):memberStatus==="pending"?"Awaiting approval":"Sign in to study";
   card.append(button(title,()=>open(i,0)));
   if(c.discipline==="Key user training"){const a=el("a","View lesson curriculum ↗");a.className="academy-course-pathway-link";a.href="academy/key-user-training-pathway.html#"+encodeURIComponent(c.id);card.append(a)}
   if(c.discipline==="Content creation"){const a=el("a","View lesson curriculum ↗");a.className="academy-course-pathway-link";a.href="academy/content-creation-pathway.html#"+encodeURIComponent(c.id);card.append(a)}
@@ -144,7 +157,7 @@ async function loadMemberCourse(i){
  const c=courses[i];
  if(!authUser||memberStatus!=="approved")return false;
  if(memberLoaded.has(c.id))return true;
- if(loadingCourse)return false;
+ if(loadingCourse){gateMessage("Another course is loading. Try selecting this course again.","info");return false;}
  loadingCourse=true;
  $("classroom").hidden=false;
  $("academy-video").replaceChildren();
@@ -164,13 +177,13 @@ async function loadMemberCourse(i){
 }
 async function open(i,l=0){
  const c=courses[i];if(!c)return;
- if(!c.preview&&(memberStatus!=="approved"||!authUser)){
+ if(!c.preview&&c.contentStatus==="written_v1"&&(memberStatus!=="approved"||!authUser)){
   pendingCourse=i;
   $("academy-inline-signin").hidden=Boolean(authUser);
   gateMessage(authUser?"Your membership is not yet approved for member lessons.":"Sign in with an approved Academy account to study member lessons on this page.",authUser?"info":"info");
   $("academy-member-gate").scrollIntoView({block:"start",behavior:"smooth"});return;
  }
- if(!c.preview){const okay=await loadMemberCourse(i);if(!okay)return}
+ if(!c.preview&&c.contentStatus==="written_v1"){const okay=await loadMemberCourse(i);if(!okay)return}
  ci=i;li=Math.min(Math.max(0,l),Math.max(0,c.lessons.length-1));
  $("classroom").hidden=false;save();render();$("classroom").scrollIntoView({block:"start"});
 }
