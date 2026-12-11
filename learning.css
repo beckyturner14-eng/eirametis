@@ -149,3 +149,27 @@
 .academy-course-picker select:focus-visible{outline:3px solid #49C9E8;outline-offset:3px}
 @media(max-width:850px){.academy-inline-signin{grid-template-columns:1fr 1fr}.academy-inline-signin button{grid-column:1/-1}}
 @media(max-width:550px){.academy-inline-signin{grid-template-columns:1fr}.academy-member-gate-actions{width:100%}.academy-member-gate-actions button{flex:1}}
+
+/* Academy classroom polish — compact approved membership, cleaner course picker */
+.academy-member-gate{box-shadow:0 3px 14px #151b3910}
+.academy-member-gate.is-approved{background:#fff;border-top:3px solid #7865E8;margin:14px 0 20px;padding:15px 20px}
+.academy-member-gate.is-approved .academy-member-kicker{display:none}
+.academy-member-gate.is-approved h3{font-size:17px;margin:0 0 4px}
+.academy-member-gate.is-approved .academy-member-gate-heading p{font-size:12px}
+.academy-member-gate.is-approved #academy-member-signout{min-height:38px;padding:8px 14px;font-size:12px}
+#classroom .academy-course-picker{margin:0 0 19px;padding:0 0 19px;border-bottom:1px solid #e8e7f2}
+#classroom .academy-course-picker label{font-size:11px;text-transform:uppercase;letter-spacing:.09em;color:#5140B0}
+#classroom .academy-course-picker select{border:1px solid #d5d0ed;background:#fafaff;line-height:1.45;max-width:100%;text-overflow:ellipsis}
+#classroom .academy-course-picker select option{padding:7px}
+#classroom .academy-course-picker select optgroup{font-style:normal;font-weight:750;color:#453493}
+#classroom .academy-course-sidebar{border-top:3px solid #7865E8}
+#classroom .academy-course-progress{background:#f8f7fd;border:1px solid #ebe8fa;padding:14px;border-radius:10px;margin-bottom:20px}
+#classroom .academy-course-progress-top{display:flex;justify-content:space-between;align-items:center;gap:12px}
+#classroom .academy-course-progress-top span{font-size:12px;font-weight:700;color:#414A65}
+#classroom .academy-course-progress-count{line-height:1.5}
+#classroom .lesson-nav button{transition:background .12s,border-color .12s}
+#classroom .lesson-nav button:hover:not([aria-pressed=true]){background:#e8e4fb;border-color:#aaa0e6}
+#classroom .lesson-nav button:focus-visible,#classroom .academy-course-picker select:focus-visible{outline:3px solid #49C9E8;outline-offset:3px}
+#classroom #course-completion{padding-top:6px}
+@media(max-width:550px){.academy-member-gate.is-approved{padding:15px}.academy-member-gate.is-approved .academy-member-gate-actions{width:auto}}
+@media(prefers-reduced-motion:reduce){#classroom .lesson-nav button{transition:none}}
