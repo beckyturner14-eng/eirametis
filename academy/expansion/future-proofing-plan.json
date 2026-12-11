@@ -1,0 +1,71 @@
+{
+  "discipline": "Future-proofing",
+  "slug": "future-proofing",
+  "description": "Design resilient, adaptable content, platforms and governance that can respond to changing needs and technology.",
+  "existing": {
+    "future-foundations": "Defining future-proofing without predicting everything|Distinguishing adaptability from permanence|Identifying volatile assumptions|Mapping business and technology dependencies|Testing scenarios with stakeholders|Designing reversible decisions|Maintaining optionality|Balancing resilience and cost|Defining useful leading indicators|Future-readiness assessment workshop",
+    "future-content": "Identifying durable and volatile content|Writing content with explicit applicability|Designing review triggers for changing guidance|Managing provenance and ownership|Separating reusable concepts from examples|Supporting multiple channels responsibly|Reducing duplication and drift|Recording content decisions and dependencies|Evaluating content portability|Long-term content stewardship plan",
+    "future-modular": "Identifying reusable content components|Defining component boundaries|Designing single-source content workflows|Managing shared warning and prerequisite modules|Tracking reuse dependencies|Supporting controlled variants|Reviewing change impact across channels|Testing reused content in context|Avoiding over-fragmentation|Modular content migration exercise",
+    "future-ai-content": "Structuring trusted source information for retrieval|Defining helpful metadata and ownership|Distinguishing generated answers from source content|Managing content freshness and versioning|Testing grounded retrieval questions|Controlling sensitive content access|Designing citations and traceability|Identifying hallucination risks|Planning AI content quality evaluations|AI-readiness content improvement plan",
+    "future-systems": "Mapping modular system components|Documenting interfaces and dependencies|Understanding coupling and change costs|Evaluating maintainability and observability|Planning service ownership|Assessing supplier concentration risk|Designing replacement boundaries|Testing failure and recovery|Balancing build and buy decisions|System adaptability review",
+    "future-interoperability": "Assessing data portability and export formats|Evaluating open standards and contracts|Avoiding proprietary metadata dependencies|Designing documented API interfaces|Planning identity and permission transfer|Testing compatibility after changes|Reviewing integration lock-in costs|Defining supplier exit requirements|Validating replacement options|Interoperability procurement checklist",
+    "future-migration": "Scoping systems and content for migration|Auditing dependencies and data quality|Planning mapping and transformations|Managing permissions and confidentiality|Defining migration acceptance criteria|Dry runs and reconciliation testing|Designing cutover and rollback|Handling communication and training|Decommissioning safely|Post-migration validation and monitoring",
+    "future-strategy": "Defining strategic assumptions and time horizons|Building credible change scenarios|Testing capabilities against uncertainty|Balancing investment and optionality|Setting architecture and governance principles|Identifying technology watch indicators|Planning decision review checkpoints|Engaging affected stakeholders|Measuring adaptation without speculation|Future-proofing strategy board review"
+  },
+  "newCourses": [
+    [
+      "future-scenarios",
+      "Scenario Planning and Strategic Foresight",
+      "Advanced",
+      "Explore plausible developments and adapt decisions without pretending to predict the future.",
+      "consultancy-roadmap.html",
+      "Strategic foresight",
+      "Framing a decision under uncertainty|Identifying signals and driving forces|Distinguishing trends from assumptions|Developing plausible scenario axes|Writing contrasting future scenarios|Testing a strategy against scenarios|Identifying robust and reversible choices|Defining early warning indicators|Running a scenario planning workshop|Presenting adaptive strategy recommendations"
+    ],
+    [
+      "future-resilience",
+      "Business Resilience and Knowledge Continuity",
+      "Intermediate",
+      "Prepare people, information and operations for disruptions and staff changes.",
+      "publication-knowledge-continuity.html",
+      "Operational resilience",
+      "Mapping business critical services|Identifying single-person dependencies|Assessing information recovery needs|Planning knowledge transfer and cover|Designing continuity playbooks|Testing communication during disruption|Prioritising recovery and fallback work|Running a tabletop simulation|Capturing lessons from incidents|Reviewing resilience readiness"
+    ],
+    [
+      "future-portability",
+      "Data Portability and Platform Exit Planning",
+      "Advanced",
+      "Design practical routes to change vendors, migrate content and retain information value.",
+      "hub-framework-architecture.html",
+      "Portability and exit",
+      "Understanding data and content lock-in|Auditing platform exports and formats|Planning metadata portability|Documenting identity and access migration|Checking API and integration dependencies|Planning knowledge asset extraction|Estimating exit effort and risk|Designing parallel-run checks|Validating a replacement platform|Creating a supplier exit playbook"
+    ],
+    [
+      "future-ai-change",
+      "Evolving AI Systems and Knowledge Readiness",
+      "Advanced",
+      "Prepare knowledge services for changes in AI tools, evaluation and oversight requirements.",
+      "hub-article-ai-trust.html",
+      "Evolving technology",
+      "Reviewing AI capability changes critically|Avoiding model-specific content assumptions|Maintaining source quality and structure|Planning evaluation portability|Managing access and source traceability|Monitoring evolving system dependencies|Testing model or provider changes|Updating human oversight arrangements|Managing prompts and agent tool contracts|AI service change readiness workshop"
+    ],
+    [
+      "future-innovation",
+      "Continuous Improvement and Innovation Systems",
+      "Intermediate",
+      "Turn uncertainty into learning, experiments and practical improvements.",
+      "hub-framework-maturity.html",
+      "Adaptation and improvement",
+      "Building a culture of evidence and learning|Collecting useful improvement opportunities|Prioritising experiments by risk and value|Designing small controlled pilots|Defining measurable learning outcomes|Running feedback loops with users|Documenting and spreading valid lessons|Stopping or pivoting weak ideas|Scaling successful improvements responsibly|Quarterly innovation portfolio review"
+    ],
+    [
+      "future-governance",
+      "Adaptive Governance and Technology Roadmaps",
+      "Advanced",
+      "Govern evolving systems and content through reviewable decisions and resilient roadmaps.",
+      "hub-framework-governance.html",
+      "Adaptive stewardship",
+      "Setting adaptable design and governance principles|Creating a technology and content roadmap|Planning architecture review checkpoints|Assessing risk and accumulated technical debt|Updating decision records after change|Reviewing supplier and platform dependencies|Defining trigger-based review schedules|Linking strategy to operational ownership|Measuring resilience and adaptability|Annual future-readiness governance review"
+    ]
+  ]
+}
