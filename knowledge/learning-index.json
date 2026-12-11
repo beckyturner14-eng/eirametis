@@ -7,7 +7,8 @@
     "level": "Foundation",
     "related": "hub-framework-lifecycle.html",
     "lessonCount": 7,
-    "preview": true
+    "preview": true,
+    "courseOrder": 3
   },
   {
     "id": "ai",
@@ -17,7 +18,8 @@
     "level": "Foundation",
     "related": "hub-framework-readiness.html",
     "lessonCount": 3,
-    "preview": false
+    "preview": false,
+    "courseOrder": 1
   },
   {
     "id": "people",
@@ -27,7 +29,8 @@
     "level": "Foundation",
     "related": "hub-article-human.html",
     "lessonCount": 3,
-    "preview": false
+    "preview": false,
+    "courseOrder": 1
   },
   {
     "id": "content",
@@ -37,7 +40,8 @@
     "level": "Foundation",
     "related": "hub-guide-audit.html",
     "lessonCount": 4,
-    "preview": false
+    "preview": false,
+    "courseOrder": 6
   },
   {
     "id": "sop",
@@ -47,7 +51,8 @@
     "level": "Intermediate",
     "related": "hub-guide-audit.html",
     "lessonCount": 4,
-    "preview": false
+    "preview": false,
+    "courseOrder": 7
   },
   {
     "id": "architecture",
@@ -57,7 +62,8 @@
     "level": "Intermediate",
     "related": "hub-guide-taxonomy.html",
     "lessonCount": 4,
-    "preview": false
+    "preview": false,
+    "courseOrder": 1
   },
   {
     "id": "graph",
@@ -67,7 +73,8 @@
     "level": "Advanced",
     "related": "service-ai-3.html",
     "lessonCount": 4,
-    "preview": false
+    "preview": false,
+    "courseOrder": 2
   },
   {
     "id": "governance",
@@ -77,7 +84,8 @@
     "level": "Intermediate",
     "related": "hub-framework-governance.html",
     "lessonCount": 4,
-    "preview": false
+    "preview": false,
+    "courseOrder": 1
   },
   {
     "id": "search",
@@ -87,7 +95,8 @@
     "level": "Intermediate",
     "related": "service-ai-2.html",
     "lessonCount": 4,
-    "preview": false
+    "preview": false,
+    "courseOrder": 1
   },
   {
     "id": "rag",
@@ -97,7 +106,8 @@
     "level": "Advanced",
     "related": "service-ai-1.html",
     "lessonCount": 4,
-    "preview": false
+    "preview": false,
+    "courseOrder": 3
   },
   {
     "id": "agents",
@@ -107,7 +117,8 @@
     "level": "Advanced",
     "related": "service-ai-5.html",
     "lessonCount": 4,
-    "preview": false
+    "preview": false,
+    "courseOrder": 4
   },
   {
     "id": "api",
@@ -117,7 +128,8 @@
     "level": "Intermediate",
     "related": "intelligence-explorer.html",
     "lessonCount": 4,
-    "preview": false
+    "preview": false,
+    "courseOrder": 1
   },
   {
     "id": "webhooks",
@@ -127,7 +139,8 @@
     "level": "Advanced",
     "related": "intelligence-explorer.html",
     "lessonCount": 4,
-    "preview": false
+    "preview": false,
+    "courseOrder": 2
   },
   {
     "id": "prompt",
@@ -137,7 +150,8 @@
     "level": "Intermediate",
     "related": "service-ai-8.html",
     "lessonCount": 4,
-    "preview": false
+    "preview": false,
+    "courseOrder": 2
   },
   {
     "id": "strategy",
@@ -147,7 +161,8 @@
     "level": "Intermediate",
     "related": "consultancy-methodology.html",
     "lessonCount": 4,
-    "preview": false
+    "preview": false,
+    "courseOrder": 6
   },
   {
     "id": "knowledge-basics",
@@ -157,7 +172,8 @@
     "level": "Foundation",
     "related": "hub-framework-lifecycle.html",
     "lessonCount": 4,
-    "preview": true
+    "preview": true,
+    "courseOrder": 1
   },
   {
     "id": "data-information",
@@ -167,7 +183,8 @@
     "level": "Foundation",
     "related": "hub-framework-lifecycle.html",
     "lessonCount": 4,
-    "preview": false
+    "preview": false,
+    "courseOrder": 4
   },
   {
     "id": "knowledge-types",
@@ -177,7 +194,8 @@
     "level": "Foundation",
     "related": "hub-framework-lifecycle.html",
     "lessonCount": 4,
-    "preview": false
+    "preview": false,
+    "courseOrder": 5
   },
   {
     "id": "km-practice",
@@ -187,7 +205,8 @@
     "level": "Foundation",
     "related": "knowledge-hub.html",
     "lessonCount": 7,
-    "preview": true
+    "preview": true,
+    "courseOrder": 2
   },
   {
     "id": "pm-foundations",
@@ -197,7 +216,8 @@
     "level": "Foundation",
     "related": "knowledge-hub.html",
     "lessonCount": 3,
-    "preview": false
+    "preview": false,
+    "courseOrder": 1
   },
   {
     "id": "pm-planning",
@@ -207,7 +227,8 @@
     "level": "Intermediate",
     "related": "knowledge-hub.html",
     "lessonCount": 3,
-    "preview": false
+    "preview": false,
+    "courseOrder": 2
   },
   {
     "id": "pm-agile",
@@ -217,7 +238,8 @@
     "level": "Intermediate",
     "related": "knowledge-hub.html",
     "lessonCount": 3,
-    "preview": false
+    "preview": false,
+    "courseOrder": 3
   },
   {
     "id": "pm-stakeholders",
@@ -227,7 +249,8 @@
     "level": "Intermediate",
     "related": "knowledge-hub.html",
     "lessonCount": 3,
-    "preview": false
+    "preview": false,
+    "courseOrder": 4
   },
   {
     "id": "key-role",
@@ -237,7 +260,8 @@
     "level": "Foundation",
     "related": "knowledge-hub.html",
     "lessonCount": 3,
-    "preview": false
+    "preview": false,
+    "courseOrder": 1
   },
   {
     "id": "key-uat",
@@ -247,7 +271,8 @@
     "level": "Intermediate",
     "related": "knowledge-hub.html",
     "lessonCount": 3,
-    "preview": false
+    "preview": false,
+    "courseOrder": 7
   },
   {
     "id": "key-training",
@@ -257,7 +282,8 @@
     "level": "Intermediate",
     "related": "knowledge-hub.html",
     "lessonCount": 3,
-    "preview": false
+    "preview": false,
+    "courseOrder": 10
   },
   {
     "id": "key-release",
@@ -267,7 +293,8 @@
     "level": "Intermediate",
     "related": "knowledge-hub.html",
     "lessonCount": 3,
-    "preview": false
+    "preview": false,
+    "courseOrder": 12
   },
   {
     "id": "content-types",
@@ -277,7 +304,8 @@
     "level": "Foundation",
     "related": "hub-guide-audit.html",
     "lessonCount": 2,
-    "preview": false
+    "preview": false,
+    "courseOrder": 1
   },
   {
     "id": "content-audience",
@@ -287,7 +315,8 @@
     "level": "Foundation",
     "related": "hub-guide-audit.html",
     "lessonCount": 2,
-    "preview": false
+    "preview": false,
+    "courseOrder": 2
   },
   {
     "id": "content-micro",
@@ -297,7 +326,8 @@
     "level": "Intermediate",
     "related": "hub-guide-audit.html",
     "lessonCount": 2,
-    "preview": false
+    "preview": false,
+    "courseOrder": 4
   },
   {
     "id": "content-plain",
@@ -307,7 +337,8 @@
     "level": "Foundation",
     "related": "hub-guide-audit.html",
     "lessonCount": 2,
-    "preview": false
+    "preview": false,
+    "courseOrder": 3
   },
   {
     "id": "content-technical",
@@ -317,7 +348,8 @@
     "level": "Intermediate",
     "related": "hub-guide-audit.html",
     "lessonCount": 2,
-    "preview": false
+    "preview": false,
+    "courseOrder": 5
   },
   {
     "id": "future-foundations",
@@ -327,7 +359,8 @@
     "level": "Foundation",
     "related": "knowledge-hub.html",
     "lessonCount": 2,
-    "preview": false
+    "preview": false,
+    "courseOrder": 1
   },
   {
     "id": "future-content",
@@ -337,7 +370,8 @@
     "level": "Foundation",
     "related": "knowledge-hub.html",
     "lessonCount": 2,
-    "preview": false
+    "preview": false,
+    "courseOrder": 2
   },
   {
     "id": "future-modular",
@@ -347,7 +381,8 @@
     "level": "Intermediate",
     "related": "knowledge-hub.html",
     "lessonCount": 2,
-    "preview": false
+    "preview": false,
+    "courseOrder": 3
   },
   {
     "id": "future-ai-content",
@@ -357,7 +392,8 @@
     "level": "Intermediate",
     "related": "knowledge-hub.html",
     "lessonCount": 2,
-    "preview": false
+    "preview": false,
+    "courseOrder": 4
   },
   {
     "id": "future-systems",
@@ -367,7 +403,8 @@
     "level": "Intermediate",
     "related": "knowledge-hub.html",
     "lessonCount": 2,
-    "preview": false
+    "preview": false,
+    "courseOrder": 5
   },
   {
     "id": "future-interoperability",
@@ -377,7 +414,8 @@
     "level": "Intermediate",
     "related": "knowledge-hub.html",
     "lessonCount": 2,
-    "preview": false
+    "preview": false,
+    "courseOrder": 6
   },
   {
     "id": "future-migration",
@@ -387,7 +425,8 @@
     "level": "Advanced",
     "related": "knowledge-hub.html",
     "lessonCount": 2,
-    "preview": false
+    "preview": false,
+    "courseOrder": 7
   },
   {
     "id": "future-strategy",
@@ -397,7 +436,8 @@
     "level": "Advanced",
     "related": "knowledge-hub.html",
     "lessonCount": 2,
-    "preview": false
+    "preview": false,
+    "courseOrder": 8
   },
   {
     "id": "key-process",
@@ -407,7 +447,8 @@
     "level": "Foundation",
     "related": "knowledge-hub.html",
     "lessonCount": 2,
-    "preview": false
+    "preview": false,
+    "courseOrder": 2
   },
   {
     "id": "key-requirements",
@@ -417,7 +458,8 @@
     "level": "Intermediate",
     "related": "knowledge-hub.html",
     "lessonCount": 2,
-    "preview": false
+    "preview": false,
+    "courseOrder": 4
   },
   {
     "id": "key-data",
@@ -427,7 +469,8 @@
     "level": "Intermediate",
     "related": "knowledge-hub.html",
     "lessonCount": 2,
-    "preview": false
+    "preview": false,
+    "courseOrder": 5
   },
   {
     "id": "key-config",
@@ -437,7 +480,8 @@
     "level": "Intermediate",
     "related": "knowledge-hub.html",
     "lessonCount": 2,
-    "preview": false
+    "preview": false,
+    "courseOrder": 6
   },
   {
     "id": "key-test-design",
@@ -447,7 +491,8 @@
     "level": "Intermediate",
     "related": "knowledge-hub.html",
     "lessonCount": 2,
-    "preview": false
+    "preview": false,
+    "courseOrder": 8
   },
   {
     "id": "key-documentation",
@@ -457,7 +502,8 @@
     "level": "Intermediate",
     "related": "knowledge-hub.html",
     "lessonCount": 2,
-    "preview": false
+    "preview": false,
+    "courseOrder": 9
   },
   {
     "id": "key-support",
@@ -467,7 +513,8 @@
     "level": "Intermediate",
     "related": "knowledge-hub.html",
     "lessonCount": 2,
-    "preview": false
+    "preview": false,
+    "courseOrder": 11
   },
   {
     "id": "key-access",
@@ -477,7 +524,8 @@
     "level": "Foundation",
     "related": "knowledge-hub.html",
     "lessonCount": 2,
-    "preview": false
+    "preview": false,
+    "courseOrder": 3
   },
   {
     "id": "key-adoption",
@@ -487,7 +535,8 @@
     "level": "Intermediate",
     "related": "knowledge-hub.html",
     "lessonCount": 2,
-    "preview": false
+    "preview": false,
+    "courseOrder": 13
   },
   {
     "id": "key-network",
@@ -497,6 +546,7 @@
     "level": "Advanced",
     "related": "knowledge-hub.html",
     "lessonCount": 2,
-    "preview": false
+    "preview": false,
+    "courseOrder": 14
   }
 ]
