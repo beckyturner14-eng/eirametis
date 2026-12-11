@@ -1,0 +1,1394 @@
+{
+  "version": 1,
+  "updated": "2026-12-11",
+  "summary": "Public syllabus: 14 member-only Key User Training courses with original topics preserved and ten additional lesson outlines per course. Detailed protected lessons, quizzes, answer keys and media are not published in this file.",
+  "deliveryModel": "Case-based learning with business system simulations, guided exercises, evidence and portfolio deliverables.",
+  "courses": [
+    {
+      "id": "key-role",
+      "title": "Key User Foundations and Responsibilities",
+      "discipline": "Key user training",
+      "level": "Foundation",
+      "access": "member",
+      "courseOrder": 1,
+      "description": "The key user role · Business process knowledge · Support and escalation",
+      "existingLessonCount": 3,
+      "lessonCount": 13,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "The key user role",
+          "outcome": "Explain the key decisions and responsibilities involved in the key user role.",
+          "exerciseBrief": "Define role boundaries for a fictional system.",
+          "origin": "existing"
+        },
+        {
+          "number": 2,
+          "title": "Business process knowledge",
+          "outcome": "Explain the key decisions and responsibilities involved in business process knowledge.",
+          "exerciseBrief": "Map a purchase request process.",
+          "origin": "existing"
+        },
+        {
+          "number": 3,
+          "title": "Support and escalation",
+          "outcome": "Explain the key decisions and responsibilities involved in support and escalation.",
+          "exerciseBrief": "Classify three support requests.",
+          "origin": "existing"
+        },
+        {
+          "number": 4,
+          "title": "Key User Competency and Confidence Assessment",
+          "outcome": "Demonstrate the practical steps, appropriate boundaries and business checks needed for key user competency and confidence assessment in a Noventra Technologies system rollout.",
+          "exerciseBrief": "Apply key user competency and confidence assessment to a fictional Noventra business scenario; prepare a short evidence record, checklist, process decision or communication sample for peer review.",
+          "origin": "new"
+        },
+        {
+          "number": 5,
+          "title": "Understanding Project Phases and Key User Involvement",
+          "outcome": "Demonstrate the practical steps, appropriate boundaries and business checks needed for understanding project phases and key user involvement in a Noventra Technologies system rollout.",
+          "exerciseBrief": "Apply understanding project phases and key user involvement to a fictional Noventra business scenario; prepare a short evidence record, checklist, process decision or communication sample for peer review.",
+          "origin": "new"
+        },
+        {
+          "number": 6,
+          "title": "RACI, Accountability and Decision Rights",
+          "outcome": "Demonstrate the practical steps, appropriate boundaries and business checks needed for raci, accountability and decision rights in a Noventra Technologies system rollout.",
+          "exerciseBrief": "Apply raci, accountability and decision rights to a fictional Noventra business scenario; prepare a short evidence record, checklist, process decision or communication sample for peer review.",
+          "origin": "new"
+        },
+        {
+          "number": 7,
+          "title": "Communicating with Process Owners and Product Teams",
+          "outcome": "Demonstrate the practical steps, appropriate boundaries and business checks needed for communicating with process owners and product teams in a Noventra Technologies system rollout.",
+          "exerciseBrief": "Apply communicating with process owners and product teams to a fictional Noventra business scenario; prepare a short evidence record, checklist, process decision or communication sample for peer review.",
+          "origin": "new"
+        },
+        {
+          "number": 8,
+          "title": "Gathering End-User Questions and Feedback",
+          "outcome": "Demonstrate the practical steps, appropriate boundaries and business checks needed for gathering end-user questions and feedback in a Noventra Technologies system rollout.",
+          "exerciseBrief": "Apply gathering end-user questions and feedback to a fictional Noventra business scenario; prepare a short evidence record, checklist, process decision or communication sample for peer review.",
+          "origin": "new"
+        },
+        {
+          "number": 9,
+          "title": "Managing Time and Workload During Projects",
+          "outcome": "Demonstrate the practical steps, appropriate boundaries and business checks needed for managing time and workload during projects in a Noventra Technologies system rollout.",
+          "exerciseBrief": "Apply managing time and workload during projects to a fictional Noventra business scenario; prepare a short evidence record, checklist, process decision or communication sample for peer review.",
+          "origin": "new"
+        },
+        {
+          "number": 10,
+          "title": "Handling Incidents, Changes and Service Requests",
+          "outcome": "Demonstrate the practical steps, appropriate boundaries and business checks needed for handling incidents, changes and service requests in a Noventra Technologies system rollout.",
+          "exerciseBrief": "Apply handling incidents, changes and service requests to a fictional Noventra business scenario; prepare a short evidence record, checklist, process decision or communication sample for peer review.",
+          "origin": "new"
+        },
+        {
+          "number": 11,
+          "title": "Using Knowledge Articles and Support Runbooks",
+          "outcome": "Demonstrate the practical steps, appropriate boundaries and business checks needed for using knowledge articles and support runbooks in a Noventra Technologies system rollout.",
+          "exerciseBrief": "Apply using knowledge articles and support runbooks to a fictional Noventra business scenario; prepare a short evidence record, checklist, process decision or communication sample for peer review.",
+          "origin": "new"
+        },
+        {
+          "number": 12,
+          "title": "Facilitating Workshops and Clarifying Decisions",
+          "outcome": "Demonstrate the practical steps, appropriate boundaries and business checks needed for facilitating workshops and clarifying decisions in a Noventra Technologies system rollout.",
+          "exerciseBrief": "Apply facilitating workshops and clarifying decisions to a fictional Noventra business scenario; prepare a short evidence record, checklist, process decision or communication sample for peer review.",
+          "origin": "new"
+        },
+        {
+          "number": 13,
+          "title": "Preparing the Key User Handover and Role Portfolio",
+          "outcome": "Demonstrate the practical steps, appropriate boundaries and business checks needed for preparing the key user handover and role portfolio in a Noventra Technologies system rollout.",
+          "exerciseBrief": "Apply preparing the key user handover and role portfolio to a fictional Noventra business scenario; prepare a short evidence record, checklist, process decision or communication sample for peer review.",
+          "origin": "new"
+        }
+      ]
+    },
+    {
+      "id": "key-process",
+      "title": "Business Process Mapping for Key Users",
+      "discipline": "Key user training",
+      "level": "Foundation",
+      "access": "member",
+      "courseOrder": 2,
+      "description": "Process mapping · Process exceptions",
+      "existingLessonCount": 2,
+      "lessonCount": 12,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "Process mapping",
+          "outcome": "Explain the key decisions and responsibilities involved in process mapping.",
+          "exerciseBrief": "Map a purchase request from submission to approval.",
+          "origin": "existing"
+        },
+        {
+          "number": 2,
+          "title": "Process exceptions",
+          "outcome": "Explain the key decisions and responsibilities involved in process exceptions.",
+          "exerciseBrief": "Map a rejected request.",
+          "origin": "existing"
+        },
+        {
+          "number": 3,
+          "title": "Understanding As-Is and To-Be Processes",
+          "outcome": "Demonstrate the practical steps, appropriate boundaries and business checks needed for understanding as-is and to-be processes in a Noventra Technologies system rollout.",
+          "exerciseBrief": "Apply understanding as-is and to-be processes to a fictional Noventra business scenario; prepare a short evidence record, checklist, process decision or communication sample for peer review.",
+          "origin": "new"
+        },
+        {
+          "number": 4,
+          "title": "Defining Process Boundaries and Triggers",
+          "outcome": "Demonstrate the practical steps, appropriate boundaries and business checks needed for defining process boundaries and triggers in a Noventra Technologies system rollout.",
+          "exerciseBrief": "Apply defining process boundaries and triggers to a fictional Noventra business scenario; prepare a short evidence record, checklist, process decision or communication sample for peer review.",
+          "origin": "new"
+        },
+        {
+          "number": 5,
+          "title": "Identifying Process Roles and Swimlanes",
+          "outcome": "Demonstrate the practical steps, appropriate boundaries and business checks needed for identifying process roles and swimlanes in a Noventra Technologies system rollout.",
+          "exerciseBrief": "Apply identifying process roles and swimlanes to a fictional Noventra business scenario; prepare a short evidence record, checklist, process decision or communication sample for peer review.",
+          "origin": "new"
+        },
+        {
+          "number": 6,
+          "title": "Documenting Systems, Inputs and Outputs",
+          "outcome": "Demonstrate the practical steps, appropriate boundaries and business checks needed for documenting systems, inputs and outputs in a Noventra Technologies system rollout.",
+          "exerciseBrief": "Apply documenting systems, inputs and outputs to a fictional Noventra business scenario; prepare a short evidence record, checklist, process decision or communication sample for peer review.",
+          "origin": "new"
+        },
+        {
+          "number": 7,
+          "title": "Capturing Decisions, Exceptions and Escalation Paths",
+          "outcome": "Demonstrate the practical steps, appropriate boundaries and business checks needed for capturing decisions, exceptions and escalation paths in a Noventra Technologies system rollout.",
+          "exerciseBrief": "Apply capturing decisions, exceptions and escalation paths to a fictional Noventra business scenario; prepare a short evidence record, checklist, process decision or communication sample for peer review.",
+          "origin": "new"
+        },
+        {
+          "number": 8,
+          "title": "Finding Bottlenecks and Rework",
+          "outcome": "Demonstrate the practical steps, appropriate boundaries and business checks needed for finding bottlenecks and rework in a Noventra Technologies system rollout.",
+          "exerciseBrief": "Apply finding bottlenecks and rework to a fictional Noventra business scenario; prepare a short evidence record, checklist, process decision or communication sample for peer review.",
+          "origin": "new"
+        },
+        {
+          "number": 9,
+          "title": "Validating Maps with Process Owners",
+          "outcome": "Demonstrate the practical steps, appropriate boundaries and business checks needed for validating maps with process owners in a Noventra Technologies system rollout.",
+          "exerciseBrief": "Apply validating maps with process owners to a fictional Noventra business scenario; prepare a short evidence record, checklist, process decision or communication sample for peer review.",
+          "origin": "new"
+        },
+        {
+          "number": 10,
+          "title": "Comparing Current and Future State",
+          "outcome": "Demonstrate the practical steps, appropriate boundaries and business checks needed for comparing current and future state in a Noventra Technologies system rollout.",
+          "exerciseBrief": "Apply comparing current and future state to a fictional Noventra business scenario; prepare a short evidence record, checklist, process decision or communication sample for peer review.",
+          "origin": "new"
+        },
+        {
+          "number": 11,
+          "title": "Managing Process Versions and Change Impact",
+          "outcome": "Demonstrate the practical steps, appropriate boundaries and business checks needed for managing process versions and change impact in a Noventra Technologies system rollout.",
+          "exerciseBrief": "Apply managing process versions and change impact to a fictional Noventra business scenario; prepare a short evidence record, checklist, process decision or communication sample for peer review.",
+          "origin": "new"
+        },
+        {
+          "number": 12,
+          "title": "Process Mapping Workshop and Peer Review",
+          "outcome": "Demonstrate the practical steps, appropriate boundaries and business checks needed for process mapping workshop and peer review in a Noventra Technologies system rollout.",
+          "exerciseBrief": "Apply process mapping workshop and peer review to a fictional Noventra business scenario; prepare a short evidence record, checklist, process decision or communication sample for peer review.",
+          "origin": "new"
+        }
+      ]
+    },
+    {
+      "id": "key-access",
+      "title": "Roles, Permissions and System Security",
+      "discipline": "Key user training",
+      "level": "Foundation",
+      "access": "member",
+      "courseOrder": 3,
+      "description": "Role-based access · Access governance",
+      "existingLessonCount": 2,
+      "lessonCount": 12,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "Role-based access",
+          "outcome": "Explain the key decisions and responsibilities involved in role-based access.",
+          "exerciseBrief": "Map permissions for three fictional roles.",
+          "origin": "existing"
+        },
+        {
+          "number": 2,
+          "title": "Access governance",
+          "outcome": "Explain the key decisions and responsibilities involved in access governance.",
+          "exerciseBrief": "Design an access review checklist.",
+          "origin": "existing"
+        },
+        {
+          "number": 3,
+          "title": "Understanding Identity and Access Management",
+          "outcome": "Demonstrate the practical steps, appropriate boundaries and business checks needed for understanding identity and access management in a Noventra Technologies system rollout.",
+          "exerciseBrief": "Apply understanding identity and access management to a fictional Noventra business scenario; prepare a short evidence record, checklist, process decision or communication sample for peer review.",
+          "origin": "new"
+        },
+        {
+          "number": 4,
+          "title": "Building a Role-to-Permission Matrix",
+          "outcome": "Demonstrate the practical steps, appropriate boundaries and business checks needed for building a role-to-permission matrix in a Noventra Technologies system rollout.",
+          "exerciseBrief": "Apply building a role-to-permission matrix to a fictional Noventra business scenario; prepare a short evidence record, checklist, process decision or communication sample for peer review.",
+          "origin": "new"
+        },
+        {
+          "number": 5,
+          "title": "Recognising Segregation-of-Duties Conflicts",
+          "outcome": "Demonstrate the practical steps, appropriate boundaries and business checks needed for recognising segregation-of-duties conflicts in a Noventra Technologies system rollout.",
+          "exerciseBrief": "Apply recognising segregation-of-duties conflicts to a fictional Noventra business scenario; prepare a short evidence record, checklist, process decision or communication sample for peer review.",
+          "origin": "new"
+        },
+        {
+          "number": 6,
+          "title": "Preparing New Joiner and Leaver Access",
+          "outcome": "Demonstrate the practical steps, appropriate boundaries and business checks needed for preparing new joiner and leaver access in a Noventra Technologies system rollout.",
+          "exerciseBrief": "Apply preparing new joiner and leaver access to a fictional Noventra business scenario; prepare a short evidence record, checklist, process decision or communication sample for peer review.",
+          "origin": "new"
+        },
+        {
+          "number": 7,
+          "title": "Handling Temporary and Emergency Access",
+          "outcome": "Demonstrate the practical steps, appropriate boundaries and business checks needed for handling temporary and emergency access in a Noventra Technologies system rollout.",
+          "exerciseBrief": "Apply handling temporary and emergency access to a fictional Noventra business scenario; prepare a short evidence record, checklist, process decision or communication sample for peer review.",
+          "origin": "new"
+        },
+        {
+          "number": 8,
+          "title": "Testing Role Permissions Safely",
+          "outcome": "Demonstrate the practical steps, appropriate boundaries and business checks needed for testing role permissions safely in a Noventra Technologies system rollout.",
+          "exerciseBrief": "Apply testing role permissions safely to a fictional Noventra business scenario; prepare a short evidence record, checklist, process decision or communication sample for peer review.",
+          "origin": "new"
+        },
+        {
+          "number": 9,
+          "title": "Identifying Sensitive Data and Approved Sharing",
+          "outcome": "Demonstrate the practical steps, appropriate boundaries and business checks needed for identifying sensitive data and approved sharing in a Noventra Technologies system rollout.",
+          "exerciseBrief": "Apply identifying sensitive data and approved sharing to a fictional Noventra business scenario; prepare a short evidence record, checklist, process decision or communication sample for peer review.",
+          "origin": "new"
+        },
+        {
+          "number": 10,
+          "title": "Recognising Suspicious Access and Reporting Concerns",
+          "outcome": "Demonstrate the practical steps, appropriate boundaries and business checks needed for recognising suspicious access and reporting concerns in a Noventra Technologies system rollout.",
+          "exerciseBrief": "Apply recognising suspicious access and reporting concerns to a fictional Noventra business scenario; prepare a short evidence record, checklist, process decision or communication sample for peer review.",
+          "origin": "new"
+        },
+        {
+          "number": 11,
+          "title": "Reviewing Access Recertification Evidence",
+          "outcome": "Demonstrate the practical steps, appropriate boundaries and business checks needed for reviewing access recertification evidence in a Noventra Technologies system rollout.",
+          "exerciseBrief": "Apply reviewing access recertification evidence to a fictional Noventra business scenario; prepare a short evidence record, checklist, process decision or communication sample for peer review.",
+          "origin": "new"
+        },
+        {
+          "number": 12,
+          "title": "Responding to Access-Related Support Tickets",
+          "outcome": "Demonstrate the practical steps, appropriate boundaries and business checks needed for responding to access-related support tickets in a Noventra Technologies system rollout.",
+          "exerciseBrief": "Apply responding to access-related support tickets to a fictional Noventra business scenario; prepare a short evidence record, checklist, process decision or communication sample for peer review.",
+          "origin": "new"
+        }
+      ]
+    },
+    {
+      "id": "key-requirements",
+      "title": "Business Requirements and Fit-Gap Analysis",
+      "discipline": "Key user training",
+      "level": "Intermediate",
+      "access": "member",
+      "courseOrder": 4,
+      "description": "Requirements · Fit-gap analysis",
+      "existingLessonCount": 2,
+      "lessonCount": 12,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "Requirements",
+          "outcome": "Explain the key decisions and responsibilities involved in requirements.",
+          "exerciseBrief": "Write a requirement for an approval workflow.",
+          "origin": "existing"
+        },
+        {
+          "number": 2,
+          "title": "Fit-gap analysis",
+          "outcome": "Explain the key decisions and responsibilities involved in fit-gap analysis.",
+          "exerciseBrief": "Classify three fictional gaps.",
+          "origin": "existing"
+        },
+        {
+          "number": 3,
+          "title": "Distinguishing Business Needs from Proposed Solutions",
+          "outcome": "Demonstrate the practical steps, appropriate boundaries and business checks needed for distinguishing business needs from proposed solutions in a Noventra Technologies system rollout.",
+          "exerciseBrief": "Apply distinguishing business needs from proposed solutions to a fictional Noventra business scenario; prepare a short evidence record, checklist, process decision or communication sample for peer review.",
+          "origin": "new"
+        },
+        {
+          "number": 4,
+          "title": "Gathering Evidence from User Journeys",
+          "outcome": "Demonstrate the practical steps, appropriate boundaries and business checks needed for gathering evidence from user journeys in a Noventra Technologies system rollout.",
+          "exerciseBrief": "Apply gathering evidence from user journeys to a fictional Noventra business scenario; prepare a short evidence record, checklist, process decision or communication sample for peer review.",
+          "origin": "new"
+        },
+        {
+          "number": 5,
+          "title": "Stakeholder Interview and Workshop Techniques",
+          "outcome": "Demonstrate the practical steps, appropriate boundaries and business checks needed for stakeholder interview and workshop techniques in a Noventra Technologies system rollout.",
+          "exerciseBrief": "Apply stakeholder interview and workshop techniques to a fictional Noventra business scenario; prepare a short evidence record, checklist, process decision or communication sample for peer review.",
+          "origin": "new"
+        },
+        {
+          "number": 6,
+          "title": "Writing User Stories and Use Cases",
+          "outcome": "Demonstrate the practical steps, appropriate boundaries and business checks needed for writing user stories and use cases in a Noventra Technologies system rollout.",
+          "exerciseBrief": "Apply writing user stories and use cases to a fictional Noventra business scenario; prepare a short evidence record, checklist, process decision or communication sample for peer review.",
+          "origin": "new"
+        },
+        {
+          "number": 7,
+          "title": "Documenting Business Rules and Exceptions",
+          "outcome": "Demonstrate the practical steps, appropriate boundaries and business checks needed for documenting business rules and exceptions in a Noventra Technologies system rollout.",
+          "exerciseBrief": "Apply documenting business rules and exceptions to a fictional Noventra business scenario; prepare a short evidence record, checklist, process decision or communication sample for peer review.",
+          "origin": "new"
+        },
+        {
+          "number": 8,
+          "title": "Defining Non-Functional Requirements",
+          "outcome": "Demonstrate the practical steps, appropriate boundaries and business checks needed for defining non-functional requirements in a Noventra Technologies system rollout.",
+          "exerciseBrief": "Apply defining non-functional requirements to a fictional Noventra business scenario; prepare a short evidence record, checklist, process decision or communication sample for peer review.",
+          "origin": "new"
+        },
+        {
+          "number": 9,
+          "title": "Prioritising Requirements by Risk and Value",
+          "outcome": "Demonstrate the practical steps, appropriate boundaries and business checks needed for prioritising requirements by risk and value in a Noventra Technologies system rollout.",
+          "exerciseBrief": "Apply prioritising requirements by risk and value to a fictional Noventra business scenario; prepare a short evidence record, checklist, process decision or communication sample for peer review.",
+          "origin": "new"
+        },
+        {
+          "number": 10,
+          "title": "Building Requirements Traceability",
+          "outcome": "Demonstrate the practical steps, appropriate boundaries and business checks needed for building requirements traceability in a Noventra Technologies system rollout.",
+          "exerciseBrief": "Apply building requirements traceability to a fictional Noventra business scenario; prepare a short evidence record, checklist, process decision or communication sample for peer review.",
+          "origin": "new"
+        },
+        {
+          "number": 11,
+          "title": "Handling Conflicting Stakeholder Requests",
+          "outcome": "Demonstrate the practical steps, appropriate boundaries and business checks needed for handling conflicting stakeholder requests in a Noventra Technologies system rollout.",
+          "exerciseBrief": "Apply handling conflicting stakeholder requests to a fictional Noventra business scenario; prepare a short evidence record, checklist, process decision or communication sample for peer review.",
+          "origin": "new"
+        },
+        {
+          "number": 12,
+          "title": "Reviewing Fit-Gap Options and Decision Records",
+          "outcome": "Demonstrate the practical steps, appropriate boundaries and business checks needed for reviewing fit-gap options and decision records in a Noventra Technologies system rollout.",
+          "exerciseBrief": "Apply reviewing fit-gap options and decision records to a fictional Noventra business scenario; prepare a short evidence record, checklist, process decision or communication sample for peer review.",
+          "origin": "new"
+        }
+      ]
+    },
+    {
+      "id": "key-data",
+      "title": "Master Data and Data Quality for Key Users",
+      "discipline": "Key user training",
+      "level": "Intermediate",
+      "access": "member",
+      "courseOrder": 5,
+      "description": "Master data · Data validation",
+      "existingLessonCount": 2,
+      "lessonCount": 12,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "Master data",
+          "outcome": "Explain the key decisions and responsibilities involved in master data.",
+          "exerciseBrief": "Define required fields for a fictional product record.",
+          "origin": "existing"
+        },
+        {
+          "number": 2,
+          "title": "Data validation",
+          "outcome": "Explain the key decisions and responsibilities involved in data validation.",
+          "exerciseBrief": "Design three validation checks.",
+          "origin": "existing"
+        },
+        {
+          "number": 3,
+          "title": "Distinguishing Master, Reference and Transaction Data",
+          "outcome": "Demonstrate the practical steps, appropriate boundaries and business checks needed for distinguishing master, reference and transaction data in a Noventra Technologies system rollout.",
+          "exerciseBrief": "Apply distinguishing master, reference and transaction data to a fictional Noventra business scenario; prepare a short evidence record, checklist, process decision or communication sample for peer review.",
+          "origin": "new"
+        },
+        {
+          "number": 4,
+          "title": "Understanding Business Data Ownership and Stewardship",
+          "outcome": "Demonstrate the practical steps, appropriate boundaries and business checks needed for understanding business data ownership and stewardship in a Noventra Technologies system rollout.",
+          "exerciseBrief": "Apply understanding business data ownership and stewardship to a fictional Noventra business scenario; prepare a short evidence record, checklist, process decision or communication sample for peer review.",
+          "origin": "new"
+        },
+        {
+          "number": 5,
+          "title": "Designing Clear Data Definitions and Dictionaries",
+          "outcome": "Demonstrate the practical steps, appropriate boundaries and business checks needed for designing clear data definitions and dictionaries in a Noventra Technologies system rollout.",
+          "exerciseBrief": "Apply designing clear data definitions and dictionaries to a fictional Noventra business scenario; prepare a short evidence record, checklist, process decision or communication sample for peer review.",
+          "origin": "new"
+        },
+        {
+          "number": 6,
+          "title": "Identifying Mandatory Fields and Validation Rules",
+          "outcome": "Demonstrate the practical steps, appropriate boundaries and business checks needed for identifying mandatory fields and validation rules in a Noventra Technologies system rollout.",
+          "exerciseBrief": "Apply identifying mandatory fields and validation rules to a fictional Noventra business scenario; prepare a short evidence record, checklist, process decision or communication sample for peer review.",
+          "origin": "new"
+        },
+        {
+          "number": 7,
+          "title": "Detecting Duplicate and Inconsistent Records",
+          "outcome": "Demonstrate the practical steps, appropriate boundaries and business checks needed for detecting duplicate and inconsistent records in a Noventra Technologies system rollout.",
+          "exerciseBrief": "Apply detecting duplicate and inconsistent records to a fictional Noventra business scenario; prepare a short evidence record, checklist, process decision or communication sample for peer review.",
+          "origin": "new"
+        },
+        {
+          "number": 8,
+          "title": "Preparing Data Cleansing and Exception Reports",
+          "outcome": "Demonstrate the practical steps, appropriate boundaries and business checks needed for preparing data cleansing and exception reports in a Noventra Technologies system rollout.",
+          "exerciseBrief": "Apply preparing data cleansing and exception reports to a fictional Noventra business scenario; prepare a short evidence record, checklist, process decision or communication sample for peer review.",
+          "origin": "new"
+        },
+        {
+          "number": 9,
+          "title": "Managing Data Migration and Mapping Assumptions",
+          "outcome": "Demonstrate the practical steps, appropriate boundaries and business checks needed for managing data migration and mapping assumptions in a Noventra Technologies system rollout.",
+          "exerciseBrief": "Apply managing data migration and mapping assumptions to a fictional Noventra business scenario; prepare a short evidence record, checklist, process decision or communication sample for peer review.",
+          "origin": "new"
+        },
+        {
+          "number": 10,
+          "title": "Working with Approved Test Data",
+          "outcome": "Demonstrate the practical steps, appropriate boundaries and business checks needed for working with approved test data in a Noventra Technologies system rollout.",
+          "exerciseBrief": "Apply working with approved test data to a fictional Noventra business scenario; prepare a short evidence record, checklist, process decision or communication sample for peer review.",
+          "origin": "new"
+        },
+        {
+          "number": 11,
+          "title": "Handling Sensitive Data and Privacy Requirements",
+          "outcome": "Demonstrate the practical steps, appropriate boundaries and business checks needed for handling sensitive data and privacy requirements in a Noventra Technologies system rollout.",
+          "exerciseBrief": "Apply handling sensitive data and privacy requirements to a fictional Noventra business scenario; prepare a short evidence record, checklist, process decision or communication sample for peer review.",
+          "origin": "new"
+        },
+        {
+          "number": 12,
+          "title": "Reconciling Data and Tracking Remediation",
+          "outcome": "Demonstrate the practical steps, appropriate boundaries and business checks needed for reconciling data and tracking remediation in a Noventra Technologies system rollout.",
+          "exerciseBrief": "Apply reconciling data and tracking remediation to a fictional Noventra business scenario; prepare a short evidence record, checklist, process decision or communication sample for peer review.",
+          "origin": "new"
+        }
+      ]
+    },
+    {
+      "id": "key-config",
+      "title": "System Configuration and Change Requests",
+      "discipline": "Key user training",
+      "level": "Intermediate",
+      "access": "member",
+      "courseOrder": 6,
+      "description": "Configuration boundaries · Change requests",
+      "existingLessonCount": 2,
+      "lessonCount": 12,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "Configuration boundaries",
+          "outcome": "Explain the key decisions and responsibilities involved in configuration boundaries.",
+          "exerciseBrief": "Classify three proposed system changes.",
+          "origin": "existing"
+        },
+        {
+          "number": 2,
+          "title": "Change requests",
+          "outcome": "Explain the key decisions and responsibilities involved in change requests.",
+          "exerciseBrief": "Draft a change request.",
+          "origin": "existing"
+        },
+        {
+          "number": 3,
+          "title": "Understanding Configuration Versus Custom Development",
+          "outcome": "Demonstrate the practical steps, appropriate boundaries and business checks needed for understanding configuration versus custom development in a Noventra Technologies system rollout.",
+          "exerciseBrief": "Apply understanding configuration versus custom development to a fictional Noventra business scenario; prepare a short evidence record, checklist, process decision or communication sample for peer review.",
+          "origin": "new"
+        },
+        {
+          "number": 4,
+          "title": "Working Within Key User Permissions",
+          "outcome": "Demonstrate the practical steps, appropriate boundaries and business checks needed for working within key user permissions in a Noventra Technologies system rollout.",
+          "exerciseBrief": "Apply working within key user permissions to a fictional Noventra business scenario; prepare a short evidence record, checklist, process decision or communication sample for peer review.",
+          "origin": "new"
+        },
+        {
+          "number": 5,
+          "title": "Describing the Business Need Behind a Change",
+          "outcome": "Demonstrate the practical steps, appropriate boundaries and business checks needed for describing the business need behind a change in a Noventra Technologies system rollout.",
+          "exerciseBrief": "Apply describing the business need behind a change to a fictional Noventra business scenario; prepare a short evidence record, checklist, process decision or communication sample for peer review.",
+          "origin": "new"
+        },
+        {
+          "number": 6,
+          "title": "Assessing Process and User Impact",
+          "outcome": "Demonstrate the practical steps, appropriate boundaries and business checks needed for assessing process and user impact in a Noventra Technologies system rollout.",
+          "exerciseBrief": "Apply assessing process and user impact to a fictional Noventra business scenario; prepare a short evidence record, checklist, process decision or communication sample for peer review.",
+          "origin": "new"
+        },
+        {
+          "number": 7,
+          "title": "Preparing Configuration Acceptance Criteria",
+          "outcome": "Demonstrate the practical steps, appropriate boundaries and business checks needed for preparing configuration acceptance criteria in a Noventra Technologies system rollout.",
+          "exerciseBrief": "Apply preparing configuration acceptance criteria to a fictional Noventra business scenario; prepare a short evidence record, checklist, process decision or communication sample for peer review.",
+          "origin": "new"
+        },
+        {
+          "number": 8,
+          "title": "Reviewing Dependencies and System Integrations",
+          "outcome": "Demonstrate the practical steps, appropriate boundaries and business checks needed for reviewing dependencies and system integrations in a Noventra Technologies system rollout.",
+          "exerciseBrief": "Apply reviewing dependencies and system integrations to a fictional Noventra business scenario; prepare a short evidence record, checklist, process decision or communication sample for peer review.",
+          "origin": "new"
+        },
+        {
+          "number": 9,
+          "title": "Planning Test and Rollback Considerations",
+          "outcome": "Demonstrate the practical steps, appropriate boundaries and business checks needed for planning test and rollback considerations in a Noventra Technologies system rollout.",
+          "exerciseBrief": "Apply planning test and rollback considerations to a fictional Noventra business scenario; prepare a short evidence record, checklist, process decision or communication sample for peer review.",
+          "origin": "new"
+        },
+        {
+          "number": 10,
+          "title": "Working with Release and Change Calendars",
+          "outcome": "Demonstrate the practical steps, appropriate boundaries and business checks needed for working with release and change calendars in a Noventra Technologies system rollout.",
+          "exerciseBrief": "Apply working with release and change calendars to a fictional Noventra business scenario; prepare a short evidence record, checklist, process decision or communication sample for peer review.",
+          "origin": "new"
+        },
+        {
+          "number": 11,
+          "title": "Documenting Configuration Decisions and Owners",
+          "outcome": "Demonstrate the practical steps, appropriate boundaries and business checks needed for documenting configuration decisions and owners in a Noventra Technologies system rollout.",
+          "exerciseBrief": "Apply documenting configuration decisions and owners to a fictional Noventra business scenario; prepare a short evidence record, checklist, process decision or communication sample for peer review.",
+          "origin": "new"
+        },
+        {
+          "number": 12,
+          "title": "Reviewing Post-Change Outcomes",
+          "outcome": "Demonstrate the practical steps, appropriate boundaries and business checks needed for reviewing post-change outcomes in a Noventra Technologies system rollout.",
+          "exerciseBrief": "Apply reviewing post-change outcomes to a fictional Noventra business scenario; prepare a short evidence record, checklist, process decision or communication sample for peer review.",
+          "origin": "new"
+        }
+      ]
+    },
+    {
+      "id": "key-uat",
+      "title": "Key User Testing and UAT",
+      "discipline": "Key user training",
+      "level": "Intermediate",
+      "access": "member",
+      "courseOrder": 7,
+      "description": "Acceptance criteria · Test scenarios · Defects and sign-off",
+      "existingLessonCount": 3,
+      "lessonCount": 13,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "Acceptance criteria",
+          "outcome": "Explain the key decisions and responsibilities involved in acceptance criteria.",
+          "exerciseBrief": "Write acceptance criteria for a fictional approval workflow.",
+          "origin": "existing"
+        },
+        {
+          "number": 2,
+          "title": "Test scenarios",
+          "outcome": "Explain the key decisions and responsibilities involved in test scenarios.",
+          "exerciseBrief": "Create three UAT scenarios.",
+          "origin": "existing"
+        },
+        {
+          "number": 3,
+          "title": "Defects and sign-off",
+          "outcome": "Explain the key decisions and responsibilities involved in defects and sign-off.",
+          "exerciseBrief": "Draft a defect report.",
+          "origin": "existing"
+        },
+        {
+          "number": 4,
+          "title": "Understanding UAT Roles and Entry Criteria",
+          "outcome": "Demonstrate the practical steps, appropriate boundaries and business checks needed for understanding uat roles and entry criteria in a Noventra Technologies system rollout.",
+          "exerciseBrief": "Apply understanding uat roles and entry criteria to a fictional Noventra business scenario; prepare a short evidence record, checklist, process decision or communication sample for peer review.",
+          "origin": "new"
+        },
+        {
+          "number": 5,
+          "title": "Connecting Requirements to Test Coverage",
+          "outcome": "Demonstrate the practical steps, appropriate boundaries and business checks needed for connecting requirements to test coverage in a Noventra Technologies system rollout.",
+          "exerciseBrief": "Apply connecting requirements to test coverage to a fictional Noventra business scenario; prepare a short evidence record, checklist, process decision or communication sample for peer review.",
+          "origin": "new"
+        },
+        {
+          "number": 6,
+          "title": "Identifying Business-Critical End-to-End Journeys",
+          "outcome": "Demonstrate the practical steps, appropriate boundaries and business checks needed for identifying business-critical end-to-end journeys in a Noventra Technologies system rollout.",
+          "exerciseBrief": "Apply identifying business-critical end-to-end journeys to a fictional Noventra business scenario; prepare a short evidence record, checklist, process decision or communication sample for peer review.",
+          "origin": "new"
+        },
+        {
+          "number": 7,
+          "title": "Designing Negative and Edge-Case Scenarios",
+          "outcome": "Demonstrate the practical steps, appropriate boundaries and business checks needed for designing negative and edge-case scenarios in a Noventra Technologies system rollout.",
+          "exerciseBrief": "Apply designing negative and edge-case scenarios to a fictional Noventra business scenario; prepare a short evidence record, checklist, process decision or communication sample for peer review.",
+          "origin": "new"
+        },
+        {
+          "number": 8,
+          "title": "Testing Different Business Roles and Permissions",
+          "outcome": "Demonstrate the practical steps, appropriate boundaries and business checks needed for testing different business roles and permissions in a Noventra Technologies system rollout.",
+          "exerciseBrief": "Apply testing different business roles and permissions to a fictional Noventra business scenario; prepare a short evidence record, checklist, process decision or communication sample for peer review.",
+          "origin": "new"
+        },
+        {
+          "number": 9,
+          "title": "Selecting Safe and Representative Test Data",
+          "outcome": "Demonstrate the practical steps, appropriate boundaries and business checks needed for selecting safe and representative test data in a Noventra Technologies system rollout.",
+          "exerciseBrief": "Apply selecting safe and representative test data to a fictional Noventra business scenario; prepare a short evidence record, checklist, process decision or communication sample for peer review.",
+          "origin": "new"
+        },
+        {
+          "number": 10,
+          "title": "Running Structured UAT Sessions",
+          "outcome": "Demonstrate the practical steps, appropriate boundaries and business checks needed for running structured uat sessions in a Noventra Technologies system rollout.",
+          "exerciseBrief": "Apply running structured uat sessions to a fictional Noventra business scenario; prepare a short evidence record, checklist, process decision or communication sample for peer review.",
+          "origin": "new"
+        },
+        {
+          "number": 11,
+          "title": "Capturing Defects and Supporting Evidence",
+          "outcome": "Demonstrate the practical steps, appropriate boundaries and business checks needed for capturing defects and supporting evidence in a Noventra Technologies system rollout.",
+          "exerciseBrief": "Apply capturing defects and supporting evidence to a fictional Noventra business scenario; prepare a short evidence record, checklist, process decision or communication sample for peer review.",
+          "origin": "new"
+        },
+        {
+          "number": 12,
+          "title": "Prioritising Defects and Re-Testing Fixes",
+          "outcome": "Demonstrate the practical steps, appropriate boundaries and business checks needed for prioritising defects and re-testing fixes in a Noventra Technologies system rollout.",
+          "exerciseBrief": "Apply prioritising defects and re-testing fixes to a fictional Noventra business scenario; prepare a short evidence record, checklist, process decision or communication sample for peer review.",
+          "origin": "new"
+        },
+        {
+          "number": 13,
+          "title": "Evaluating Residual Risks and Exit Criteria",
+          "outcome": "Demonstrate the practical steps, appropriate boundaries and business checks needed for evaluating residual risks and exit criteria in a Noventra Technologies system rollout.",
+          "exerciseBrief": "Apply evaluating residual risks and exit criteria to a fictional Noventra business scenario; prepare a short evidence record, checklist, process decision or communication sample for peer review.",
+          "origin": "new"
+        }
+      ]
+    },
+    {
+      "id": "key-test-design",
+      "title": "Test Script Design and Execution",
+      "discipline": "Key user training",
+      "level": "Intermediate",
+      "access": "member",
+      "courseOrder": 8,
+      "description": "Test scripts · Regression testing",
+      "existingLessonCount": 2,
+      "lessonCount": 12,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "Test scripts",
+          "outcome": "Explain the key decisions and responsibilities involved in test scripts.",
+          "exerciseBrief": "Write a test script for an approval process.",
+          "origin": "existing"
+        },
+        {
+          "number": 2,
+          "title": "Regression testing",
+          "outcome": "Explain the key decisions and responsibilities involved in regression testing.",
+          "exerciseBrief": "Select regression tests for a changed approval rule.",
+          "origin": "existing"
+        },
+        {
+          "number": 3,
+          "title": "Translating Business Rules into Test Conditions",
+          "outcome": "Demonstrate the practical steps, appropriate boundaries and business checks needed for translating business rules into test conditions in a Noventra Technologies system rollout.",
+          "exerciseBrief": "Apply translating business rules into test conditions to a fictional Noventra business scenario; prepare a short evidence record, checklist, process decision or communication sample for peer review.",
+          "origin": "new"
+        },
+        {
+          "number": 4,
+          "title": "Using Preconditions and Test Data Correctly",
+          "outcome": "Demonstrate the practical steps, appropriate boundaries and business checks needed for using preconditions and test data correctly in a Noventra Technologies system rollout.",
+          "exerciseBrief": "Apply using preconditions and test data correctly to a fictional Noventra business scenario; prepare a short evidence record, checklist, process decision or communication sample for peer review.",
+          "origin": "new"
+        },
+        {
+          "number": 5,
+          "title": "Writing Clear Step-by-Step Test Actions",
+          "outcome": "Demonstrate the practical steps, appropriate boundaries and business checks needed for writing clear step-by-step test actions in a Noventra Technologies system rollout.",
+          "exerciseBrief": "Apply writing clear step-by-step test actions to a fictional Noventra business scenario; prepare a short evidence record, checklist, process decision or communication sample for peer review.",
+          "origin": "new"
+        },
+        {
+          "number": 6,
+          "title": "Defining Observable Expected Results",
+          "outcome": "Demonstrate the practical steps, appropriate boundaries and business checks needed for defining observable expected results in a Noventra Technologies system rollout.",
+          "exerciseBrief": "Apply defining observable expected results to a fictional Noventra business scenario; prepare a short evidence record, checklist, process decision or communication sample for peer review.",
+          "origin": "new"
+        },
+        {
+          "number": 7,
+          "title": "Covering Exceptions and Boundary Conditions",
+          "outcome": "Demonstrate the practical steps, appropriate boundaries and business checks needed for covering exceptions and boundary conditions in a Noventra Technologies system rollout.",
+          "exerciseBrief": "Apply covering exceptions and boundary conditions to a fictional Noventra business scenario; prepare a short evidence record, checklist, process decision or communication sample for peer review.",
+          "origin": "new"
+        },
+        {
+          "number": 8,
+          "title": "Testing User Roles and Access Rules",
+          "outcome": "Demonstrate the practical steps, appropriate boundaries and business checks needed for testing user roles and access rules in a Noventra Technologies system rollout.",
+          "exerciseBrief": "Apply testing user roles and access rules to a fictional Noventra business scenario; prepare a short evidence record, checklist, process decision or communication sample for peer review.",
+          "origin": "new"
+        },
+        {
+          "number": 9,
+          "title": "Selecting Risk-Based Regression Tests",
+          "outcome": "Demonstrate the practical steps, appropriate boundaries and business checks needed for selecting risk-based regression tests in a Noventra Technologies system rollout.",
+          "exerciseBrief": "Apply selecting risk-based regression tests to a fictional Noventra business scenario; prepare a short evidence record, checklist, process decision or communication sample for peer review.",
+          "origin": "new"
+        },
+        {
+          "number": 10,
+          "title": "Recording Evidence and Actual Outcomes",
+          "outcome": "Demonstrate the practical steps, appropriate boundaries and business checks needed for recording evidence and actual outcomes in a Noventra Technologies system rollout.",
+          "exerciseBrief": "Apply recording evidence and actual outcomes to a fictional Noventra business scenario; prepare a short evidence record, checklist, process decision or communication sample for peer review.",
+          "origin": "new"
+        },
+        {
+          "number": 11,
+          "title": "Linking Defects to Retests and Requirements",
+          "outcome": "Demonstrate the practical steps, appropriate boundaries and business checks needed for linking defects to retests and requirements in a Noventra Technologies system rollout.",
+          "exerciseBrief": "Apply linking defects to retests and requirements to a fictional Noventra business scenario; prepare a short evidence record, checklist, process decision or communication sample for peer review.",
+          "origin": "new"
+        },
+        {
+          "number": 12,
+          "title": "Reporting Test Progress and Coverage",
+          "outcome": "Demonstrate the practical steps, appropriate boundaries and business checks needed for reporting test progress and coverage in a Noventra Technologies system rollout.",
+          "exerciseBrief": "Apply reporting test progress and coverage to a fictional Noventra business scenario; prepare a short evidence record, checklist, process decision or communication sample for peer review.",
+          "origin": "new"
+        }
+      ]
+    },
+    {
+      "id": "key-documentation",
+      "title": "Creating User Guides and Work Instructions",
+      "discipline": "Key user training",
+      "level": "Intermediate",
+      "access": "member",
+      "courseOrder": 9,
+      "description": "Task-based documentation · Documentation maintenance",
+      "existingLessonCount": 2,
+      "lessonCount": 12,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "Task-based documentation",
+          "outcome": "Explain the key decisions and responsibilities involved in task-based documentation.",
+          "exerciseBrief": "Draft a short task guide.",
+          "origin": "existing"
+        },
+        {
+          "number": 2,
+          "title": "Documentation maintenance",
+          "outcome": "Explain the key decisions and responsibilities involved in documentation maintenance.",
+          "exerciseBrief": "Define a review trigger for a guide.",
+          "origin": "existing"
+        },
+        {
+          "number": 3,
+          "title": "Analysing User Tasks and Common Errors",
+          "outcome": "Demonstrate the practical steps, appropriate boundaries and business checks needed for analysing user tasks and common errors in a Noventra Technologies system rollout.",
+          "exerciseBrief": "Apply analysing user tasks and common errors to a fictional Noventra business scenario; prepare a short evidence record, checklist, process decision or communication sample for peer review.",
+          "origin": "new"
+        },
+        {
+          "number": 4,
+          "title": "Planning Guides Around Roles and Journeys",
+          "outcome": "Demonstrate the practical steps, appropriate boundaries and business checks needed for planning guides around roles and journeys in a Noventra Technologies system rollout.",
+          "exerciseBrief": "Apply planning guides around roles and journeys to a fictional Noventra business scenario; prepare a short evidence record, checklist, process decision or communication sample for peer review.",
+          "origin": "new"
+        },
+        {
+          "number": 5,
+          "title": "Writing Clear Prerequisites and Outcomes",
+          "outcome": "Demonstrate the practical steps, appropriate boundaries and business checks needed for writing clear prerequisites and outcomes in a Noventra Technologies system rollout.",
+          "exerciseBrief": "Apply writing clear prerequisites and outcomes to a fictional Noventra business scenario; prepare a short evidence record, checklist, process decision or communication sample for peer review.",
+          "origin": "new"
+        },
+        {
+          "number": 6,
+          "title": "Creating Accessible Step-by-Step Instructions",
+          "outcome": "Demonstrate the practical steps, appropriate boundaries and business checks needed for creating accessible step-by-step instructions in a Noventra Technologies system rollout.",
+          "exerciseBrief": "Apply creating accessible step-by-step instructions to a fictional Noventra business scenario; prepare a short evidence record, checklist, process decision or communication sample for peer review.",
+          "origin": "new"
+        },
+        {
+          "number": 7,
+          "title": "Choosing Screenshots and Annotations Responsibly",
+          "outcome": "Demonstrate the practical steps, appropriate boundaries and business checks needed for choosing screenshots and annotations responsibly in a Noventra Technologies system rollout.",
+          "exerciseBrief": "Apply choosing screenshots and annotations responsibly to a fictional Noventra business scenario; prepare a short evidence record, checklist, process decision or communication sample for peer review.",
+          "origin": "new"
+        },
+        {
+          "number": 8,
+          "title": "Writing Troubleshooting and Exception Guidance",
+          "outcome": "Demonstrate the practical steps, appropriate boundaries and business checks needed for writing troubleshooting and exception guidance in a Noventra Technologies system rollout.",
+          "exerciseBrief": "Apply writing troubleshooting and exception guidance to a fictional Noventra business scenario; prepare a short evidence record, checklist, process decision or communication sample for peer review.",
+          "origin": "new"
+        },
+        {
+          "number": 9,
+          "title": "Using Consistent Terminology and Templates",
+          "outcome": "Demonstrate the practical steps, appropriate boundaries and business checks needed for using consistent terminology and templates in a Noventra Technologies system rollout.",
+          "exerciseBrief": "Apply using consistent terminology and templates to a fictional Noventra business scenario; prepare a short evidence record, checklist, process decision or communication sample for peer review.",
+          "origin": "new"
+        },
+        {
+          "number": 10,
+          "title": "Reviewing Guides with Subject Matter Experts",
+          "outcome": "Demonstrate the practical steps, appropriate boundaries and business checks needed for reviewing guides with subject matter experts in a Noventra Technologies system rollout.",
+          "exerciseBrief": "Apply reviewing guides with subject matter experts to a fictional Noventra business scenario; prepare a short evidence record, checklist, process decision or communication sample for peer review.",
+          "origin": "new"
+        },
+        {
+          "number": 11,
+          "title": "Testing Instructions with New Users",
+          "outcome": "Demonstrate the practical steps, appropriate boundaries and business checks needed for testing instructions with new users in a Noventra Technologies system rollout.",
+          "exerciseBrief": "Apply testing instructions with new users to a fictional Noventra business scenario; prepare a short evidence record, checklist, process decision or communication sample for peer review.",
+          "origin": "new"
+        },
+        {
+          "number": 12,
+          "title": "Managing Versions, Ownership and Review Dates",
+          "outcome": "Demonstrate the practical steps, appropriate boundaries and business checks needed for managing versions, ownership and review dates in a Noventra Technologies system rollout.",
+          "exerciseBrief": "Apply managing versions, ownership and review dates to a fictional Noventra business scenario; prepare a short evidence record, checklist, process decision or communication sample for peer review.",
+          "origin": "new"
+        }
+      ]
+    },
+    {
+      "id": "key-training",
+      "title": "Train the Trainer for Key Users",
+      "discipline": "Key user training",
+      "level": "Intermediate",
+      "access": "member",
+      "courseOrder": 10,
+      "description": "Learning needs · Demonstration and practice · Feedback and reinforcement",
+      "existingLessonCount": 3,
+      "lessonCount": 13,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "Learning needs",
+          "outcome": "Explain the key decisions and responsibilities involved in learning needs.",
+          "exerciseBrief": "Define objectives for a new user group.",
+          "origin": "existing"
+        },
+        {
+          "number": 2,
+          "title": "Demonstration and practice",
+          "outcome": "Explain the key decisions and responsibilities involved in demonstration and practice.",
+          "exerciseBrief": "Design a practice exercise.",
+          "origin": "existing"
+        },
+        {
+          "number": 3,
+          "title": "Feedback and reinforcement",
+          "outcome": "Explain the key decisions and responsibilities involved in feedback and reinforcement.",
+          "exerciseBrief": "Create a reinforcement plan.",
+          "origin": "existing"
+        },
+        {
+          "number": 4,
+          "title": "Diagnosing Role-Specific Learning Needs",
+          "outcome": "Demonstrate the practical steps, appropriate boundaries and business checks needed for diagnosing role-specific learning needs in a Noventra Technologies system rollout.",
+          "exerciseBrief": "Apply diagnosing role-specific learning needs to a fictional Noventra business scenario; prepare a short evidence record, checklist, process decision or communication sample for peer review.",
+          "origin": "new"
+        },
+        {
+          "number": 5,
+          "title": "Defining Observable Learning Objectives",
+          "outcome": "Demonstrate the practical steps, appropriate boundaries and business checks needed for defining observable learning objectives in a Noventra Technologies system rollout.",
+          "exerciseBrief": "Apply defining observable learning objectives to a fictional Noventra business scenario; prepare a short evidence record, checklist, process decision or communication sample for peer review.",
+          "origin": "new"
+        },
+        {
+          "number": 6,
+          "title": "Designing an Effective Training Agenda",
+          "outcome": "Demonstrate the practical steps, appropriate boundaries and business checks needed for designing an effective training agenda in a Noventra Technologies system rollout.",
+          "exerciseBrief": "Apply designing an effective training agenda to a fictional Noventra business scenario; prepare a short evidence record, checklist, process decision or communication sample for peer review.",
+          "origin": "new"
+        },
+        {
+          "number": 7,
+          "title": "Planning Demonstrations with Safe Data",
+          "outcome": "Demonstrate the practical steps, appropriate boundaries and business checks needed for planning demonstrations with safe data in a Noventra Technologies system rollout.",
+          "exerciseBrief": "Apply planning demonstrations with safe data to a fictional Noventra business scenario; prepare a short evidence record, checklist, process decision or communication sample for peer review.",
+          "origin": "new"
+        },
+        {
+          "number": 8,
+          "title": "Building Guided and Independent Practice",
+          "outcome": "Demonstrate the practical steps, appropriate boundaries and business checks needed for building guided and independent practice in a Noventra Technologies system rollout.",
+          "exerciseBrief": "Apply building guided and independent practice to a fictional Noventra business scenario; prepare a short evidence record, checklist, process decision or communication sample for peer review.",
+          "origin": "new"
+        },
+        {
+          "number": 9,
+          "title": "Supporting Different Digital Skill Levels",
+          "outcome": "Demonstrate the practical steps, appropriate boundaries and business checks needed for supporting different digital skill levels in a Noventra Technologies system rollout.",
+          "exerciseBrief": "Apply supporting different digital skill levels to a fictional Noventra business scenario; prepare a short evidence record, checklist, process decision or communication sample for peer review.",
+          "origin": "new"
+        },
+        {
+          "number": 10,
+          "title": "Facilitating Questions and Managing Resistance",
+          "outcome": "Demonstrate the practical steps, appropriate boundaries and business checks needed for facilitating questions and managing resistance in a Noventra Technologies system rollout.",
+          "exerciseBrief": "Apply facilitating questions and managing resistance to a fictional Noventra business scenario; prepare a short evidence record, checklist, process decision or communication sample for peer review.",
+          "origin": "new"
+        },
+        {
+          "number": 11,
+          "title": "Creating Job Aids and Quick Reference Cards",
+          "outcome": "Demonstrate the practical steps, appropriate boundaries and business checks needed for creating job aids and quick reference cards in a Noventra Technologies system rollout.",
+          "exerciseBrief": "Apply creating job aids and quick reference cards to a fictional Noventra business scenario; prepare a short evidence record, checklist, process decision or communication sample for peer review.",
+          "origin": "new"
+        },
+        {
+          "number": 12,
+          "title": "Checking Understanding and Training Effectiveness",
+          "outcome": "Demonstrate the practical steps, appropriate boundaries and business checks needed for checking understanding and training effectiveness in a Noventra Technologies system rollout.",
+          "exerciseBrief": "Apply checking understanding and training effectiveness to a fictional Noventra business scenario; prepare a short evidence record, checklist, process decision or communication sample for peer review.",
+          "origin": "new"
+        },
+        {
+          "number": 13,
+          "title": "Running Follow-Up Sessions and Office Hours",
+          "outcome": "Demonstrate the practical steps, appropriate boundaries and business checks needed for running follow-up sessions and office hours in a Noventra Technologies system rollout.",
+          "exerciseBrief": "Apply running follow-up sessions and office hours to a fictional Noventra business scenario; prepare a short evidence record, checklist, process decision or communication sample for peer review.",
+          "origin": "new"
+        }
+      ]
+    },
+    {
+      "id": "key-support",
+      "title": "First-Line Support and Troubleshooting",
+      "discipline": "Key user training",
+      "level": "Intermediate",
+      "access": "member",
+      "courseOrder": 11,
+      "description": "Triage · Troubleshooting",
+      "existingLessonCount": 2,
+      "lessonCount": 12,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "Triage",
+          "outcome": "Explain the key decisions and responsibilities involved in triage.",
+          "exerciseBrief": "Triage three fictional support tickets.",
+          "origin": "existing"
+        },
+        {
+          "number": 2,
+          "title": "Troubleshooting",
+          "outcome": "Explain the key decisions and responsibilities involved in troubleshooting.",
+          "exerciseBrief": "Write a troubleshooting record.",
+          "origin": "existing"
+        },
+        {
+          "number": 3,
+          "title": "Understanding Support Tiers and Responsibilities",
+          "outcome": "Demonstrate the practical steps, appropriate boundaries and business checks needed for understanding support tiers and responsibilities in a Noventra Technologies system rollout.",
+          "exerciseBrief": "Apply understanding support tiers and responsibilities to a fictional Noventra business scenario; prepare a short evidence record, checklist, process decision or communication sample for peer review.",
+          "origin": "new"
+        },
+        {
+          "number": 4,
+          "title": "Capturing Symptoms and Reproducible Steps",
+          "outcome": "Demonstrate the practical steps, appropriate boundaries and business checks needed for capturing symptoms and reproducible steps in a Noventra Technologies system rollout.",
+          "exerciseBrief": "Apply capturing symptoms and reproducible steps to a fictional Noventra business scenario; prepare a short evidence record, checklist, process decision or communication sample for peer review.",
+          "origin": "new"
+        },
+        {
+          "number": 5,
+          "title": "Assessing Business Impact and Urgency",
+          "outcome": "Demonstrate the practical steps, appropriate boundaries and business checks needed for assessing business impact and urgency in a Noventra Technologies system rollout.",
+          "exerciseBrief": "Apply assessing business impact and urgency to a fictional Noventra business scenario; prepare a short evidence record, checklist, process decision or communication sample for peer review.",
+          "origin": "new"
+        },
+        {
+          "number": 6,
+          "title": "Distinguishing How-To, Incident and Request Types",
+          "outcome": "Demonstrate the practical steps, appropriate boundaries and business checks needed for distinguishing how-to, incident and request types in a Noventra Technologies system rollout.",
+          "exerciseBrief": "Apply distinguishing how-to, incident and request types to a fictional Noventra business scenario; prepare a short evidence record, checklist, process decision or communication sample for peer review.",
+          "origin": "new"
+        },
+        {
+          "number": 7,
+          "title": "Checking Known Issues and Approved Guidance",
+          "outcome": "Demonstrate the practical steps, appropriate boundaries and business checks needed for checking known issues and approved guidance in a Noventra Technologies system rollout.",
+          "exerciseBrief": "Apply checking known issues and approved guidance to a fictional Noventra business scenario; prepare a short evidence record, checklist, process decision or communication sample for peer review.",
+          "origin": "new"
+        },
+        {
+          "number": 8,
+          "title": "Troubleshooting Without Unsafe Workarounds",
+          "outcome": "Demonstrate the practical steps, appropriate boundaries and business checks needed for troubleshooting without unsafe workarounds in a Noventra Technologies system rollout.",
+          "exerciseBrief": "Apply troubleshooting without unsafe workarounds to a fictional Noventra business scenario; prepare a short evidence record, checklist, process decision or communication sample for peer review.",
+          "origin": "new"
+        },
+        {
+          "number": 9,
+          "title": "Gathering Screenshots and Logs Responsibly",
+          "outcome": "Demonstrate the practical steps, appropriate boundaries and business checks needed for gathering screenshots and logs responsibly in a Noventra Technologies system rollout.",
+          "exerciseBrief": "Apply gathering screenshots and logs responsibly to a fictional Noventra business scenario; prepare a short evidence record, checklist, process decision or communication sample for peer review.",
+          "origin": "new"
+        },
+        {
+          "number": 10,
+          "title": "Escalating to Specialists with Useful Evidence",
+          "outcome": "Demonstrate the practical steps, appropriate boundaries and business checks needed for escalating to specialists with useful evidence in a Noventra Technologies system rollout.",
+          "exerciseBrief": "Apply escalating to specialists with useful evidence to a fictional Noventra business scenario; prepare a short evidence record, checklist, process decision or communication sample for peer review.",
+          "origin": "new"
+        },
+        {
+          "number": 11,
+          "title": "Communicating Ticket Status and Next Steps",
+          "outcome": "Demonstrate the practical steps, appropriate boundaries and business checks needed for communicating ticket status and next steps in a Noventra Technologies system rollout.",
+          "exerciseBrief": "Apply communicating ticket status and next steps to a fictional Noventra business scenario; prepare a short evidence record, checklist, process decision or communication sample for peer review.",
+          "origin": "new"
+        },
+        {
+          "number": 12,
+          "title": "Turning Resolved Issues into Reusable Knowledge",
+          "outcome": "Demonstrate the practical steps, appropriate boundaries and business checks needed for turning resolved issues into reusable knowledge in a Noventra Technologies system rollout.",
+          "exerciseBrief": "Apply turning resolved issues into reusable knowledge to a fictional Noventra business scenario; prepare a short evidence record, checklist, process decision or communication sample for peer review.",
+          "origin": "new"
+        }
+      ]
+    },
+    {
+      "id": "key-release",
+      "title": "Key User Go-Live and Continuous Improvement",
+      "discipline": "Key user training",
+      "level": "Intermediate",
+      "access": "member",
+      "courseOrder": 12,
+      "description": "Readiness · Hypercare · Continuous improvement",
+      "existingLessonCount": 3,
+      "lessonCount": 13,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "Readiness",
+          "outcome": "Explain the key decisions and responsibilities involved in readiness.",
+          "exerciseBrief": "Draft a readiness checklist.",
+          "origin": "existing"
+        },
+        {
+          "number": 2,
+          "title": "Hypercare",
+          "outcome": "Explain the key decisions and responsibilities involved in hypercare.",
+          "exerciseBrief": "Design a hypercare triage process.",
+          "origin": "existing"
+        },
+        {
+          "number": 3,
+          "title": "Continuous improvement",
+          "outcome": "Explain the key decisions and responsibilities involved in continuous improvement.",
+          "exerciseBrief": "Create a feedback-to-improvement workflow.",
+          "origin": "existing"
+        },
+        {
+          "number": 4,
+          "title": "Defining Key User Go-Live Readiness",
+          "outcome": "Demonstrate the practical steps, appropriate boundaries and business checks needed for defining key user go-live readiness in a Noventra Technologies system rollout.",
+          "exerciseBrief": "Apply defining key user go-live readiness to a fictional Noventra business scenario; prepare a short evidence record, checklist, process decision or communication sample for peer review.",
+          "origin": "new"
+        },
+        {
+          "number": 5,
+          "title": "Checking Process and User-Access Readiness",
+          "outcome": "Demonstrate the practical steps, appropriate boundaries and business checks needed for checking process and user-access readiness in a Noventra Technologies system rollout.",
+          "exerciseBrief": "Apply checking process and user-access readiness to a fictional Noventra business scenario; prepare a short evidence record, checklist, process decision or communication sample for peer review.",
+          "origin": "new"
+        },
+        {
+          "number": 6,
+          "title": "Validating Training and Support Materials",
+          "outcome": "Demonstrate the practical steps, appropriate boundaries and business checks needed for validating training and support materials in a Noventra Technologies system rollout.",
+          "exerciseBrief": "Apply validating training and support materials to a fictional Noventra business scenario; prepare a short evidence record, checklist, process decision or communication sample for peer review.",
+          "origin": "new"
+        },
+        {
+          "number": 7,
+          "title": "Reviewing Data and Integration Readiness",
+          "outcome": "Demonstrate the practical steps, appropriate boundaries and business checks needed for reviewing data and integration readiness in a Noventra Technologies system rollout.",
+          "exerciseBrief": "Apply reviewing data and integration readiness to a fictional Noventra business scenario; prepare a short evidence record, checklist, process decision or communication sample for peer review.",
+          "origin": "new"
+        },
+        {
+          "number": 8,
+          "title": "Preparing Cutover and Business Communications",
+          "outcome": "Demonstrate the practical steps, appropriate boundaries and business checks needed for preparing cutover and business communications in a Noventra Technologies system rollout.",
+          "exerciseBrief": "Apply preparing cutover and business communications to a fictional Noventra business scenario; prepare a short evidence record, checklist, process decision or communication sample for peer review.",
+          "origin": "new"
+        },
+        {
+          "number": 9,
+          "title": "Planning Contingencies and Escalation Routes",
+          "outcome": "Demonstrate the practical steps, appropriate boundaries and business checks needed for planning contingencies and escalation routes in a Noventra Technologies system rollout.",
+          "exerciseBrief": "Apply planning contingencies and escalation routes to a fictional Noventra business scenario; prepare a short evidence record, checklist, process decision or communication sample for peer review.",
+          "origin": "new"
+        },
+        {
+          "number": 10,
+          "title": "Working During the First Day of Go-Live",
+          "outcome": "Demonstrate the practical steps, appropriate boundaries and business checks needed for working during the first day of go-live in a Noventra Technologies system rollout.",
+          "exerciseBrief": "Apply working during the first day of go-live to a fictional Noventra business scenario; prepare a short evidence record, checklist, process decision or communication sample for peer review.",
+          "origin": "new"
+        },
+        {
+          "number": 11,
+          "title": "Running Hypercare Triage and Daily Reviews",
+          "outcome": "Demonstrate the practical steps, appropriate boundaries and business checks needed for running hypercare triage and daily reviews in a Noventra Technologies system rollout.",
+          "exerciseBrief": "Apply running hypercare triage and daily reviews to a fictional Noventra business scenario; prepare a short evidence record, checklist, process decision or communication sample for peer review.",
+          "origin": "new"
+        },
+        {
+          "number": 12,
+          "title": "Monitoring Early Adoption and Recurring Issues",
+          "outcome": "Demonstrate the practical steps, appropriate boundaries and business checks needed for monitoring early adoption and recurring issues in a Noventra Technologies system rollout.",
+          "exerciseBrief": "Apply monitoring early adoption and recurring issues to a fictional Noventra business scenario; prepare a short evidence record, checklist, process decision or communication sample for peer review.",
+          "origin": "new"
+        },
+        {
+          "number": 13,
+          "title": "Handing Over to Business-as-Usual Support",
+          "outcome": "Demonstrate the practical steps, appropriate boundaries and business checks needed for handing over to business-as-usual support in a Noventra Technologies system rollout.",
+          "exerciseBrief": "Apply handing over to business-as-usual support to a fictional Noventra business scenario; prepare a short evidence record, checklist, process decision or communication sample for peer review.",
+          "origin": "new"
+        }
+      ]
+    },
+    {
+      "id": "key-adoption",
+      "title": "User Adoption and Change Champions",
+      "discipline": "Key user training",
+      "level": "Intermediate",
+      "access": "member",
+      "courseOrder": 13,
+      "description": "Change champion role · Adoption measurement",
+      "existingLessonCount": 2,
+      "lessonCount": 12,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "Change champion role",
+          "outcome": "Explain the key decisions and responsibilities involved in change champion role.",
+          "exerciseBrief": "Create a feedback plan for a rollout.",
+          "origin": "existing"
+        },
+        {
+          "number": 2,
+          "title": "Adoption measurement",
+          "outcome": "Explain the key decisions and responsibilities involved in adoption measurement.",
+          "exerciseBrief": "Choose three adoption indicators.",
+          "origin": "existing"
+        },
+        {
+          "number": 3,
+          "title": "Understanding the Human Side of System Change",
+          "outcome": "Demonstrate the practical steps, appropriate boundaries and business checks needed for understanding the human side of system change in a Noventra Technologies system rollout.",
+          "exerciseBrief": "Apply understanding the human side of system change to a fictional Noventra business scenario; prepare a short evidence record, checklist, process decision or communication sample for peer review.",
+          "origin": "new"
+        },
+        {
+          "number": 4,
+          "title": "Mapping Stakeholder Groups and User Concerns",
+          "outcome": "Demonstrate the practical steps, appropriate boundaries and business checks needed for mapping stakeholder groups and user concerns in a Noventra Technologies system rollout.",
+          "exerciseBrief": "Apply mapping stakeholder groups and user concerns to a fictional Noventra business scenario; prepare a short evidence record, checklist, process decision or communication sample for peer review.",
+          "origin": "new"
+        },
+        {
+          "number": 5,
+          "title": "Crafting Role-Based Change Messages",
+          "outcome": "Demonstrate the practical steps, appropriate boundaries and business checks needed for crafting role-based change messages in a Noventra Technologies system rollout.",
+          "exerciseBrief": "Apply crafting role-based change messages to a fictional Noventra business scenario; prepare a short evidence record, checklist, process decision or communication sample for peer review.",
+          "origin": "new"
+        },
+        {
+          "number": 6,
+          "title": "Demonstrating Clear Benefits Without Overpromising",
+          "outcome": "Demonstrate the practical steps, appropriate boundaries and business checks needed for demonstrating clear benefits without overpromising in a Noventra Technologies system rollout.",
+          "exerciseBrief": "Apply demonstrating clear benefits without overpromising to a fictional Noventra business scenario; prepare a short evidence record, checklist, process decision or communication sample for peer review.",
+          "origin": "new"
+        },
+        {
+          "number": 7,
+          "title": "Creating a Local Change Champion Network",
+          "outcome": "Demonstrate the practical steps, appropriate boundaries and business checks needed for creating a local change champion network in a Noventra Technologies system rollout.",
+          "exerciseBrief": "Apply creating a local change champion network to a fictional Noventra business scenario; prepare a short evidence record, checklist, process decision or communication sample for peer review.",
+          "origin": "new"
+        },
+        {
+          "number": 8,
+          "title": "Supporting Practice and Confidence Building",
+          "outcome": "Demonstrate the practical steps, appropriate boundaries and business checks needed for supporting practice and confidence building in a Noventra Technologies system rollout.",
+          "exerciseBrief": "Apply supporting practice and confidence building to a fictional Noventra business scenario; prepare a short evidence record, checklist, process decision or communication sample for peer review.",
+          "origin": "new"
+        },
+        {
+          "number": 9,
+          "title": "Identifying Barriers Through Feedback",
+          "outcome": "Demonstrate the practical steps, appropriate boundaries and business checks needed for identifying barriers through feedback in a Noventra Technologies system rollout.",
+          "exerciseBrief": "Apply identifying barriers through feedback to a fictional Noventra business scenario; prepare a short evidence record, checklist, process decision or communication sample for peer review.",
+          "origin": "new"
+        },
+        {
+          "number": 10,
+          "title": "Responding Constructively to Resistance",
+          "outcome": "Demonstrate the practical steps, appropriate boundaries and business checks needed for responding constructively to resistance in a Noventra Technologies system rollout.",
+          "exerciseBrief": "Apply responding constructively to resistance to a fictional Noventra business scenario; prepare a short evidence record, checklist, process decision or communication sample for peer review.",
+          "origin": "new"
+        },
+        {
+          "number": 11,
+          "title": "Measuring Task Success and Appropriate Usage",
+          "outcome": "Demonstrate the practical steps, appropriate boundaries and business checks needed for measuring task success and appropriate usage in a Noventra Technologies system rollout.",
+          "exerciseBrief": "Apply measuring task success and appropriate usage to a fictional Noventra business scenario; prepare a short evidence record, checklist, process decision or communication sample for peer review.",
+          "origin": "new"
+        },
+        {
+          "number": 12,
+          "title": "Adapting Support Based on Adoption Evidence",
+          "outcome": "Demonstrate the practical steps, appropriate boundaries and business checks needed for adapting support based on adoption evidence in a Noventra Technologies system rollout.",
+          "exerciseBrief": "Apply adapting support based on adoption evidence to a fictional Noventra business scenario; prepare a short evidence record, checklist, process decision or communication sample for peer review.",
+          "origin": "new"
+        }
+      ]
+    },
+    {
+      "id": "key-network",
+      "title": "Managing a Key User Network",
+      "discipline": "Key user training",
+      "level": "Advanced",
+      "access": "member",
+      "courseOrder": 14,
+      "description": "Network operating model · Continuous improvement",
+      "existingLessonCount": 2,
+      "lessonCount": 12,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "Network operating model",
+          "outcome": "Explain the key decisions and responsibilities involved in network operating model.",
+          "exerciseBrief": "Design a key user coverage map.",
+          "origin": "existing"
+        },
+        {
+          "number": 2,
+          "title": "Continuous improvement",
+          "outcome": "Explain the key decisions and responsibilities involved in continuous improvement.",
+          "exerciseBrief": "Design a monthly improvement review.",
+          "origin": "existing"
+        },
+        {
+          "number": 3,
+          "title": "Defining the Network Mandate and Value",
+          "outcome": "Demonstrate the practical steps, appropriate boundaries and business checks needed for defining the network mandate and value in a Noventra Technologies system rollout.",
+          "exerciseBrief": "Apply defining the network mandate and value to a fictional Noventra business scenario; prepare a short evidence record, checklist, process decision or communication sample for peer review.",
+          "origin": "new"
+        },
+        {
+          "number": 4,
+          "title": "Identifying Departmental Coverage and Deputies",
+          "outcome": "Demonstrate the practical steps, appropriate boundaries and business checks needed for identifying departmental coverage and deputies in a Noventra Technologies system rollout.",
+          "exerciseBrief": "Apply identifying departmental coverage and deputies to a fictional Noventra business scenario; prepare a short evidence record, checklist, process decision or communication sample for peer review.",
+          "origin": "new"
+        },
+        {
+          "number": 5,
+          "title": "Establishing Sponsorship and Decision Rights",
+          "outcome": "Demonstrate the practical steps, appropriate boundaries and business checks needed for establishing sponsorship and decision rights in a Noventra Technologies system rollout.",
+          "exerciseBrief": "Apply establishing sponsorship and decision rights to a fictional Noventra business scenario; prepare a short evidence record, checklist, process decision or communication sample for peer review.",
+          "origin": "new"
+        },
+        {
+          "number": 6,
+          "title": "Designing a Key User Community of Practice",
+          "outcome": "Demonstrate the practical steps, appropriate boundaries and business checks needed for designing a key user community of practice in a Noventra Technologies system rollout.",
+          "exerciseBrief": "Apply designing a key user community of practice to a fictional Noventra business scenario; prepare a short evidence record, checklist, process decision or communication sample for peer review.",
+          "origin": "new"
+        },
+        {
+          "number": 7,
+          "title": "Setting Meeting Cadence and Working Agreements",
+          "outcome": "Demonstrate the practical steps, appropriate boundaries and business checks needed for setting meeting cadence and working agreements in a Noventra Technologies system rollout.",
+          "exerciseBrief": "Apply setting meeting cadence and working agreements to a fictional Noventra business scenario; prepare a short evidence record, checklist, process decision or communication sample for peer review.",
+          "origin": "new"
+        },
+        {
+          "number": 8,
+          "title": "Coordinating Escalation Across Business Units",
+          "outcome": "Demonstrate the practical steps, appropriate boundaries and business checks needed for coordinating escalation across business units in a Noventra Technologies system rollout.",
+          "exerciseBrief": "Apply coordinating escalation across business units to a fictional Noventra business scenario; prepare a short evidence record, checklist, process decision or communication sample for peer review.",
+          "origin": "new"
+        },
+        {
+          "number": 9,
+          "title": "Maintaining Shared Knowledge and Templates",
+          "outcome": "Demonstrate the practical steps, appropriate boundaries and business checks needed for maintaining shared knowledge and templates in a Noventra Technologies system rollout.",
+          "exerciseBrief": "Apply maintaining shared knowledge and templates to a fictional Noventra business scenario; prepare a short evidence record, checklist, process decision or communication sample for peer review.",
+          "origin": "new"
+        },
+        {
+          "number": 10,
+          "title": "Prioritising Change Requests and Improvements",
+          "outcome": "Demonstrate the practical steps, appropriate boundaries and business checks needed for prioritising change requests and improvements in a Noventra Technologies system rollout.",
+          "exerciseBrief": "Apply prioritising change requests and improvements to a fictional Noventra business scenario; prepare a short evidence record, checklist, process decision or communication sample for peer review.",
+          "origin": "new"
+        },
+        {
+          "number": 11,
+          "title": "Measuring Network Capacity and Effectiveness",
+          "outcome": "Demonstrate the practical steps, appropriate boundaries and business checks needed for measuring network capacity and effectiveness in a Noventra Technologies system rollout.",
+          "exerciseBrief": "Apply measuring network capacity and effectiveness to a fictional Noventra business scenario; prepare a short evidence record, checklist, process decision or communication sample for peer review.",
+          "origin": "new"
+        },
+        {
+          "number": 12,
+          "title": "Planning Succession and Sustainable Funding",
+          "outcome": "Demonstrate the practical steps, appropriate boundaries and business checks needed for planning succession and sustainable funding in a Noventra Technologies system rollout.",
+          "exerciseBrief": "Apply planning succession and sustainable funding to a fictional Noventra business scenario; prepare a short evidence record, checklist, process decision or communication sample for peer review.",
+          "origin": "new"
+        }
+      ]
+    }
+  ]
+}
