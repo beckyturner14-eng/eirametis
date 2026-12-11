@@ -1,0 +1,65 @@
+{
+  "discipline": "Information architecture",
+  "slug": "information-architecture",
+  "description": "Design findable structures, useful metadata, controlled vocabularies, knowledge graphs and information services.",
+  "existing": {
+    "architecture": "Investigating user search and browse needs|Designing a vocabulary with stakeholders|Synonyms, preferred terms and ambiguity|Creating taxonomy scope notes|Defining metadata field purposes|Data types and validation rules|Faceted navigation and filtering|Mapping old and new categories|Testing taxonomy findability|Taxonomy change governance and ownership",
+    "graph": "Modelling entity identifiers and types|Defining meaningful relationship predicates|Using controlled vocabularies and ontologies|Handling provenance and source authority|Managing uncertainty and changing facts|Graph modelling of people and documents|Designing useful traversal queries|Access control for graph relationships|Validating graphs against competency questions|Maintaining graph versions and stewardship"
+  },
+  "newCourses": [
+    [
+      "ia-foundations",
+      "Information Architecture Foundations",
+      "Foundation",
+      "Design understandable information environments for real user needs.",
+      "hub-guide-taxonomy.html",
+      "Foundations",
+      "Information architecture and user tasks|Content inventory and discovery|Creating meaningful categories|Hierarchies versus facets|Navigation labels and wayfinding|Designing an information architecture map|Understanding findability and search|Testing structures with real tasks|Recognising accessibility needs|Documenting architecture decisions"
+    ],
+    [
+      "ia-research",
+      "Information Architecture Research and Testing",
+      "Intermediate",
+      "Use interviews, card sorting and task testing to make evidence-based structures.",
+      "hub-guide-taxonomy.html",
+      "Research and validation",
+      "Defining information-finding problems|Interviewing users about mental models|Designing an open card sort|Running closed card sorting|Analysing grouping patterns|Creating tree testing tasks|Interpreting tree-test outcomes|Planning search journey studies|Testing with diverse audiences|Reporting recommendations and uncertainty"
+    ],
+    [
+      "ia-modeling",
+      "Content Models and Information Relationships",
+      "Intermediate",
+      "Model content types, relationships, components and lifecycle metadata.",
+      "hub-framework-architecture.html",
+      "Models and structures",
+      "Identifying information entities and attributes|Designing reusable content types|Choosing relationship types|Defining required and optional fields|Modelling author and owner relationships|Representing versions and status|Mapping dependencies and reuse|Connecting structured content to channels|Validating models with editorial workflows|Managing schema changes responsibly"
+    ],
+    [
+      "ia-metadata",
+      "Metadata Strategy and Data Stewardship",
+      "Intermediate",
+      "Plan consistent descriptive and administrative metadata across systems.",
+      "hub-guide-taxonomy.html",
+      "Metadata governance",
+      "Defining metadata business requirements|Descriptive versus administrative metadata|Creating controlled values and definitions|Choosing mandatory fields|Planning metadata population workflows|Managing inheritance and defaults|Measuring completeness and consistency|Crosswalking different metadata schemas|Handling metadata migrations|Running a metadata governance review"
+    ],
+    [
+      "ia-search",
+      "Search Experience and Findability Design",
+      "Advanced",
+      "Connect user language, query behaviour and interface design to improve findability.",
+      "knowledge-hub.html",
+      "Discovery experience",
+      "Understanding search intents and questions|Query logs and zero-result analysis|Designing result titles and snippets|Using synonyms and spell correction|Faceted search and filters|Ranking and relevance evaluation|Explaining restricted or missing results|Accessibility of search interfaces|Testing search task success|Prioritising search experience improvements"
+    ],
+    [
+      "ia-ontology",
+      "Ontology Design and Semantic Knowledge",
+      "Advanced",
+      "Design governed concepts, semantic relationships and knowledge interoperability.",
+      "hub-framework-architecture.html",
+      "Semantic architecture",
+      "Ontologies and taxonomies compared|Defining classes and relationships|Naming conventions and URI identifiers|Creating properties and constraints|Building concept hierarchies responsibly|Mapping concepts across vocabularies|Writing competency questions|Documenting provenance and authority|Reviewing ontologies with domain experts|Planning ontology maintenance and governance"
+    ]
+  ]
+}
