@@ -11,7 +11,7 @@ let courses=[],kmVideoPlans=[];
 try{
  const [a,b]=await Promise.all([
  fetch("knowledge/learning-index.json?v=90",{cache:"no-store"}),
- fetch("knowledge/learning-public.json?v=90",{cache:"no-store"})
+ fetch("knowledge/learning-public.json?v=98",{cache:"no-store"})
  ]);
  if(!a.ok||!b.ok)throw Error("Course catalogue unavailable");
  const index=await a.json(),free=await b.json();
@@ -293,7 +293,24 @@ function render(){
   lesson.append(mat)
  }
  if(current.transcript){const d=document.createElement("details");d.append(el("summary","Video transcript"),el("p",current.transcript));lesson.append(d)}
- if(current.question&&Array.isArray(current.options)){
+ if(Array.isArray(current.resources)&&current.resources.length){
+ const mat=document.createElement("section");mat.className="academy-materials";mat.append(el("h3","Lesson resources"));
+ for(const resource of current.resources){try{const u=new URL(resource.href,location.href);if(u.origin!==location.origin||!["https:","http:"].includes(u.protocol))continue;const a=el("a",resource.label);a.className="academy-resource";a.href=u.href;a.target="_blank";a.rel="noopener noreferrer";mat.append(a)}catch{}}
+ lesson.append(mat);
+ }
+ if(Array.isArray(current.assessment?.questions)&&current.assessment.questions.length&&current.assessment.questions.every(q=>typeof q.question==="string"&&Array.isArray(q.options)&&q.options.length>=2&&Number.isInteger(q.correct)&&q.correct>=0&&q.correct<q.options.length)){
+ const questions=current.assessment.questions,threshold=80,chosen=li,answers=questions.map(()=>-1);
+ quiz.append(el("h3","Lesson assessment"),el("p",questions.length+" questions · Pass mark "+threshold+"% · Retry as often as needed."));
+ const form=document.createElement("form");form.className="academy-assessment";const results=[];
+ questions.forEach((q,i)=>{const field=document.createElement("fieldset");field.append(el("legend",(i+1)+". "+q.question));q.options.forEach((option,n)=>{const label=document.createElement("label"),input=document.createElement("input");input.type="radio";input.name="assessment-"+i;input.required=true;input.value=String(n);input.addEventListener("change",()=>{answers[i]=n;results.forEach(p=>p.textContent="");feedback.textContent=""});label.append(input,document.createTextNode(option));field.append(label)});const result=el("p","");result.setAttribute("aria-live","polite");results.push(result);field.append(result);form.append(field)});
+ const submit=el("button","Submit assessment");submit.type="submit";form.append(submit);quiz.append(form);
+ form.addEventListener("submit",async event=>{event.preventDefault();if(answers.some(n=>n<0)||submit.disabled)return;const correct=questions.filter((q,i)=>answers[i]===q.correct).length,score=Math.round(correct/questions.length*100),pass=correct*100>=threshold*questions.length;
+ questions.forEach((q,i)=>{results[i].textContent=(answers[i]===q.correct?"Correct. ":"Incorrect. ")+(q.feedback||"Correct answer: "+q.options[q.correct])});
+ feedback.textContent=score+"% — "+(pass?"Passed.":"Review the feedback and retry.");if(!pass)return;
+ if(c.preview){passed[c.id+"-"+chosen]=true;save()}else{const userId=authUser?.id;if(!client||!userId||memberStatus!=="approved"){feedback.textContent+=" Sign in to save progress.";return}submit.disabled=true;try{const result=await client.from("academy_learner_progress").insert({user_id:userId,course_id:c.id,lesson_index:chosen});if(result.error&&result.error.code!=="23505")throw result.error;if(authUser?.id!==userId||memberStatus!=="approved")return;memberPassed.add(memberKey(c.id,chosen))}catch{if(courses[ci]===c&&li===chosen)feedback.textContent+=" Progress could not be saved; retry.";return}finally{submit.disabled=false}}
+ if(courses[ci]!==c||li!==chosen)return;renderStats();catalogue();picker();const done=count(ci);$("course-progress-percent").textContent=Math.round(done/total*100)+"%";$("course-progress-bar").value=done;$("course-progress-count").textContent=done+" of "+total+" lessons completed";nav.children[chosen].textContent="✓ "+(chosen+1)+". "+current.title;$("course-completion").textContent=done===total?"All written lessons studied — this is not a verified qualification.":"";feedback.textContent+=" Completion saved.";
+ });
+ }else if(current.question&&Array.isArray(current.options)){
   quiz.append(el("h3","Knowledge check"),el("p",current.question));
   for(let n=0;n<current.options.length;n++)quiz.append(button(current.options[n],async()=>{
    if(n!==current.correct){feedback.textContent="Review the lesson and try again.";return}
