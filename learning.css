@@ -173,3 +173,11 @@
 #classroom #course-completion{padding-top:6px}
 @media(max-width:550px){.academy-member-gate.is-approved{padding:15px}.academy-member-gate.is-approved .academy-member-gate-actions{width:auto}}
 @media(prefers-reduced-motion:reduce){#classroom .lesson-nav button{transition:none}}
+
+/* My Academy: responsive member dashboard */
+#my-academy[hidden]{display:none}
+#my-academy .academy-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:16px;margin:12px 0 24px}
+#my-academy .learning-stats article{color:#fff}
+#my-academy>button{min-height:44px;background:#5140B0;color:#fff;border:0;border-radius:8px;padding:10px 16px;margin:0 10px 12px 0;font:inherit;cursor:pointer}
+#my-academy button:focus-visible,#my-academy a:focus-visible{outline:3px solid #49C9E8;outline-offset:3px}
+#my-academy .academy-grid a{color:#5140B0;text-decoration:underline}

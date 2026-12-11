@@ -26,12 +26,63 @@ try{
  ci=courses[saved.ci]?.preview?saved.ci:0;
  li=courses[ci]?.lessons[saved.li]?saved.li:0;
 }catch{}
+let lastViewed=null,resumeQueue=Promise.resolve();
+function saveMemberPosition(){
+ const c=courses[ci],userId=authUser?.id;
+ if(!userId||memberStatus!=="approved"||!c||c.preview||!c.lessons[li])return;
+ const position={user_id:userId,course_id:c.id,lesson_index:c.lessons[li].index??li};
+ lastViewed=position;
+ resumeQueue=resumeQueue.catch(()=>{}).then(async()=>{
+  if(authUser?.id!==userId||memberStatus!=="approved")return;
+  const r=await client.from("academy_learner_resume").upsert(position,{onConflict:"user_id"});
+  if(r.error)gateMessage("Lesson position could not sync. Your completion records are separate.","error");
+ }).catch(()=>gateMessage("Lesson position could not sync.","error"));
+}
 const memberKey=(id,n)=>id+"|"+n;
 const isPassed=(c,n)=>courses[c].preview?passed[courses[c].id+"-"+n]===true:memberPassed.has(memberKey(courses[c].id,n));
-const count=c=>courses[c].lessons.reduce((n,_,i)=>n+(isPassed(c,i)?1:0),0);
+const totalFor=c=>courses[c].preview?courses[c].lessons.length:(memberLoaded.has(courses[c].id)?courses[c].lessons.length:Number(courses[c].lessonCount)||0);
+const count=c=>Array.from({length:totalFor(c)},(_,i)=>isPassed(c,i)?1:0).reduce((a,b)=>a+b,0);
+const ready=c=>!c.preview&&c.contentStatus==="written_v1";
+const nextLesson=i=>Math.max(0,Array.from({length:totalFor(i)},(_,n)=>n).find(n=>!isPassed(i,n))??0);
+function renderAcademy(){
+ const panel=$("my-academy");
+ if(!panel)return;
+ panel.hidden=!(authUser&&memberStatus==="approved");
+ panel.replaceChildren();
+ if(panel.hidden)return;
+ const released=courses.map((c,i)=>({c,i})).filter(x=>ready(x.c));
+ const total=released.reduce((n,x)=>n+totalFor(x.i),0),done=released.reduce((n,x)=>n+count(x.i),0);
+ const complete=x=>totalFor(x.i)>0&&count(x.i)===totalFor(x.i);
+ panel.append(el("h2","My Academy"),el("p","Your member learning journey across all disciplines. Free-course progress is tracked separately."));
+ const stats=el("div");stats.className="learning-stats";
+ for(const [value,label] of [[released.filter(complete).length+"/"+released.length,"Member courses completed"],[done+"/"+total,"Released member lessons studied"],[(total?Math.round(done/total*100):0)+"%","Released member progress"]]){
+  const item=el("article");item.append(el("strong",value),document.createTextNode(label));stats.append(item);
+ }
+ panel.append(stats);
+ const recent=released.find(x=>x.c.id===lastViewed?.course_id);
+ if(recent)panel.append(button("Resume last viewed lesson",async()=>{if(await loadMemberCourse(recent.i)){const n=courses[recent.i].lessons.findIndex((l,i)=>(l.index??i)===lastViewed?.lesson_index);await open(recent.i,Math.max(0,n))}}));
+ const target=released.find(x=>count(x.i)>0&&!complete(x))||released.find(x=>!complete(x));
+ if(target)panel.append(button("Continue my learning",()=>open(target.i,nextLesson(target.i))));
+ panel.append(el("h3","My available courses"));
+ const list=el("div");list.className="academy-grid";
+ for(const x of released){
+  const n=count(x.i),t=totalFor(x.i),card=el("article");
+  card.append(el("small",displayDiscipline(x.c.discipline)),el("h3",x.c.title),el("p",(complete(x)?"Completed":n?"In progress":"Ready to study")+" · "+n+"/"+t+" lessons"));
+  const bar=el("progress");bar.max=t||1;bar.value=n;bar.setAttribute("aria-label",x.c.title+" progress");card.append(bar,button(complete(x)?"Review course":n?"Continue course":"Start course",()=>open(x.i,nextLesson(x.i))));list.append(card);
+ }
+ panel.append(list,el("h3","Explore all learning pathways"));
+ const pathways=el("div");pathways.className="academy-grid";
+ for(const d of [...new Set(courses.map(c=>c.discipline))].sort()){
+  const all=courses.filter(c=>c.discipline===d),available=all.filter(ready).length,free=all.filter(c=>c.preview).length;
+  const card=el("article");card.append(el("h3",displayDiscipline(d)),el("p",available+" released member · "+free+" free · "+(all.length-available-free)+" in development"));
+  const link=el("a","Explore courses ↗");link.href="learning-hub.html?discipline="+encodeURIComponent(d)+"#catalogue";card.append(link);pathways.append(card);
+ }
+ panel.append(pathways);
+}
 const freeTotal=()=>courses.filter(c=>c.preview).reduce((n,c)=>n+c.lessons.length,0);
 const displayDiscipline=s=>s.replace(/\b[a-z]/g,ch=>ch.toUpperCase());
 function save(){
+ saveMemberPosition();
  try{localStorage.setItem(localKey,JSON.stringify({passed,ci:courses[ci]?.preview?ci:0,li:courses[ci]?.preview?li:0}))}
  catch{const note=$("storage-note");if(note)note.textContent="Free-course progress lasts only for this session."}
 }
@@ -72,7 +123,7 @@ async function refreshAuth(){
   memberPassed.clear();memberLoaded.clear();
   for(const c of courses)if(!c.preview)c.lessons=[];
  }
- authUser=user;memberStatus=null;
+ authUser=user;memberStatus=null;lastViewed=null;
  if(user){
   try{
    const r=await client.from("academy_memberships").select("status").eq("user_id",user.id).maybeSingle();
@@ -82,6 +133,8 @@ async function refreshAuth(){
     const p=await client.from("academy_learner_progress").select("course_id,lesson_index").eq("user_id",user.id).limit(2000);
     if(p.error)throw p.error;
     memberPassed=new Set((p.data||[]).map(x=>memberKey(x.course_id,x.lesson_index)));
+    const resume=await client.from("academy_learner_resume").select("course_id,lesson_index").eq("user_id",user.id).maybeSingle();
+    if(!resume.error)lastViewed=resume.data;
    }else{
     memberPassed.clear();memberLoaded.clear();
     for(const c of courses)if(!c.preview)c.lessons=[];
@@ -89,7 +142,7 @@ async function refreshAuth(){
   }catch{memberStatus="unavailable";gateMessage("We could not confirm approval status. Please retry.","error")}
  }
  memberGate();catalogue();renderStats();
- if(!authUser&&courses[ci]&&!courses[ci].preview){$("classroom").hidden=true;ci=courses.findIndex(c=>c.preview);li=0}
+ if(memberStatus!=="approved"&&courses[ci]&&!courses[ci].preview){$("classroom").hidden=true;ci=courses.findIndex(c=>c.preview);li=0}
  if(authUser&&memberStatus==="approved"&&pendingCourse!==null){
   const wanted=pendingCourse;pendingCourse=null;await open(wanted,0);return;
  }
@@ -128,6 +181,7 @@ function picker(){
  select.value=current?.id||free[0]?.id||"";
 }
 function catalogue(){
+ renderAcademy();
  const q=$("course-search").value.toLowerCase(),d=$("discipline").value,l=$("level").value,items=[];
  courses.forEach((c,i)=>{
   if(d&&c.discipline!==d||l&&c.level!==l||![c.title,c.description,c.discipline].join(" ").toLowerCase().includes(q))return;
@@ -141,7 +195,7 @@ function catalogue(){
   card.append(el("p",c.preview?count(i)+"/"+c.lessons.length+" lessons passed":c.lessonCount+" lessons · "+(available?(memberStatus==="approved"?"Available to study":"Approved members"):"Member syllabus · Lessons in development")));
   const bar=document.createElement("progress");bar.max=c.lessonCount||1;bar.value=c.preview||memberStatus==="approved"?count(i):0;bar.hidden=!c.preview&&!(available&&memberStatus==="approved");bar.setAttribute("aria-label",c.title+" study progress");card.append(bar);
   const title=c.preview?(count(i)?"Continue course":"Start learning"):!available?"View course status":memberStatus==="approved"?(count(i)?"Continue course":"Start learning"):memberStatus==="pending"?"Awaiting approval":"Sign in to study";
-  card.append(button(title,()=>open(i,0)));
+  card.append(button(title,()=>open(i,available&&memberStatus==="approved"?nextLesson(i):0)));
   if(c.discipline==="Key user training"){const a=el("a","View lesson curriculum ↗");a.className="academy-course-pathway-link";a.href="academy/key-user-training-pathway.html#"+encodeURIComponent(c.id);card.append(a)}
   if(c.discipline==="Content creation"){const a=el("a","View lesson curriculum ↗");a.className="academy-course-pathway-link";a.href="academy/content-creation-pathway.html#"+encodeURIComponent(c.id);card.append(a)}
   if(c.discipline==="Knowledge management"){const a=el("a","View lesson curriculum ↗");a.className="academy-course-pathway-link";a.href="academy/knowledge-management-pathway.html#"+encodeURIComponent(c.id);card.append(a)}
@@ -158,6 +212,7 @@ async function loadMemberCourse(i){
  if(!authUser||memberStatus!=="approved")return false;
  if(memberLoaded.has(c.id))return true;
  if(loadingCourse){gateMessage("Another course is loading. Try selecting this course again.","info");return false;}
+ const requestingUser=authUser.id;
  loadingCourse=true;
  $("classroom").hidden=false;
  $("academy-video").replaceChildren();
@@ -168,7 +223,8 @@ async function loadMemberCourse(i){
  try{
   const r=await client.from("academy_member_lessons").select("lesson_index,content").eq("course_id",c.id).order("lesson_index",{ascending:true}).limit(150);
   if(r.error)throw r.error;
-  c.lessons=(r.data||[]).map(x=>({index:x.lesson_index,...x.content}));
+  if(authUser?.id!==requestingUser||memberStatus!=="approved")return false;
+  c.lessons=(r.data||[]).map(x=>({...x.content,index:x.lesson_index}));
   memberLoaded.add(c.id);
   return true;
  }catch{
@@ -243,22 +299,25 @@ function render(){
    if(n!==current.correct){feedback.textContent="Review the lesson and try again.";return}
    if(c.preview){passed[c.id+"-"+li]=true;save();render();feedback.textContent="Correct. "+(current.feedback||"Well done.");return}
    if(!client||!authUser||memberStatus!=="approved"){feedback.textContent="Your member session needs to be verified before saving progress.";return}
-   const chosen=li;const result=await client.from("academy_learner_progress").insert({user_id:authUser.id,course_id:c.id,lesson_index:chosen});
+   const chosen=c.lessons.indexOf(current),userId=authUser.id;if(chosen<0)return;const result=await client.from("academy_learner_progress").insert({user_id:authUser.id,course_id:c.id,lesson_index:chosen});
    if(result.error&&result.error.code!=="23505"){feedback.textContent="Correct, but your progress could not be saved. Please try again.";return}
-   memberPassed.add(memberKey(c.id,chosen));render();feedback.textContent="Correct. Your account progress has been saved. "+(current.feedback||"");
+   if(authUser?.id!==userId||memberStatus!=="approved")return;
+   memberPassed.add(memberKey(c.id,chosen));render();if(courses[ci]!==c||c.lessons[li]!==current)return;feedback.textContent="Correct. Your account progress has been saved. "+(current.feedback||"");
   }))
  }else if(!c.preview){quiz.append(button(isPassed(ci,li)?"Studied ✓":"Mark lesson as studied",async()=>{
-  if(isPassed(ci,li))return;
-  const result=await client.from("academy_learner_progress").insert({user_id:authUser.id,course_id:c.id,lesson_index:li});
+  const chosen=c.lessons.indexOf(current),userId=authUser?.id;
+  if(!userId||memberStatus!=="approved"||chosen<0||memberPassed.has(memberKey(c.id,chosen)))return;
+  const result=await client.from("academy_learner_progress").insert({user_id:userId,course_id:c.id,lesson_index:chosen});
   if(result.error&&result.error.code!=="23505"){feedback.textContent="Could not save your progress.";return}
-  memberPassed.add(memberKey(c.id,li));render()
+  if(authUser?.id!==userId||memberStatus!=="approved")return;
+  memberPassed.add(memberKey(c.id,chosen));render()
  }))}
  feedback.textContent=isPassed(ci,li)?"Lesson studied.":"";
 }
 function resume(){let c=courses.findIndex(x=>x.preview&&x.lessons.some((_,i)=>passed[x.id+"-"+i]!==true));if(c<0)c=courses.findIndex(x=>x.preview);const l=courses[c].lessons.findIndex((_,i)=>passed[courses[c].id+"-"+i]!==true);open(c,Math.max(0,l))}
 for(const d of [...new Set(courses.map(c=>c.discipline))].sort()){const o=el("option",displayDiscipline(d));o.value=d;$("discipline").append(o)}
 $("academy-member-toggle").addEventListener("click",showSignIn);
-$("academy-member-signout").addEventListener("click",async()=>{if(client)await client.auth.signOut();authUser=null;memberStatus=null;memberPassed.clear();memberLoaded.clear();for(const c of courses)if(!c.preview)c.lessons=[];pendingCourse=null;const form=$("academy-inline-signin");form.hidden=true;gateMessage("Signed out. Free courses remain available.");memberGate();catalogue();const fallback=courses.findIndex(c=>c.preview);if(!$("classroom").hidden)await open(fallback,0)});
+$("academy-member-signout").addEventListener("click",async()=>{if(client)await client.auth.signOut();authUser=null;memberStatus=null;lastViewed=null;memberPassed.clear();memberLoaded.clear();for(const c of courses)if(!c.preview)c.lessons=[];pendingCourse=null;const form=$("academy-inline-signin");form.hidden=true;gateMessage("Signed out. Free courses remain available.");memberGate();catalogue();const fallback=courses.findIndex(c=>c.preview);if(!$("classroom").hidden)await open(fallback,0)});
 $("academy-inline-signin").addEventListener("submit",async e=>{
  e.preventDefault();if(!client){gateMessage("Secure sign-in unavailable. Please refresh.","error");return}
  const submit=$("academy-inline-submit");submit.disabled=true;gateMessage("Checking account…");
