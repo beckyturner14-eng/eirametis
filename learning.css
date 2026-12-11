@@ -121,3 +121,5 @@
 #classroom #lesson .academy-materials h3{margin:0 0 5px}
 #classroom #lesson .academy-resource{display:block;color:#403095;font-weight:700;text-decoration:underline;text-underline-offset:3px;font-size:14px}
 #classroom #lesson .academy-resource:focus-visible{outline:3px solid #49C9E8;outline-offset:3px}
+
+.academy-professional-link{margin:18px 0 0;font-size:13px;font-weight:700}.academy-professional-link a{color:#413092;text-decoration:underline;text-underline-offset:3px}.academy-professional-link a:focus-visible{outline:3px solid #49C9E8;outline-offset:3px}
