@@ -548,5 +548,104 @@
     "lessonCount": 2,
     "preview": false,
     "courseOrder": 14
+  },
+  {
+    "id": "km-audit",
+    "title": "Knowledge Audits and Knowledge Mapping",
+    "description": "Assess critical knowledge, map expertise and information flows, identify gaps and prioritise action.",
+    "discipline": "Knowledge management",
+    "level": "Intermediate",
+    "related": "hub-guide-audit.html",
+    "lessonCount": 5,
+    "preview": false,
+    "courseOrder": 7
+  },
+  {
+    "id": "km-capture",
+    "title": "Knowledge Capture, Transfer and Retention",
+    "description": "Identify expertise at risk, interview specialists, preserve decisions and plan validated handovers.",
+    "discipline": "Knowledge management",
+    "level": "Intermediate",
+    "related": "publication-knowledge-continuity.html",
+    "lessonCount": 6,
+    "preview": false,
+    "courseOrder": 8
+  },
+  {
+    "id": "km-sharing",
+    "title": "Knowledge Sharing, Communities and Culture",
+    "description": "Remove sharing barriers, build trust, run communities of practice and support peer learning.",
+    "discipline": "Knowledge management",
+    "level": "Intermediate",
+    "related": "hub-article-human.html",
+    "lessonCount": 6,
+    "preview": false,
+    "courseOrder": 9
+  },
+  {
+    "id": "km-governance",
+    "title": "Knowledge Governance, Ownership and Quality",
+    "description": "Assign decision rights and owners, maintain knowledge quality, manage access and review cycles.",
+    "discipline": "Knowledge management",
+    "level": "Intermediate",
+    "related": "hub-framework-governance.html",
+    "lessonCount": 6,
+    "preview": false,
+    "courseOrder": 10
+  },
+  {
+    "id": "km-operations",
+    "title": "Knowledge Base Design and Operations",
+    "description": "Design findable task-based knowledge, article structures, metadata, publishing and feedback operations.",
+    "discipline": "Knowledge management",
+    "level": "Intermediate",
+    "related": "knowledge-hub.html",
+    "lessonCount": 6,
+    "preview": false,
+    "courseOrder": 11
+  },
+  {
+    "id": "km-implementation",
+    "title": "Implementing KM: Pilots, Adoption and Change",
+    "description": "Move from KM strategy to pilots, launch waves, user adoption and sustainable operations.",
+    "discipline": "Knowledge management",
+    "level": "Intermediate",
+    "related": "hub-framework-readiness.html",
+    "lessonCount": 6,
+    "preview": false,
+    "courseOrder": 12
+  },
+  {
+    "id": "km-measure",
+    "title": "KM Measurement, Value and Maturity",
+    "description": "Set credible KPIs and baselines, assess maturity and demonstrate KM impact responsibly.",
+    "discipline": "Knowledge management",
+    "level": "Advanced",
+    "related": "hub-framework-maturity.html",
+    "lessonCount": 6,
+    "preview": false,
+    "courseOrder": 13
+  },
+  {
+    "id": "km-ai-ready",
+    "title": "AI-Ready Knowledge and Responsible Retrieval",
+    "description": "Prepare trustworthy knowledge for AI retrieval, test grounded answers and govern improvement.",
+    "discipline": "Knowledge management",
+    "level": "Advanced",
+    "related": "hub-article-ai-trust.html",
+    "lessonCount": 6,
+    "preview": false,
+    "courseOrder": 14
+  },
+  {
+    "id": "km-lessons",
+    "title": "Lessons Learned and Organisational Learning",
+    "description": "Facilitate learning reviews, capture decisions and turn experiences into repeatable improvement.",
+    "discipline": "Knowledge management",
+    "level": "Intermediate",
+    "related": "hub-framework-lifecycle.html",
+    "lessonCount": 5,
+    "preview": false,
+    "courseOrder": 15
   }
 ]
