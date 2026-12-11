@@ -911,7 +911,8 @@
             "label": "Lesson 1 presentation and narration",
             "href": "academy/resources/km-01-01-presentation.html"
           }
-        ]
+        ],
+        "transcript": "Imagine joining a service desk on your first day. You have a manual, a search tool and hundreds of incident records. A customer reports a denied sign-in. Does having those resources mean you know what to do? Not necessarily. Today we distinguish information access from applied knowledge.\n\nKnowledge brings together understanding, experience, context and judgement. Information supplies evidence, but the meaning depends on the situation. A denied sign-in does not prove a password problem. Check the application, account status and approved guidance before drawing a conclusion.\n\nConsider a technician learning a new system. Reading the manual helps explain the equipment. Watching a demonstration and practising under supervision develops capability. Feedback reveals mistakes and helps the technician recognise when a task requires escalation.\n\nOrganisational knowledge is distributed across people, routines, systems, documents and relationships. If a specialist leaves, their documents may remain while the reasoning behind key decisions disappears. This is a continuity risk.\n\nAt Noventra, advisers repeatedly escalate routine incidents. More documentation alone will not solve the problem. The team combines reviewed guidance, coached demonstrations and supervised practice, then checks whether advisers can explain and apply their learning.\n\nChoose a task you know. Identify the information available, what someone must understand, and what requires experience. Identify one risk if an expert is unavailable. Use your workbook to propose an improvement. Remember: knowledge supports action, but evidence and context still matter."
       },
       {
         "title": "Explicit and tacit knowledge",
@@ -1037,7 +1038,8 @@
             "label": "Lesson 2 educational presentation",
             "href": "academy/resources/km-01-02-presentation.html"
           }
-        ]
+        ],
+        "transcript": "Think about a colleague who can recognise an unusual problem almost immediately. They may use a written procedure, yet their ability to recognise subtle cues comes from experience. This lesson explores explicit and tacit knowledge.\n\nExplicit knowledge can be articulated in procedures, diagrams, decision records and checklists. A useful document explains its scope, owner and exceptions. Publishing it does not prove that everyone can apply it.\n\nTacit knowledge includes practical skills and judgement that can be difficult to express fully. Interviews may reveal some decision cues, while observation and practice help learners develop skills. Experience can also reinforce mistakes, so validate expert advice.\n\nThe SECI model described by Nonaka and Takeuchi offers a way to discuss interactions between tacit and explicit knowledge. People learn from others, articulate insights, combine documented material and develop understanding through application. It is a conceptual model, not a promise that every skill can be written down.\n\nNoventra has an approved account recovery procedure. Experienced advisers recognise cases requiring security escalation. The knowledge manager interviews them, validates their reasoning with the process owner and develops supervised practice using fictional cases.\n\nIn your workbook, identify two explicit assets and two judgement-based skills. Select a transfer method for each and define evidence of learning. A successful learner can demonstrate the task, explain their reasoning and recognise when to seek assistance."
       },
       {
         "title": "Context and validity",
@@ -1159,7 +1161,8 @@
             "label": "Lesson 3 printable presentation",
             "href": "academy/resources/km-01-03-presentation.html"
           }
-        ]
+        ],
+        "transcript": "A search result may look convincing and still be unsuitable for your task. Today we examine context, validity and the importance of knowing where guidance comes from.\n\nContext includes audience, location, process, system version and operating conditions. A guide that was accurate before a migration may no longer apply. Check these conditions before using it.\n\nProvenance describes the origin and supporting evidence of guidance. Identify the author, accountable owner, approval and source records. When sources conflict, do not choose the most polished one. Consult the responsible owner.\n\nCurrency matters, but a recent date is not proof of accuracy. Review guidance when policies, systems or risks change. AI-generated answers also need verification against authorised sources. A citation must actually support the claim.\n\nAt Noventra, two access guides appear after a migration. One is obsolete and the other lacks approval. An adviser pauses uncertain action, checks the release record and consults the owner. The owner marks superseded guidance and publishes the validated replacement.\n\nUse the workbook to review a guidance item. Record source, version, audience, evidence, limitations and a decision to use, verify, escalate or retire. Explain your reasoning. Reliable knowledge is not just accurate in isolation; it must apply to the task."
       },
       {
         "title": "Individual and collective knowledge",
@@ -1281,7 +1284,8 @@
             "label": "Lesson 4 printable presentation",
             "href": "academy/resources/km-01-04-presentation.html"
           }
-        ]
+        ],
+        "transcript": "What happens when the only person who understands a critical process leaves? This lesson examines individual expertise, collective capability and organisational memory.\n\nIndividuals develop expertise through learning, practice and feedback. Teams develop collective knowledge through coordinated routines, relationships, records and dialogue. No single person needs to know everything if the team can reliably locate and combine expertise.\n\nOrganisational memory includes decision records, incident reviews and shared practices. Preserve why a decision was made, its constraints and review conditions. Documents alone cannot guarantee that a team understands them.\n\nIdentify critical dependencies and nominate deputies. Combine documentation, mentoring and supervised practice. Test whether a deputy can perform the task or escalate appropriately. Prioritise risks according to business impact.\n\nAt Noventra, an administrator leaves and the team discovers that configuration records omit the rationale for exceptions. The team creates reviewed decision records, trains deputies and tests continuity with a fictional incident.\n\nMap a recurring team task. Identify roles, approved sources, decision owners and single-person dependencies. Choose one continuity risk and design a transfer activity with a measurable outcome. Collective knowledge is a capability, not simply a collection of files."
       },
       {
         "title": "Data, Information, Knowledge and Judgement",
@@ -1403,7 +1407,8 @@
             "label": "Lesson 5 printable presentation",
             "href": "academy/resources/km-01-05-presentation.html"
           }
-        ]
+        ],
+        "transcript": "A dashboard shows sixty failed sign-ins, compared with a usual twenty. What do we know? We have an observation, but we do not yet know the cause. This lesson distinguishes data, information, knowledge and judgement.\n\nData are recorded observations or symbols. Check the measurement definition, time period, units and reliability. Information adds meaning in relation to a question. A rise after a release may be relevant, but correlation does not establish cause.\n\nKnowledge connects evidence, experience and context. A knowledgeable adviser identifies plausible explanations and missing evidence. The data, information, knowledge and wisdom model helps discuss these distinctions, but learning does not always follow a fixed sequence.\n\nProfessional judgement weighs uncertainty, consequences, ethical obligations and authority. Sometimes the best action is to investigate or escalate. Do not treat a metric as permission to act.\n\nAt Noventra, a release and a new user group are possible explanations for increased failed sign-ins. The team checks metric definitions, system status and approved security procedures before choosing a response. These are hypotheses until supported by evidence.\n\nComplete the evidence worksheet: observation, context, interpretation, alternatives, missing evidence and next authorised action. Identify what would change your conclusion. Knowledge helps us interpret evidence responsibly rather than jump to conclusions."
       },
       {
         "title": "Creating, Learning and Sharing Knowledge",
@@ -1529,7 +1534,8 @@
             "label": "Final course practice assessment — 20 questions",
             "href": "academy/resources/km-01-final-assessment.html"
           }
-        ]
+        ],
+        "transcript": "Knowledge grows when people learn from work, reflect on outcomes and share validated insights. This final lesson explores how organisations create and sustain that learning.\n\nExperience alone is not enough. Define a learning goal, demonstrate a task, practise, receive feedback and reflect. Teams also create knowledge through investigation, discussion and review. Separate hypotheses from validated findings.\n\nChoose sharing methods to suit the task. Use job aids for repeatable steps, demonstrations for practical skills, mentoring for judgement and communities of practice for recurring questions. Make time for participation and accessible learning.\n\nBefore publishing guidance, check evidence, scope, confidentiality and approval. Assign an owner and review trigger. Provide a feedback route and identify obsolete material. Unverified discussion should not be presented as approved guidance.\n\nAt Noventra, recurring access questions prompt a demonstration and supervised practice. The process owner validates a job aid and reviews feedback after use. The team measures successful application rather than attendance alone.\n\nDesign a twenty-minute learning session with an objective, demonstration, practice, feedback and retrieval check. Identify a reusable job aid and its owner. You have now explored the foundations of knowledge. Complete the final course assessment and revisit any areas where you need more practice."
       }
     ]
   }
