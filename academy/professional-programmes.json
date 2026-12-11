@@ -1,0 +1,108 @@
+{
+  "version": 1,
+  "updated": "2026-12-11",
+  "summary": "Proposed assessed professional programmes combining existing Academy courses. This is a programme roadmap, not a credential or live membership product.",
+  "programmes": [
+    {
+      "id": "knowledge-manager-professional",
+      "title": "Knowledge Manager Professional",
+      "subtitle": "From foundational understanding to a sustainable organisational KM operating model.",
+      "discipline": "Knowledge management",
+      "courseIds": [
+        "knowledge-basics",
+        "km-practice",
+        "km",
+        "km-audit",
+        "km-capture",
+        "km-governance",
+        "km-implementation",
+        "km-measure"
+      ],
+      "capstone": {
+        "title": "Noventra knowledge service transformation",
+        "brief": "Noventra support teams struggle with inconsistent access guidance, single-person expertise and weak findability. Create a business-grounded improvement proposal with credible evidence and an operating plan.",
+        "outputs": [
+          "Business problem, user tasks and baseline",
+          "Knowledge audit, flow map and critical risk register",
+          "Capture and knowledge quality standards",
+          "Ownership and governance RACI",
+          "90-day pilot and adoption plan",
+          "Measure and review proposal"
+        ],
+        "rubric": [
+          {
+            "criterion": "Problem framing and evidence",
+            "weight": 20
+          },
+          {
+            "criterion": "Knowledge quality, ownership and risk",
+            "weight": 25
+          },
+          {
+            "criterion": "Feasible intervention and delivery",
+            "weight": 25
+          },
+          {
+            "criterion": "Outcome measures and limitations",
+            "weight": 20
+          },
+          {
+            "criterion": "Clarity and professional presentation",
+            "weight": 10
+          }
+        ]
+      }
+    },
+    {
+      "id": "key-user-professional",
+      "title": "Key User Professional",
+      "subtitle": "Lead practical business-user participation throughout a system implementation.",
+      "discipline": "Key user training",
+      "courseIds": [
+        "key-role",
+        "key-process",
+        "key-requirements",
+        "key-uat",
+        "key-test-design",
+        "key-training",
+        "key-support",
+        "key-release"
+      ],
+      "capstone": {
+        "title": "Noventra system rollout readiness portfolio",
+        "brief": "Noventra is preparing to release a new internal business application. Demonstrate that business users can test, learn, access support and operate effectively after go-live.",
+        "outputs": [
+          "Key user responsibilities and stakeholder map",
+          "Current and future-state process overview",
+          "Requirements and testable acceptance criteria",
+          "UAT coverage, sample scripts and defect evidence",
+          "Training session and job aid",
+          "Support and escalation model",
+          "Go-live and hypercare readiness checklist"
+        ],
+        "rubric": [
+          {
+            "criterion": "Business process and requirements accuracy",
+            "weight": 20
+          },
+          {
+            "criterion": "Testing and verifiable evidence",
+            "weight": 25
+          },
+          {
+            "criterion": "Training and user support effectiveness",
+            "weight": 20
+          },
+          {
+            "criterion": "Go-live risk and readiness judgement",
+            "weight": 25
+          },
+          {
+            "criterion": "Documentation and traceability",
+            "weight": 10
+          }
+        ]
+      }
+    }
+  ]
+}
