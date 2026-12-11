@@ -1,7 +1,7 @@
 {
-  "version": 1,
+  "version": 2,
   "updated": "2026-12-11",
-  "summary": "System-independent Key User Training curriculum and planned production map. Video content and member lessons are not published in this file.",
+  "summary": "Expanded 14-course Key User Training programme with 172 lesson outlines and 215 planned video topics; protected member lessons and finished videos are not published.",
   "deliveryModel": "Motion-graphics lessons with British-English female narration, task-based demonstrations, Noventra scenario, written learning notes, knowledge checks and applied templates.",
   "minimumVideoMinutes": 5,
   "coreScenario": "Fictional Noventra Technologies implements a new business application. Each course contributes a practical artefact to the rollout.",
@@ -79,8 +79,80 @@
           "targetMinutes": 8,
           "lessonIndex": 2,
           "status": "planned"
+        },
+        {
+          "id": "key-role-v07",
+          "title": "Key User Competency and Confidence Assessment",
+          "targetMinutes": 9,
+          "lessonIndex": 3,
+          "status": "planned"
+        },
+        {
+          "id": "key-role-v08",
+          "title": "Understanding Project Phases and Key User Involvement",
+          "targetMinutes": 9,
+          "lessonIndex": 4,
+          "status": "planned"
+        },
+        {
+          "id": "key-role-v09",
+          "title": "RACI, Accountability and Decision Rights",
+          "targetMinutes": 9,
+          "lessonIndex": 5,
+          "status": "planned"
+        },
+        {
+          "id": "key-role-v10",
+          "title": "Communicating with Process Owners and Product Teams",
+          "targetMinutes": 9,
+          "lessonIndex": 6,
+          "status": "planned"
+        },
+        {
+          "id": "key-role-v11",
+          "title": "Gathering End-User Questions and Feedback",
+          "targetMinutes": 9,
+          "lessonIndex": 7,
+          "status": "planned"
+        },
+        {
+          "id": "key-role-v12",
+          "title": "Managing Time and Workload During Projects",
+          "targetMinutes": 9,
+          "lessonIndex": 8,
+          "status": "planned"
+        },
+        {
+          "id": "key-role-v13",
+          "title": "Handling Incidents, Changes and Service Requests",
+          "targetMinutes": 9,
+          "lessonIndex": 9,
+          "status": "planned"
+        },
+        {
+          "id": "key-role-v14",
+          "title": "Using Knowledge Articles and Support Runbooks",
+          "targetMinutes": 9,
+          "lessonIndex": 10,
+          "status": "planned"
+        },
+        {
+          "id": "key-role-v15",
+          "title": "Facilitating Workshops and Clarifying Decisions",
+          "targetMinutes": 9,
+          "lessonIndex": 11,
+          "status": "planned"
+        },
+        {
+          "id": "key-role-v16",
+          "title": "Preparing the Key User Handover and Role Portfolio",
+          "targetMinutes": 9,
+          "lessonIndex": 12,
+          "status": "planned"
         }
-      ]
+      ],
+      "newLessonCount": 10,
+      "lessonCount": 13
     },
     {
       "id": "key-process",
@@ -124,8 +196,80 @@
           "targetMinutes": 8,
           "lessonIndex": 1,
           "status": "planned"
+        },
+        {
+          "id": "key-process-v06",
+          "title": "Understanding As-Is and To-Be Processes",
+          "targetMinutes": 9,
+          "lessonIndex": 2,
+          "status": "planned"
+        },
+        {
+          "id": "key-process-v07",
+          "title": "Defining Process Boundaries and Triggers",
+          "targetMinutes": 9,
+          "lessonIndex": 3,
+          "status": "planned"
+        },
+        {
+          "id": "key-process-v08",
+          "title": "Identifying Process Roles and Swimlanes",
+          "targetMinutes": 9,
+          "lessonIndex": 4,
+          "status": "planned"
+        },
+        {
+          "id": "key-process-v09",
+          "title": "Documenting Systems, Inputs and Outputs",
+          "targetMinutes": 9,
+          "lessonIndex": 5,
+          "status": "planned"
+        },
+        {
+          "id": "key-process-v10",
+          "title": "Capturing Decisions, Exceptions and Escalation Paths",
+          "targetMinutes": 9,
+          "lessonIndex": 6,
+          "status": "planned"
+        },
+        {
+          "id": "key-process-v11",
+          "title": "Finding Bottlenecks and Rework",
+          "targetMinutes": 9,
+          "lessonIndex": 7,
+          "status": "planned"
+        },
+        {
+          "id": "key-process-v12",
+          "title": "Validating Maps with Process Owners",
+          "targetMinutes": 9,
+          "lessonIndex": 8,
+          "status": "planned"
+        },
+        {
+          "id": "key-process-v13",
+          "title": "Comparing Current and Future State",
+          "targetMinutes": 9,
+          "lessonIndex": 9,
+          "status": "planned"
+        },
+        {
+          "id": "key-process-v14",
+          "title": "Managing Process Versions and Change Impact",
+          "targetMinutes": 9,
+          "lessonIndex": 10,
+          "status": "planned"
+        },
+        {
+          "id": "key-process-v15",
+          "title": "Process Mapping Workshop and Peer Review",
+          "targetMinutes": 9,
+          "lessonIndex": 11,
+          "status": "planned"
         }
-      ]
+      ],
+      "newLessonCount": 10,
+      "lessonCount": 12
     },
     {
       "id": "key-access",
@@ -169,8 +313,80 @@
           "targetMinutes": 9,
           "lessonIndex": 1,
           "status": "planned"
+        },
+        {
+          "id": "key-access-v06",
+          "title": "Understanding Identity and Access Management",
+          "targetMinutes": 9,
+          "lessonIndex": 2,
+          "status": "planned"
+        },
+        {
+          "id": "key-access-v07",
+          "title": "Building a Role-to-Permission Matrix",
+          "targetMinutes": 9,
+          "lessonIndex": 3,
+          "status": "planned"
+        },
+        {
+          "id": "key-access-v08",
+          "title": "Recognising Segregation-of-Duties Conflicts",
+          "targetMinutes": 9,
+          "lessonIndex": 4,
+          "status": "planned"
+        },
+        {
+          "id": "key-access-v09",
+          "title": "Preparing New Joiner and Leaver Access",
+          "targetMinutes": 9,
+          "lessonIndex": 5,
+          "status": "planned"
+        },
+        {
+          "id": "key-access-v10",
+          "title": "Handling Temporary and Emergency Access",
+          "targetMinutes": 9,
+          "lessonIndex": 6,
+          "status": "planned"
+        },
+        {
+          "id": "key-access-v11",
+          "title": "Testing Role Permissions Safely",
+          "targetMinutes": 9,
+          "lessonIndex": 7,
+          "status": "planned"
+        },
+        {
+          "id": "key-access-v12",
+          "title": "Identifying Sensitive Data and Approved Sharing",
+          "targetMinutes": 9,
+          "lessonIndex": 8,
+          "status": "planned"
+        },
+        {
+          "id": "key-access-v13",
+          "title": "Recognising Suspicious Access and Reporting Concerns",
+          "targetMinutes": 9,
+          "lessonIndex": 9,
+          "status": "planned"
+        },
+        {
+          "id": "key-access-v14",
+          "title": "Reviewing Access Recertification Evidence",
+          "targetMinutes": 9,
+          "lessonIndex": 10,
+          "status": "planned"
+        },
+        {
+          "id": "key-access-v15",
+          "title": "Responding to Access-Related Support Tickets",
+          "targetMinutes": 9,
+          "lessonIndex": 11,
+          "status": "planned"
         }
-      ]
+      ],
+      "newLessonCount": 10,
+      "lessonCount": 12
     },
     {
       "id": "key-requirements",
@@ -214,8 +430,80 @@
           "targetMinutes": 8,
           "lessonIndex": 1,
           "status": "planned"
+        },
+        {
+          "id": "key-requirements-v06",
+          "title": "Distinguishing Business Needs from Proposed Solutions",
+          "targetMinutes": 9,
+          "lessonIndex": 2,
+          "status": "planned"
+        },
+        {
+          "id": "key-requirements-v07",
+          "title": "Gathering Evidence from User Journeys",
+          "targetMinutes": 9,
+          "lessonIndex": 3,
+          "status": "planned"
+        },
+        {
+          "id": "key-requirements-v08",
+          "title": "Stakeholder Interview and Workshop Techniques",
+          "targetMinutes": 9,
+          "lessonIndex": 4,
+          "status": "planned"
+        },
+        {
+          "id": "key-requirements-v09",
+          "title": "Writing User Stories and Use Cases",
+          "targetMinutes": 9,
+          "lessonIndex": 5,
+          "status": "planned"
+        },
+        {
+          "id": "key-requirements-v10",
+          "title": "Documenting Business Rules and Exceptions",
+          "targetMinutes": 9,
+          "lessonIndex": 6,
+          "status": "planned"
+        },
+        {
+          "id": "key-requirements-v11",
+          "title": "Defining Non-Functional Requirements",
+          "targetMinutes": 9,
+          "lessonIndex": 7,
+          "status": "planned"
+        },
+        {
+          "id": "key-requirements-v12",
+          "title": "Prioritising Requirements by Risk and Value",
+          "targetMinutes": 9,
+          "lessonIndex": 8,
+          "status": "planned"
+        },
+        {
+          "id": "key-requirements-v13",
+          "title": "Building Requirements Traceability",
+          "targetMinutes": 9,
+          "lessonIndex": 9,
+          "status": "planned"
+        },
+        {
+          "id": "key-requirements-v14",
+          "title": "Handling Conflicting Stakeholder Requests",
+          "targetMinutes": 9,
+          "lessonIndex": 10,
+          "status": "planned"
+        },
+        {
+          "id": "key-requirements-v15",
+          "title": "Reviewing Fit-Gap Options and Decision Records",
+          "targetMinutes": 9,
+          "lessonIndex": 11,
+          "status": "planned"
         }
-      ]
+      ],
+      "newLessonCount": 10,
+      "lessonCount": 12
     },
     {
       "id": "key-data",
@@ -259,8 +547,80 @@
           "targetMinutes": 9,
           "lessonIndex": 1,
           "status": "planned"
+        },
+        {
+          "id": "key-data-v06",
+          "title": "Distinguishing Master, Reference and Transaction Data",
+          "targetMinutes": 9,
+          "lessonIndex": 2,
+          "status": "planned"
+        },
+        {
+          "id": "key-data-v07",
+          "title": "Understanding Business Data Ownership and Stewardship",
+          "targetMinutes": 9,
+          "lessonIndex": 3,
+          "status": "planned"
+        },
+        {
+          "id": "key-data-v08",
+          "title": "Designing Clear Data Definitions and Dictionaries",
+          "targetMinutes": 9,
+          "lessonIndex": 4,
+          "status": "planned"
+        },
+        {
+          "id": "key-data-v09",
+          "title": "Identifying Mandatory Fields and Validation Rules",
+          "targetMinutes": 9,
+          "lessonIndex": 5,
+          "status": "planned"
+        },
+        {
+          "id": "key-data-v10",
+          "title": "Detecting Duplicate and Inconsistent Records",
+          "targetMinutes": 9,
+          "lessonIndex": 6,
+          "status": "planned"
+        },
+        {
+          "id": "key-data-v11",
+          "title": "Preparing Data Cleansing and Exception Reports",
+          "targetMinutes": 9,
+          "lessonIndex": 7,
+          "status": "planned"
+        },
+        {
+          "id": "key-data-v12",
+          "title": "Managing Data Migration and Mapping Assumptions",
+          "targetMinutes": 9,
+          "lessonIndex": 8,
+          "status": "planned"
+        },
+        {
+          "id": "key-data-v13",
+          "title": "Working with Approved Test Data",
+          "targetMinutes": 9,
+          "lessonIndex": 9,
+          "status": "planned"
+        },
+        {
+          "id": "key-data-v14",
+          "title": "Handling Sensitive Data and Privacy Requirements",
+          "targetMinutes": 9,
+          "lessonIndex": 10,
+          "status": "planned"
+        },
+        {
+          "id": "key-data-v15",
+          "title": "Reconciling Data and Tracking Remediation",
+          "targetMinutes": 9,
+          "lessonIndex": 11,
+          "status": "planned"
         }
-      ]
+      ],
+      "newLessonCount": 10,
+      "lessonCount": 12
     },
     {
       "id": "key-config",
@@ -304,8 +664,80 @@
           "targetMinutes": 9,
           "lessonIndex": 1,
           "status": "planned"
+        },
+        {
+          "id": "key-config-v06",
+          "title": "Understanding Configuration Versus Custom Development",
+          "targetMinutes": 9,
+          "lessonIndex": 2,
+          "status": "planned"
+        },
+        {
+          "id": "key-config-v07",
+          "title": "Working Within Key User Permissions",
+          "targetMinutes": 9,
+          "lessonIndex": 3,
+          "status": "planned"
+        },
+        {
+          "id": "key-config-v08",
+          "title": "Describing the Business Need Behind a Change",
+          "targetMinutes": 9,
+          "lessonIndex": 4,
+          "status": "planned"
+        },
+        {
+          "id": "key-config-v09",
+          "title": "Assessing Process and User Impact",
+          "targetMinutes": 9,
+          "lessonIndex": 5,
+          "status": "planned"
+        },
+        {
+          "id": "key-config-v10",
+          "title": "Preparing Configuration Acceptance Criteria",
+          "targetMinutes": 9,
+          "lessonIndex": 6,
+          "status": "planned"
+        },
+        {
+          "id": "key-config-v11",
+          "title": "Reviewing Dependencies and System Integrations",
+          "targetMinutes": 9,
+          "lessonIndex": 7,
+          "status": "planned"
+        },
+        {
+          "id": "key-config-v12",
+          "title": "Planning Test and Rollback Considerations",
+          "targetMinutes": 9,
+          "lessonIndex": 8,
+          "status": "planned"
+        },
+        {
+          "id": "key-config-v13",
+          "title": "Working with Release and Change Calendars",
+          "targetMinutes": 9,
+          "lessonIndex": 9,
+          "status": "planned"
+        },
+        {
+          "id": "key-config-v14",
+          "title": "Documenting Configuration Decisions and Owners",
+          "targetMinutes": 9,
+          "lessonIndex": 10,
+          "status": "planned"
+        },
+        {
+          "id": "key-config-v15",
+          "title": "Reviewing Post-Change Outcomes",
+          "targetMinutes": 9,
+          "lessonIndex": 11,
+          "status": "planned"
         }
-      ]
+      ],
+      "newLessonCount": 10,
+      "lessonCount": 12
     },
     {
       "id": "key-uat",
@@ -356,8 +788,80 @@
           "targetMinutes": 10,
           "lessonIndex": 2,
           "status": "planned"
+        },
+        {
+          "id": "key-uat-v07",
+          "title": "Understanding UAT Roles and Entry Criteria",
+          "targetMinutes": 9,
+          "lessonIndex": 3,
+          "status": "planned"
+        },
+        {
+          "id": "key-uat-v08",
+          "title": "Connecting Requirements to Test Coverage",
+          "targetMinutes": 9,
+          "lessonIndex": 4,
+          "status": "planned"
+        },
+        {
+          "id": "key-uat-v09",
+          "title": "Identifying Business-Critical End-to-End Journeys",
+          "targetMinutes": 9,
+          "lessonIndex": 5,
+          "status": "planned"
+        },
+        {
+          "id": "key-uat-v10",
+          "title": "Designing Negative and Edge-Case Scenarios",
+          "targetMinutes": 9,
+          "lessonIndex": 6,
+          "status": "planned"
+        },
+        {
+          "id": "key-uat-v11",
+          "title": "Testing Different Business Roles and Permissions",
+          "targetMinutes": 9,
+          "lessonIndex": 7,
+          "status": "planned"
+        },
+        {
+          "id": "key-uat-v12",
+          "title": "Selecting Safe and Representative Test Data",
+          "targetMinutes": 9,
+          "lessonIndex": 8,
+          "status": "planned"
+        },
+        {
+          "id": "key-uat-v13",
+          "title": "Running Structured UAT Sessions",
+          "targetMinutes": 9,
+          "lessonIndex": 9,
+          "status": "planned"
+        },
+        {
+          "id": "key-uat-v14",
+          "title": "Capturing Defects and Supporting Evidence",
+          "targetMinutes": 9,
+          "lessonIndex": 10,
+          "status": "planned"
+        },
+        {
+          "id": "key-uat-v15",
+          "title": "Prioritising Defects and Re-Testing Fixes",
+          "targetMinutes": 9,
+          "lessonIndex": 11,
+          "status": "planned"
+        },
+        {
+          "id": "key-uat-v16",
+          "title": "Evaluating Residual Risks and Exit Criteria",
+          "targetMinutes": 9,
+          "lessonIndex": 12,
+          "status": "planned"
         }
-      ]
+      ],
+      "newLessonCount": 10,
+      "lessonCount": 13
     },
     {
       "id": "key-test-design",
@@ -401,8 +905,80 @@
           "targetMinutes": 9,
           "lessonIndex": 1,
           "status": "planned"
+        },
+        {
+          "id": "key-test-design-v06",
+          "title": "Translating Business Rules into Test Conditions",
+          "targetMinutes": 9,
+          "lessonIndex": 2,
+          "status": "planned"
+        },
+        {
+          "id": "key-test-design-v07",
+          "title": "Using Preconditions and Test Data Correctly",
+          "targetMinutes": 9,
+          "lessonIndex": 3,
+          "status": "planned"
+        },
+        {
+          "id": "key-test-design-v08",
+          "title": "Writing Clear Step-by-Step Test Actions",
+          "targetMinutes": 9,
+          "lessonIndex": 4,
+          "status": "planned"
+        },
+        {
+          "id": "key-test-design-v09",
+          "title": "Defining Observable Expected Results",
+          "targetMinutes": 9,
+          "lessonIndex": 5,
+          "status": "planned"
+        },
+        {
+          "id": "key-test-design-v10",
+          "title": "Covering Exceptions and Boundary Conditions",
+          "targetMinutes": 9,
+          "lessonIndex": 6,
+          "status": "planned"
+        },
+        {
+          "id": "key-test-design-v11",
+          "title": "Testing User Roles and Access Rules",
+          "targetMinutes": 9,
+          "lessonIndex": 7,
+          "status": "planned"
+        },
+        {
+          "id": "key-test-design-v12",
+          "title": "Selecting Risk-Based Regression Tests",
+          "targetMinutes": 9,
+          "lessonIndex": 8,
+          "status": "planned"
+        },
+        {
+          "id": "key-test-design-v13",
+          "title": "Recording Evidence and Actual Outcomes",
+          "targetMinutes": 9,
+          "lessonIndex": 9,
+          "status": "planned"
+        },
+        {
+          "id": "key-test-design-v14",
+          "title": "Linking Defects to Retests and Requirements",
+          "targetMinutes": 9,
+          "lessonIndex": 10,
+          "status": "planned"
+        },
+        {
+          "id": "key-test-design-v15",
+          "title": "Reporting Test Progress and Coverage",
+          "targetMinutes": 9,
+          "lessonIndex": 11,
+          "status": "planned"
         }
-      ]
+      ],
+      "newLessonCount": 10,
+      "lessonCount": 12
     },
     {
       "id": "key-documentation",
@@ -446,8 +1022,80 @@
           "targetMinutes": 8,
           "lessonIndex": 1,
           "status": "planned"
+        },
+        {
+          "id": "key-documentation-v06",
+          "title": "Analysing User Tasks and Common Errors",
+          "targetMinutes": 9,
+          "lessonIndex": 2,
+          "status": "planned"
+        },
+        {
+          "id": "key-documentation-v07",
+          "title": "Planning Guides Around Roles and Journeys",
+          "targetMinutes": 9,
+          "lessonIndex": 3,
+          "status": "planned"
+        },
+        {
+          "id": "key-documentation-v08",
+          "title": "Writing Clear Prerequisites and Outcomes",
+          "targetMinutes": 9,
+          "lessonIndex": 4,
+          "status": "planned"
+        },
+        {
+          "id": "key-documentation-v09",
+          "title": "Creating Accessible Step-by-Step Instructions",
+          "targetMinutes": 9,
+          "lessonIndex": 5,
+          "status": "planned"
+        },
+        {
+          "id": "key-documentation-v10",
+          "title": "Choosing Screenshots and Annotations Responsibly",
+          "targetMinutes": 9,
+          "lessonIndex": 6,
+          "status": "planned"
+        },
+        {
+          "id": "key-documentation-v11",
+          "title": "Writing Troubleshooting and Exception Guidance",
+          "targetMinutes": 9,
+          "lessonIndex": 7,
+          "status": "planned"
+        },
+        {
+          "id": "key-documentation-v12",
+          "title": "Using Consistent Terminology and Templates",
+          "targetMinutes": 9,
+          "lessonIndex": 8,
+          "status": "planned"
+        },
+        {
+          "id": "key-documentation-v13",
+          "title": "Reviewing Guides with Subject Matter Experts",
+          "targetMinutes": 9,
+          "lessonIndex": 9,
+          "status": "planned"
+        },
+        {
+          "id": "key-documentation-v14",
+          "title": "Testing Instructions with New Users",
+          "targetMinutes": 9,
+          "lessonIndex": 10,
+          "status": "planned"
+        },
+        {
+          "id": "key-documentation-v15",
+          "title": "Managing Versions, Ownership and Review Dates",
+          "targetMinutes": 9,
+          "lessonIndex": 11,
+          "status": "planned"
         }
-      ]
+      ],
+      "newLessonCount": 10,
+      "lessonCount": 12
     },
     {
       "id": "key-training",
@@ -498,8 +1146,80 @@
           "targetMinutes": 9,
           "lessonIndex": 2,
           "status": "planned"
+        },
+        {
+          "id": "key-training-v07",
+          "title": "Diagnosing Role-Specific Learning Needs",
+          "targetMinutes": 9,
+          "lessonIndex": 3,
+          "status": "planned"
+        },
+        {
+          "id": "key-training-v08",
+          "title": "Defining Observable Learning Objectives",
+          "targetMinutes": 9,
+          "lessonIndex": 4,
+          "status": "planned"
+        },
+        {
+          "id": "key-training-v09",
+          "title": "Designing an Effective Training Agenda",
+          "targetMinutes": 9,
+          "lessonIndex": 5,
+          "status": "planned"
+        },
+        {
+          "id": "key-training-v10",
+          "title": "Planning Demonstrations with Safe Data",
+          "targetMinutes": 9,
+          "lessonIndex": 6,
+          "status": "planned"
+        },
+        {
+          "id": "key-training-v11",
+          "title": "Building Guided and Independent Practice",
+          "targetMinutes": 9,
+          "lessonIndex": 7,
+          "status": "planned"
+        },
+        {
+          "id": "key-training-v12",
+          "title": "Supporting Different Digital Skill Levels",
+          "targetMinutes": 9,
+          "lessonIndex": 8,
+          "status": "planned"
+        },
+        {
+          "id": "key-training-v13",
+          "title": "Facilitating Questions and Managing Resistance",
+          "targetMinutes": 9,
+          "lessonIndex": 9,
+          "status": "planned"
+        },
+        {
+          "id": "key-training-v14",
+          "title": "Creating Job Aids and Quick Reference Cards",
+          "targetMinutes": 9,
+          "lessonIndex": 10,
+          "status": "planned"
+        },
+        {
+          "id": "key-training-v15",
+          "title": "Checking Understanding and Training Effectiveness",
+          "targetMinutes": 9,
+          "lessonIndex": 11,
+          "status": "planned"
+        },
+        {
+          "id": "key-training-v16",
+          "title": "Running Follow-Up Sessions and Office Hours",
+          "targetMinutes": 9,
+          "lessonIndex": 12,
+          "status": "planned"
         }
-      ]
+      ],
+      "newLessonCount": 10,
+      "lessonCount": 13
     },
     {
       "id": "key-support",
@@ -543,8 +1263,80 @@
           "targetMinutes": 9,
           "lessonIndex": 1,
           "status": "planned"
+        },
+        {
+          "id": "key-support-v06",
+          "title": "Understanding Support Tiers and Responsibilities",
+          "targetMinutes": 9,
+          "lessonIndex": 2,
+          "status": "planned"
+        },
+        {
+          "id": "key-support-v07",
+          "title": "Capturing Symptoms and Reproducible Steps",
+          "targetMinutes": 9,
+          "lessonIndex": 3,
+          "status": "planned"
+        },
+        {
+          "id": "key-support-v08",
+          "title": "Assessing Business Impact and Urgency",
+          "targetMinutes": 9,
+          "lessonIndex": 4,
+          "status": "planned"
+        },
+        {
+          "id": "key-support-v09",
+          "title": "Distinguishing How-To, Incident and Request Types",
+          "targetMinutes": 9,
+          "lessonIndex": 5,
+          "status": "planned"
+        },
+        {
+          "id": "key-support-v10",
+          "title": "Checking Known Issues and Approved Guidance",
+          "targetMinutes": 9,
+          "lessonIndex": 6,
+          "status": "planned"
+        },
+        {
+          "id": "key-support-v11",
+          "title": "Troubleshooting Without Unsafe Workarounds",
+          "targetMinutes": 9,
+          "lessonIndex": 7,
+          "status": "planned"
+        },
+        {
+          "id": "key-support-v12",
+          "title": "Gathering Screenshots and Logs Responsibly",
+          "targetMinutes": 9,
+          "lessonIndex": 8,
+          "status": "planned"
+        },
+        {
+          "id": "key-support-v13",
+          "title": "Escalating to Specialists with Useful Evidence",
+          "targetMinutes": 9,
+          "lessonIndex": 9,
+          "status": "planned"
+        },
+        {
+          "id": "key-support-v14",
+          "title": "Communicating Ticket Status and Next Steps",
+          "targetMinutes": 9,
+          "lessonIndex": 10,
+          "status": "planned"
+        },
+        {
+          "id": "key-support-v15",
+          "title": "Turning Resolved Issues into Reusable Knowledge",
+          "targetMinutes": 9,
+          "lessonIndex": 11,
+          "status": "planned"
         }
-      ]
+      ],
+      "newLessonCount": 10,
+      "lessonCount": 12
     },
     {
       "id": "key-release",
@@ -595,8 +1387,80 @@
           "targetMinutes": 9,
           "lessonIndex": 2,
           "status": "planned"
+        },
+        {
+          "id": "key-release-v07",
+          "title": "Defining Key User Go-Live Readiness",
+          "targetMinutes": 9,
+          "lessonIndex": 3,
+          "status": "planned"
+        },
+        {
+          "id": "key-release-v08",
+          "title": "Checking Process and User-Access Readiness",
+          "targetMinutes": 9,
+          "lessonIndex": 4,
+          "status": "planned"
+        },
+        {
+          "id": "key-release-v09",
+          "title": "Validating Training and Support Materials",
+          "targetMinutes": 9,
+          "lessonIndex": 5,
+          "status": "planned"
+        },
+        {
+          "id": "key-release-v10",
+          "title": "Reviewing Data and Integration Readiness",
+          "targetMinutes": 9,
+          "lessonIndex": 6,
+          "status": "planned"
+        },
+        {
+          "id": "key-release-v11",
+          "title": "Preparing Cutover and Business Communications",
+          "targetMinutes": 9,
+          "lessonIndex": 7,
+          "status": "planned"
+        },
+        {
+          "id": "key-release-v12",
+          "title": "Planning Contingencies and Escalation Routes",
+          "targetMinutes": 9,
+          "lessonIndex": 8,
+          "status": "planned"
+        },
+        {
+          "id": "key-release-v13",
+          "title": "Working During the First Day of Go-Live",
+          "targetMinutes": 9,
+          "lessonIndex": 9,
+          "status": "planned"
+        },
+        {
+          "id": "key-release-v14",
+          "title": "Running Hypercare Triage and Daily Reviews",
+          "targetMinutes": 9,
+          "lessonIndex": 10,
+          "status": "planned"
+        },
+        {
+          "id": "key-release-v15",
+          "title": "Monitoring Early Adoption and Recurring Issues",
+          "targetMinutes": 9,
+          "lessonIndex": 11,
+          "status": "planned"
+        },
+        {
+          "id": "key-release-v16",
+          "title": "Handing Over to Business-as-Usual Support",
+          "targetMinutes": 9,
+          "lessonIndex": 12,
+          "status": "planned"
         }
-      ]
+      ],
+      "newLessonCount": 10,
+      "lessonCount": 13
     },
     {
       "id": "key-adoption",
@@ -640,8 +1504,80 @@
           "targetMinutes": 10,
           "lessonIndex": 1,
           "status": "planned"
+        },
+        {
+          "id": "key-adoption-v06",
+          "title": "Understanding the Human Side of System Change",
+          "targetMinutes": 9,
+          "lessonIndex": 2,
+          "status": "planned"
+        },
+        {
+          "id": "key-adoption-v07",
+          "title": "Mapping Stakeholder Groups and User Concerns",
+          "targetMinutes": 9,
+          "lessonIndex": 3,
+          "status": "planned"
+        },
+        {
+          "id": "key-adoption-v08",
+          "title": "Crafting Role-Based Change Messages",
+          "targetMinutes": 9,
+          "lessonIndex": 4,
+          "status": "planned"
+        },
+        {
+          "id": "key-adoption-v09",
+          "title": "Demonstrating Clear Benefits Without Overpromising",
+          "targetMinutes": 9,
+          "lessonIndex": 5,
+          "status": "planned"
+        },
+        {
+          "id": "key-adoption-v10",
+          "title": "Creating a Local Change Champion Network",
+          "targetMinutes": 9,
+          "lessonIndex": 6,
+          "status": "planned"
+        },
+        {
+          "id": "key-adoption-v11",
+          "title": "Supporting Practice and Confidence Building",
+          "targetMinutes": 9,
+          "lessonIndex": 7,
+          "status": "planned"
+        },
+        {
+          "id": "key-adoption-v12",
+          "title": "Identifying Barriers Through Feedback",
+          "targetMinutes": 9,
+          "lessonIndex": 8,
+          "status": "planned"
+        },
+        {
+          "id": "key-adoption-v13",
+          "title": "Responding Constructively to Resistance",
+          "targetMinutes": 9,
+          "lessonIndex": 9,
+          "status": "planned"
+        },
+        {
+          "id": "key-adoption-v14",
+          "title": "Measuring Task Success and Appropriate Usage",
+          "targetMinutes": 9,
+          "lessonIndex": 10,
+          "status": "planned"
+        },
+        {
+          "id": "key-adoption-v15",
+          "title": "Adapting Support Based on Adoption Evidence",
+          "targetMinutes": 9,
+          "lessonIndex": 11,
+          "status": "planned"
         }
-      ]
+      ],
+      "newLessonCount": 10,
+      "lessonCount": 12
     },
     {
       "id": "key-network",
@@ -692,8 +1628,80 @@
           "targetMinutes": 9,
           "lessonIndex": 1,
           "status": "planned"
+        },
+        {
+          "id": "key-network-v07",
+          "title": "Defining the Network Mandate and Value",
+          "targetMinutes": 9,
+          "lessonIndex": 2,
+          "status": "planned"
+        },
+        {
+          "id": "key-network-v08",
+          "title": "Identifying Departmental Coverage and Deputies",
+          "targetMinutes": 9,
+          "lessonIndex": 3,
+          "status": "planned"
+        },
+        {
+          "id": "key-network-v09",
+          "title": "Establishing Sponsorship and Decision Rights",
+          "targetMinutes": 9,
+          "lessonIndex": 4,
+          "status": "planned"
+        },
+        {
+          "id": "key-network-v10",
+          "title": "Designing a Key User Community of Practice",
+          "targetMinutes": 9,
+          "lessonIndex": 5,
+          "status": "planned"
+        },
+        {
+          "id": "key-network-v11",
+          "title": "Setting Meeting Cadence and Working Agreements",
+          "targetMinutes": 9,
+          "lessonIndex": 6,
+          "status": "planned"
+        },
+        {
+          "id": "key-network-v12",
+          "title": "Coordinating Escalation Across Business Units",
+          "targetMinutes": 9,
+          "lessonIndex": 7,
+          "status": "planned"
+        },
+        {
+          "id": "key-network-v13",
+          "title": "Maintaining Shared Knowledge and Templates",
+          "targetMinutes": 9,
+          "lessonIndex": 8,
+          "status": "planned"
+        },
+        {
+          "id": "key-network-v14",
+          "title": "Prioritising Change Requests and Improvements",
+          "targetMinutes": 9,
+          "lessonIndex": 9,
+          "status": "planned"
+        },
+        {
+          "id": "key-network-v15",
+          "title": "Measuring Network Capacity and Effectiveness",
+          "targetMinutes": 9,
+          "lessonIndex": 10,
+          "status": "planned"
+        },
+        {
+          "id": "key-network-v16",
+          "title": "Planning Succession and Sustainable Funding",
+          "targetMinutes": 9,
+          "lessonIndex": 11,
+          "status": "planned"
         }
-      ]
+      ],
+      "newLessonCount": 10,
+      "lessonCount": 12
     }
   ],
   "capstone": {
@@ -757,5 +1765,7 @@
         "deliverable": "Key user network charter and monthly improvement agenda"
       }
     ]
-  }
+  },
+  "extendedLessonCount": 172,
+  "practicalAssessmentModel": "Each course adds evidence to the Noventra implementation portfolio; actual protected learning content and grading still need development."
 }
