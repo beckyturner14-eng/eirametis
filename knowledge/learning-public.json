@@ -466,5 +466,67 @@
         ]
       }
     ]
+  },
+  {
+    "id": "knowledge-basics",
+    "title": "What is Knowledge?",
+    "discipline": "Knowledge management",
+    "level": "Foundation",
+    "description": "Meaning of knowledge · Explicit and tacit knowledge · Context and validity · Individual and collective knowledge",
+    "related": "hub-framework-lifecycle.html",
+    "lessons": [
+      {
+        "title": "Meaning of knowledge",
+        "body": "Knowledge involves understanding that can inform judgement and action. A written statement can represent knowledge, but using it appropriately requires context.",
+        "exercise": "A technician adapts a documented procedure to an unusual fault.",
+        "question": "Which example demonstrates applied knowledge?",
+        "options": [
+          "Counting fault records",
+          "Adapting a procedure using experience",
+          "Storing a manual"
+        ],
+        "correct": 1,
+        "feedback": "Knowledge involves understanding that can inform judgement and action. A written statement can represent knowledge, but using it appropriately requires context."
+      },
+      {
+        "title": "Explicit and tacit knowledge",
+        "body": "Explicit knowledge can be articulated in documents or models. Tacit knowledge includes experience and judgement that may be difficult to express fully.",
+        "exercise": "Interview an experienced colleague about exceptions to a procedure.",
+        "question": "Which is an example of tacit knowledge?",
+        "options": [
+          "A published checklist",
+          "A database field",
+          "Recognising a fault from subtle cues"
+        ],
+        "correct": 2,
+        "feedback": "Explicit knowledge can be articulated in documents or models. Tacit knowledge includes experience and judgement that may be difficult to express fully."
+      },
+      {
+        "title": "Context and validity",
+        "body": "Knowledge can become outdated or fail outside its original context. Establish provenance, scope and conditions of applicability.",
+        "exercise": "Compare guidance for two different operating environments.",
+        "question": "What should you verify before reusing guidance?",
+        "options": [
+          "Its applicability and currency",
+          "Its file size",
+          "Its font"
+        ],
+        "correct": 0,
+        "feedback": "Knowledge can become outdated or fail outside its original context. Establish provenance, scope and conditions of applicability."
+      },
+      {
+        "title": "Individual and collective knowledge",
+        "body": "Organisations develop shared knowledge through routines, relationships, records and collaboration. Collective capability is not simply the sum of documents.",
+        "exercise": "Map how a team resolves an unfamiliar issue.",
+        "question": "What supports collective knowledge?",
+        "options": [
+          "Isolated files only",
+          "Shared practices and feedback",
+          "Removing collaboration"
+        ],
+        "correct": 1,
+        "feedback": "Organisations develop shared knowledge through routines, relationships, records and collaboration. Collective capability is not simply the sum of documents."
+      }
+    ]
   }
 ]
