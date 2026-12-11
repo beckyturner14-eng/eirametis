@@ -1042,7 +1042,7 @@
       {
         "title": "Context and validity",
         "body": "Knowledge can become outdated or fail outside its original context. Establish provenance, scope and conditions of applicability.",
-        "exercise": "Compare guidance for two different operating environments.",
+        "exercise": "Identify the guidance and intended task; Record source, owner and evidence; Compare versions and effective dates; Check audience and operating context; Identify uncertainty and escalation route; Record a justified use or retirement decision. Use fictional or non-confidential examples.",
         "question": "What should you verify before reusing guidance?",
         "options": [
           "Its applicability and currency",
@@ -1054,27 +1054,39 @@
         "objective": "Evaluate whether knowledge is trustworthy, current and applicable in a specific situation.",
         "sections": [
           {
-            "heading": "Knowledge depends on context",
-            "text": "A correct answer in one setting may be unsafe in another. Audience, location, process version, system configuration and applicable rules can change which guidance is appropriate."
+            "heading": "Learning objective",
+            "text": "Evaluate whether knowledge is trustworthy, current and applicable in a specific situation."
           },
           {
-            "heading": "Validity and reliability",
-            "text": "Check who created or approved guidance, what evidence supports it, when it was reviewed, and whether the conditions of use have changed. Record uncertainty and provide an escalation route."
+            "heading": "Context and applicability",
+            "text": "A statement may be accurate in one environment and unsuitable in another. Check audience, location, system version, process, jurisdiction and task prerequisites. A guide for an old application may describe a valid historical process but not the current one."
           },
           {
-            "heading": "Apply it at work",
-            "text": "Compare two procedures with different dates or operating environments. Identify which one applies to the current task and what further verification is needed."
+            "heading": "Provenance and evidence",
+            "text": "Provenance records where guidance came from, who authored and approved it, and which evidence supports it. Distinguish a primary record from a summary or interpretation. Compare conflicting sources and consult the accountable owner rather than choosing the most confident answer."
           },
           {
-            "heading": "Noventra example",
-            "text": "An access procedure written for the previous application version must be reviewed before staff use it after a migration."
+            "heading": "Currency and validity",
+            "text": "Review effective dates, superseded versions and changes to systems or policies. A recent date alone does not establish accuracy. Define review triggers such as a migration, incident or policy change. Record uncertainty and withdraw obsolete guidance from routine use while retaining records as required."
           },
           {
-            "heading": "Common mistake to avoid",
-            "text": "Do not equate an answer's search ranking, confident tone or polished formatting with accuracy or authorisation."
+            "heading": "AI-generated information",
+            "text": "AI output can be fluent but unsupported, outdated or inapplicable. Verify claims against authorised sources, check citations actually support the answer, and protect confidential information. Escalate unresolved conflicts rather than treating generated text as authority."
+          },
+          {
+            "heading": "Noventra case",
+            "text": "After an application migration, Noventra finds two access guides. One is obsolete; the other lacks an approval date. The adviser checks the release record and process owner, pauses uncertain actions and requests validated guidance. The owner marks the old guide superseded and publishes the approved replacement."
+          },
+          {
+            "heading": "Practical quality review",
+            "text": "Create a review record containing source, owner, evidence, audience, version, effective date, limitations and decision: use, verify, escalate or retire. Explain your decision and identify a review trigger."
+          },
+          {
+            "heading": "Further reading",
+            "text": "Suggested background: Davenport and Prusak, Working Knowledge (1998); Nonaka and Takeuchi, The Knowledge-Creating Company (1995); ISO 30401:2018, Knowledge management systems — Requirements. Background references require editorial verification."
           }
         ],
-        "estimatedMinutes": 22,
+        "estimatedMinutes": 40,
         "prerequisites": "Complete or review the preceding lesson; return to its example if you need context.",
         "workedExample": "Noventra finds a correct access guide from last year, but it refers to an application version that has since changed. The title alone does not establish current validity.",
         "reflectionPrompt": "Check audience, version, effective date, owner, evidence and escalation route.",
@@ -1083,12 +1095,76 @@
           "Evaluate whether knowledge is trustworthy, current and applicable in a specific situation.",
           "Do not equate an answer's search ranking, confident tone or polished formatting with accuracy or authorisation.",
           "Use the Noventra exercise to produce a reviewable, task-focused output."
+        ],
+        "assessment": {
+          "questions": [
+            {
+              "question": "What should you verify before reusing guidance?",
+              "options": [
+                "Its applicability and currency",
+                "Its file size",
+                "Its font"
+              ],
+              "correct": 0,
+              "feedback": "Knowledge can become outdated or fail outside its original context. Establish provenance, scope and conditions of applicability."
+            },
+            {
+              "question": "What establishes applicability?",
+              "options": [
+                "File size",
+                "Matching task and operating context",
+                "Search ranking"
+              ],
+              "correct": 1,
+              "feedback": "Correct answer: Matching task and operating context. Review the corresponding lesson section and explain why it applies."
+            },
+            {
+              "question": "What does provenance describe?",
+              "options": [
+                "Origin and supporting evidence",
+                "Font choice",
+                "Number of downloads"
+              ],
+              "correct": 0,
+              "feedback": "Correct answer: Origin and supporting evidence. Review the corresponding lesson section and explain why it applies."
+            },
+            {
+              "question": "What should trigger a review?",
+              "options": [
+                "A relevant system or policy change",
+                "A new cover image",
+                "A popular search term"
+              ],
+              "correct": 0,
+              "feedback": "Correct answer: A relevant system or policy change. Review the corresponding lesson section and explain why it applies."
+            },
+            {
+              "question": "How should AI guidance be treated?",
+              "options": [
+                "As automatic authority",
+                "As always false",
+                "Verify against authorised sources"
+              ],
+              "correct": 2,
+              "feedback": "Correct answer: Verify against authorised sources. Review the corresponding lesson section and explain why it applies."
+            }
+          ]
+        },
+        "resources": [
+          {
+            "label": "Lesson 3 printable workbook",
+            "href": "academy/resources/km-01-03-workbook.html"
+          },
+          {
+            "label": "Lesson 3 printable presentation",
+            "href": "academy/resources/km-01-03-presentation.html"
+          }
         ]
       },
       {
         "title": "Individual and collective knowledge",
         "body": "Organisations develop shared knowledge through routines, relationships, records and collaboration. Collective capability is not simply the sum of documents.",
-        "exercise": "Map how a team resolves an unfamiliar issue.",
+        "exercise": "Choose a team task; Map roles and expertise; Locate approved records; Identify single-person dependencies; Design a transfer activity; Define continuity test and owner. Use fictional or non-confidential examples.",
         "question": "What supports collective knowledge?",
         "options": [
           "Isolated files only",
@@ -1100,27 +1176,39 @@
         "objective": "Explain how individuals and teams build collective knowledge and reduce reliance on single experts.",
         "sections": [
           {
-            "heading": "Individual and collective knowledge",
-            "text": "Individuals develop expertise through learning and experience. Teams develop collective knowledge through shared routines, relationships, records, conversations and coordinated practice. The collective capability is more than the sum of documents."
+            "heading": "Learning objective",
+            "text": "Explain how individuals and teams build collective knowledge and reduce reliance on single experts."
           },
           {
-            "heading": "Sharing and continuity",
-            "text": "Document repeatable guidance, use mentoring and shadowing for judgement-based work, and establish review and feedback practices. Identify critical expertise that is concentrated in one person."
+            "heading": "Individual expertise",
+            "text": "Individuals develop knowledge through study, experience and feedback. Expertise can be concentrated in one person, creating dependency. Identify critical decisions and tasks rather than assuming all expertise needs the same transfer effort."
           },
           {
-            "heading": "Apply it at work",
-            "text": "Map how a team handles an unfamiliar problem: who notices it, who has expertise, where approved guidance lives, how the answer is validated, and how others learn from the outcome."
+            "heading": "Collective knowledge",
+            "text": "Teams develop shared capability through coordinated routines, relationships, records and dialogue. A team may know who has relevant expertise even when no individual knows everything. Shared understanding requires opportunities to question assumptions and practise together."
           },
           {
-            "heading": "Noventra example",
-            "text": "After a specialist leaves, Noventra uses validated runbooks, peer learning, accessible expertise directories and incident reviews to maintain continuity."
+            "heading": "Organisational memory",
+            "text": "Decision records, incident reviews, runbooks and shared practices preserve experience. Record why a decision was made, its constraints and review conditions. A repository without ownership or retrieval practices is insufficient."
           },
           {
-            "heading": "Common mistake to avoid",
-            "text": "Do not assume publishing a repository automatically creates shared understanding or a culture in which people are comfortable asking questions."
+            "heading": "Continuity and transfer",
+            "text": "Identify critical expertise, assess impact if unavailable, nominate deputies and combine documentation with supervised practice. Validate the deputy's ability to perform or escalate the task. Avoid collecting confidential personal information in expertise directories."
+          },
+          {
+            "heading": "Noventra case",
+            "text": "A senior administrator leaves. The team has configuration documents but lacks the rationale for exceptions. Noventra creates reviewed decision records, trains deputies, establishes peer review and tests continuity using a fictional incident. The owner checks that the new team can locate evidence and explain escalation."
+          },
+          {
+            "heading": "Practical team mapping",
+            "text": "Map a recurring problem from detection to resolution. Identify roles, sources, decision owners, dependencies, learning opportunities and feedback. Prioritise one continuity risk and define a measurable transfer outcome."
+          },
+          {
+            "heading": "Further reading",
+            "text": "Suggested background: Davenport and Prusak, Working Knowledge (1998); Nonaka and Takeuchi, The Knowledge-Creating Company (1995); ISO 30401:2018, Knowledge management systems — Requirements. Background references require editorial verification."
           }
         ],
-        "estimatedMinutes": 16,
+        "estimatedMinutes": 40,
         "prerequisites": "Complete or review the preceding lesson; return to its example if you need context.",
         "workedExample": "A senior administrator leaves after years of being the only person who knows why a configuration was chosen. The team has documents but no decision history or trained deputy.",
         "reflectionPrompt": "Design a small team knowledge map and a handover plan.",
@@ -1129,6 +1217,70 @@
           "Explain how individuals and teams build collective knowledge and reduce reliance on single experts.",
           "Do not assume publishing a repository automatically creates shared understanding or a culture in which people are comfortable asking questions.",
           "Use the Noventra exercise to produce a reviewable, task-focused output."
+        ],
+        "assessment": {
+          "questions": [
+            {
+              "question": "What supports collective knowledge?",
+              "options": [
+                "Isolated files only",
+                "Shared practices and feedback",
+                "Removing collaboration"
+              ],
+              "correct": 1,
+              "feedback": "Organisations develop shared knowledge through routines, relationships, records and collaboration. Collective capability is not simply the sum of documents."
+            },
+            {
+              "question": "What supports collective capability?",
+              "options": [
+                "Isolated files",
+                "Shared routines and collaboration",
+                "Removing feedback"
+              ],
+              "correct": 1,
+              "feedback": "Correct answer: Shared routines and collaboration. Review the corresponding lesson section and explain why it applies."
+            },
+            {
+              "question": "What is a continuity risk?",
+              "options": [
+                "A critical task depends on one expert",
+                "A trained deputy exists",
+                "A decision record is reviewed"
+              ],
+              "correct": 0,
+              "feedback": "Correct answer: A critical task depends on one expert. Review the corresponding lesson section and explain why it applies."
+            },
+            {
+              "question": "What should a decision record preserve?",
+              "options": [
+                "Only the title",
+                "Only the author name",
+                "Rationale and constraints"
+              ],
+              "correct": 2,
+              "feedback": "Correct answer: Rationale and constraints. Review the corresponding lesson section and explain why it applies."
+            },
+            {
+              "question": "How can transfer be verified?",
+              "options": [
+                "Count files",
+                "Observe a deputy performing or escalating a task",
+                "Count meetings"
+              ],
+              "correct": 1,
+              "feedback": "Correct answer: Observe a deputy performing or escalating a task. Review the corresponding lesson section and explain why it applies."
+            }
+          ]
+        },
+        "resources": [
+          {
+            "label": "Lesson 4 printable workbook",
+            "href": "academy/resources/km-01-04-workbook.html"
+          },
+          {
+            "label": "Lesson 4 printable presentation",
+            "href": "academy/resources/km-01-04-presentation.html"
+          }
         ]
       },
       {
@@ -1137,23 +1289,39 @@
         "body": "A recorded observation becomes more useful when we know what it refers to and why it matters. Knowledge enables interpretation and action, while professional judgement must weigh uncertainty, risks and organisational rules.",
         "sections": [
           {
-            "heading": "Observations and meaning",
-            "text": "A temperature value on its own is data. Its meaning depends on units, operating conditions, thresholds and reliable sources. An observed deviation provides information but does not automatically specify a safe response."
+            "heading": "Learning objective",
+            "text": "Distinguish observations, contextualised information and applied understanding without treating DIKW as a rigid law."
           },
           {
-            "heading": "Applied understanding",
-            "text": "Someone with relevant expertise examines the situation, checks approved guidance, and decides or escalates appropriately. Their understanding connects evidence, experience and context."
+            "heading": "Data and observations",
+            "text": "Data are recorded observations or symbols. A count of failed sign-ins is not a diagnosis. Check measurement definition, units, collection period, missing values and reliability before interpreting it."
           },
           {
-            "heading": "Limitations of simple hierarchies",
-            "text": "The data–information–knowledge–wisdom model can support discussion, but real learning is not always linear; information and interpretation often evolve together."
+            "heading": "Information and context",
+            "text": "Information gives observations meaning in relation to a question. A rise in failed sign-ins after a release may be relevant, but correlation does not establish cause. Compare baselines and affected groups and identify alternative explanations."
           },
           {
-            "heading": "Noventra application",
-            "text": "A support dashboard shows a surge in failed sign-ins. The team must determine whether the cause is training, a system issue or a security concern before taking action."
+            "heading": "Knowledge and interpretation",
+            "text": "Applied understanding connects evidence, experience and context. A knowledgeable adviser can identify plausible explanations, locate relevant guidance and decide which evidence is still needed. Expertise does not eliminate uncertainty."
+          },
+          {
+            "heading": "Judgement and DIKW",
+            "text": "The data–information–knowledge–wisdom framework is a useful teaching model, not a universal linear law. Professional judgement weighs uncertainty, consequences, ethical obligations and authority. Sometimes the appropriate action is to investigate or escalate rather than act immediately."
+          },
+          {
+            "heading": "Noventra case",
+            "text": "A dashboard shows 60 failed sign-ins compared with a usual 20 in the same interval. A recent release and new user cohort are possible explanations, not established causes. The team checks metric definitions, system status and approved security procedures before choosing an authorised response."
+          },
+          {
+            "heading": "Practical evidence worksheet",
+            "text": "Record observation, context, interpretation, alternative explanations, missing evidence and next authorised action. Label assumptions clearly. Explain what would change your conclusion and who owns the decision."
+          },
+          {
+            "heading": "Further reading",
+            "text": "Suggested background: Davenport and Prusak, Working Knowledge (1998); Nonaka and Takeuchi, The Knowledge-Creating Company (1995); ISO 30401:2018, Knowledge management systems — Requirements. Background references require editorial verification."
           }
         ],
-        "exercise": "Choose one Noventra support metric and explain what it measures, what context it requires, what further evidence is needed, and which actions would need approval.",
+        "exercise": "Record the observation; Check measurement quality; Add relevant context; List plausible interpretations; Identify missing evidence; Choose an authorised next step. Use fictional or non-confidential examples.",
         "question": "Which statement best reflects knowledge applied responsibly?",
         "options": [
           "A metric automatically proves which action to take",
@@ -1162,7 +1330,7 @@
         ],
         "correct": 1,
         "feedback": "Responsible application involves context, evidence, judgement and appropriate authority.",
-        "estimatedMinutes": 19,
+        "estimatedMinutes": 40,
         "prerequisites": "Complete or review the preceding lesson; return to its example if you need context.",
         "workedExample": "Three failed sign-ins in one minute are data. A pattern across a new user group is information. Diagnosing the cause requires knowledge, evidence and authorised judgement.",
         "reflectionPrompt": "Create a four-column observation–context–interpretation–next step worksheet.",
@@ -1171,6 +1339,70 @@
           "Distinguish observations, contextualised information and applied understanding without treating DIKW as a rigid law.",
           "Check the evidence and applicability before putting guidance into practice.",
           "Use the Noventra exercise to produce a reviewable, task-focused output."
+        ],
+        "assessment": {
+          "questions": [
+            {
+              "question": "Which statement best reflects knowledge applied responsibly?",
+              "options": [
+                "A metric automatically proves which action to take",
+                "A person checks context and evidence before choosing an authorised response",
+                "A dashboard is always more reliable than an expert"
+              ],
+              "correct": 1,
+              "feedback": "Responsible application involves context, evidence, judgement and appropriate authority."
+            },
+            {
+              "question": "What does a metric alone establish?",
+              "options": [
+                "A definitive cause",
+                "A recorded observation",
+                "An authorised response"
+              ],
+              "correct": 1,
+              "feedback": "Correct answer: A recorded observation. Review the corresponding lesson section and explain why it applies."
+            },
+            {
+              "question": "What should be checked before comparison?",
+              "options": [
+                "Measurement definitions and periods",
+                "Font colour",
+                "File name only"
+              ],
+              "correct": 0,
+              "feedback": "Correct answer: Measurement definitions and periods. Review the corresponding lesson section and explain why it applies."
+            },
+            {
+              "question": "Is DIKW a universal linear law?",
+              "options": [
+                "Yes",
+                "Only for dashboards",
+                "No, it is a conceptual model"
+              ],
+              "correct": 2,
+              "feedback": "Correct answer: No, it is a conceptual model. Review the corresponding lesson section and explain why it applies."
+            },
+            {
+              "question": "What is responsible judgement?",
+              "options": [
+                "Act on the first hypothesis",
+                "Weigh evidence, uncertainty and authority",
+                "Ignore alternative explanations"
+              ],
+              "correct": 1,
+              "feedback": "Correct answer: Weigh evidence, uncertainty and authority. Review the corresponding lesson section and explain why it applies."
+            }
+          ]
+        },
+        "resources": [
+          {
+            "label": "Lesson 5 printable workbook",
+            "href": "academy/resources/km-01-05-workbook.html"
+          },
+          {
+            "label": "Lesson 5 printable presentation",
+            "href": "academy/resources/km-01-05-presentation.html"
+          }
         ]
       },
       {
@@ -1179,23 +1411,39 @@
         "body": "Knowledge can grow through observing others, performing tasks, reflecting on outcomes, questioning assumptions and documenting repeatable guidance. Different forms require different methods to learn and share.",
         "sections": [
           {
+            "heading": "Learning objective",
+            "text": "Identify ways knowledge develops through practice, reflection, collaboration and validated documentation."
+          },
+          {
             "heading": "Learning through experience",
-            "text": "Deliberate practice, coaching, shadowing and feedback help people develop judgement that no checklist can capture completely."
+            "text": "Knowledge develops through observation, deliberate practice, feedback and reflection. Experience alone may reinforce errors. Define a learning goal, practise a realistic task, compare outcomes with approved criteria and revise understanding."
           },
           {
-            "heading": "Sharing in teams",
-            "text": "Teams can share knowledge through demonstrations, project reviews, communities of practice, mentoring and accessible, approved guidance."
+            "heading": "Creating knowledge together",
+            "text": "Teams create understanding through investigation, discussion, experimentation and review. Separate hypotheses from validated findings. Capture the rationale, conditions and limitations of a conclusion so others can evaluate it."
           },
           {
-            "heading": "Validating what is shared",
-            "text": "Before publishing an answer, check evidence and applicability, identify an owner and define how future changes or errors will be reported."
+            "heading": "Sharing methods",
+            "text": "Choose methods according to the task: job aids for repeatable steps, demonstrations for skills, mentoring for judgement, communities of practice for recurring questions and after-action reviews for lessons. Provide accessible formats and time for practice."
           },
           {
-            "heading": "Noventra application",
-            "text": "A team converts recurring service questions into a reviewed knowledge article, then practices unusual exceptions with a senior colleague."
+            "heading": "Validation and ownership",
+            "text": "Before publishing guidance, check evidence, scope, confidentiality and approval. Assign an owner, review date and feedback route. Make obsolete material identifiable and avoid presenting unverified discussion as approved guidance."
+          },
+          {
+            "heading": "Noventra case",
+            "text": "Recurring access questions prompt a senior adviser to demonstrate an approved process. Learners practise fictional cases and explain exceptions. A process owner validates a job aid, publishes it and reviews feedback after use. The team measures successful application rather than attendance alone."
+          },
+          {
+            "heading": "Practical learning session",
+            "text": "Design a 20-minute session with a clear objective, demonstration, learner practice, feedback and retrieval check. Identify a reusable job aid, its owner and review trigger. Define how learners demonstrate safe application and when they should escalate."
+          },
+          {
+            "heading": "Further reading",
+            "text": "Suggested background: Davenport and Prusak, Working Knowledge (1998); Nonaka and Takeuchi, The Knowledge-Creating Company (1995); ISO 30401:2018, Knowledge management systems — Requirements. Background references require editorial verification."
           }
         ],
-        "exercise": "Plan a short knowledge-sharing activity that combines a practical demonstration, one reusable job aid and a feedback step.",
+        "exercise": "Define a learning objective; Select a demonstration; Plan learner practice; Create a reusable job aid; Assign validation and review ownership; Define feedback and evidence of learning. Use fictional or non-confidential examples.",
         "question": "Which approach best shares a task that requires both a procedure and judgement?",
         "options": [
           "Publish an unreviewed document only",
@@ -1204,7 +1452,7 @@
         ],
         "correct": 1,
         "feedback": "Combining verified instructions with practice, coaching and feedback supports stronger learning.",
-        "estimatedMinutes": 22,
+        "estimatedMinutes": 40,
         "prerequisites": "Complete or review the preceding lesson; return to its example if you need context.",
         "workedExample": "Noventra staff repeatedly ask how to restore access. A senior adviser demonstrates the approved process, learners practise it and an owner publishes validated guidance.",
         "reflectionPrompt": "Design a 20-minute sharing session with a demonstration and retrieval check.",
@@ -1213,6 +1461,70 @@
           "Identify ways knowledge develops through practice, reflection, collaboration and validated documentation.",
           "Check the evidence and applicability before putting guidance into practice.",
           "Use the Noventra exercise to produce a reviewable, task-focused output."
+        ],
+        "assessment": {
+          "questions": [
+            {
+              "question": "Which approach best shares a task that requires both a procedure and judgement?",
+              "options": [
+                "Publish an unreviewed document only",
+                "Use mentoring or practice alongside a validated procedure",
+                "Ask learners to memorise every exception without context"
+              ],
+              "correct": 1,
+              "feedback": "Combining verified instructions with practice, coaching and feedback supports stronger learning."
+            },
+            {
+              "question": "What strengthens learning from experience?",
+              "options": [
+                "Repetition without feedback",
+                "Practice with feedback and reflection",
+                "Attendance alone"
+              ],
+              "correct": 1,
+              "feedback": "Correct answer: Practice with feedback and reflection. Review the corresponding lesson section and explain why it applies."
+            },
+            {
+              "question": "What should happen before publishing guidance?",
+              "options": [
+                "Validate evidence and approval",
+                "Publish every suggestion",
+                "Remove ownership"
+              ],
+              "correct": 0,
+              "feedback": "Correct answer: Validate evidence and approval. Review the corresponding lesson section and explain why it applies."
+            },
+            {
+              "question": "Which method suits judgement-based skills?",
+              "options": [
+                "File counts",
+                "Unreviewed notes",
+                "Coached practice"
+              ],
+              "correct": 2,
+              "feedback": "Correct answer: Coached practice. Review the corresponding lesson section and explain why it applies."
+            },
+            {
+              "question": "What demonstrates learning?",
+              "options": [
+                "Downloads alone",
+                "Successful application and explanation",
+                "Meeting length"
+              ],
+              "correct": 1,
+              "feedback": "Correct answer: Successful application and explanation. Review the corresponding lesson section and explain why it applies."
+            }
+          ]
+        },
+        "resources": [
+          {
+            "label": "Lesson 6 printable workbook",
+            "href": "academy/resources/km-01-06-workbook.html"
+          },
+          {
+            "label": "Lesson 6 printable presentation",
+            "href": "academy/resources/km-01-06-presentation.html"
+          }
         ]
       }
     ]
