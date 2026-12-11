@@ -39,7 +39,7 @@
     "discipline": "Content creation",
     "level": "Foundation",
     "related": "hub-guide-audit.html",
-    "lessonCount": 4,
+    "lessonCount": 14,
     "preview": false,
     "courseOrder": 6
   },
@@ -50,7 +50,7 @@
     "discipline": "Content creation",
     "level": "Intermediate",
     "related": "hub-guide-audit.html",
-    "lessonCount": 4,
+    "lessonCount": 14,
     "preview": false,
     "courseOrder": 7
   },
@@ -303,7 +303,7 @@
     "discipline": "Content creation",
     "level": "Foundation",
     "related": "hub-guide-audit.html",
-    "lessonCount": 2,
+    "lessonCount": 12,
     "preview": false,
     "courseOrder": 1
   },
@@ -314,7 +314,7 @@
     "discipline": "Content creation",
     "level": "Foundation",
     "related": "hub-guide-audit.html",
-    "lessonCount": 2,
+    "lessonCount": 12,
     "preview": false,
     "courseOrder": 2
   },
@@ -325,7 +325,7 @@
     "discipline": "Content creation",
     "level": "Intermediate",
     "related": "hub-guide-audit.html",
-    "lessonCount": 2,
+    "lessonCount": 12,
     "preview": false,
     "courseOrder": 4
   },
@@ -336,7 +336,7 @@
     "discipline": "Content creation",
     "level": "Foundation",
     "related": "hub-guide-audit.html",
-    "lessonCount": 2,
+    "lessonCount": 12,
     "preview": false,
     "courseOrder": 3
   },
@@ -347,7 +347,7 @@
     "discipline": "Content creation",
     "level": "Intermediate",
     "related": "hub-guide-audit.html",
-    "lessonCount": 2,
+    "lessonCount": 12,
     "preview": false,
     "courseOrder": 5
   },
@@ -647,5 +647,126 @@
     "lessonCount": 5,
     "preview": false,
     "courseOrder": 15
+  },
+  {
+    "id": "content-research",
+    "title": "Content Research, Discovery and Audit",
+    "description": "Research user needs, evaluate existing content, identify gaps and prioritise improvements.",
+    "discipline": "Content creation",
+    "level": "Intermediate",
+    "related": "hub-guide-audit.html",
+    "lessonCount": 10,
+    "preview": false,
+    "courseOrder": 8
+  },
+  {
+    "id": "content-strategy",
+    "title": "Content Strategy and Editorial Planning",
+    "description": "Link content work to business outcomes, audiences, governance and publishing priorities.",
+    "discipline": "Content creation",
+    "level": "Intermediate",
+    "related": "hub-framework-architecture.html",
+    "lessonCount": 10,
+    "preview": false,
+    "courseOrder": 9
+  },
+  {
+    "id": "content-architecture",
+    "title": "Information Architecture for Content Creators",
+    "description": "Organise content so that readers can navigate, understand and retrieve it.",
+    "discipline": "Content creation",
+    "level": "Intermediate",
+    "related": "hub-guide-taxonomy.html",
+    "lessonCount": 10,
+    "preview": false,
+    "courseOrder": 10
+  },
+  {
+    "id": "content-structured",
+    "title": "Structured, Modular and Reusable Content",
+    "description": "Create reusable content components with clear models, variants and maintenance rules.",
+    "discipline": "Content creation",
+    "level": "Advanced",
+    "related": "hub-framework-architecture.html",
+    "lessonCount": 10,
+    "preview": false,
+    "courseOrder": 11
+  },
+  {
+    "id": "content-ux",
+    "title": "UX Writing and Content Design",
+    "description": "Improve product journeys through helpful instructions, accessible interfaces and tested language.",
+    "discipline": "Content creation",
+    "level": "Intermediate",
+    "related": "hub-article-human.html",
+    "lessonCount": 10,
+    "preview": false,
+    "courseOrder": 12
+  },
+  {
+    "id": "content-accessibility",
+    "title": "Accessible and Inclusive Content",
+    "description": "Write and structure understandable content for diverse abilities, devices and contexts.",
+    "discipline": "Content creation",
+    "level": "Intermediate",
+    "related": "hub-article-human.html",
+    "lessonCount": 10,
+    "preview": false,
+    "courseOrder": 13
+  },
+  {
+    "id": "content-visual",
+    "title": "Visual Communication and Instructional Media",
+    "description": "Use diagrams, screenshots, motion and narration to explain complex tasks clearly.",
+    "discipline": "Content creation",
+    "level": "Intermediate",
+    "related": "knowledge-hub.html",
+    "lessonCount": 10,
+    "preview": false,
+    "courseOrder": 14
+  },
+  {
+    "id": "content-localization",
+    "title": "Localization and Multilingual Content",
+    "description": "Plan translation, maintain terminology and support meaningful quality review across locales.",
+    "discipline": "Content creation",
+    "level": "Advanced",
+    "related": "hub-article-human.html",
+    "lessonCount": 10,
+    "preview": false,
+    "courseOrder": 15
+  },
+  {
+    "id": "content-ai",
+    "title": "AI-Assisted Content Creation and Editorial Verification",
+    "description": "Use generative tools responsibly, review accuracy and protect confidential material.",
+    "discipline": "Content creation",
+    "level": "Advanced",
+    "related": "hub-article-ai-trust.html",
+    "lessonCount": 10,
+    "preview": false,
+    "courseOrder": 16
+  },
+  {
+    "id": "content-publishing",
+    "title": "Publishing Operations, CMS and Content Governance",
+    "description": "Manage editorial workflow, approvals, content platforms and safe publication.",
+    "discipline": "Content creation",
+    "level": "Intermediate",
+    "related": "hub-framework-governance.html",
+    "lessonCount": 10,
+    "preview": false,
+    "courseOrder": 17
+  },
+  {
+    "id": "content-metrics",
+    "title": "Content Measurement, Optimization and Lifecycle",
+    "description": "Evaluate task success, findability and content health; prioritise evidence-based improvement.",
+    "discipline": "Content creation",
+    "level": "Advanced",
+    "related": "hub-framework-maturity.html",
+    "lessonCount": 10,
+    "preview": false,
+    "courseOrder": 18
   }
 ]
