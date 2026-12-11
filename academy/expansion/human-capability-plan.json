@@ -1,0 +1,64 @@
+{
+  "discipline": "Human capability",
+  "slug": "human-capability",
+  "description": "Develop practical workplace learning, expertise exchange, coaching, collaboration and human-centred change.",
+  "existing": {
+    "people": "Identifying critical capabilities and skill gaps|Learning through tasks and reflection|Expertise mapping and mentoring|Peer learning and knowledge-sharing routines|Creating psychological safety for questions|Designing job aids and practice activities|Evaluating learning transfer on the job|Supporting diverse learning needs|Managing capability and succession risks|Noventra human capability development plan"
+  },
+  "newCourses": [
+    [
+      "human-learning",
+      "Workplace Learning and Instructional Design",
+      "Intermediate",
+      "Create task-based learning experiences and evaluate demonstrated competence.",
+      "hub-article-human.html",
+      "Learning design",
+      "Learning needs and performance problems|Writing observable learning objectives|Selecting learning formats and media|Designing scaffolded practice activities|Creating worked examples and feedback|Supporting different skill levels|Accessible and inclusive learning design|Facilitating learning sessions|Measuring learning and transfer|Iterating a Noventra learning programme"
+    ],
+    [
+      "human-skills",
+      "Skills Mapping and Workforce Capability",
+      "Intermediate",
+      "Identify organisational capability needs and develop evidence-based skills programmes.",
+      "hub-article-human.html",
+      "Capability planning",
+      "Defining roles and critical tasks|Creating capability and competency maps|Distinguishing self-ratings from evidence|Identifying current and future skill gaps|Prioritising critical capabilities|Planning learning and development paths|Balancing individual and team capabilities|Tracking progression without unfair metrics|Planning succession and continuity|Presenting a workforce capability roadmap"
+    ],
+    [
+      "human-mentoring",
+      "Mentoring, Coaching and Knowledge Transfer",
+      "Intermediate",
+      "Develop structured coaching, peer learning, shadowing and expertise transfer.",
+      "publication-knowledge-continuity.html",
+      "Expertise transfer",
+      "Mentoring versus coaching and instruction|Building trust and clear expectations|Designing an expertise transfer plan|Shadowing and guided observation|Questioning and reflective practice|Practising exceptions and judgement|Providing useful developmental feedback|Capturing reusable knowledge responsibly|Measuring independent task performance|Reviewing a Noventra mentoring programme"
+    ],
+    [
+      "human-change",
+      "Human-Centred Change and Adoption",
+      "Intermediate",
+      "Support people through change with participation, communication and practical help.",
+      "hub-article-human.html",
+      "Change and adoption",
+      "Understanding the human impact of change|Mapping affected roles and journeys|Listening to user concerns|Building practical change narratives|Co-designing new working practices|Supporting change champions|Developing training and job aids|Monitoring barriers and unintended impacts|Responding to feedback and resistance|Evaluating sustained adoption outcomes"
+    ],
+    [
+      "human-facilitation",
+      "Collaboration, Facilitation and Communities",
+      "Intermediate",
+      "Facilitate shared problem-solving and effective communities of practice.",
+      "hub-article-human.html",
+      "Team collaboration",
+      "Designing purposeful workshops|Preparing inclusive participation|Facilitating questions and dialogue|Handling disagreement constructively|Running knowledge-sharing clinics|Building communities of practice|Documenting decisions and next steps|Working effectively across disciplines|Reflecting on group outcomes|Facilitation practice and peer review"
+    ],
+    [
+      "human-performance",
+      "Performance Support and Continuous Learning",
+      "Advanced",
+      "Embed learning into work with useful support resources, feedback and improvement cycles.",
+      "hub-article-human.html",
+      "Performance improvement",
+      "Diagnosing performance barriers|Selecting practice versus process fixes|Designing performance support at point of need|Building decision aids and checklists|Using feedback and observation responsibly|Supporting learning through daily routines|Evaluating task success and confidence|Avoiding metric gaming and blame|Maintaining performance support resources|Quarterly continuous-learning improvement plan"
+    ]
+  ]
+}
