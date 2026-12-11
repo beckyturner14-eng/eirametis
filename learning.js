@@ -142,7 +142,7 @@ async function refreshAuth(){
   }catch{memberStatus="unavailable";gateMessage("We could not confirm approval status. Please retry.","error")}
  }
  memberGate();catalogue();renderStats();
- if(!authUser&&courses[ci]&&!courses[ci].preview){$("classroom").hidden=true;ci=courses.findIndex(c=>c.preview);li=0}
+ if(memberStatus!=="approved"&&courses[ci]&&!courses[ci].preview){$("classroom").hidden=true;ci=courses.findIndex(c=>c.preview);li=0}
  if(authUser&&memberStatus==="approved"&&pendingCourse!==null){
   const wanted=pendingCourse;pendingCourse=null;await open(wanted,0);return;
  }
@@ -212,6 +212,7 @@ async function loadMemberCourse(i){
  if(!authUser||memberStatus!=="approved")return false;
  if(memberLoaded.has(c.id))return true;
  if(loadingCourse){gateMessage("Another course is loading. Try selecting this course again.","info");return false;}
+ const requestingUser=authUser.id;
  loadingCourse=true;
  $("classroom").hidden=false;
  $("academy-video").replaceChildren();
@@ -222,7 +223,8 @@ async function loadMemberCourse(i){
  try{
   const r=await client.from("academy_member_lessons").select("lesson_index,content").eq("course_id",c.id).order("lesson_index",{ascending:true}).limit(150);
   if(r.error)throw r.error;
-  c.lessons=(r.data||[]).map(x=>({index:x.lesson_index,...x.content}));
+  if(authUser?.id!==requestingUser||memberStatus!=="approved")return false;
+  c.lessons=(r.data||[]).map(x=>({...x.content,index:x.lesson_index}));
   memberLoaded.add(c.id);
   return true;
  }catch{
@@ -297,10 +299,10 @@ function render(){
    if(n!==current.correct){feedback.textContent="Review the lesson and try again.";return}
    if(c.preview){passed[c.id+"-"+li]=true;save();render();feedback.textContent="Correct. "+(current.feedback||"Well done.");return}
    if(!client||!authUser||memberStatus!=="approved"){feedback.textContent="Your member session needs to be verified before saving progress.";return}
-   const chosen=c.lessons.indexOf(current),userId=authUser.id;const result=await client.from("academy_learner_progress").insert({user_id:authUser.id,course_id:c.id,lesson_index:chosen});
+   const chosen=c.lessons.indexOf(current),userId=authUser.id;if(chosen<0)return;const result=await client.from("academy_learner_progress").insert({user_id:authUser.id,course_id:c.id,lesson_index:chosen});
    if(result.error&&result.error.code!=="23505"){feedback.textContent="Correct, but your progress could not be saved. Please try again.";return}
    if(authUser?.id!==userId||memberStatus!=="approved")return;
-   memberPassed.add(memberKey(c.id,chosen));render();feedback.textContent="Correct. Your account progress has been saved. "+(current.feedback||"");
+   memberPassed.add(memberKey(c.id,chosen));render();if(courses[ci]!==c||c.lessons[li]!==current)return;feedback.textContent="Correct. Your account progress has been saved. "+(current.feedback||"");
   }))
  }else if(!c.preview){quiz.append(button(isPassed(ci,li)?"Studied ✓":"Mark lesson as studied",async()=>{
   const chosen=c.lessons.indexOf(current),userId=authUser?.id;
