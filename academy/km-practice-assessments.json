@@ -1,0 +1,176 @@
+{
+  "version": 1,
+  "updated": "2026-12-11",
+  "summary": "Practice assessments for the three free KM courses. Results are self-assessed in the browser, not independently proctored or accredited.",
+  "passPercent": 80,
+  "assessments": [
+    {
+      "id": "knowledge-basics",
+      "title": "What is Knowledge? — Applied Assessment",
+      "questions": [
+        {
+          "question": "A service dashboard shows twelve failed sign-ins after a software update. Which statement is most defensible?",
+          "options": [
+            "The update caused all failures",
+            "The dashboard shows a pattern that requires contextual investigation",
+            "The support team must immediately reset all accounts"
+          ],
+          "correct": 1,
+          "explanation": "Observation alone cannot determine cause. Investigate context and follow authorised procedures."
+        },
+        {
+          "question": "An expert can perform an unusual diagnostic task but struggles to explain why. What is the best transfer approach?",
+          "options": [
+            "Use only an unreviewed checklist",
+            "Combine observation, questioning, coached practice and verified documentation",
+            "Assume the expertise is impossible to share"
+          ],
+          "correct": 1,
+          "explanation": "Tacit judgement can be supported through practice and mentoring, while verified steps become explicit guidance."
+        },
+        {
+          "question": "Noventra discovers a procedure written for a retired application version. What should the learner check first?",
+          "options": [
+            "Only the document's title",
+            "The author’s job title alone",
+            "Applicability, version, owner, evidence and current approval"
+          ],
+          "correct": 2,
+          "explanation": "Knowledge is useful when it is reliable and valid for the specific context."
+        },
+        {
+          "question": "A critical system expert is leaving. Which plan best supports collective knowledge?",
+          "options": [
+            "Capture decisions and exceptions, prepare a deputy and validate the handover",
+            "Copy their inbox into a shared folder without review",
+            "Assume another colleague already knows everything"
+          ],
+          "correct": 0,
+          "explanation": "Collective capability requires more than accumulating unvalidated files."
+        },
+        {
+          "question": "What shows that a knowledge-sharing workshop worked?",
+          "options": [
+            "Every participant attended",
+            "The workshop had many slides",
+            "Participants can perform an appropriate task and know when to escalate"
+          ],
+          "correct": 2,
+          "explanation": "Demonstrated application and escalation judgement matter more than attendance or material volume."
+        }
+      ]
+    },
+    {
+      "id": "km-practice",
+      "title": "What is Knowledge Management? — Applied Assessment",
+      "questions": [
+        {
+          "question": "Noventra publishes 200 articles but repeated support contacts remain high. What is the right next step?",
+          "options": [
+            "Publish another 200 articles",
+            "Investigate user tasks, findability and quality against outcomes",
+            "Assume the programme is successful because the library grew"
+          ],
+          "correct": 1,
+          "explanation": "KM should improve task performance; article count alone is not an outcome."
+        },
+        {
+          "question": "An approved article is accurate today but a product change is coming. What must be in place?",
+          "options": [
+            "Named ownership and a triggered review process",
+            "A promise that users will never complain",
+            "Permanent publication with no revision"
+          ],
+          "correct": 0,
+          "explanation": "Responsible KM anticipates process or product change and maintains content."
+        },
+        {
+          "question": "A newly hired support adviser repeatedly asks a senior specialist for an exception decision. What balanced intervention works best?",
+          "options": [
+            "Remove the specialist from the team",
+            "Buy a search platform without training",
+            "Combine approved guidance, coaching and clear escalation conditions"
+          ],
+          "correct": 2,
+          "explanation": "People, processes and tools all contribute to knowledge use."
+        },
+        {
+          "question": "Which pilot measure is strongest?",
+          "options": [
+            "Total number of portal views",
+            "Share of selected tasks completed correctly without avoidable repeat contacts",
+            "Number of screenshots in published articles"
+          ],
+          "correct": 1,
+          "explanation": "Task completion and repeat-contact trends are useful outcomes when compared carefully to a baseline."
+        },
+        {
+          "question": "A pilot shows improvement but also exposes a confusing security exception. What should the team do?",
+          "options": [
+            "Document the risk, assign an owner and review before scaling",
+            "Hide the finding to preserve positive results",
+            "Deploy everywhere immediately without conditions"
+          ],
+          "correct": 0,
+          "explanation": "Pilot decisions should use evidence and address unresolved risks."
+        }
+      ]
+    },
+    {
+      "id": "km",
+      "title": "Knowledge Management Foundations — Applied Assessment",
+      "questions": [
+        {
+          "question": "Which statement best describes an organisational KM capability?",
+          "options": [
+            "A large collection of files",
+            "An operating system of people, trustworthy content, workflows and measures supporting real tasks",
+            "A single search product"
+          ],
+          "correct": 1,
+          "explanation": "Knowledge capability joins people, process, content, technology and ownership around business outcomes."
+        },
+        {
+          "question": "Who should approve a security-sensitive account recovery article at Noventra?",
+          "options": [
+            "Any contributor with a login",
+            "The reader with the most page views",
+            "An authorised owner or approver defined by governance"
+          ],
+          "correct": 2,
+          "explanation": "Approval authority must match the risk and organisational controls."
+        },
+        {
+          "question": "A support team searches for 'cannot get in', but the approved article uses only 'credential remediation'. What should the team improve?",
+          "options": [
+            "User-centred vocabulary, findability and retrieval testing",
+            "Delete all synonyms",
+            "Hide the article from search"
+          ],
+          "correct": 0,
+          "explanation": "Good architecture reflects how intended audiences describe tasks."
+        },
+        {
+          "question": "A KM pilot concludes and its only champion moves teams. What is the biggest operating risk?",
+          "options": [
+            "The new logo is too small",
+            "Ownership, funding and review routines are not sustained",
+            "There are too few slides"
+          ],
+          "correct": 1,
+          "explanation": "An operating model needs accountable roles and business-as-usual routines."
+        },
+        {
+          "question": "Views increased after launch, but successful task completion did not. What is the sound response?",
+          "options": [
+            "Declare success from page views alone",
+            "Stop measuring quality",
+            "Test user journeys, check content and adapt the improvement plan"
+          ],
+          "correct": 2,
+          "explanation": "KM improvement should be grounded in user outcomes and evidence."
+        }
+      ]
+    }
+  ]
+}
