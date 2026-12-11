@@ -1,42 +1,87 @@
-/* Eirametis Academy member access — publishable client only; no service credentials. */
+/* Eirametis Academy member classroom — publishable client only; RLS is authoritative. */
 (async()=>{
 "use strict";
-const apiUrl="https://hatyfpzhxrwvjfiqfyun.supabase.co";
-const publishableKey="sb_publishable_TisXwTz8pDeyH3xtaCqUWg_wu0Ijlx3";
+const apiUrl="https://hatyfpzhxrwvjfiqfyun.supabase.co",publishableKey="sb_publishable_TisXwTz8pDeyH3xtaCqUWg_wu0Ijlx3";
 const $=id=>document.getElementById(id);
 const status=$("academy-auth-status"),form=$("academy-signin-form"),signed=$("academy-signed-in"),signin=$("academy-signin"),access=$("academy-access-level"),courseList=$("member-lessons"),progress=$("academy-server-progress");
+const make=(tag,value,className)=>{const n=document.createElement(tag);if(value!==null&&value!==undefined)n.textContent=String(value);if(className)n.className=className;return n};
 const setStatus=(message,type="info")=>{status.hidden=false;status.textContent=message;status.dataset.state=type};
-const make=(tag,label)=>{const e=document.createElement(tag);if(label!=null)e.textContent=String(label);return e};
-if(!window.supabase?.createClient){setStatus("Secure sign-in could not load. Check your connection and refresh.","error");return}
+if(!window.supabase?.createClient){setStatus("Secure member sign-in could not load. Check your connection and refresh.","error");return}
 const client=window.supabase.createClient(apiUrl,publishableKey,{auth:{persistSession:true,autoRefreshToken:true,detectSessionInUrl:true}});
-async function refresh(){
-let user=null;
-try{const session=await client.auth.getSession();if(session.error)throw session.error;if(session.data?.session){const result=await client.auth.getUser();if(result.error)throw result.error;user=result.data.user}}
-catch{signin.hidden=false;signed.hidden=true;setStatus("Could not verify the session. Please sign in again.","error");return}
-if(!user){signin.hidden=false;signed.hidden=true;access.textContent="";courseList.replaceChildren();progress.replaceChildren();return}
-signin.hidden=true;signed.hidden=false;
-$("academy-member-email").textContent=user.email||"Signed-in learner";
-setStatus("Signed in successfully.","success");
-const membership=await client.from("academy_memberships").select("status,created_at,reviewed_at").eq("user_id",user.id).maybeSingle();
-if(membership.error){access.textContent="Unable to confirm membership status. Please retry later.";return}
-const m=membership.data;
-if(!m){access.textContent="Membership status is being prepared. Approval has not been granted.";return}
-const statusText={pending:"Awaiting administrator approval",approved:"Approved Academy member",rejected:"Membership application not approved",suspended:"Membership access suspended"};
-access.textContent=statusText[m.status]||"Membership status unavailable";
-if(m.status!=="approved"){courseList.replaceChildren(make("p","Member lessons are available only after manual approval."));progress.replaceChildren();return}
-courseList.replaceChildren(make("p","Loading member lesson library…"));
-const res=await client.from("academy_member_lessons").select("course_id,lesson_index,content").order("course_id",{ascending:true}).order("lesson_index",{ascending:true}).limit(150);
-if(res.error){courseList.replaceChildren(make("p","Could not load protected lessons."));return}
-if(!res.data.length){courseList.replaceChildren(make("p","Your membership is approved. The protected teaching modules have not been released yet. The public course outlines remain available in the Academy."));}
-else{
-courseList.replaceChildren();const groups=new Map();
-for(const lesson of res.data){if(!groups.has(lesson.course_id))groups.set(lesson.course_id,[]);groups.get(lesson.course_id).push(lesson)}
-for(const [id,lessons] of groups){const section=make("section"),title=make("h3",id);section.className="academy-member-course";section.append(title);for(const l of lessons){const details=make("details"),summary=make("summary",(l.lesson_index+1)+". "+(l.content?.title||"Lesson "+(l.lesson_index+1)));details.append(summary);if(l.content?.objective)details.append(make("p",l.content.objective));if(l.content?.body)details.append(make("p",l.content.body));if(Array.isArray(l.content?.sections))for(const s of l.content.sections){details.append(make("h4",s.heading||"Topic"),make("p",s.text||""))}if(l.content?.exercise){details.append(make("h4","Practical activity"),make("p",l.content.exercise))}const mark=make("button","Mark as studied");mark.type="button";mark.className="academy-member-mark";mark.addEventListener("click",async()=>{mark.disabled=true;const x=await client.from("academy_learner_progress").insert({user_id:user.id,course_id:id,lesson_index:l.lesson_index});if(x.error&&x.error.code!=="23505"){mark.disabled=false;setStatus("Could not save your study progress.","error")}else{mark.textContent="Studied ✓";await loadProgress(user.id)}});details.append(mark);section.append(details)}courseList.append(section)}}
-await loadProgress(user.id);
+let sessionUser=null,completed=new Set(),published=[],catalogue=[];
+const progressKey=(course,i)=>course+"|"+i;
+async function loadProgress(){if(!sessionUser)return;const response=await client.from("academy_learner_progress").select("course_id,lesson_index").eq("user_id",sessionUser.id).limit(2000);if(response.error){progress.textContent="Account progress is temporarily unavailable.";return}completed=new Set(response.data.map(x=>progressKey(x.course_id,x.lesson_index)));updateProgress()}
+function updateProgress(){const visible=published.filter(x=>completed.has(progressKey(x.course_id,x.lesson_index))).length;progress.textContent=visible+" of "+published.length+" published lessons marked studied. This is self-reported progress, not a certificate or assessed result."}
+const nameOf=id=>catalogue.find(c=>c.id===id)?.title||id;
+function lessonPanel(lesson){
+ const {course_id:id,lesson_index:i,content:c}=lesson;
+ const d=make("details",null,"academy-member-lesson"),summary=make("summary"),header=make("span",(i+1)+". "+(c.title||"Lesson "+(i+1))),flag=make("span",completed.has(progressKey(id,i))?"Studied ✓":"Not yet studied","academy-lesson-state");
+ summary.append(header,flag);d.append(summary);
+ const pane=make("div",null,"academy-member-lesson-content");
+ if(c.estimatedMinutes)pane.append(make("p","Suggested study time: "+c.estimatedMinutes+" minutes","academy-member-time"));
+ if(c.objective)pane.append(make("h4","Learning objective"),make("p",c.objective));
+ if(c.body)pane.append(make("p",c.body,"academy-member-lead"));
+ if(Array.isArray(c.sections))for(const section of c.sections){if(section.text===c.body)continue;pane.append(make("h4",section.heading||"Key concept"),make("p",section.text||""))}
+ if(c.reflectionPrompt)pane.append(make("h4","Reflect and apply"),make("p",c.reflectionPrompt));
+ if(c.exercise)pane.append(make("h4","Practical exercise"),make("p",c.exercise));
+ if(c.successCriteria)pane.append(make("h4","Check your work"),make("p",c.successCriteria,"academy-member-criteria"));
+ if(Array.isArray(c.takeaways)&&c.takeaways.length){const ul=make("ul");for(const item of c.takeaways)ul.append(make("li",item));pane.append(make("h4","Key takeaways"),ul)}
+ const marked=make("p",completed.has(progressKey(id,i))?"This lesson is marked as studied.":"Complete the knowledge check to mark this lesson as studied.","academy-member-lesson-status");pane.append(marked);
+ async function mark(){const key=progressKey(id,i);if(completed.has(key))return true;const result=await client.from("academy_learner_progress").insert({user_id:sessionUser.id,course_id:id,lesson_index:i});if(result.error&&result.error.code!=="23505"){setStatus("Could not save your study progress. Please retry.","error");return false}completed.add(key);flag.textContent="Studied ✓";marked.textContent="This lesson is marked as studied.";updateProgress();return true}
+ if(c.question&&Array.isArray(c.options)&&c.options.length>1&&Number.isInteger(c.correct)){
+  const quiz=make("section",null,"academy-member-quiz");
+  quiz.append(make("h4","Knowledge check"),make("p",c.question));
+  const options=make("div",null,"academy-member-options"),feedback=make("p",null,"academy-member-feedback");feedback.setAttribute("role","status");
+  c.options.forEach((choice,n)=>{const b=make("button",choice,"academy-answer");b.type="button";b.addEventListener("click",async()=>{if(n!==c.correct){feedback.textContent="Not quite. Review the explanation and try another answer.";return}b.disabled=true;const ok=await mark();if(ok){feedback.textContent="Correct. "+(c.feedback||"You have applied the lesson successfully.");for(const child of options.children)child.disabled=true}else b.disabled=false});options.append(b)});
+  quiz.append(options,feedback);pane.append(quiz)
+ }else{const b=make("button",completed.has(progressKey(id,i))?"Studied ✓":"Mark as studied","academy-member-mark");b.type="button";b.disabled=completed.has(progressKey(id,i));b.addEventListener("click",async()=>{b.disabled=true;if(await mark())b.textContent="Studied ✓";else b.disabled=false});pane.append(b)}
+ d.append(pane);return d
 }
-async function loadProgress(uid){const p=await client.from("academy_learner_progress").select("course_id,lesson_index").eq("user_id",uid);if(p.error){progress.textContent="Progress is temporarily unavailable.";return}progress.textContent=p.data.length+" authenticated study records saved in your account. These are self-reported, not graded or certified."}
-form.addEventListener("submit",async event=>{event.preventDefault();const submit=$("academy-signin-submit");submit.disabled=true;setStatus("Checking credentials…");try{const email=$("academy-email").value.trim(),password=$("academy-password").value;const {error}=await client.auth.signInWithPassword({email,password});$("academy-password").value="";if(error){setStatus(error.message||"Unable to sign in.","error");return}await refresh()}catch{setStatus("Could not reach the sign-in service.","error")}finally{submit.disabled=false}});
-$("academy-signout").addEventListener("click",async()=>{await client.auth.signOut();setStatus("You have signed out.");await refresh()});
+function showCourse(id){
+ const related=published.filter(x=>x.course_id===id).sort((a,b)=>a.lesson_index-b.lesson_index);
+ const host=$("academy-course-content");host.replaceChildren();
+ const h=make("h3",nameOf(id));host.append(h,make("p",related.length+" written lessons · Noventra examples, exercises and knowledge checks. Narrated videos and formal grading are not yet available.","academy-course-note"));
+ for(const lesson of related)host.append(lessonPanel(lesson));
+}
+function renderLibrary(){
+ courseList.replaceChildren();
+ if(!published.length){courseList.append(make("p","Your membership is approved. The protected teaching modules have not been released yet. Browse the public course outlines in the Academy."));return}
+ const listIds=[...new Set(published.map(x=>x.course_id))].sort((a,b)=>{const ca=catalogue.find(c=>c.id===a),cb=catalogue.find(c=>c.id===b);return (ca?.discipline||"").localeCompare(cb?.discipline||"")||(ca?.courseOrder||0)-(cb?.courseOrder||0)});
+ const info=make("p",published.length+" written lessons across "+listIds.length+" member courses. Choose a course to study.","academy-library-intro"),label=make("label","Choose a member course","academy-member-course-picker"),select=make("select");select.id="academy-course-picker";
+ for(const id of listIds){const count=published.filter(x=>x.course_id===id).length;const option=make("option",nameOf(id)+" · "+count+" lessons");option.value=id;select.append(option)}
+ label.append(select);courseList.append(info,label);
+ const content=make("div",null,"academy-course-content");content.id="academy-course-content";courseList.append(content);
+ select.addEventListener("change",()=>showCourse(select.value));
+ const request=new URLSearchParams(location.search).get("course");if(request&&listIds.includes(request))select.value=request;
+ showCourse(select.value)
+}
+async function refresh(){
+ let user=null;
+ try{const session=await client.auth.getSession();if(session.error)throw session.error;if(session.data?.session){const r=await client.auth.getUser();if(r.error)throw r.error;user=r.data.user}}
+ catch{signin.hidden=false;signed.hidden=true;setStatus("Could not verify the session. Please sign in again.","error");return}
+ sessionUser=user;
+ if(!user){signin.hidden=false;signed.hidden=true;access.textContent="";courseList.replaceChildren();progress.replaceChildren();return}
+ signin.hidden=true;signed.hidden=false;
+ $("academy-member-email").textContent=user.email||"Signed-in learner";
+ setStatus("Signed in successfully.","success");
+ const membership=await client.from("academy_memberships").select("status,reviewed_at").eq("user_id",user.id).maybeSingle();
+ if(membership.error){access.textContent="Could not confirm membership status.";return}
+ const state=membership.data?.status;
+ access.textContent=({pending:"Awaiting administrator approval",approved:"Approved Academy member",rejected:"Membership application not approved",suspended:"Membership access suspended"})[state]||"Membership status unavailable";
+ if(state!=="approved"){courseList.replaceChildren(make("p","Member lessons are available only after manual approval."));progress.replaceChildren();return}
+ courseList.replaceChildren(make("p","Loading the secure lesson library…"));
+ const [library,catalogueResult]=await Promise.all([
+ client.from("academy_member_lessons").select("course_id,lesson_index,content").order("course_id").order("lesson_index").limit(1000),
+ fetch("knowledge/learning-index.json?v=86",{cache:"no-store"}).then(x=>x.ok?x.json():[]).catch(()=>[])
+ ]);
+ if(library.error){courseList.replaceChildren(make("p","Could not load protected lessons."));return}
+ catalogue=Array.isArray(catalogueResult)?catalogueResult:[];
+ published=library.data||[];
+ await loadProgress();
+ renderLibrary();
+}
+form.addEventListener("submit",async e=>{e.preventDefault();const button=$("academy-signin-submit");button.disabled=true;setStatus("Checking credentials…");try{const {error}=await client.auth.signInWithPassword({email:$("academy-email").value.trim(),password:$("academy-password").value});$("academy-password").value="";if(error){setStatus(error.message||"Unable to sign in.","error");return}await refresh()}catch{setStatus("Could not reach the sign-in service.","error")}finally{button.disabled=false}});
+$("academy-signout").addEventListener("click",async()=>{await client.auth.signOut();setStatus("Signed out.");published=[];completed.clear();await refresh()});
 $("academy-refresh-status").addEventListener("click",refresh);
 await refresh();
 })();
