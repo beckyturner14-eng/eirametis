@@ -1,1 +1,273 @@
-(async()=>{const $=id=>document.getElementById(id),key="eirametis-learning-v2";let courses;try{const [r1,r2]=await Promise.all([fetch("knowledge/learning-index.json?v=87",{cache:"no-store"}),fetch("knowledge/learning-public.json?v=83",{cache:"no-store"})]);if(!r1.ok||!r2.ok)throw Error();const index=await r1.json(),free=await r2.json();courses=index.map(c=>({...c,lessons:free.find(f=>f.id===c.id)?.lessons||[]}))}catch{$("catalogue-count").textContent="Course catalogue unavailable. Please refresh.";return}let kmVideoPlans=[];try{const p=await fetch("academy/km-video-curriculum.json?v=70",{cache:"no-store"});if(p.ok){const data=await p.json();if(Array.isArray(data.courses))kmVideoPlans=data.courses}}catch{}let passed={},ci=0,li=0;try{const saved=JSON.parse(localStorage.getItem(key)||localStorage.getItem("eirametis-learning-v1")||"{}");passed=saved.passed||{};ci=courses[saved.ci]?.preview?saved.ci:0;li=courses[ci].lessons[saved.li]?saved.li:0}catch{}function save(){try{localStorage.setItem(key,JSON.stringify({passed,ci,li}))}catch{const note=$("storage-note");if(note)note.textContent="Progress lasts only for this session."}}const id=(c,l)=>courses[c].id+"-"+l,count=c=>courses[c].lessons.filter((_,l)=>passed[id(c,l)]===true).length,total=courses.reduce((a,c)=>a+c.lessons.length,0);function el(tag,t){const n=document.createElement(tag);n.textContent=t;return n}function button(t,fn){const b=el("button",t);b.type="button";b.onclick=fn;return b}function open(c,l=0){if(!courses[c]?.preview){location.href="academy-access.html";return}ci=c;li=l;$("classroom").hidden=false;save();render();$("classroom").scrollIntoView({block:"start"})}const displayDiscipline=d=>d.replace(/\b[a-z]/g,ch=>ch.toUpperCase());for(const d of [...new Set(courses.map(c=>c.discipline))].sort()){const opt=el("option",displayDiscipline(d));opt.value=d;$("discipline").append(opt)}function catalogue(){const q=$("course-search").value.toLowerCase(),d=$("discipline").value,l=$("level").value;const cards=[];courses.forEach((c,i)=>{if((d&&c.discipline!==d)||(l&&c.level!==l)||!([c.title,c.description,c.discipline].join(" ").toLowerCase().includes(q)))return;const a=el("article","");const title=el("h3",""),titleLink=el("a",c.title);titleLink.href=c.preview?"learning-hub.html?course="+encodeURIComponent(c.id):"academy-access.html?course="+encodeURIComponent(c.id);titleLink.className="academy-course-title-link";if(c.preview)titleLink.addEventListener("click",event=>{if(event.button===0&&!event.ctrlKey&&!event.metaKey&&!event.shiftKey&&!event.altKey){event.preventDefault();open(i,Math.max(0,c.lessons.findIndex((_,l)=>!passed[id(i,l)])))}});title.append(titleLink);a.append(el("small","Course "+String(c.courseOrder||i+1).padStart(2,"0")+" · "+displayDiscipline(c.discipline)+" · "+c.level),title,el("p",c.description),el("p",c.preview?(count(i)+"/"+c.lessons.length+" lessons passed"):(c.lessonCount+" lessons · "+(c.contentStatus==="written_v1"?"Written lessons available to approved members":"Member course · Syllabus available"))));const m=document.createElement("progress");m.max=c.lessonCount;m.value=count(i);m.hidden=!c.preview;m.setAttribute("aria-label",c.title+" progress");a.append(m,button(c.preview?(count(i)?"Continue course":"Start learning"):"Request access",()=>c.preview?open(i,Math.max(0,c.lessons.findIndex((_,l)=>!passed[id(i,l)]))):location.assign("academy-access.html?course="+encodeURIComponent(c.id))));if(c.discipline==="Key user training"){const pathway=el("a","View video curriculum ↗");pathway.className="academy-course-pathway-link";pathway.href="academy/key-user-training-pathway.html#"+encodeURIComponent(c.id);a.append(pathway)}if(c.discipline==="Content creation"){const pathway=el("a","View lesson curriculum ↗");pathway.className="academy-course-pathway-link";pathway.href="academy/content-creation-pathway.html#"+encodeURIComponent(c.id);a.append(pathway)}const extraPathways={"Artificial intelligence":"artificial-intelligence","Human capability":"human-capability","Information architecture":"information-architecture","Governance":"governance","Knowledge technology":"knowledge-technology","Development & integration":"development-integration","Project management":"project-management","Future-proofing":"future-proofing"};if(extraPathways[c.discipline]){const pathway=el("a","View lesson curriculum ↗");pathway.className="academy-course-pathway-link";pathway.href="academy/"+extraPathways[c.discipline]+"-pathway.html#"+encodeURIComponent(c.id);a.append(pathway)}cards.push({node:a,discipline:c.discipline,order:c.courseOrder||999,title:c.title})});cards.sort((a,b)=>d?a.order-b.order||a.title.localeCompare(b.title):a.discipline.localeCompare(b.discipline)||a.order-b.order||a.title.localeCompare(b.title));$("course-list").replaceChildren(...cards.map(x=>x.node));$("catalogue-count").textContent=cards.length+" of "+courses.length+" courses"}function render(){const c=courses[ci],l=c.lessons[li],n=courses.reduce((a,_,i)=>a+count(i),0);$("course-count").textContent=courses.filter((c,i)=>c.preview&&count(i)===c.lessons.length).length+"/"+courses.filter(c=>c.preview).length+" free";$("lesson-count").textContent=n+"/"+total;$("percent").textContent=Math.round(n/total*100)+"%";const completed=count(ci),courseTotal=c.lessons.length,coursePercent=courseTotal?Math.round(completed/courseTotal*100):0;$("course-progress-percent").textContent=coursePercent+"%";$("course-progress-bar").max=courseTotal||1;$("course-progress-bar").value=completed;$("course-progress-count").textContent=completed+" of "+courseTotal+" lessons completed";catalogue();$("lesson-nav").replaceChildren(...c.lessons.map((x,i)=>{const b=button((passed[id(ci,i)]?"✓ ":"")+(i+1)+". "+x.title,()=>{li=i;save();render()});b.setAttribute("aria-pressed",String(li===i));return b}));const lessonParts=[el("p",c.title+" · Lesson "+(li+1)+" of "+c.lessons.length),el("h2",l.title)];if(l.estimatedMinutes){const pace=el("p","Suggested study time: "+l.estimatedMinutes+" minutes");pace.className="academy-lesson-time";lessonParts.push(pace)}if(l.prerequisites){lessonParts.push(el("h3","Before you begin"),el("p",l.prerequisites))}if(l.objective){lessonParts.push(el("h3","Learning objective"),el("p",l.objective))}lessonParts.push(el("p",l.body));if(Array.isArray(l.sections)){for(const section of l.sections){lessonParts.push(el("h3",section.heading),el("p",section.text))}}if(l.workedExample){lessonParts.push(el("h3","Worked Noventra scenario"),el("p",l.workedExample))}lessonParts.push(el("h3","Practical exercise"),el("p",l.exercise));if(l.reflectionPrompt){lessonParts.push(el("h3","Reflect and apply"),el("p",l.reflectionPrompt))}if(l.successCriteria){const check=el("p",l.successCriteria);check.className="academy-success-criteria";lessonParts.push(el("h3","Check your work"),check)}if(Array.isArray(l.keyTakeaways)&&l.keyTakeaways.length){const ul=document.createElement("ul");ul.className="academy-takeaways";for(const t of l.keyTakeaways)ul.append(el("li",t));lessonParts.push(el("h3","Key takeaways"),ul)}$("lesson").replaceChildren(...lessonParts);const player=$("academy-video");player.replaceChildren();const frame=document.createElement("div");frame.className="academy-player-frame";const header=document.createElement("div");header.className="academy-player-heading";header.append(el("small","EIRAMETIS ACADEMY · LESSON "+(li+1)+" / "+c.lessons.length),el("h2",l.title));frame.append(header);let embedded=false;if(l.videoUrl){try{const u=new URL(l.videoUrl,location.href);const safe=u.protocol==="https:"||u.origin===location.origin;if(safe&&/\.(mp4|webm)$/i.test(u.pathname)){const v=document.createElement("video");v.src=u.href;v.controls=true;v.preload="metadata";v.playsInline=true;v.setAttribute("aria-label",l.title+" video");if(l.captionsUrl){const t=document.createElement("track");t.kind="captions";t.srclang="en";t.label="English";t.src=l.captionsUrl;v.append(t)}frame.append(v);embedded=true}}catch{}}if(!embedded){const placeholder=document.createElement("div");placeholder.className="academy-player-empty";const play=el("span","▶");play.className="academy-play-icon";play.setAttribute("aria-hidden","true");placeholder.append(play,el("strong","Video lesson in production"),el("p","The video will play here when the narrated version is ready. You can continue with the full lesson and quiz below."));frame.append(placeholder)}player.append(frame);const below=document.createElement("div");below.className="academy-player-meta";below.append(el("span",embedded?"Video lesson · Press play to start":"Video pending · Written lesson available"));if(li===0&&c.preview){const previewUrl=({"km":"https://invideo.io/@becky-212522/eirametis-academy-free-course-videos/notebook/seq-6.1","km-practice":"https://invideo.io/@becky-212522/eirametis-academy-free-course-videos/notebook/seq-5.1"})[c.id];if(previewUrl){const a=el("a","View course motion draft ↗");a.href=previewUrl;a.target="_blank";a.rel="noopener noreferrer";a.title="Silent video storyboard on Invideo; may require sign-in";below.append(a)}}player.append(below);const videoCourse=kmVideoPlans.find(x=>x.id===c.id);if(videoCourse){const relevant=videoCourse.videos.filter(x=>x.lessonIndex===li);if(relevant.length){const syllabus=document.createElement("details");syllabus.className="academy-video-syllabus";const summary=el("summary",relevant.length===1?"Video curriculum topic for this lesson":"Video curriculum topics for this lesson");syllabus.append(summary);const list=document.createElement("ol");for(const item of relevant){const entry=el("li",item.title+" · target "+item.targetMinutes+" min");list.append(entry)}syllabus.append(list);const full=el("a","View complete Knowledge Management video pathway ↗");full.href="academy/knowledge-management-pathway.html";syllabus.append(full);player.append(syllabus)}}if(c.preview){const materials=document.createElement("section");materials.className="academy-materials";materials.append(el("h3","Practice and study resources"));const workbook=el("a","Open workbook and exercise sheet ↗");workbook.className="academy-resource";workbook.href="academy/km-practice-workbooks.html?course="+encodeURIComponent(c.id);materials.append(workbook);const assess=el("a","Take course practice assessment ↗");assess.className="academy-resource";assess.href="academy/km-practice-assessments.html?course="+encodeURIComponent(c.id);materials.append(assess);const guide=document.createElement("a");guide.className="academy-resource";guide.href=({"km":"academy/guides/knowledge-management-foundations.html","km-practice":"academy/guides/what-is-knowledge-management.html","knowledge-basics":"academy/guides/what-is-knowledge.html"})[c.id]||"academy/guides/what-is-knowledge.html";guide.target="_blank";guide.rel="noopener noreferrer";guide.textContent="Study guide · Print or save as PDF ↗";materials.append(guide);$("lesson").append(materials)}if(l.transcript){const d=document.createElement("details");d.append(el("summary","Video transcript"),el("p",l.transcript));$("lesson").append(d)}$("quiz").replaceChildren(el("h3","Knowledge check"),el("p",l.question),...l.options.map((a,i)=>button(a,()=>{if(i===l.correct){passed[id(ci,li)]=true;save();render();$("feedback").textContent="Correct. "+l.feedback}else $("feedback").textContent="Review the lesson and try again."})));$("feedback").textContent=passed[id(ci,li)]?"Lesson passed.":"";$("previous").disabled=li===0;$("next").disabled=li===c.lessons.length-1;$("course-completion").textContent=count(ci)===c.lessons.length?"Course completed — all knowledge checks passed.":"";$("related").href=c.related}function resume(){for(let c=0;c<courses.length;c++)for(let l=0;l<courses[c].lessons.length;l++)if(!passed[id(c,l)])return open(c,l);open(ci,li)}$("resume").onclick=resume;$("resume-top").onclick=resume;$("previous").onclick=()=>{if(li>0){li--;save();render()}};$("next").onclick=()=>{if(li<courses[ci].lessons.length-1){li++;save();render()}};$("reset-learning").onclick=()=>{if(confirm("Reset all learning progress on this browser?")){passed={};ci=0;li=0;save();render()}};["course-search","discipline","level"].forEach(x=>$(x).addEventListener(x==="course-search"?"input":"change",catalogue));render();const urlParams=new URLSearchParams(location.search),requestedDiscipline=urlParams.get("discipline");if(requestedDiscipline&&[...$("discipline").options].some(o=>o.value===requestedDiscipline)){$("discipline").value=requestedDiscipline;catalogue()}const deepLink=urlParams.get("course");if(deepLink){const selected=courses.findIndex(c=>c.id===deepLink&&c.preview);if(selected>=0)open(selected,0)}})();
+/* Eirametis Academy — unified free and approved-member classroom, v90. */
+(async()=>{
+"use strict";
+const $=id=>document.getElementById(id);
+const localKey="eirametis-learning-v2";
+const apiUrl="https://hatyfpzhxrwvjfiqfyun.supabase.co";
+const publishableKey="sb_publishable_TisXwTz8pDeyH3xtaCqUWg_wu0Ijlx3";
+const el=(tag,text)=>{const n=document.createElement(tag);if(text!==undefined&&text!==null)n.textContent=String(text);return n};
+const button=(text,handler)=>{const b=el("button",text);b.type="button";b.addEventListener("click",handler);return b};
+let courses=[],kmVideoPlans=[];
+try{
+ const [a,b]=await Promise.all([
+ fetch("knowledge/learning-index.json?v=90",{cache:"no-store"}),
+ fetch("knowledge/learning-public.json?v=90",{cache:"no-store"})
+ ]);
+ if(!a.ok||!b.ok)throw Error("Course catalogue unavailable");
+ const index=await a.json(),free=await b.json();
+ courses=index.map(c=>({...c,lessons:free.find(f=>f.id===c.id)?.lessons||[]}));
+}catch{$("catalogue-count").textContent="Course catalogue unavailable. Please refresh.";return}
+try{const r=await fetch("academy/km-video-curriculum.json?v=90",{cache:"no-store"});if(r.ok){const data=await r.json();kmVideoPlans=Array.isArray(data.courses)?data.courses:[]}}catch{}
+const client=window.supabase?.createClient?.(apiUrl,publishableKey,{auth:{persistSession:true,autoRefreshToken:true,detectSessionInUrl:true}});
+let passed={},ci=0,li=0,authUser=null,memberStatus=null,memberPassed=new Set(),pendingCourse=null,memberLoaded=new Set(),loadingCourse=false;
+try{
+ const saved=JSON.parse(localStorage.getItem(localKey)||localStorage.getItem("eirametis-learning-v1")||"{}");
+ passed=saved.passed||{};
+ ci=courses[saved.ci]?.preview?saved.ci:0;
+ li=courses[ci]?.lessons[saved.li]?saved.li:0;
+}catch{}
+const memberKey=(id,n)=>id+"|"+n;
+const isPassed=(c,n)=>courses[c].preview?passed[courses[c].id+"-"+n]===true:memberPassed.has(memberKey(courses[c].id,n));
+const count=c=>courses[c].lessons.reduce((n,_,i)=>n+(isPassed(c,i)?1:0),0);
+const freeTotal=()=>courses.filter(c=>c.preview).reduce((n,c)=>n+c.lessons.length,0);
+const displayDiscipline=s=>s.replace(/\b[a-z]/g,ch=>ch.toUpperCase());
+function save(){
+ try{localStorage.setItem(localKey,JSON.stringify({passed,ci:courses[ci]?.preview?ci:0,li:courses[ci]?.preview?li:0}))}
+ catch{const note=$("storage-note");if(note)note.textContent="Free-course progress lasts only for this session."}
+}
+function gateMessage(text,state="info"){
+ const n=$("academy-inline-status");n.textContent=text;n.dataset.state=state;n.hidden=false;
+}
+function memberGate(){
+ const title=$("academy-member-gate-title"),msg=$("academy-member-gate-message"),toggle=$("academy-member-toggle"),signout=$("academy-member-signout"),form=$("academy-inline-signin");
+ if(authUser){
+  form.hidden=true;toggle.hidden=true;signout.hidden=false;
+  title.textContent=memberStatus==="approved"?"Approved Academy member":memberStatus==="pending"?"Awaiting administrator approval":"Academy membership status";
+  msg.textContent=(authUser.email||"Signed-in learner")+" · "+(memberStatus==="approved"?"Member lessons unlock within this page.":memberStatus==="pending"?"Your account is awaiting manual approval. Free courses remain available.":memberStatus==="suspended"?"Your member access is suspended.":"Member course access is not available.");
+ }else{
+  title.textContent="Sign in to unlock your approved courses";
+  msg.textContent="The three introductory Knowledge Management courses are free. Approved members can study released courses here without leaving the catalogue.";
+  toggle.hidden=false;toggle.textContent="Member sign in";signout.hidden=true;
+ }
+}
+function showSignIn(){
+ const form=$("academy-inline-signin");
+ form.hidden=!form.hidden;
+ $("academy-member-gate").scrollIntoView({block:"start",behavior:"smooth"});
+ if(!form.hidden)$("academy-inline-email").focus();
+ if(!client)gateMessage("Secure sign-in could not load. Refresh the page to retry.","error");
+}
+async function refreshAuth(){
+ if(!client){memberGate();gateMessage("Member sign-in is temporarily unavailable. Free lessons remain accessible.","error");return}
+ let user=null;
+ try{
+  const session=await client.auth.getSession();
+  if(session.error)throw session.error;
+  if(session.data?.session){const r=await client.auth.getUser();if(r.error)throw r.error;user=r.data.user}
+ }catch{gateMessage("Could not verify the member session. Please try signing in again.","error")}
+ const oldId=authUser?.id;
+ if(!user||oldId&&oldId!==user.id){
+  memberPassed.clear();memberLoaded.clear();
+  for(const c of courses)if(!c.preview)c.lessons=[];
+ }
+ authUser=user;memberStatus=null;
+ if(user){
+  try{
+   const r=await client.from("academy_memberships").select("status").eq("user_id",user.id).maybeSingle();
+   if(r.error)throw r.error;
+   memberStatus=r.data?.status||"pending";
+   if(memberStatus==="approved"){
+    const p=await client.from("academy_learner_progress").select("course_id,lesson_index").eq("user_id",user.id).limit(2000);
+    if(p.error)throw p.error;
+    memberPassed=new Set((p.data||[]).map(x=>memberKey(x.course_id,x.lesson_index)));
+   }else{
+    memberPassed.clear();memberLoaded.clear();
+    for(const c of courses)if(!c.preview)c.lessons=[];
+   }
+  }catch{memberStatus="unavailable";gateMessage("We could not confirm approval status. Please retry.","error")}
+ }
+ memberGate();catalogue();renderStats();
+ if(!authUser&&courses[ci]&&!courses[ci].preview){$("classroom").hidden=true;ci=courses.findIndex(c=>c.preview);li=0}
+ if(authUser&&memberStatus==="approved"&&pendingCourse!==null){
+  const wanted=pendingCourse;pendingCourse=null;await open(wanted,0);return;
+ }
+ if(!$("classroom").hidden&&courses[ci]?.preview)render();
+}
+function renderStats(){
+ const freeCourses=courses.filter(c=>c.preview);
+ const completed=freeCourses.filter(c=>c.lessons.every((_,i)=>passed[c.id+"-"+i]===true)).length;
+ const freeLessons=freeCourses.reduce((s,c)=>s+c.lessons.reduce((n,_,i)=>n+(passed[c.id+"-"+i]===true?1:0),0),0);
+ $("course-count").textContent=completed+"/"+freeCourses.length+" free";
+ $("lesson-count").textContent=freeLessons+"/"+freeTotal();
+ $("percent").textContent=(freeTotal()?Math.round(freeLessons/freeTotal()*100):0)+"%";
+}
+function picker(){
+ const select=$("academy-course-select"),disciplines=[...new Set(courses.map(c=>c.discipline))].sort();
+ select.replaceChildren();
+ for(const d of disciplines){
+  const group=document.createElement("optgroup");group.label=displayDiscipline(d);
+  for(const c of courses.filter(c=>c.discipline===d).sort((a,b)=>a.courseOrder-b.courseOrder)){
+   const option=el("option",String(c.courseOrder||"").padStart(2,"0")+" · "+c.title+(c.preview?" · Free":c.contentStatus==="written_v1"?" · Member lessons":" · Member syllabus"));
+   option.value=c.id;group.append(option);
+  }
+  select.append(group);
+ }
+ select.value=courses[ci]?.id||"";
+}
+function catalogue(){
+ const q=$("course-search").value.toLowerCase(),d=$("discipline").value,l=$("level").value,items=[];
+ courses.forEach((c,i)=>{
+  if(d&&c.discipline!==d||l&&c.level!==l||![c.title,c.description,c.discipline].join(" ").toLowerCase().includes(q))return;
+  const card=el("article",""),heading=el("h3",""),link=el("a",c.title);
+  link.href="learning-hub.html?course="+encodeURIComponent(c.id);
+  link.className="academy-course-title-link";
+  link.addEventListener("click",e=>{if(e.button===0&&!e.metaKey&&!e.ctrlKey&&!e.shiftKey&&!e.altKey){e.preventDefault();open(i,0)}});
+  heading.append(link);
+  card.append(el("small","Course "+String(c.courseOrder||i+1).padStart(2,"0")+" · "+displayDiscipline(c.discipline)+" · "+c.level),heading,el("p",c.description));
+  const available=!c.preview&&c.contentStatus==="written_v1";
+  card.append(el("p",c.preview?count(i)+"/"+c.lessons.length+" lessons passed":c.lessonCount+" lessons · "+(available?(memberStatus==="approved"?"Available to study":"Approved members"):"Member syllabus · Lessons in development")));
+  const bar=document.createElement("progress");bar.max=c.lessonCount||1;bar.value=c.preview||memberStatus==="approved"?count(i):0;bar.hidden=!c.preview&&!(available&&memberStatus==="approved");bar.setAttribute("aria-label",c.title+" study progress");card.append(bar);
+  const title=c.preview?(count(i)?"Continue course":"Start learning"):memberStatus==="approved"?(available?"Start course":"View course status"):memberStatus==="pending"?"Awaiting approval":"Sign in to study";
+  card.append(button(title,()=>open(i,0)));
+  if(c.discipline==="Key user training"){const a=el("a","View lesson curriculum ↗");a.className="academy-course-pathway-link";a.href="academy/key-user-training-pathway.html#"+encodeURIComponent(c.id);card.append(a)}
+  if(c.discipline==="Content creation"){const a=el("a","View lesson curriculum ↗");a.className="academy-course-pathway-link";a.href="academy/content-creation-pathway.html#"+encodeURIComponent(c.id);card.append(a)}
+  if(c.discipline==="Knowledge management"){const a=el("a","View lesson curriculum ↗");a.className="academy-course-pathway-link";a.href="academy/knowledge-management-pathway.html#"+encodeURIComponent(c.id);card.append(a)}
+  const other={"Artificial intelligence":"artificial-intelligence","Human capability":"human-capability","Information architecture":"information-architecture","Governance":"governance","Knowledge technology":"knowledge-technology","Development & integration":"development-integration","Project management":"project-management","Future-proofing":"future-proofing"};
+  if(other[c.discipline]){const a=el("a","View lesson curriculum ↗");a.className="academy-course-pathway-link";a.href="academy/"+other[c.discipline]+"-pathway.html#"+encodeURIComponent(c.id);card.append(a)}
+  items.push({card,discipline:c.discipline,order:c.courseOrder||999,title:c.title});
+ });
+ items.sort((a,b)=>d?a.order-b.order||a.title.localeCompare(b.title):a.discipline.localeCompare(b.discipline)||a.order-b.order||a.title.localeCompare(b.title));
+ $("course-list").replaceChildren(...items.map(x=>x.card));
+ $("catalogue-count").textContent=items.length+" of "+courses.length+" courses";
+}
+async function loadMemberCourse(i){
+ const c=courses[i];
+ if(!authUser||memberStatus!=="approved")return false;
+ if(memberLoaded.has(c.id))return true;
+ if(loadingCourse)return false;
+ loadingCourse=true;
+ $("classroom").hidden=false;
+ $("academy-video").replaceChildren();
+ $("lesson").replaceChildren(el("h2","Loading secure course…"),el("p","Checking your approved access and retrieving written lessons."));
+ $("quiz").replaceChildren();
+ $("lesson-nav").replaceChildren();
+ $("course-completion").textContent="";
+ try{
+  const r=await client.from("academy_member_lessons").select("lesson_index,content").eq("course_id",c.id).order("lesson_index",{ascending:true}).limit(150);
+  if(r.error)throw r.error;
+  c.lessons=(r.data||[]).map(x=>({index:x.lesson_index,...x.content}));
+  memberLoaded.add(c.id);
+  return true;
+ }catch{
+  c.lessons=[];gateMessage("Could not load protected lessons for this course. Please refresh your approval status and retry.","error");return false
+ }finally{loadingCourse=false}
+}
+async function open(i,l=0){
+ const c=courses[i];if(!c)return;
+ if(!c.preview&&(memberStatus!=="approved"||!authUser)){
+  pendingCourse=i;
+  $("academy-inline-signin").hidden=Boolean(authUser);
+  gateMessage(authUser?"Your membership is not yet approved for member lessons.":"Sign in with an approved Academy account to study member lessons on this page.",authUser?"info":"info");
+  $("academy-member-gate").scrollIntoView({block:"start",behavior:"smooth"});return;
+ }
+ if(!c.preview){const okay=await loadMemberCourse(i);if(!okay)return}
+ ci=i;li=Math.min(Math.max(0,l),Math.max(0,c.lessons.length-1));
+ $("classroom").hidden=false;save();render();$("classroom").scrollIntoView({block:"start"});
+}
+function render(){
+ const c=courses[ci];if(!c)return;
+ renderStats();catalogue();picker();
+ const completed=count(ci),total=c.lessons.length,pct=total?Math.round(completed/total*100):0;
+ $("course-progress-percent").textContent=pct+"%";
+ $("course-progress-bar").max=total||1;$("course-progress-bar").value=completed;
+ $("course-progress-count").textContent=completed+" of "+total+" lessons completed";
+ const nav=$("lesson-nav");
+ nav.replaceChildren(...c.lessons.map((x,i)=>{const b=button((isPassed(ci,i)?"✓ ":"")+(i+1)+". "+x.title,()=>{li=i;save();render()});b.setAttribute("aria-pressed",String(li===i));return b}));
+ $("reset-learning").hidden=!c.preview;
+ const video=$("academy-video"),lesson=$("lesson"),quiz=$("quiz"),feedback=$("feedback");
+ video.replaceChildren();lesson.replaceChildren();quiz.replaceChildren();feedback.textContent="";
+ $("previous").disabled=li===0||total===0;$("next").disabled=total===0||li===total-1;
+ $("course-completion").textContent=total&&completed===total?"All written lessons studied — this is not a verified qualification.":"";
+ $("related").href=c.related||"knowledge-hub.html";
+ if(!total){
+  lesson.append(el("h2",c.title),el("p",c.contentStatus==="written_v1"?"This course is temporarily unavailable. Please refresh to try again.":"The course syllabus is available, but its full member lessons have not been released yet."));
+  const a=el("a","View course syllabus ↗");
+  const slugs={"Knowledge management":"knowledge-management","Key user training":"key-user-training","Content creation":"content-creation","Artificial intelligence":"artificial-intelligence","Human capability":"human-capability","Information architecture":"information-architecture","Governance":"governance","Knowledge technology":"knowledge-technology","Development & integration":"development-integration","Project management":"project-management","Future-proofing":"future-proofing"};
+  a.href="academy/"+(slugs[c.discipline]||"knowledge-management")+"-pathway.html#"+encodeURIComponent(c.id);lesson.append(a);return;
+ }
+ const current=c.lessons[li],parts=[el("p",c.title+" · Lesson "+(li+1)+" of "+total),el("h2",current.title)];
+ if(current.estimatedMinutes){const p=el("p","Suggested study time: "+current.estimatedMinutes+" minutes");p.className="academy-lesson-time";parts.push(p)}
+ if(current.prerequisites)parts.push(el("h3","Before you begin"),el("p",current.prerequisites));
+ if(current.objective)parts.push(el("h3","Learning objective"),el("p",current.objective));
+ if(current.body)parts.push(el("p",current.body));
+ if(Array.isArray(current.sections))for(const s of current.sections)if(s.text&&s.text!==current.body)parts.push(el("h3",s.heading||"Topic"),el("p",s.text));
+ if(current.workedExample)parts.push(el("h3","Worked Noventra scenario"),el("p",current.workedExample));
+ if(current.reflectionPrompt)parts.push(el("h3","Reflect and apply"),el("p",current.reflectionPrompt));
+ if(current.exercise)parts.push(el("h3","Practical exercise"),el("p",current.exercise));
+ if(current.successCriteria){const p=el("p",current.successCriteria);p.className="academy-success-criteria";parts.push(el("h3","Check your work"),p)}
+ const takeaways=current.keyTakeaways||current.takeaways;
+ if(Array.isArray(takeaways)&&takeaways.length){const ul=document.createElement("ul");ul.className="academy-takeaways";for(const t of takeaways)ul.append(el("li",t));parts.push(el("h3","Key takeaways"),ul)}
+ lesson.append(...parts);
+ const frame=document.createElement("div");frame.className="academy-player-frame";const header=document.createElement("div");header.className="academy-player-heading";header.append(el("small","EIRAMETIS ACADEMY · LESSON "+(li+1)+" / "+total),el("h2",current.title));frame.append(header);
+ let embedded=false;
+ if(current.videoUrl){try{const u=new URL(current.videoUrl,location.href);if((u.protocol==="https:"||u.origin===location.origin)&&/\.(mp4|webm)$/i.test(u.pathname)){const v=document.createElement("video");v.src=u.href;v.controls=true;v.preload="metadata";v.playsInline=true;v.setAttribute("aria-label",current.title+" video");if(current.captionsUrl){const t=document.createElement("track");t.kind="captions";t.srclang="en";t.label="English";t.src=current.captionsUrl;v.append(t)}frame.append(v);embedded=true}}catch{}}
+ if(!embedded){const empty=document.createElement("div");empty.className="academy-player-empty";const icon=el("span","▶");icon.className="academy-play-icon";icon.setAttribute("aria-hidden","true");empty.append(icon,el("strong","Video lesson in production"),el("p","You can study the complete written lesson and knowledge check below."));frame.append(empty)}
+ video.append(frame);
+ const below=document.createElement("div");below.className="academy-player-meta";below.append(el("span",embedded?"Video lesson · Press play":"Written lesson available · Video not yet published"));
+ if(li===0&&c.preview){const preview={"km":"https://invideo.io/@becky-212522/eirametis-academy-free-course-videos/notebook/seq-6.1","km-practice":"https://invideo.io/@becky-212522/eirametis-academy-free-course-videos/notebook/seq-5.1"}[c.id];if(preview){const a=el("a","View course motion draft ↗");a.href=preview;a.target="_blank";a.rel="noopener noreferrer";a.title="Silent video storyboard, may require sign-in";below.append(a)}}
+ video.append(below);
+ const plan=kmVideoPlans.find(x=>x.id===c.id);
+ if(plan){const relevant=plan.videos.filter(v=>v.lessonIndex===li);if(relevant.length){const d=document.createElement("details");d.className="academy-video-syllabus";d.append(el("summary",relevant.length===1?"Video curriculum topic for this lesson":"Video curriculum topics for this lesson"));const ol=document.createElement("ol");for(const v of relevant)ol.append(el("li",v.title+" · target "+v.targetMinutes+" min"));d.append(ol);const a=el("a","View complete Knowledge Management learning pathway ↗");a.href="academy/knowledge-management-pathway.html";d.append(a);video.append(d)}}
+ if(c.preview){
+  const mat=document.createElement("section");mat.className="academy-materials";mat.append(el("h3","Practice and study resources"));
+  for(const [text,href] of [["Open workbook and exercise sheet ↗","academy/km-practice-workbooks.html?course="+encodeURIComponent(c.id)],["Take course practice assessment ↗","academy/km-practice-assessments.html?course="+encodeURIComponent(c.id)],["Study guide · Print or save as PDF ↗",({"km":"academy/guides/knowledge-management-foundations.html","km-practice":"academy/guides/what-is-knowledge-management.html","knowledge-basics":"academy/guides/what-is-knowledge.html"})[c.id]]]){const a=el("a",text);a.className="academy-resource";a.href=href;if(text.startsWith("Study guide")){a.target="_blank";a.rel="noopener noreferrer"}mat.append(a)}
+  lesson.append(mat)
+ }
+ if(current.transcript){const d=document.createElement("details");d.append(el("summary","Video transcript"),el("p",current.transcript));lesson.append(d)}
+ if(current.question&&Array.isArray(current.options)){
+  quiz.append(el("h3","Knowledge check"),el("p",current.question));
+  for(let n=0;n<current.options.length;n++)quiz.append(button(current.options[n],async()=>{
+   if(n!==current.correct){feedback.textContent="Review the lesson and try again.";return}
+   if(c.preview){passed[c.id+"-"+li]=true;save();render();feedback.textContent="Correct. "+(current.feedback||"Well done.");return}
+   if(!client||!authUser||memberStatus!=="approved"){feedback.textContent="Your member session needs to be verified before saving progress.";return}
+   const chosen=li;const result=await client.from("academy_learner_progress").insert({user_id:authUser.id,course_id:c.id,lesson_index:chosen});
+   if(result.error&&result.error.code!=="23505"){feedback.textContent="Correct, but your progress could not be saved. Please try again.";return}
+   memberPassed.add(memberKey(c.id,chosen));render();feedback.textContent="Correct. Your account progress has been saved. "+(current.feedback||"");
+  }))
+ }else if(!c.preview){quiz.append(button(isPassed(ci,li)?"Studied ✓":"Mark lesson as studied",async()=>{
+  if(isPassed(ci,li))return;
+  const result=await client.from("academy_learner_progress").insert({user_id:authUser.id,course_id:c.id,lesson_index:li});
+  if(result.error&&result.error.code!=="23505"){feedback.textContent="Could not save your progress.";return}
+  memberPassed.add(memberKey(c.id,li));render()
+ }))}
+ feedback.textContent=isPassed(ci,li)?"Lesson studied.":"";
+}
+function resume(){let c=courses.findIndex(x=>x.preview&&x.lessons.some((_,i)=>passed[x.id+"-"+i]!==true));if(c<0)c=courses.findIndex(x=>x.preview);const l=courses[c].lessons.findIndex((_,i)=>passed[courses[c].id+"-"+i]!==true);open(c,Math.max(0,l))}
+for(const d of [...new Set(courses.map(c=>c.discipline))].sort()){const o=el("option",displayDiscipline(d));o.value=d;$("discipline").append(o)}
+$("academy-member-toggle").addEventListener("click",showSignIn);
+$("academy-member-signout").addEventListener("click",async()=>{if(client)await client.auth.signOut();authUser=null;memberStatus=null;memberPassed.clear();memberLoaded.clear();for(const c of courses)if(!c.preview)c.lessons=[];pendingCourse=null;const form=$("academy-inline-signin");form.hidden=true;gateMessage("Signed out. Free courses remain available.");memberGate();catalogue();const fallback=courses.findIndex(c=>c.preview);if(!$("classroom").hidden)await open(fallback,0)});
+$("academy-inline-signin").addEventListener("submit",async e=>{
+ e.preventDefault();if(!client){gateMessage("Secure sign-in unavailable. Please refresh.","error");return}
+ const submit=$("academy-inline-submit");submit.disabled=true;gateMessage("Checking account…");
+ try{
+  const result=await client.auth.signInWithPassword({email:$("academy-inline-email").value.trim(),password:$("academy-inline-password").value});
+  $("academy-inline-password").value="";
+  if(result.error){gateMessage(result.error.message||"Unable to sign in.","error");return}
+  await refreshAuth();
+  gateMessage(memberStatus==="approved"?"Approved access is active. Select any released member course below.":"Signed in. Member access still requires administrator approval.",memberStatus==="approved"?"success":"info");
+ }catch{gateMessage("Could not reach the sign-in service.","error")}finally{submit.disabled=false}
+});
+$("academy-course-select").addEventListener("change",e=>{const i=courses.findIndex(c=>c.id===e.target.value);if(i>=0)open(i,0)});
+$("resume").addEventListener("click",()=>{const c=courses[ci];if(c&&!c.preview){const next=c.lessons.findIndex((_,i)=>!isPassed(ci,i));open(ci,Math.max(0,next))}else resume()});
+$("resume-top").addEventListener("click",resume);
+$("previous").addEventListener("click",()=>{if(li>0){li--;save();render()}});
+$("next").addEventListener("click",()=>{if(li+1<courses[ci].lessons.length){li++;save();render()}});
+$("reset-learning").addEventListener("click",()=>{if(confirm("Reset free-course progress on this browser? Member account progress will remain unchanged.")){passed={};save();render()}});
+["course-search","discipline","level"].forEach(x=>$(x).addEventListener(x==="course-search"?"input":"change",catalogue));
+memberGate();picker();renderStats();catalogue();
+const params=new URLSearchParams(location.search),requested=params.get("discipline");
+if(requested&&[...$("discipline").options].some(o=>o.value===requested)){$("discipline").value=requested;catalogue()}
+await refreshAuth();
+const requestedCourse=params.get("course");
+if(requestedCourse){const index=courses.findIndex(c=>c.id===requestedCourse);if(index>=0)await open(index,0)}
+})();
