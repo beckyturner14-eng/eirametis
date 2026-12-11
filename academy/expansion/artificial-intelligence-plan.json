@@ -1,0 +1,67 @@
+{
+  "discipline": "Artificial intelligence",
+  "slug": "artificial-intelligence",
+  "description": "From AI literacy and responsible use to enterprise assistants, agents, evaluation and sustainable adoption.",
+  "existing": {
+    "ai": "AI capabilities and limitations|Choosing AI-assisted versus deterministic workflows|Source reliability and grounding|Recognising errors and uncertainty|Responsible data handling|Human accountability and oversight|Explaining AI outputs to users|Designing a low-risk AI pilot|Assessing business value and feasibility|Foundation case study: Noventra support",
+    "prompt": "Prompt structure and task constraints|Providing appropriate source context|Using structured output formats|Designing examples and edge cases|Testing ambiguity and conflicting instructions|Injection resistance and trust boundaries|Checking citations and unsupported claims|Creating repeatable evaluation cases|Reviewing prompt changes and versioning|Improving a Noventra support prompt",
+    "rag": "Knowledge preparation for retrieval|Chunk size and document structure|Metadata and permission filtering|Semantic and keyword retrieval trade-offs|Designing retrieval evaluation sets|Handling conflicting or stale sources|Citations and traceable evidence|Measuring grounded answer quality|Monitoring production retrieval failures|RAG system improvement workshop",
+    "agents": "Agent orchestration and state management|Defining safe tool permissions|Handling untrusted tool outputs|Read-only versus write-enabled workflows|Approval for irreversible actions|Rate limits and operational boundaries|Logging and auditability|Testing failure and recovery paths|Evaluating agent success and risk|Designing a controlled Noventra pilot"
+  },
+  "newCourses": [
+    [
+      "ai-literacy",
+      "AI Literacy for Business Professionals",
+      "Foundation",
+      "Skills and responsible judgement for employees working alongside AI systems.",
+      "ai-solutions.html",
+      "AI fundamentals",
+      "AI concepts and everyday tasks|Machine learning versus generative AI|How language models produce answers|Strengths, errors and uncertainty|Questions to ask before using AI|Data protection and safe prompts|Checking sources and factual claims|Human review and accountability|AI use-case decision checklist|Workplace AI literacy assessment"
+    ],
+    [
+      "ai-governance",
+      "Responsible AI Risk and Governance",
+      "Advanced",
+      "Governance, accountability, impact review, privacy and responsible AI oversight.",
+      "hub-article-ai-trust.html",
+      "Governance and assurance",
+      "Defining AI policies and principles|Assigning AI roles and decision rights|Risk classification of AI use cases|Privacy, security and confidential inputs|Bias, accessibility and potential harms|Transparency, explanation and records|Human oversight and escalation|Evaluating suppliers and model changes|Incident response and corrective actions|Governance review and audit portfolio"
+    ],
+    [
+      "ai-opportunities",
+      "AI Opportunity Discovery and Readiness",
+      "Intermediate",
+      "Find, prioritise and validate AI use cases with business evidence.",
+      "hub-framework-readiness.html",
+      "Strategy and discovery",
+      "Identifying meaningful business problems|Mapping current tasks and friction|Understanding data and knowledge readiness|Selecting automatable process steps|Comparing AI and non-AI alternatives|Scoring feasibility, risk and value|Designing measurable success criteria|Setting up an ethical pilot|Testing with representative users|Presenting an AI opportunity roadmap"
+    ],
+    [
+      "ai-evaluation",
+      "AI Evaluation, Testing and Quality",
+      "Advanced",
+      "Build realistic evaluations for groundedness, reliability, safety and user outcomes.",
+      "hub-article-ai-trust.html",
+      "Evaluation and improvement",
+      "Defining system and business acceptance criteria|Building representative test questions|Testing accuracy and grounding|Measuring abstention and uncertainty|Checking access boundaries and data leakage|Testing adversarial and ambiguous inputs|Evaluating fairness and accessibility|Monitoring drift and changing sources|Documenting regressions and fixes|Reporting evaluation results responsibly"
+    ],
+    [
+      "ai-operations",
+      "AI Service Operations and Monitoring",
+      "Advanced",
+      "Operate AI-enabled services safely with observability, feedback and lifecycle controls.",
+      "intelligence-lab.html",
+      "Operational delivery",
+      "Service boundaries and ownership|Designing monitoring and service metrics|Tracking cost and response latency|Managing model and prompt versions|Controlling knowledge-source updates|Monitoring failures and user feedback|Incident triage and rollback decisions|Change approval and release gates|Support processes and escalation|Quarterly AI service health review"
+    ],
+    [
+      "ai-adoption",
+      "AI Adoption and Human-Centred Change",
+      "Intermediate",
+      "Help people adopt useful AI workflows without losing critical skills or oversight.",
+      "hub-article-human.html",
+      "Adoption and capability",
+      "Mapping user tasks and adoption barriers|Clarifying AI assistance versus replacement|Communicating AI capabilities and limits|Designing practical role-based training|Coaching verification and critical thinking|Supporting accessibility and inclusion|Building safe feedback channels|Detecting overreliance and automation bias|Measuring task outcomes and confidence|Planning long-term AI capability development"
+    ]
+  ]
+}
