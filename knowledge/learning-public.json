@@ -847,6 +847,70 @@
           "Knowledge enables interpretation and action; information access alone does not establish competency.",
           "Experience, context, evidence and judgement interact, and conclusions remain open to validation.",
           "Organisations should combine reliable guidance with practice, knowledge transfer and feedback."
+        ],
+        "assessment": {
+          "questions": [
+            {
+              "question": "Which example demonstrates applied knowledge?",
+              "options": [
+                "Counting fault records",
+                "Adapting a procedure using experience",
+                "Storing a manual"
+              ],
+              "correct": 1,
+              "feedback": "Knowledge involves understanding that can inform judgement and action. A written statement can represent knowledge, but using it appropriately requires context."
+            },
+            {
+              "question": "Why does a manual alone not establish competency?",
+              "options": [
+                "Manuals have no value",
+                "Practice and understanding may also be required",
+                "Competency depends only on seniority"
+              ],
+              "correct": 1,
+              "feedback": "Validated guidance, practice and feedback develop capability."
+            },
+            {
+              "question": "Which situation creates a knowledge continuity risk?",
+              "options": [
+                "A specialist leaves without transferring expertise",
+                "A team reviews procedures",
+                "Employees participate in mentoring"
+              ],
+              "correct": 0,
+              "feedback": "Critical expertise concentrated in one person creates a continuity risk."
+            },
+            {
+              "question": "How should Noventra improve applied knowledge?",
+              "options": [
+                "Buy more storage",
+                "Remove procedures",
+                "Combine validated guidance with coached practice"
+              ],
+              "correct": 2,
+              "feedback": "Guidance and practical learning complement one another."
+            },
+            {
+              "question": "Does experience guarantee correct decisions?",
+              "options": [
+                "Always",
+                "No; check evidence, context and uncertainty",
+                "Only when information is digital"
+              ],
+              "correct": 1,
+              "feedback": "Knowledge supports judgement but does not eliminate uncertainty."
+            }
+          ]
+        },
+        "resources": [
+          {
+            "label": "Lesson 1 printable workbook",
+            "href": "academy/resources/km-01-01-workbook.html"
+          },
+          {
+            "label": "Lesson 1 presentation and narration",
+            "href": "academy/resources/km-01-01-presentation.html"
+          }
         ]
       },
       {
