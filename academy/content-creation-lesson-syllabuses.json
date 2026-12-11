@@ -1,0 +1,1846 @@
+{
+  "version": 1,
+  "updated": "2026-12-11",
+  "summary": "Public syllabus only: 18 Content Creation courses with 198 lesson outlines. Member teaching text, assessment keys and media are not exposed.",
+  "deliveryModel": "Task-based content design with realistic Noventra Technologies writing briefs, worked examples, accessibility and quality review, editorial approval and practical portfolio outputs.",
+  "courseOrder": [
+    "content-types",
+    "content-audience",
+    "content-plain",
+    "content-micro",
+    "content-technical",
+    "content",
+    "sop",
+    "content-research",
+    "content-strategy",
+    "content-architecture",
+    "content-structured",
+    "content-ux",
+    "content-accessibility",
+    "content-visual",
+    "content-localization",
+    "content-ai",
+    "content-publishing",
+    "content-metrics"
+  ],
+  "courses": [
+    {
+      "id": "content-types",
+      "title": "Types of Content",
+      "level": "Foundation",
+      "courseOrder": 1,
+      "description": "Content formats · Choosing formats",
+      "access": "member",
+      "phase": "Core writing skills",
+      "scenario": "Noventra knowledge centre",
+      "existingLessonCount": 2,
+      "lessonCount": 12,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "Content formats",
+          "outcome": "Explain and apply content formats for the intended reader and task.",
+          "exerciseBrief": "Classify five sample documents.",
+          "origin": "existing"
+        },
+        {
+          "number": 2,
+          "title": "Choosing formats",
+          "outcome": "Explain and apply choosing formats for the intended reader and task.",
+          "exerciseBrief": "Match three tasks to formats.",
+          "origin": "existing"
+        },
+        {
+          "number": 3,
+          "title": "Instructional vs reference vs explanatory content",
+          "outcome": "Demonstrate instructional vs reference vs explanatory content by preparing and validating a content purpose classification table for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a content purpose classification table that applies instructional vs reference vs explanatory content. State the intended audience, success criteria and one quality check.",
+          "origin": "expanded",
+          "deliverable": "Content purpose classification table"
+        },
+        {
+          "number": 4,
+          "title": "Transactional content and service messages",
+          "outcome": "Demonstrate transactional content and service messages by preparing and validating a form-to-guidance map for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a form-to-guidance map that applies transactional content and service messages. State the intended audience, success criteria and one quality check.",
+          "origin": "expanded",
+          "deliverable": "Form-to-guidance map"
+        },
+        {
+          "number": 5,
+          "title": "Policies, procedures, standards and guidelines",
+          "outcome": "Demonstrate policies, procedures, standards and guidelines by preparing and validating a document type decision tree for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a document type decision tree that applies policies, procedures, standards and guidelines. State the intended audience, success criteria and one quality check.",
+          "origin": "expanded",
+          "deliverable": "Document type decision tree"
+        },
+        {
+          "number": 6,
+          "title": "Help articles, FAQs and troubleshooting guides",
+          "outcome": "Demonstrate help articles, FAQs and troubleshooting guides by preparing and validating a support topic format matrix for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a support topic format matrix that applies help articles, faqs and troubleshooting guides. State the intended audience, success criteria and one quality check.",
+          "origin": "expanded",
+          "deliverable": "Support topic format matrix"
+        },
+        {
+          "number": 7,
+          "title": "Learning materials and performance support",
+          "outcome": "Demonstrate learning materials and performance support by preparing and validating a learning versus job aid comparison for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a learning versus job aid comparison that applies learning materials and performance support. State the intended audience, success criteria and one quality check.",
+          "origin": "expanded",
+          "deliverable": "Learning versus job aid comparison"
+        },
+        {
+          "number": 8,
+          "title": "Content for websites, apps and internal tools",
+          "outcome": "Demonstrate content for websites, apps and internal tools by preparing and validating a channel format inventory for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a channel format inventory that applies content for websites, apps and internal tools. State the intended audience, success criteria and one quality check.",
+          "origin": "expanded",
+          "deliverable": "Channel format inventory"
+        },
+        {
+          "number": 9,
+          "title": "Short-form, long-form and modular content",
+          "outcome": "Demonstrate short-form, long-form and modular content by preparing and validating a content length decision sheet for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a content length decision sheet that applies short-form, long-form and modular content. State the intended audience, success criteria and one quality check.",
+          "origin": "expanded",
+          "deliverable": "Content length decision sheet"
+        },
+        {
+          "number": 10,
+          "title": "Choosing media for the moment of need",
+          "outcome": "Demonstrate choosing media for the moment of need by preparing and validating a media selection matrix for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a media selection matrix that applies choosing media for the moment of need. State the intended audience, success criteria and one quality check.",
+          "origin": "expanded",
+          "deliverable": "Media selection matrix"
+        },
+        {
+          "number": 11,
+          "title": "Evaluating content format effectiveness",
+          "outcome": "Demonstrate evaluating content format effectiveness by preparing and validating a format usability checklist for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a format usability checklist that applies evaluating content format effectiveness. State the intended audience, success criteria and one quality check.",
+          "origin": "expanded",
+          "deliverable": "Format usability checklist"
+        },
+        {
+          "number": 12,
+          "title": "Content format decision workshop",
+          "outcome": "Demonstrate content format decision workshop by preparing and validating a noventra format recommendations for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a noventra format recommendations that applies content format decision workshop. State the intended audience, success criteria and one quality check.",
+          "origin": "expanded",
+          "deliverable": "Noventra format recommendations"
+        }
+      ]
+    },
+    {
+      "id": "content-audience",
+      "title": "Understanding Your Audience",
+      "level": "Foundation",
+      "courseOrder": 2,
+      "description": "Audience analysis · Adapting content",
+      "access": "member",
+      "phase": "Core writing skills",
+      "scenario": "Noventra knowledge centre",
+      "existingLessonCount": 2,
+      "lessonCount": 12,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "Audience analysis",
+          "outcome": "Explain and apply audience analysis for the intended reader and task.",
+          "exerciseBrief": "Create two audience profiles.",
+          "origin": "existing"
+        },
+        {
+          "number": 2,
+          "title": "Adapting content",
+          "outcome": "Explain and apply adapting content for the intended reader and task.",
+          "exerciseBrief": "Rewrite guidance for a novice and an expert.",
+          "origin": "existing"
+        },
+        {
+          "number": 3,
+          "title": "Researching reader needs and tasks",
+          "outcome": "Demonstrate researching reader needs and tasks by preparing and validating a interview plan and findings for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a interview plan and findings that applies researching reader needs and tasks. State the intended audience, success criteria and one quality check.",
+          "origin": "expanded",
+          "deliverable": "Interview plan and findings"
+        },
+        {
+          "number": 4,
+          "title": "Understanding novice and expert users",
+          "outcome": "Demonstrate understanding novice and expert users by preparing and validating a novice/expert task profiles for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a novice/expert task profiles that applies understanding novice and expert users. State the intended audience, success criteria and one quality check.",
+          "origin": "expanded",
+          "deliverable": "Novice/expert task profiles"
+        },
+        {
+          "number": 5,
+          "title": "Mapping audience journeys and moments of need",
+          "outcome": "Demonstrate mapping audience journeys and moments of need by preparing and validating a content journey map for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a content journey map that applies mapping audience journeys and moments of need. State the intended audience, success criteria and one quality check.",
+          "origin": "expanded",
+          "deliverable": "Content journey map"
+        },
+        {
+          "number": 6,
+          "title": "Recognising accessibility and language needs",
+          "outcome": "Demonstrate recognising accessibility and language needs by preparing and validating a reader needs checklist for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a reader needs checklist that applies recognising accessibility and language needs. State the intended audience, success criteria and one quality check.",
+          "origin": "expanded",
+          "deliverable": "Reader needs checklist"
+        },
+        {
+          "number": 7,
+          "title": "Assessing context, device and time constraints",
+          "outcome": "Demonstrate assessing context, device and time constraints by preparing and validating a reading context matrix for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a reading context matrix that applies assessing context, device and time constraints. State the intended audience, success criteria and one quality check.",
+          "origin": "expanded",
+          "deliverable": "Reading context matrix"
+        },
+        {
+          "number": 8,
+          "title": "Building responsible personas from evidence",
+          "outcome": "Demonstrate building responsible personas from evidence by preparing and validating a evidence-based persona for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a evidence-based persona that applies building responsible personas from evidence. State the intended audience, success criteria and one quality check.",
+          "origin": "expanded",
+          "deliverable": "Evidence-based persona"
+        },
+        {
+          "number": 9,
+          "title": "Writing user stories and content requirements",
+          "outcome": "Demonstrate writing user stories and content requirements by preparing and validating a content user stories for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a content user stories that applies writing user stories and content requirements. State the intended audience, success criteria and one quality check.",
+          "origin": "expanded",
+          "deliverable": "Content user stories"
+        },
+        {
+          "number": 10,
+          "title": "Adapting tone while preserving accuracy",
+          "outcome": "Demonstrate adapting tone while preserving accuracy by preparing and validating a two-audience rewrite for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a two-audience rewrite that applies adapting tone while preserving accuracy. State the intended audience, success criteria and one quality check.",
+          "origin": "expanded",
+          "deliverable": "Two-audience rewrite"
+        },
+        {
+          "number": 11,
+          "title": "Testing content with representative readers",
+          "outcome": "Demonstrate testing content with representative readers by preparing and validating a five-task usability protocol for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a five-task usability protocol that applies testing content with representative readers. State the intended audience, success criteria and one quality check.",
+          "origin": "expanded",
+          "deliverable": "Five-task usability protocol"
+        },
+        {
+          "number": 12,
+          "title": "Maintaining audience insights over time",
+          "outcome": "Demonstrate maintaining audience insights over time by preparing and validating a audience feedback register for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a audience feedback register that applies maintaining audience insights over time. State the intended audience, success criteria and one quality check.",
+          "origin": "expanded",
+          "deliverable": "Audience feedback register"
+        }
+      ]
+    },
+    {
+      "id": "content-plain",
+      "title": "Writing in Plain Language",
+      "level": "Foundation",
+      "courseOrder": 3,
+      "description": "Clarity and readability · Actionable instructions",
+      "access": "member",
+      "phase": "Core writing skills",
+      "scenario": "Noventra knowledge centre",
+      "existingLessonCount": 2,
+      "lessonCount": 12,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "Clarity and readability",
+          "outcome": "Explain and apply clarity and readability for the intended reader and task.",
+          "exerciseBrief": "Rewrite a dense paragraph.",
+          "origin": "existing"
+        },
+        {
+          "number": 2,
+          "title": "Actionable instructions",
+          "outcome": "Explain and apply actionable instructions for the intended reader and task.",
+          "exerciseBrief": "Rewrite a passive instruction.",
+          "origin": "existing"
+        },
+        {
+          "number": 3,
+          "title": "Choosing familiar vocabulary without losing meaning",
+          "outcome": "Demonstrate choosing familiar vocabulary without losing meaning by preparing and validating a plain-language terminology substitutions for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a plain-language terminology substitutions that applies choosing familiar vocabulary without losing meaning. State the intended audience, success criteria and one quality check.",
+          "origin": "expanded",
+          "deliverable": "Plain-language terminology substitutions"
+        },
+        {
+          "number": 4,
+          "title": "Using active voice and clear actors",
+          "outcome": "Demonstrate using active voice and clear actors by preparing and validating a before-and-after instruction for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a before-and-after instruction that applies using active voice and clear actors. State the intended audience, success criteria and one quality check.",
+          "origin": "expanded",
+          "deliverable": "Before-and-after instruction"
+        },
+        {
+          "number": 5,
+          "title": "One idea per sentence and paragraph",
+          "outcome": "Demonstrate one idea per sentence and paragraph by preparing and validating a paragraph simplification exercise for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a paragraph simplification exercise that applies one idea per sentence and paragraph. State the intended audience, success criteria and one quality check.",
+          "origin": "expanded",
+          "deliverable": "Paragraph simplification exercise"
+        },
+        {
+          "number": 6,
+          "title": "Designing descriptive headings and lists",
+          "outcome": "Demonstrate designing descriptive headings and lists by preparing and validating a scannable article outline for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a scannable article outline that applies designing descriptive headings and lists. State the intended audience, success criteria and one quality check.",
+          "origin": "expanded",
+          "deliverable": "Scannable article outline"
+        },
+        {
+          "number": 7,
+          "title": "Writing clear conditions and warnings",
+          "outcome": "Demonstrate writing clear conditions and warnings by preparing and validating a conditional instruction rewrite for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a conditional instruction rewrite that applies writing clear conditions and warnings. State the intended audience, success criteria and one quality check.",
+          "origin": "expanded",
+          "deliverable": "Conditional instruction rewrite"
+        },
+        {
+          "number": 8,
+          "title": "Making steps actionable and testable",
+          "outcome": "Demonstrate making steps actionable and testable by preparing and validating a action-step checklist for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a action-step checklist that applies making steps actionable and testable. State the intended audience, success criteria and one quality check.",
+          "origin": "expanded",
+          "deliverable": "Action-step checklist"
+        },
+        {
+          "number": 9,
+          "title": "Explaining complex concepts with examples",
+          "outcome": "Demonstrate explaining complex concepts with examples by preparing and validating a example and counterexample pair for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a example and counterexample pair that applies explaining complex concepts with examples. State the intended audience, success criteria and one quality check.",
+          "origin": "expanded",
+          "deliverable": "Example and counterexample pair"
+        },
+        {
+          "number": 10,
+          "title": "Avoiding ambiguity, jargon and hidden assumptions",
+          "outcome": "Demonstrate avoiding ambiguity, jargon and hidden assumptions by preparing and validating a ambiguity review sheet for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a ambiguity review sheet that applies avoiding ambiguity, jargon and hidden assumptions. State the intended audience, success criteria and one quality check.",
+          "origin": "expanded",
+          "deliverable": "Ambiguity review sheet"
+        },
+        {
+          "number": 11,
+          "title": "Editing for accessibility and comprehension",
+          "outcome": "Demonstrate editing for accessibility and comprehension by preparing and validating a reader comprehension test for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a reader comprehension test that applies editing for accessibility and comprehension. State the intended audience, success criteria and one quality check.",
+          "origin": "expanded",
+          "deliverable": "Reader comprehension test"
+        },
+        {
+          "number": 12,
+          "title": "Plain-language editorial review workshop",
+          "outcome": "Demonstrate plain-language editorial review workshop by preparing and validating a annotated noventra rewrite for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a annotated noventra rewrite that applies plain-language editorial review workshop. State the intended audience, success criteria and one quality check.",
+          "origin": "expanded",
+          "deliverable": "Annotated Noventra rewrite"
+        }
+      ]
+    },
+    {
+      "id": "content-micro",
+      "title": "Writing Microcontent",
+      "level": "Intermediate",
+      "courseOrder": 4,
+      "description": "Standalone content · Interface microcopy",
+      "access": "member",
+      "phase": "Core writing skills",
+      "scenario": "Noventra knowledge centre",
+      "existingLessonCount": 2,
+      "lessonCount": 12,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "Standalone content",
+          "outcome": "Explain and apply standalone content for the intended reader and task.",
+          "exerciseBrief": "Write a standalone answer to a common question.",
+          "origin": "existing"
+        },
+        {
+          "number": 2,
+          "title": "Interface microcopy",
+          "outcome": "Explain and apply interface microcopy for the intended reader and task.",
+          "exerciseBrief": "Rewrite an unclear error message.",
+          "origin": "existing"
+        },
+        {
+          "number": 3,
+          "title": "Writing standalone answers for search results",
+          "outcome": "Demonstrate writing standalone answers for search results by preparing and validating a 50-word answer snippet for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a 50-word answer snippet that applies writing standalone answers for search results. State the intended audience, success criteria and one quality check.",
+          "origin": "expanded",
+          "deliverable": "50-word answer snippet"
+        },
+        {
+          "number": 4,
+          "title": "Designing helpful page titles and summaries",
+          "outcome": "Demonstrate designing helpful page titles and summaries by preparing and validating a title and summary pair for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a title and summary pair that applies designing helpful page titles and summaries. State the intended audience, success criteria and one quality check.",
+          "origin": "expanded",
+          "deliverable": "Title and summary pair"
+        },
+        {
+          "number": 5,
+          "title": "Field labels, hints and helper text",
+          "outcome": "Demonstrate field labels, hints and helper text by preparing and validating a noventra form label set for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a noventra form label set that applies field labels, hints and helper text. State the intended audience, success criteria and one quality check.",
+          "origin": "expanded",
+          "deliverable": "Noventra form label set"
+        },
+        {
+          "number": 6,
+          "title": "Error messages with next steps",
+          "outcome": "Demonstrate error messages with next steps by preparing and validating a recoverable error copy for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a recoverable error copy that applies error messages with next steps. State the intended audience, success criteria and one quality check.",
+          "origin": "expanded",
+          "deliverable": "Recoverable error copy"
+        },
+        {
+          "number": 7,
+          "title": "Success and confirmation messages",
+          "outcome": "Demonstrate success and confirmation messages by preparing and validating a confirmation message set for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a confirmation message set that applies success and confirmation messages. State the intended audience, success criteria and one quality check.",
+          "origin": "expanded",
+          "deliverable": "Confirmation message set"
+        },
+        {
+          "number": 8,
+          "title": "Progress indicators and status text",
+          "outcome": "Demonstrate progress indicators and status text by preparing and validating a workflow status vocabulary for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a workflow status vocabulary that applies progress indicators and status text. State the intended audience, success criteria and one quality check.",
+          "origin": "expanded",
+          "deliverable": "Workflow status vocabulary"
+        },
+        {
+          "number": 9,
+          "title": "Notifications, reminders and alerts",
+          "outcome": "Demonstrate notifications, reminders and alerts by preparing and validating a notification severity guide for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a notification severity guide that applies notifications, reminders and alerts. State the intended audience, success criteria and one quality check.",
+          "origin": "expanded",
+          "deliverable": "Notification severity guide"
+        },
+        {
+          "number": 10,
+          "title": "Empty states and onboarding prompts",
+          "outcome": "Demonstrate empty states and onboarding prompts by preparing and validating a empty-state copy examples for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a empty-state copy examples that applies empty states and onboarding prompts. State the intended audience, success criteria and one quality check.",
+          "origin": "expanded",
+          "deliverable": "Empty-state copy examples"
+        },
+        {
+          "number": 11,
+          "title": "Writing for constrained mobile surfaces",
+          "outcome": "Demonstrate writing for constrained mobile surfaces by preparing and validating a mobile microcopy audit for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a mobile microcopy audit that applies writing for constrained mobile surfaces. State the intended audience, success criteria and one quality check.",
+          "origin": "expanded",
+          "deliverable": "Mobile microcopy audit"
+        },
+        {
+          "number": 12,
+          "title": "Microcopy testing and revision",
+          "outcome": "Demonstrate microcopy testing and revision by preparing and validating a task-based copy experiment for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a task-based copy experiment that applies microcopy testing and revision. State the intended audience, success criteria and one quality check.",
+          "origin": "expanded",
+          "deliverable": "Task-based copy experiment"
+        }
+      ]
+    },
+    {
+      "id": "content-technical",
+      "title": "Technical Language and Terminology",
+      "level": "Intermediate",
+      "courseOrder": 5,
+      "description": "Technical precision · Terminology consistency",
+      "access": "member",
+      "phase": "Core writing skills",
+      "scenario": "Noventra knowledge centre",
+      "existingLessonCount": 2,
+      "lessonCount": 12,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "Technical precision",
+          "outcome": "Explain and apply technical precision for the intended reader and task.",
+          "exerciseBrief": "Build a five-term glossary.",
+          "origin": "existing"
+        },
+        {
+          "number": 2,
+          "title": "Terminology consistency",
+          "outcome": "Explain and apply terminology consistency for the intended reader and task.",
+          "exerciseBrief": "Identify inconsistent terminology in a sample.",
+          "origin": "existing"
+        },
+        {
+          "number": 3,
+          "title": "Creating a controlled terminology list",
+          "outcome": "Demonstrate creating a controlled terminology list by preparing and validating a approved terminology register for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a approved terminology register that applies creating a controlled terminology list. State the intended audience, success criteria and one quality check.",
+          "origin": "expanded",
+          "deliverable": "Approved terminology register"
+        },
+        {
+          "number": 4,
+          "title": "Defining acronyms and domain concepts",
+          "outcome": "Demonstrate defining acronyms and domain concepts by preparing and validating a acronym and definition guide for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a acronym and definition guide that applies defining acronyms and domain concepts. State the intended audience, success criteria and one quality check.",
+          "origin": "expanded",
+          "deliverable": "Acronym and definition guide"
+        },
+        {
+          "number": 5,
+          "title": "Distinguishing concepts that sound alike",
+          "outcome": "Demonstrate distinguishing concepts that sound alike by preparing and validating a concept comparison sheet for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a concept comparison sheet that applies distinguishing concepts that sound alike. State the intended audience, success criteria and one quality check.",
+          "origin": "expanded",
+          "deliverable": "Concept comparison sheet"
+        },
+        {
+          "number": 6,
+          "title": "Writing unambiguous requirements",
+          "outcome": "Demonstrate writing unambiguous requirements by preparing and validating a terminology-specific requirement rewrite for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a terminology-specific requirement rewrite that applies writing unambiguous requirements. State the intended audience, success criteria and one quality check.",
+          "origin": "expanded",
+          "deliverable": "Terminology-specific requirement rewrite"
+        },
+        {
+          "number": 7,
+          "title": "Using examples, parameters and units",
+          "outcome": "Demonstrate using examples, parameters and units by preparing and validating a example accuracy checklist for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a example accuracy checklist that applies using examples, parameters and units. State the intended audience, success criteria and one quality check.",
+          "origin": "expanded",
+          "deliverable": "Example accuracy checklist"
+        },
+        {
+          "number": 8,
+          "title": "Explaining APIs and integrations to mixed audiences",
+          "outcome": "Demonstrate explaining APIs and integrations to mixed audiences by preparing and validating a technical explanation pair for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a technical explanation pair that applies explaining apis and integrations to mixed audiences. State the intended audience, success criteria and one quality check.",
+          "origin": "expanded",
+          "deliverable": "Technical explanation pair"
+        },
+        {
+          "number": 9,
+          "title": "Managing product names and version differences",
+          "outcome": "Demonstrate managing product names and version differences by preparing and validating a version-specific terminology table for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a version-specific terminology table that applies managing product names and version differences. State the intended audience, success criteria and one quality check.",
+          "origin": "expanded",
+          "deliverable": "Version-specific terminology table"
+        },
+        {
+          "number": 10,
+          "title": "Handling regional and specialist variations",
+          "outcome": "Demonstrate handling regional and specialist variations by preparing and validating a term variant mapping for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a term variant mapping that applies handling regional and specialist variations. State the intended audience, success criteria and one quality check.",
+          "origin": "expanded",
+          "deliverable": "Term variant mapping"
+        },
+        {
+          "number": 11,
+          "title": "Reviewing technical accuracy with experts",
+          "outcome": "Demonstrate reviewing technical accuracy with experts by preparing and validating a expert sign-off checklist for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a expert sign-off checklist that applies reviewing technical accuracy with experts. State the intended audience, success criteria and one quality check.",
+          "origin": "expanded",
+          "deliverable": "Expert sign-off checklist"
+        },
+        {
+          "number": 12,
+          "title": "Maintaining terminology across channels",
+          "outcome": "Demonstrate maintaining terminology across channels by preparing and validating a terminology change log for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a terminology change log that applies maintaining terminology across channels. State the intended audience, success criteria and one quality check.",
+          "origin": "expanded",
+          "deliverable": "Terminology change log"
+        }
+      ]
+    },
+    {
+      "id": "content",
+      "title": "Content creation and technical writing",
+      "level": "Foundation",
+      "courseOrder": 6,
+      "description": "Audience and task · Structure and plain language · Editorial quality · Publishing and maintenance",
+      "access": "member",
+      "phase": "Core writing skills",
+      "scenario": "Noventra knowledge centre",
+      "existingLessonCount": 4,
+      "lessonCount": 14,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "Audience and task",
+          "outcome": "Explain and apply audience and task for the intended reader and task.",
+          "exerciseBrief": "Rewrite a vague instruction for a new employee.",
+          "origin": "existing"
+        },
+        {
+          "number": 2,
+          "title": "Structure and plain language",
+          "outcome": "Explain and apply structure and plain language for the intended reader and task.",
+          "exerciseBrief": "Draft a five-step procedure with an expected result.",
+          "origin": "existing"
+        },
+        {
+          "number": 3,
+          "title": "Editorial quality",
+          "outcome": "Explain and apply editorial quality for the intended reader and task.",
+          "exerciseBrief": "Review a sample procedure against a checklist.",
+          "origin": "existing"
+        },
+        {
+          "number": 4,
+          "title": "Publishing and maintenance",
+          "outcome": "Explain and apply publishing and maintenance for the intended reader and task.",
+          "exerciseBrief": "Create a publishing workflow with approval and review.",
+          "origin": "existing"
+        },
+        {
+          "number": 5,
+          "title": "Conducting a content discovery and inventory",
+          "outcome": "Demonstrate conducting a content discovery and inventory by preparing and validating a content inventory worksheet for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a content inventory worksheet that applies conducting a content discovery and inventory. State the intended audience, success criteria and one quality check.",
+          "origin": "expanded",
+          "deliverable": "Content inventory worksheet"
+        },
+        {
+          "number": 6,
+          "title": "Writing a content brief with acceptance criteria",
+          "outcome": "Demonstrate writing a content brief with acceptance criteria by preparing and validating a task-based writing brief for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a task-based writing brief that applies writing a content brief with acceptance criteria. State the intended audience, success criteria and one quality check.",
+          "origin": "expanded",
+          "deliverable": "Task-based writing brief"
+        },
+        {
+          "number": 7,
+          "title": "Planning article structure and hierarchy",
+          "outcome": "Demonstrate planning article structure and hierarchy by preparing and validating a page outline and heading map for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a page outline and heading map that applies planning article structure and hierarchy. State the intended audience, success criteria and one quality check.",
+          "origin": "expanded",
+          "deliverable": "Page outline and heading map"
+        },
+        {
+          "number": 8,
+          "title": "Writing introductions that answer user needs",
+          "outcome": "Demonstrate writing introductions that answer user needs by preparing and validating a task-first introduction for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a task-first introduction that applies writing introductions that answer user needs. State the intended audience, success criteria and one quality check.",
+          "origin": "expanded",
+          "deliverable": "Task-first introduction"
+        },
+        {
+          "number": 9,
+          "title": "Developing examples and troubleshooting flows",
+          "outcome": "Demonstrate developing examples and troubleshooting flows by preparing and validating a noventra worked example for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a noventra worked example that applies developing examples and troubleshooting flows. State the intended audience, success criteria and one quality check.",
+          "origin": "expanded",
+          "deliverable": "Noventra worked example"
+        },
+        {
+          "number": 10,
+          "title": "Writing for web scanning and mobile",
+          "outcome": "Demonstrate writing for web scanning and mobile by preparing and validating a responsive article outline for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a responsive article outline that applies writing for web scanning and mobile. State the intended audience, success criteria and one quality check.",
+          "origin": "expanded",
+          "deliverable": "Responsive article outline"
+        },
+        {
+          "number": 11,
+          "title": "Using diagrams, screenshots and callouts",
+          "outcome": "Demonstrate using diagrams, screenshots and callouts by preparing and validating a visual support brief for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a visual support brief that applies using diagrams, screenshots and callouts. State the intended audience, success criteria and one quality check.",
+          "origin": "expanded",
+          "deliverable": "Visual support brief"
+        },
+        {
+          "number": 12,
+          "title": "Peer review and fact-checking",
+          "outcome": "Demonstrate peer review and fact-checking by preparing and validating a accuracy review record for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a accuracy review record that applies peer review and fact-checking. State the intended audience, success criteria and one quality check.",
+          "origin": "expanded",
+          "deliverable": "Accuracy review record"
+        },
+        {
+          "number": 13,
+          "title": "Managing versions and editorial collaboration",
+          "outcome": "Demonstrate managing versions and editorial collaboration by preparing and validating a editorial revision record for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a editorial revision record that applies managing versions and editorial collaboration. State the intended audience, success criteria and one quality check.",
+          "origin": "expanded",
+          "deliverable": "Editorial revision record"
+        },
+        {
+          "number": 14,
+          "title": "Publishing to multiple channels responsibly",
+          "outcome": "Demonstrate publishing to multiple channels responsibly by preparing and validating a channel publishing checklist for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a channel publishing checklist that applies publishing to multiple channels responsibly. State the intended audience, success criteria and one quality check.",
+          "origin": "expanded",
+          "deliverable": "Channel publishing checklist"
+        }
+      ]
+    },
+    {
+      "id": "sop",
+      "title": "SOPs and knowledge articles",
+      "level": "Intermediate",
+      "courseOrder": 7,
+      "description": "Scope and exceptions · Procedure design · Validation · Lifecycle",
+      "access": "member",
+      "phase": "Core writing skills",
+      "scenario": "Noventra knowledge centre",
+      "existingLessonCount": 4,
+      "lessonCount": 14,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "Scope and exceptions",
+          "outcome": "Explain and apply scope and exceptions for the intended reader and task.",
+          "exerciseBrief": "Map a fictional service request.",
+          "origin": "existing"
+        },
+        {
+          "number": 2,
+          "title": "Procedure design",
+          "outcome": "Explain and apply procedure design for the intended reader and task.",
+          "exerciseBrief": "Write a procedure for the request.",
+          "origin": "existing"
+        },
+        {
+          "number": 3,
+          "title": "Validation",
+          "outcome": "Explain and apply validation for the intended reader and task.",
+          "exerciseBrief": "Define observable acceptance criteria.",
+          "origin": "existing"
+        },
+        {
+          "number": 4,
+          "title": "Lifecycle",
+          "outcome": "Explain and apply lifecycle for the intended reader and task.",
+          "exerciseBrief": "Design a review and retirement plan.",
+          "origin": "existing"
+        },
+        {
+          "number": 5,
+          "title": "Deciding when a standard operating procedure is needed",
+          "outcome": "Demonstrate deciding when a standard operating procedure is needed by preparing and validating a sop eligibility checklist for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a sop eligibility checklist that applies deciding when a standard operating procedure is needed. State the intended audience, success criteria and one quality check.",
+          "origin": "expanded",
+          "deliverable": "SOP eligibility checklist"
+        },
+        {
+          "number": 6,
+          "title": "Defining a procedure owner and approval authority",
+          "outcome": "Demonstrate defining a procedure owner and approval authority by preparing and validating a procedure raci for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a procedure raci that applies defining a procedure owner and approval authority. State the intended audience, success criteria and one quality check.",
+          "origin": "expanded",
+          "deliverable": "Procedure RACI"
+        },
+        {
+          "number": 7,
+          "title": "Documenting prerequisites and safety checks",
+          "outcome": "Demonstrate documenting prerequisites and safety checks by preparing and validating a prerequisite and risk section for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a prerequisite and risk section that applies documenting prerequisites and safety checks. State the intended audience, success criteria and one quality check.",
+          "origin": "expanded",
+          "deliverable": "Prerequisite and risk section"
+        },
+        {
+          "number": 8,
+          "title": "Mapping normal and exceptional workflows",
+          "outcome": "Demonstrate mapping normal and exceptional workflows by preparing and validating a branching workflow map for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a branching workflow map that applies mapping normal and exceptional workflows. State the intended audience, success criteria and one quality check.",
+          "origin": "expanded",
+          "deliverable": "Branching workflow map"
+        },
+        {
+          "number": 9,
+          "title": "Writing numbered steps with decisions",
+          "outcome": "Demonstrate writing numbered steps with decisions by preparing and validating a task procedure draft for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a task procedure draft that applies writing numbered steps with decisions. State the intended audience, success criteria and one quality check.",
+          "origin": "expanded",
+          "deliverable": "Task procedure draft"
+        },
+        {
+          "number": 10,
+          "title": "Capturing evidence and expected outcomes",
+          "outcome": "Demonstrate capturing evidence and expected outcomes by preparing and validating a verification checklist for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a verification checklist that applies capturing evidence and expected outcomes. State the intended audience, success criteria and one quality check.",
+          "origin": "expanded",
+          "deliverable": "Verification checklist"
+        },
+        {
+          "number": 11,
+          "title": "Testing procedures with representative users",
+          "outcome": "Demonstrate testing procedures with representative users by preparing and validating a procedure walkthrough record for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a procedure walkthrough record that applies testing procedures with representative users. State the intended audience, success criteria and one quality check.",
+          "origin": "expanded",
+          "deliverable": "Procedure walkthrough record"
+        },
+        {
+          "number": 12,
+          "title": "Writing incident and troubleshooting knowledge articles",
+          "outcome": "Demonstrate writing incident and troubleshooting knowledge articles by preparing and validating a knowledge article draft for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a knowledge article draft that applies writing incident and troubleshooting knowledge articles. State the intended audience, success criteria and one quality check.",
+          "origin": "expanded",
+          "deliverable": "Knowledge article draft"
+        },
+        {
+          "number": 13,
+          "title": "Controlling versions, approvals and audit trail",
+          "outcome": "Demonstrate controlling versions, approvals and audit trail by preparing and validating a sop change record for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a sop change record that applies controlling versions, approvals and audit trail. State the intended audience, success criteria and one quality check.",
+          "origin": "expanded",
+          "deliverable": "SOP change record"
+        },
+        {
+          "number": 14,
+          "title": "Review, deprecation and replacement processes",
+          "outcome": "Demonstrate review, deprecation and replacement processes by preparing and validating a sop lifecycle and retirement plan for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a sop lifecycle and retirement plan that applies review, deprecation and replacement processes. State the intended audience, success criteria and one quality check.",
+          "origin": "expanded",
+          "deliverable": "SOP lifecycle and retirement plan"
+        }
+      ]
+    },
+    {
+      "id": "content-research",
+      "title": "Content Research, Discovery and Audit",
+      "level": "Intermediate",
+      "description": "Research user needs, evaluate existing content, identify gaps and prioritise improvements.",
+      "access": "member",
+      "phase": "Research and strategy",
+      "scenario": "Noventra customer-service content discovery",
+      "courseOrder": 8,
+      "existingLessonCount": 0,
+      "lessonCount": 10,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "Planning a content research study",
+          "outcome": "Demonstrate planning a content research study by preparing and validating a research plan for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a research plan that applies planning a content research study. State the intended audience, success criteria and one quality check.",
+          "deliverable": "Research plan",
+          "origin": "new"
+        },
+        {
+          "number": 2,
+          "title": "Interviewing users and subject matter experts",
+          "outcome": "Demonstrate interviewing users and subject matter experts by preparing and validating a interview guide for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a interview guide that applies interviewing users and subject matter experts. State the intended audience, success criteria and one quality check.",
+          "deliverable": "Interview guide",
+          "origin": "new"
+        },
+        {
+          "number": 3,
+          "title": "Reviewing customer questions and support tickets",
+          "outcome": "Demonstrate reviewing customer questions and support tickets by preparing and validating a question theme analysis for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a question theme analysis that applies reviewing customer questions and support tickets. State the intended audience, success criteria and one quality check.",
+          "deliverable": "Question theme analysis",
+          "origin": "new"
+        },
+        {
+          "number": 4,
+          "title": "Building a content inventory",
+          "outcome": "Demonstrate building a content inventory by preparing and validating a content inventory for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a content inventory that applies building a content inventory. State the intended audience, success criteria and one quality check.",
+          "deliverable": "Content inventory",
+          "origin": "new"
+        },
+        {
+          "number": 5,
+          "title": "Evaluating quality and usefulness",
+          "outcome": "Demonstrate evaluating quality and usefulness by preparing and validating a content audit rubric for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a content audit rubric that applies evaluating quality and usefulness. State the intended audience, success criteria and one quality check.",
+          "deliverable": "Content audit rubric",
+          "origin": "new"
+        },
+        {
+          "number": 6,
+          "title": "Mapping duplication and contradictory guidance",
+          "outcome": "Demonstrate mapping duplication and contradictory guidance by preparing and validating a duplication map for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a duplication map that applies mapping duplication and contradictory guidance. State the intended audience, success criteria and one quality check.",
+          "deliverable": "Duplication map",
+          "origin": "new"
+        },
+        {
+          "number": 7,
+          "title": "Identifying content gaps across journeys",
+          "outcome": "Demonstrate identifying content gaps across journeys by preparing and validating a gap analysis for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a gap analysis that applies identifying content gaps across journeys. State the intended audience, success criteria and one quality check.",
+          "deliverable": "Gap analysis",
+          "origin": "new"
+        },
+        {
+          "number": 8,
+          "title": "Prioritising by impact and effort",
+          "outcome": "Demonstrate prioritising by impact and effort by preparing and validating a prioritisation matrix for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a prioritisation matrix that applies prioritising by impact and effort. State the intended audience, success criteria and one quality check.",
+          "deliverable": "Prioritisation matrix",
+          "origin": "new"
+        },
+        {
+          "number": 9,
+          "title": "Turning evidence into a content brief",
+          "outcome": "Demonstrate turning evidence into a content brief by preparing and validating a research-backed brief for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a research-backed brief that applies turning evidence into a content brief. State the intended audience, success criteria and one quality check.",
+          "deliverable": "Research-backed brief",
+          "origin": "new"
+        },
+        {
+          "number": 10,
+          "title": "Presenting findings and recommendations",
+          "outcome": "Demonstrate presenting findings and recommendations by preparing and validating a discovery findings presentation for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a discovery findings presentation that applies presenting findings and recommendations. State the intended audience, success criteria and one quality check.",
+          "deliverable": "Discovery findings presentation",
+          "origin": "new"
+        }
+      ]
+    },
+    {
+      "id": "content-strategy",
+      "title": "Content Strategy and Editorial Planning",
+      "level": "Intermediate",
+      "description": "Link content work to business outcomes, audiences, governance and publishing priorities.",
+      "access": "member",
+      "phase": "Research and strategy",
+      "scenario": "Noventra support-content improvement programme",
+      "courseOrder": 9,
+      "existingLessonCount": 0,
+      "lessonCount": 10,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "Defining a content strategy and desired outcomes",
+          "outcome": "Demonstrate defining a content strategy and desired outcomes by preparing and validating a strategy statement for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a strategy statement that applies defining a content strategy and desired outcomes. State the intended audience, success criteria and one quality check.",
+          "deliverable": "Strategy statement",
+          "origin": "new"
+        },
+        {
+          "number": 2,
+          "title": "Aligning content goals with business goals",
+          "outcome": "Demonstrate aligning content goals with business goals by preparing and validating a outcome alignment matrix for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a outcome alignment matrix that applies aligning content goals with business goals. State the intended audience, success criteria and one quality check.",
+          "deliverable": "Outcome alignment matrix",
+          "origin": "new"
+        },
+        {
+          "number": 3,
+          "title": "Designing a content operating model",
+          "outcome": "Demonstrate designing a content operating model by preparing and validating a editorial operating model for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a editorial operating model that applies designing a content operating model. State the intended audience, success criteria and one quality check.",
+          "deliverable": "Editorial operating model",
+          "origin": "new"
+        },
+        {
+          "number": 4,
+          "title": "Defining content pillars and topic coverage",
+          "outcome": "Demonstrate defining content pillars and topic coverage by preparing and validating a topic architecture for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a topic architecture that applies defining content pillars and topic coverage. State the intended audience, success criteria and one quality check.",
+          "deliverable": "Topic architecture",
+          "origin": "new"
+        },
+        {
+          "number": 5,
+          "title": "Planning journeys and content gaps",
+          "outcome": "Demonstrate planning journeys and content gaps by preparing and validating a journey-to-content map for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a journey-to-content map that applies planning journeys and content gaps. State the intended audience, success criteria and one quality check.",
+          "deliverable": "Journey-to-content map",
+          "origin": "new"
+        },
+        {
+          "number": 6,
+          "title": "Prioritising high-value content work",
+          "outcome": "Demonstrate prioritising high-value content work by preparing and validating a editorial backlog for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a editorial backlog that applies prioritising high-value content work. State the intended audience, success criteria and one quality check.",
+          "deliverable": "Editorial backlog",
+          "origin": "new"
+        },
+        {
+          "number": 7,
+          "title": "Establishing voice, tone and brand rules",
+          "outcome": "Demonstrate establishing voice, tone and brand rules by preparing and validating a editorial principles for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a editorial principles that applies establishing voice, tone and brand rules. State the intended audience, success criteria and one quality check.",
+          "deliverable": "Editorial principles",
+          "origin": "new"
+        },
+        {
+          "number": 8,
+          "title": "Building an editorial calendar",
+          "outcome": "Demonstrate building an editorial calendar by preparing and validating a quarterly publication plan for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a quarterly publication plan that applies building an editorial calendar. State the intended audience, success criteria and one quality check.",
+          "deliverable": "Quarterly publication plan",
+          "origin": "new"
+        },
+        {
+          "number": 9,
+          "title": "Planning budgets, capacity and roles",
+          "outcome": "Demonstrate planning budgets, capacity and roles by preparing and validating a production capacity plan for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a production capacity plan that applies planning budgets, capacity and roles. State the intended audience, success criteria and one quality check.",
+          "deliverable": "Production capacity plan",
+          "origin": "new"
+        },
+        {
+          "number": 10,
+          "title": "Evaluating and updating a content strategy",
+          "outcome": "Demonstrate evaluating and updating a content strategy by preparing and validating a strategy review scorecard for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a strategy review scorecard that applies evaluating and updating a content strategy. State the intended audience, success criteria and one quality check.",
+          "deliverable": "Strategy review scorecard",
+          "origin": "new"
+        }
+      ]
+    },
+    {
+      "id": "content-architecture",
+      "title": "Information Architecture for Content Creators",
+      "level": "Intermediate",
+      "description": "Organise content so that readers can navigate, understand and retrieve it.",
+      "access": "member",
+      "phase": "Design and structure",
+      "scenario": "Noventra knowledge centre navigation redesign",
+      "courseOrder": 10,
+      "existingLessonCount": 0,
+      "lessonCount": 10,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "How information architecture supports tasks",
+          "outcome": "Demonstrate how information architecture supports tasks by preparing and validating a findability problem statement for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a findability problem statement that applies how information architecture supports tasks. State the intended audience, success criteria and one quality check.",
+          "deliverable": "Findability problem statement",
+          "origin": "new"
+        },
+        {
+          "number": 2,
+          "title": "Grouping content around user needs",
+          "outcome": "Demonstrate grouping content around user needs by preparing and validating a card-sort grouping proposal for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a card-sort grouping proposal that applies grouping content around user needs. State the intended audience, success criteria and one quality check.",
+          "deliverable": "Card-sort grouping proposal",
+          "origin": "new"
+        },
+        {
+          "number": 3,
+          "title": "Writing clear navigation labels",
+          "outcome": "Demonstrate writing clear navigation labels by preparing and validating a navigation label set for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a navigation label set that applies writing clear navigation labels. State the intended audience, success criteria and one quality check.",
+          "deliverable": "Navigation label set",
+          "origin": "new"
+        },
+        {
+          "number": 4,
+          "title": "Designing hierarchy and page relationships",
+          "outcome": "Demonstrate designing hierarchy and page relationships by preparing and validating a content hierarchy diagram for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a content hierarchy diagram that applies designing hierarchy and page relationships. State the intended audience, success criteria and one quality check.",
+          "deliverable": "Content hierarchy diagram",
+          "origin": "new"
+        },
+        {
+          "number": 5,
+          "title": "Creating tags, categories and controlled terms",
+          "outcome": "Demonstrate creating tags, categories and controlled terms by preparing and validating a taxonomy draft for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a taxonomy draft that applies creating tags, categories and controlled terms. State the intended audience, success criteria and one quality check.",
+          "deliverable": "Taxonomy draft",
+          "origin": "new"
+        },
+        {
+          "number": 6,
+          "title": "Defining useful metadata fields",
+          "outcome": "Demonstrate defining useful metadata fields by preparing and validating a metadata schema worksheet for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a metadata schema worksheet that applies defining useful metadata fields. State the intended audience, success criteria and one quality check.",
+          "deliverable": "Metadata schema worksheet",
+          "origin": "new"
+        },
+        {
+          "number": 7,
+          "title": "Designing content templates and patterns",
+          "outcome": "Demonstrate designing content templates and patterns by preparing and validating a template specification for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a template specification that applies designing content templates and patterns. State the intended audience, success criteria and one quality check.",
+          "deliverable": "Template specification",
+          "origin": "new"
+        },
+        {
+          "number": 8,
+          "title": "Mapping links and related content",
+          "outcome": "Demonstrate mapping links and related content by preparing and validating a cross-linking plan for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a cross-linking plan that applies mapping links and related content. State the intended audience, success criteria and one quality check.",
+          "deliverable": "Cross-linking plan",
+          "origin": "new"
+        },
+        {
+          "number": 9,
+          "title": "Testing findability through realistic tasks",
+          "outcome": "Demonstrate testing findability through realistic tasks by preparing and validating a tree-test scenario set for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a tree-test scenario set that applies testing findability through realistic tasks. State the intended audience, success criteria and one quality check.",
+          "deliverable": "Tree-test scenario set",
+          "origin": "new"
+        },
+        {
+          "number": 10,
+          "title": "Maintaining architecture through change",
+          "outcome": "Demonstrate maintaining architecture through change by preparing and validating a taxonomy governance plan for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a taxonomy governance plan that applies maintaining architecture through change. State the intended audience, success criteria and one quality check.",
+          "deliverable": "Taxonomy governance plan",
+          "origin": "new"
+        }
+      ]
+    },
+    {
+      "id": "content-structured",
+      "title": "Structured, Modular and Reusable Content",
+      "level": "Advanced",
+      "description": "Create reusable content components with clear models, variants and maintenance rules.",
+      "access": "member",
+      "phase": "Design and structure",
+      "scenario": "Noventra multi-channel support documentation",
+      "courseOrder": 11,
+      "existingLessonCount": 0,
+      "lessonCount": 10,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "Understanding structured versus unstructured content",
+          "outcome": "Demonstrate understanding structured versus unstructured content by preparing and validating a structure comparison for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a structure comparison that applies understanding structured versus unstructured content. State the intended audience, success criteria and one quality check.",
+          "deliverable": "Structure comparison",
+          "origin": "new"
+        },
+        {
+          "number": 2,
+          "title": "Defining content types and components",
+          "outcome": "Demonstrate defining content types and components by preparing and validating a component model for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a component model that applies defining content types and components. State the intended audience, success criteria and one quality check.",
+          "deliverable": "Component model",
+          "origin": "new"
+        },
+        {
+          "number": 3,
+          "title": "Separating meaning from presentation",
+          "outcome": "Demonstrate separating meaning from presentation by preparing and validating a semantic content sketch for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a semantic content sketch that applies separating meaning from presentation. State the intended audience, success criteria and one quality check.",
+          "deliverable": "Semantic content sketch",
+          "origin": "new"
+        },
+        {
+          "number": 4,
+          "title": "Designing reusable task and reference modules",
+          "outcome": "Demonstrate designing reusable task and reference modules by preparing and validating a reusable module template for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a reusable module template that applies designing reusable task and reference modules. State the intended audience, success criteria and one quality check.",
+          "deliverable": "Reusable module template",
+          "origin": "new"
+        },
+        {
+          "number": 5,
+          "title": "Creating conditional content variants",
+          "outcome": "Demonstrate creating conditional content variants by preparing and validating a variant decision matrix for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a variant decision matrix that applies creating conditional content variants. State the intended audience, success criteria and one quality check.",
+          "deliverable": "Variant decision matrix",
+          "origin": "new"
+        },
+        {
+          "number": 6,
+          "title": "Managing identifiers and dependencies",
+          "outcome": "Demonstrate managing identifiers and dependencies by preparing and validating a content dependency map for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a content dependency map that applies managing identifiers and dependencies. State the intended audience, success criteria and one quality check.",
+          "deliverable": "Content dependency map",
+          "origin": "new"
+        },
+        {
+          "number": 7,
+          "title": "Single sourcing and controlled reuse",
+          "outcome": "Demonstrate single sourcing and controlled reuse by preparing and validating a reuse strategy for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a reuse strategy that applies single sourcing and controlled reuse. State the intended audience, success criteria and one quality check.",
+          "deliverable": "Reuse strategy",
+          "origin": "new"
+        },
+        {
+          "number": 8,
+          "title": "Structuring content for web and help systems",
+          "outcome": "Demonstrate structuring content for web and help systems by preparing and validating a channel output matrix for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a channel output matrix that applies structuring content for web and help systems. State the intended audience, success criteria and one quality check.",
+          "deliverable": "Channel output matrix",
+          "origin": "new"
+        },
+        {
+          "number": 9,
+          "title": "Validating content models with real tasks",
+          "outcome": "Demonstrate validating content models with real tasks by preparing and validating a model acceptance test for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a model acceptance test that applies validating content models with real tasks. State the intended audience, success criteria and one quality check.",
+          "deliverable": "Model acceptance test",
+          "origin": "new"
+        },
+        {
+          "number": 10,
+          "title": "Governing component change and versioning",
+          "outcome": "Demonstrate governing component change and versioning by preparing and validating a modular change plan for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a modular change plan that applies governing component change and versioning. State the intended audience, success criteria and one quality check.",
+          "deliverable": "Modular change plan",
+          "origin": "new"
+        }
+      ]
+    },
+    {
+      "id": "content-ux",
+      "title": "UX Writing and Content Design",
+      "level": "Intermediate",
+      "description": "Improve product journeys through helpful instructions, accessible interfaces and tested language.",
+      "access": "member",
+      "phase": "Design and structure",
+      "scenario": "Noventra employee self-service portal",
+      "courseOrder": 12,
+      "existingLessonCount": 0,
+      "lessonCount": 10,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "Understanding UX writing and content design",
+          "outcome": "Demonstrate understanding UX writing and content design by preparing and validating a content design brief for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a content design brief that applies understanding ux writing and content design. State the intended audience, success criteria and one quality check.",
+          "deliverable": "Content design brief",
+          "origin": "new"
+        },
+        {
+          "number": 2,
+          "title": "Mapping a user journey and its friction",
+          "outcome": "Demonstrate mapping a user journey and its friction by preparing and validating a journey friction map for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a journey friction map that applies mapping a user journey and its friction. State the intended audience, success criteria and one quality check.",
+          "deliverable": "Journey friction map",
+          "origin": "new"
+        },
+        {
+          "number": 3,
+          "title": "Designing navigation and onboarding text",
+          "outcome": "Demonstrate designing navigation and onboarding text by preparing and validating a onboarding copy outline for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a onboarding copy outline that applies designing navigation and onboarding text. State the intended audience, success criteria and one quality check.",
+          "deliverable": "Onboarding copy outline",
+          "origin": "new"
+        },
+        {
+          "number": 4,
+          "title": "Writing labels, errors and confirmations",
+          "outcome": "Demonstrate writing labels, errors and confirmations by preparing and validating a interface copy set for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a interface copy set that applies writing labels, errors and confirmations. State the intended audience, success criteria and one quality check.",
+          "deliverable": "Interface copy set",
+          "origin": "new"
+        },
+        {
+          "number": 5,
+          "title": "Designing useful help at the point of need",
+          "outcome": "Demonstrate designing useful help at the point of need by preparing and validating a contextual help pattern for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a contextual help pattern that applies designing useful help at the point of need. State the intended audience, success criteria and one quality check.",
+          "deliverable": "Contextual help pattern",
+          "origin": "new"
+        },
+        {
+          "number": 6,
+          "title": "Creating consistent product terminology",
+          "outcome": "Demonstrate creating consistent product terminology by preparing and validating a ux term list for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a ux term list that applies creating consistent product terminology. State the intended audience, success criteria and one quality check.",
+          "deliverable": "UX term list",
+          "origin": "new"
+        },
+        {
+          "number": 7,
+          "title": "Writing for trust and informed choices",
+          "outcome": "Demonstrate writing for trust and informed choices by preparing and validating a consent and explanation rewrite for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a consent and explanation rewrite that applies writing for trust and informed choices. State the intended audience, success criteria and one quality check.",
+          "deliverable": "Consent and explanation rewrite",
+          "origin": "new"
+        },
+        {
+          "number": 8,
+          "title": "Working with designers and developers",
+          "outcome": "Demonstrate working with designers and developers by preparing and validating a content design handoff for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a content design handoff that applies working with designers and developers. State the intended audience, success criteria and one quality check.",
+          "deliverable": "Content design handoff",
+          "origin": "new"
+        },
+        {
+          "number": 9,
+          "title": "Testing comprehension and task success",
+          "outcome": "Demonstrate testing comprehension and task success by preparing and validating a ux content test plan for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a ux content test plan that applies testing comprehension and task success. State the intended audience, success criteria and one quality check.",
+          "deliverable": "UX content test plan",
+          "origin": "new"
+        },
+        {
+          "number": 10,
+          "title": "Building and maintaining a UX content pattern library",
+          "outcome": "Demonstrate building and maintaining a UX content pattern library by preparing and validating a pattern library sample for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a pattern library sample that applies building and maintaining a ux content pattern library. State the intended audience, success criteria and one quality check.",
+          "deliverable": "Pattern library sample",
+          "origin": "new"
+        }
+      ]
+    },
+    {
+      "id": "content-accessibility",
+      "title": "Accessible and Inclusive Content",
+      "level": "Intermediate",
+      "description": "Write and structure understandable content for diverse abilities, devices and contexts.",
+      "access": "member",
+      "phase": "Quality and inclusion",
+      "scenario": "Noventra employee portal accessibility review",
+      "courseOrder": 13,
+      "existingLessonCount": 0,
+      "lessonCount": 10,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "Understanding barriers to content access",
+          "outcome": "Demonstrate understanding barriers to content access by preparing and validating a accessibility barrier audit for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a accessibility barrier audit that applies understanding barriers to content access. State the intended audience, success criteria and one quality check.",
+          "deliverable": "Accessibility barrier audit",
+          "origin": "new"
+        },
+        {
+          "number": 2,
+          "title": "Structuring semantic headings and reading order",
+          "outcome": "Demonstrate structuring semantic headings and reading order by preparing and validating a heading and structure review for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a heading and structure review that applies structuring semantic headings and reading order. State the intended audience, success criteria and one quality check.",
+          "deliverable": "Heading and structure review",
+          "origin": "new"
+        },
+        {
+          "number": 3,
+          "title": "Writing meaningful links and instructions",
+          "outcome": "Demonstrate writing meaningful links and instructions by preparing and validating a link text rewrite for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a link text rewrite that applies writing meaningful links and instructions. State the intended audience, success criteria and one quality check.",
+          "deliverable": "Link text rewrite",
+          "origin": "new"
+        },
+        {
+          "number": 4,
+          "title": "Creating descriptive alternative text",
+          "outcome": "Demonstrate creating descriptive alternative text by preparing and validating a alternative text decision worksheet for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a alternative text decision worksheet that applies creating descriptive alternative text. State the intended audience, success criteria and one quality check.",
+          "deliverable": "Alternative text decision worksheet",
+          "origin": "new"
+        },
+        {
+          "number": 5,
+          "title": "Writing captions and transcripts for video",
+          "outcome": "Demonstrate writing captions and transcripts for video by preparing and validating a caption and transcript brief for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a caption and transcript brief that applies writing captions and transcripts for video. State the intended audience, success criteria and one quality check.",
+          "deliverable": "Caption and transcript brief",
+          "origin": "new"
+        },
+        {
+          "number": 6,
+          "title": "Accessible tables, lists and forms",
+          "outcome": "Demonstrate accessible tables, lists and forms by preparing and validating a accessible content examples for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a accessible content examples that applies accessible tables, lists and forms. State the intended audience, success criteria and one quality check.",
+          "deliverable": "Accessible content examples",
+          "origin": "new"
+        },
+        {
+          "number": 7,
+          "title": "Using plain language inclusively",
+          "outcome": "Demonstrate using plain language inclusively by preparing and validating a inclusive language checklist for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a inclusive language checklist that applies using plain language inclusively. State the intended audience, success criteria and one quality check.",
+          "deliverable": "Inclusive language checklist",
+          "origin": "new"
+        },
+        {
+          "number": 8,
+          "title": "Explaining cognitive load and comprehension",
+          "outcome": "Demonstrate explaining cognitive load and comprehension by preparing and validating a cognitive load audit for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a cognitive load audit that applies explaining cognitive load and comprehension. State the intended audience, success criteria and one quality check.",
+          "deliverable": "Cognitive load audit",
+          "origin": "new"
+        },
+        {
+          "number": 9,
+          "title": "Reviewing multilingual and reading needs",
+          "outcome": "Demonstrate reviewing multilingual and reading needs by preparing and validating a language access plan for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a language access plan that applies reviewing multilingual and reading needs. State the intended audience, success criteria and one quality check.",
+          "deliverable": "Language access plan",
+          "origin": "new"
+        },
+        {
+          "number": 10,
+          "title": "Testing with assistive technology and users",
+          "outcome": "Demonstrate testing with assistive technology and users by preparing and validating a accessibility test report for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a accessibility test report that applies testing with assistive technology and users. State the intended audience, success criteria and one quality check.",
+          "deliverable": "Accessibility test report",
+          "origin": "new"
+        }
+      ]
+    },
+    {
+      "id": "content-visual",
+      "title": "Visual Communication and Instructional Media",
+      "level": "Intermediate",
+      "description": "Use diagrams, screenshots, motion and narration to explain complex tasks clearly.",
+      "access": "member",
+      "phase": "Quality and inclusion",
+      "scenario": "Noventra support walkthrough and training clip",
+      "courseOrder": 14,
+      "existingLessonCount": 0,
+      "lessonCount": 10,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "When to choose text, image, diagram or video",
+          "outcome": "Demonstrate when to choose text, image, diagram or video by preparing and validating a media format decision for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a media format decision that applies when to choose text, image, diagram or video. State the intended audience, success criteria and one quality check.",
+          "deliverable": "Media format decision",
+          "origin": "new"
+        },
+        {
+          "number": 2,
+          "title": "Designing effective explanatory diagrams",
+          "outcome": "Demonstrate designing effective explanatory diagrams by preparing and validating a process diagram brief for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a process diagram brief that applies designing effective explanatory diagrams. State the intended audience, success criteria and one quality check.",
+          "deliverable": "Process diagram brief",
+          "origin": "new"
+        },
+        {
+          "number": 3,
+          "title": "Creating task-focused screenshot sequences",
+          "outcome": "Demonstrate creating task-focused screenshot sequences by preparing and validating a screenshot storyboard for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a screenshot storyboard that applies creating task-focused screenshot sequences. State the intended audience, success criteria and one quality check.",
+          "deliverable": "Screenshot storyboard",
+          "origin": "new"
+        },
+        {
+          "number": 4,
+          "title": "Writing voice-over scripts for training",
+          "outcome": "Demonstrate writing voice-over scripts for training by preparing and validating a narration script for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a narration script that applies writing voice-over scripts for training. State the intended audience, success criteria and one quality check.",
+          "deliverable": "Narration script",
+          "origin": "new"
+        },
+        {
+          "number": 5,
+          "title": "Storyboarding a short process video",
+          "outcome": "Demonstrate storyboarding a short process video by preparing and validating a six-scene storyboard for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a six-scene storyboard that applies storyboarding a short process video. State the intended audience, success criteria and one quality check.",
+          "deliverable": "Six-scene storyboard",
+          "origin": "new"
+        },
+        {
+          "number": 6,
+          "title": "Designing legible on-screen text",
+          "outcome": "Demonstrate designing legible on-screen text by preparing and validating a on-screen text rules for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a on-screen text rules that applies designing legible on-screen text. State the intended audience, success criteria and one quality check.",
+          "deliverable": "On-screen text rules",
+          "origin": "new"
+        },
+        {
+          "number": 7,
+          "title": "Using annotation and visual hierarchy",
+          "outcome": "Demonstrate using annotation and visual hierarchy by preparing and validating a annotated visual draft for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a annotated visual draft that applies using annotation and visual hierarchy. State the intended audience, success criteria and one quality check.",
+          "deliverable": "Annotated visual draft",
+          "origin": "new"
+        },
+        {
+          "number": 8,
+          "title": "Planning captions and transcripts",
+          "outcome": "Demonstrate planning captions and transcripts by preparing and validating a accessibility production checklist for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a accessibility production checklist that applies planning captions and transcripts. State the intended audience, success criteria and one quality check.",
+          "deliverable": "Accessibility production checklist",
+          "origin": "new"
+        },
+        {
+          "number": 9,
+          "title": "Reviewing accuracy of technical demonstrations",
+          "outcome": "Demonstrate reviewing accuracy of technical demonstrations by preparing and validating a demonstration qa sheet for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a demonstration qa sheet that applies reviewing accuracy of technical demonstrations. State the intended audience, success criteria and one quality check.",
+          "deliverable": "Demonstration QA sheet",
+          "origin": "new"
+        },
+        {
+          "number": 10,
+          "title": "Measuring whether media helps users succeed",
+          "outcome": "Demonstrate measuring whether media helps users succeed by preparing and validating a media usability test for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a media usability test that applies measuring whether media helps users succeed. State the intended audience, success criteria and one quality check.",
+          "deliverable": "Media usability test",
+          "origin": "new"
+        }
+      ]
+    },
+    {
+      "id": "content-localization",
+      "title": "Localization and Multilingual Content",
+      "level": "Advanced",
+      "description": "Plan translation, maintain terminology and support meaningful quality review across locales.",
+      "access": "member",
+      "phase": "Production and publishing",
+      "scenario": "Noventra multilingual employee guidance",
+      "courseOrder": 15,
+      "existingLessonCount": 0,
+      "lessonCount": 10,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "Designing for multilingual audiences",
+          "outcome": "Demonstrate designing for multilingual audiences by preparing and validating a locale needs matrix for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a locale needs matrix that applies designing for multilingual audiences. State the intended audience, success criteria and one quality check.",
+          "deliverable": "Locale needs matrix",
+          "origin": "new"
+        },
+        {
+          "number": 2,
+          "title": "Internationalisation versus localization",
+          "outcome": "Demonstrate internationalisation versus localization by preparing and validating a localization requirements for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a localization requirements that applies internationalisation versus localization. State the intended audience, success criteria and one quality check.",
+          "deliverable": "Localization requirements",
+          "origin": "new"
+        },
+        {
+          "number": 3,
+          "title": "Preparing source content for translation",
+          "outcome": "Demonstrate preparing source content for translation by preparing and validating a translation-ready source checklist for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a translation-ready source checklist that applies preparing source content for translation. State the intended audience, success criteria and one quality check.",
+          "deliverable": "Translation-ready source checklist",
+          "origin": "new"
+        },
+        {
+          "number": 4,
+          "title": "Terminology glossaries and style guides",
+          "outcome": "Demonstrate terminology glossaries and style guides by preparing and validating a bilingual glossary brief for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a bilingual glossary brief that applies terminology glossaries and style guides. State the intended audience, success criteria and one quality check.",
+          "deliverable": "Bilingual glossary brief",
+          "origin": "new"
+        },
+        {
+          "number": 5,
+          "title": "Managing placeholders and product strings",
+          "outcome": "Demonstrate managing placeholders and product strings by preparing and validating a string context sheet for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a string context sheet that applies managing placeholders and product strings. State the intended audience, success criteria and one quality check.",
+          "deliverable": "String context sheet",
+          "origin": "new"
+        },
+        {
+          "number": 6,
+          "title": "Localising examples, dates and units",
+          "outcome": "Demonstrate localising examples, dates and units by preparing and validating a locale adaptation log for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a locale adaptation log that applies localising examples, dates and units. State the intended audience, success criteria and one quality check.",
+          "deliverable": "Locale adaptation log",
+          "origin": "new"
+        },
+        {
+          "number": 7,
+          "title": "Working with translation workflows",
+          "outcome": "Demonstrate working with translation workflows by preparing and validating a translation handoff for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a translation handoff that applies working with translation workflows. State the intended audience, success criteria and one quality check.",
+          "deliverable": "Translation handoff",
+          "origin": "new"
+        },
+        {
+          "number": 8,
+          "title": "Reviewing meaning and functional accuracy",
+          "outcome": "Demonstrate reviewing meaning and functional accuracy by preparing and validating a in-context review checklist for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a in-context review checklist that applies reviewing meaning and functional accuracy. State the intended audience, success criteria and one quality check.",
+          "deliverable": "In-context review checklist",
+          "origin": "new"
+        },
+        {
+          "number": 9,
+          "title": "Handling localized interface constraints",
+          "outcome": "Demonstrate handling localized interface constraints by preparing and validating a layout risk register for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a layout risk register that applies handling localized interface constraints. State the intended audience, success criteria and one quality check.",
+          "deliverable": "Layout risk register",
+          "origin": "new"
+        },
+        {
+          "number": 10,
+          "title": "Maintaining translated content after change",
+          "outcome": "Demonstrate maintaining translated content after change by preparing and validating a translation update plan for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a translation update plan that applies maintaining translated content after change. State the intended audience, success criteria and one quality check.",
+          "deliverable": "Translation update plan",
+          "origin": "new"
+        }
+      ]
+    },
+    {
+      "id": "content-ai",
+      "title": "AI-Assisted Content Creation and Editorial Verification",
+      "level": "Advanced",
+      "description": "Use generative tools responsibly, review accuracy and protect confidential material.",
+      "access": "member",
+      "phase": "Production and publishing",
+      "scenario": "Noventra draft knowledge-article workflow",
+      "courseOrder": 16,
+      "existingLessonCount": 0,
+      "lessonCount": 10,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "Choosing appropriate and inappropriate AI writing tasks",
+          "outcome": "Demonstrate choosing appropriate and inappropriate AI writing tasks by preparing and validating a use-case risk assessment for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a use-case risk assessment that applies choosing appropriate and inappropriate ai writing tasks. State the intended audience, success criteria and one quality check.",
+          "deliverable": "Use-case risk assessment",
+          "origin": "new"
+        },
+        {
+          "number": 2,
+          "title": "Protecting confidential and personal information",
+          "outcome": "Demonstrate protecting confidential and personal information by preparing and validating a input safety checklist for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a input safety checklist that applies protecting confidential and personal information. State the intended audience, success criteria and one quality check.",
+          "deliverable": "Input safety checklist",
+          "origin": "new"
+        },
+        {
+          "number": 3,
+          "title": "Writing grounded content instructions",
+          "outcome": "Demonstrate writing grounded content instructions by preparing and validating a source-based drafting brief for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a source-based drafting brief that applies writing grounded content instructions. State the intended audience, success criteria and one quality check.",
+          "deliverable": "Source-based drafting brief",
+          "origin": "new"
+        },
+        {
+          "number": 4,
+          "title": "Separating source facts from generated suggestions",
+          "outcome": "Demonstrate separating source facts from generated suggestions by preparing and validating a source-to-claim trace for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a source-to-claim trace that applies separating source facts from generated suggestions. State the intended audience, success criteria and one quality check.",
+          "deliverable": "Source-to-claim trace",
+          "origin": "new"
+        },
+        {
+          "number": 5,
+          "title": "Checking hallucinations and unsupported claims",
+          "outcome": "Demonstrate checking hallucinations and unsupported claims by preparing and validating a fact-check evidence sheet for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a fact-check evidence sheet that applies checking hallucinations and unsupported claims. State the intended audience, success criteria and one quality check.",
+          "deliverable": "Fact-check evidence sheet",
+          "origin": "new"
+        },
+        {
+          "number": 6,
+          "title": "Reviewing tone, terminology and inclusivity",
+          "outcome": "Demonstrate reviewing tone, terminology and inclusivity by preparing and validating a ai draft editorial review for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a ai draft editorial review that applies reviewing tone, terminology and inclusivity. State the intended audience, success criteria and one quality check.",
+          "deliverable": "AI draft editorial review",
+          "origin": "new"
+        },
+        {
+          "number": 7,
+          "title": "Avoiding copied or restricted source material",
+          "outcome": "Demonstrate avoiding copied or restricted source material by preparing and validating a rights and provenance checklist for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a rights and provenance checklist that applies avoiding copied or restricted source material. State the intended audience, success criteria and one quality check.",
+          "deliverable": "Rights and provenance checklist",
+          "origin": "new"
+        },
+        {
+          "number": 8,
+          "title": "Working with human experts and approvers",
+          "outcome": "Demonstrate working with human experts and approvers by preparing and validating a approval workflow for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a approval workflow that applies working with human experts and approvers. State the intended audience, success criteria and one quality check.",
+          "deliverable": "Approval workflow",
+          "origin": "new"
+        },
+        {
+          "number": 9,
+          "title": "Testing AI-assisted content with readers",
+          "outcome": "Demonstrate testing AI-assisted content with readers by preparing and validating a reader comprehension evaluation for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a reader comprehension evaluation that applies testing ai-assisted content with readers. State the intended audience, success criteria and one quality check.",
+          "deliverable": "Reader comprehension evaluation",
+          "origin": "new"
+        },
+        {
+          "number": 10,
+          "title": "Monitoring quality and updating AI workflows",
+          "outcome": "Demonstrate monitoring quality and updating AI workflows by preparing and validating a ai editorial quality dashboard for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a ai editorial quality dashboard that applies monitoring quality and updating ai workflows. State the intended audience, success criteria and one quality check.",
+          "deliverable": "AI editorial quality dashboard",
+          "origin": "new"
+        }
+      ]
+    },
+    {
+      "id": "content-publishing",
+      "title": "Publishing Operations, CMS and Content Governance",
+      "level": "Intermediate",
+      "description": "Manage editorial workflow, approvals, content platforms and safe publication.",
+      "access": "member",
+      "phase": "Production and publishing",
+      "scenario": "Noventra knowledge-article publishing workflow",
+      "courseOrder": 17,
+      "existingLessonCount": 0,
+      "lessonCount": 10,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "Designing the editorial production workflow",
+          "outcome": "Demonstrate designing the editorial production workflow by preparing and validating a publishing process map for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a publishing process map that applies designing the editorial production workflow. State the intended audience, success criteria and one quality check.",
+          "deliverable": "Publishing process map",
+          "origin": "new"
+        },
+        {
+          "number": 2,
+          "title": "Selecting content management capabilities",
+          "outcome": "Demonstrate selecting content management capabilities by preparing and validating a cms requirements checklist for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a cms requirements checklist that applies selecting content management capabilities. State the intended audience, success criteria and one quality check.",
+          "deliverable": "CMS requirements checklist",
+          "origin": "new"
+        },
+        {
+          "number": 3,
+          "title": "Defining authors, reviewers and approvers",
+          "outcome": "Demonstrate defining authors, reviewers and approvers by preparing and validating a publishing raci for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a publishing raci that applies defining authors, reviewers and approvers. State the intended audience, success criteria and one quality check.",
+          "deliverable": "Publishing RACI",
+          "origin": "new"
+        },
+        {
+          "number": 4,
+          "title": "Planning content stages and workflow states",
+          "outcome": "Demonstrate planning content stages and workflow states by preparing and validating a editorial state model for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a editorial state model that applies planning content stages and workflow states. State the intended audience, success criteria and one quality check.",
+          "deliverable": "Editorial state model",
+          "origin": "new"
+        },
+        {
+          "number": 5,
+          "title": "Managing drafts, versions and rollback",
+          "outcome": "Demonstrate managing drafts, versions and rollback by preparing and validating a version and rollback plan for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a version and rollback plan that applies managing drafts, versions and rollback. State the intended audience, success criteria and one quality check.",
+          "deliverable": "Version and rollback plan",
+          "origin": "new"
+        },
+        {
+          "number": 6,
+          "title": "Checking links, media and metadata",
+          "outcome": "Demonstrate checking links, media and metadata by preparing and validating a pre-publication checklist for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a pre-publication checklist that applies checking links, media and metadata. State the intended audience, success criteria and one quality check.",
+          "deliverable": "Pre-publication checklist",
+          "origin": "new"
+        },
+        {
+          "number": 7,
+          "title": "Managing permissions and embargoes",
+          "outcome": "Demonstrate managing permissions and embargoes by preparing and validating a publication access matrix for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a publication access matrix that applies managing permissions and embargoes. State the intended audience, success criteria and one quality check.",
+          "deliverable": "Publication access matrix",
+          "origin": "new"
+        },
+        {
+          "number": 8,
+          "title": "Publishing across channels safely",
+          "outcome": "Demonstrate publishing across channels safely by preparing and validating a channel release checklist for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a channel release checklist that applies publishing across channels safely. State the intended audience, success criteria and one quality check.",
+          "deliverable": "Channel release checklist",
+          "origin": "new"
+        },
+        {
+          "number": 9,
+          "title": "Handling corrections and incident updates",
+          "outcome": "Demonstrate handling corrections and incident updates by preparing and validating a urgent correction protocol for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a urgent correction protocol that applies handling corrections and incident updates. State the intended audience, success criteria and one quality check.",
+          "deliverable": "Urgent correction protocol",
+          "origin": "new"
+        },
+        {
+          "number": 10,
+          "title": "Retiring, archiving and redirecting content",
+          "outcome": "Demonstrate retiring, archiving and redirecting content by preparing and validating a retirement and redirect plan for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a retirement and redirect plan that applies retiring, archiving and redirecting content. State the intended audience, success criteria and one quality check.",
+          "deliverable": "Retirement and redirect plan",
+          "origin": "new"
+        }
+      ]
+    },
+    {
+      "id": "content-metrics",
+      "title": "Content Measurement, Optimization and Lifecycle",
+      "level": "Advanced",
+      "description": "Evaluate task success, findability and content health; prioritise evidence-based improvement.",
+      "access": "member",
+      "phase": "Measurement and improvement",
+      "scenario": "Noventra knowledge-centre quality improvement cycle",
+      "courseOrder": 18,
+      "existingLessonCount": 0,
+      "lessonCount": 10,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "Defining content outcomes and baselines",
+          "outcome": "Demonstrate defining content outcomes and baselines by preparing and validating a outcome scorecard for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a outcome scorecard that applies defining content outcomes and baselines. State the intended audience, success criteria and one quality check.",
+          "deliverable": "Outcome scorecard",
+          "origin": "new"
+        },
+        {
+          "number": 2,
+          "title": "Measuring content findability and task success",
+          "outcome": "Demonstrate measuring content findability and task success by preparing and validating a findability test for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a findability test that applies measuring content findability and task success. State the intended audience, success criteria and one quality check.",
+          "deliverable": "Findability test",
+          "origin": "new"
+        },
+        {
+          "number": 3,
+          "title": "Interpreting search queries and zero-results",
+          "outcome": "Demonstrate interpreting search queries and zero-results by preparing and validating a search gap analysis for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a search gap analysis that applies interpreting search queries and zero-results. State the intended audience, success criteria and one quality check.",
+          "deliverable": "Search gap analysis",
+          "origin": "new"
+        },
+        {
+          "number": 4,
+          "title": "Gathering qualitative feedback responsibly",
+          "outcome": "Demonstrate gathering qualitative feedback responsibly by preparing and validating a feedback interview guide for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a feedback interview guide that applies gathering qualitative feedback responsibly. State the intended audience, success criteria and one quality check.",
+          "deliverable": "Feedback interview guide",
+          "origin": "new"
+        },
+        {
+          "number": 5,
+          "title": "Measuring accuracy, freshness and ownership",
+          "outcome": "Demonstrate measuring accuracy, freshness and ownership by preparing and validating a content health dashboard for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a content health dashboard that applies measuring accuracy, freshness and ownership. State the intended audience, success criteria and one quality check.",
+          "deliverable": "Content health dashboard",
+          "origin": "new"
+        },
+        {
+          "number": 6,
+          "title": "Evaluating page behaviour without vanity metrics",
+          "outcome": "Demonstrate evaluating page behaviour without vanity metrics by preparing and validating a metric interpretation memo for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a metric interpretation memo that applies evaluating page behaviour without vanity metrics. State the intended audience, success criteria and one quality check.",
+          "deliverable": "Metric interpretation memo",
+          "origin": "new"
+        },
+        {
+          "number": 7,
+          "title": "Running safe content experiments",
+          "outcome": "Demonstrate running safe content experiments by preparing and validating a content experiment plan for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a content experiment plan that applies running safe content experiments. State the intended audience, success criteria and one quality check.",
+          "deliverable": "Content experiment plan",
+          "origin": "new"
+        },
+        {
+          "number": 8,
+          "title": "Identifying content debt and duplication",
+          "outcome": "Demonstrate identifying content debt and duplication by preparing and validating a content debt backlog for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a content debt backlog that applies identifying content debt and duplication. State the intended audience, success criteria and one quality check.",
+          "deliverable": "Content debt backlog",
+          "origin": "new"
+        },
+        {
+          "number": 9,
+          "title": "Planning refresh and retirement cycles",
+          "outcome": "Demonstrate planning refresh and retirement cycles by preparing and validating a lifecycle review calendar for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a lifecycle review calendar that applies planning refresh and retirement cycles. State the intended audience, success criteria and one quality check.",
+          "deliverable": "Lifecycle review calendar",
+          "origin": "new"
+        },
+        {
+          "number": 10,
+          "title": "Demonstrating value and planning improvements",
+          "outcome": "Demonstrate demonstrating value and planning improvements by preparing and validating a quarterly content improvement review for a fictional Noventra Technologies content journey.",
+          "exerciseBrief": "Using approved fictional Noventra source information, create a quarterly content improvement review that applies demonstrating value and planning improvements. State the intended audience, success criteria and one quality check.",
+          "deliverable": "Quarterly content improvement review",
+          "origin": "new"
+        }
+      ]
+    }
+  ]
+}
