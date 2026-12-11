@@ -1,0 +1,1673 @@
+{
+  "version": 1,
+  "updated": "2026-12-11",
+  "summary": "Content Creation production roadmap: 18 member-only courses, 198 planned video topics mapped to the 198 syllabus lessons. No videos or protected teaching materials are published.",
+  "deliveryModel": "British-English female narration, visual examples, live-task demonstrations when appropriate, accessible captions and transcripts, a practical Noventra exercise and a knowledge check.",
+  "minimumVideoMinutes": 5,
+  "coreScenario": "Fictional Noventra Technologies redesigns its employee knowledge centre and customer service documentation.",
+  "phases": [
+    "Core writing skills",
+    "Research and strategy",
+    "Design and structure",
+    "Quality and inclusion",
+    "Production and publishing",
+    "Measurement and improvement"
+  ],
+  "courseOrder": [
+    "content-types",
+    "content-audience",
+    "content-plain",
+    "content-micro",
+    "content-technical",
+    "content",
+    "sop",
+    "content-research",
+    "content-strategy",
+    "content-architecture",
+    "content-structured",
+    "content-ux",
+    "content-accessibility",
+    "content-visual",
+    "content-localization",
+    "content-ai",
+    "content-publishing",
+    "content-metrics"
+  ],
+  "courses": [
+    {
+      "id": "content-types",
+      "order": 1,
+      "title": "Types of Content",
+      "level": "Foundation",
+      "phase": "Core writing skills",
+      "scenario": "Noventra knowledge centre",
+      "access": "member",
+      "lessonCount": 12,
+      "deliverable": "Noventra format recommendations",
+      "videos": [
+        {
+          "id": "content-types-v01",
+          "title": "Content formats",
+          "lessonIndex": 0,
+          "targetMinutes": 8,
+          "status": "planned"
+        },
+        {
+          "id": "content-types-v02",
+          "title": "Choosing formats",
+          "lessonIndex": 1,
+          "targetMinutes": 8,
+          "status": "planned"
+        },
+        {
+          "id": "content-types-v03",
+          "title": "Instructional vs reference vs explanatory content",
+          "lessonIndex": 2,
+          "targetMinutes": 8,
+          "status": "planned"
+        },
+        {
+          "id": "content-types-v04",
+          "title": "Transactional content and service messages",
+          "lessonIndex": 3,
+          "targetMinutes": 8,
+          "status": "planned"
+        },
+        {
+          "id": "content-types-v05",
+          "title": "Policies, procedures, standards and guidelines",
+          "lessonIndex": 4,
+          "targetMinutes": 8,
+          "status": "planned"
+        },
+        {
+          "id": "content-types-v06",
+          "title": "Help articles, FAQs and troubleshooting guides",
+          "lessonIndex": 5,
+          "targetMinutes": 8,
+          "status": "planned"
+        },
+        {
+          "id": "content-types-v07",
+          "title": "Learning materials and performance support",
+          "lessonIndex": 6,
+          "targetMinutes": 8,
+          "status": "planned"
+        },
+        {
+          "id": "content-types-v08",
+          "title": "Content for websites, apps and internal tools",
+          "lessonIndex": 7,
+          "targetMinutes": 8,
+          "status": "planned"
+        },
+        {
+          "id": "content-types-v09",
+          "title": "Short-form, long-form and modular content",
+          "lessonIndex": 8,
+          "targetMinutes": 8,
+          "status": "planned"
+        },
+        {
+          "id": "content-types-v10",
+          "title": "Choosing media for the moment of need",
+          "lessonIndex": 9,
+          "targetMinutes": 8,
+          "status": "planned"
+        },
+        {
+          "id": "content-types-v11",
+          "title": "Evaluating content format effectiveness",
+          "lessonIndex": 10,
+          "targetMinutes": 8,
+          "status": "planned"
+        },
+        {
+          "id": "content-types-v12",
+          "title": "Content format decision workshop",
+          "lessonIndex": 11,
+          "targetMinutes": 10,
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "id": "content-audience",
+      "order": 2,
+      "title": "Understanding Your Audience",
+      "level": "Foundation",
+      "phase": "Core writing skills",
+      "scenario": "Noventra knowledge centre",
+      "access": "member",
+      "lessonCount": 12,
+      "deliverable": "Audience feedback register",
+      "videos": [
+        {
+          "id": "content-audience-v01",
+          "title": "Audience analysis",
+          "lessonIndex": 0,
+          "targetMinutes": 8,
+          "status": "planned"
+        },
+        {
+          "id": "content-audience-v02",
+          "title": "Adapting content",
+          "lessonIndex": 1,
+          "targetMinutes": 8,
+          "status": "planned"
+        },
+        {
+          "id": "content-audience-v03",
+          "title": "Researching reader needs and tasks",
+          "lessonIndex": 2,
+          "targetMinutes": 10,
+          "status": "planned"
+        },
+        {
+          "id": "content-audience-v04",
+          "title": "Understanding novice and expert users",
+          "lessonIndex": 3,
+          "targetMinutes": 8,
+          "status": "planned"
+        },
+        {
+          "id": "content-audience-v05",
+          "title": "Mapping audience journeys and moments of need",
+          "lessonIndex": 4,
+          "targetMinutes": 8,
+          "status": "planned"
+        },
+        {
+          "id": "content-audience-v06",
+          "title": "Recognising accessibility and language needs",
+          "lessonIndex": 5,
+          "targetMinutes": 10,
+          "status": "planned"
+        },
+        {
+          "id": "content-audience-v07",
+          "title": "Assessing context, device and time constraints",
+          "lessonIndex": 6,
+          "targetMinutes": 8,
+          "status": "planned"
+        },
+        {
+          "id": "content-audience-v08",
+          "title": "Building responsible personas from evidence",
+          "lessonIndex": 7,
+          "targetMinutes": 8,
+          "status": "planned"
+        },
+        {
+          "id": "content-audience-v09",
+          "title": "Writing user stories and content requirements",
+          "lessonIndex": 8,
+          "targetMinutes": 8,
+          "status": "planned"
+        },
+        {
+          "id": "content-audience-v10",
+          "title": "Adapting tone while preserving accuracy",
+          "lessonIndex": 9,
+          "targetMinutes": 8,
+          "status": "planned"
+        },
+        {
+          "id": "content-audience-v11",
+          "title": "Testing content with representative readers",
+          "lessonIndex": 10,
+          "targetMinutes": 10,
+          "status": "planned"
+        },
+        {
+          "id": "content-audience-v12",
+          "title": "Maintaining audience insights over time",
+          "lessonIndex": 11,
+          "targetMinutes": 8,
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "id": "content-plain",
+      "order": 3,
+      "title": "Writing in Plain Language",
+      "level": "Foundation",
+      "phase": "Core writing skills",
+      "scenario": "Noventra knowledge centre",
+      "access": "member",
+      "lessonCount": 12,
+      "deliverable": "Annotated Noventra rewrite",
+      "videos": [
+        {
+          "id": "content-plain-v01",
+          "title": "Clarity and readability",
+          "lessonIndex": 0,
+          "targetMinutes": 8,
+          "status": "planned"
+        },
+        {
+          "id": "content-plain-v02",
+          "title": "Actionable instructions",
+          "lessonIndex": 1,
+          "targetMinutes": 8,
+          "status": "planned"
+        },
+        {
+          "id": "content-plain-v03",
+          "title": "Choosing familiar vocabulary without losing meaning",
+          "lessonIndex": 2,
+          "targetMinutes": 8,
+          "status": "planned"
+        },
+        {
+          "id": "content-plain-v04",
+          "title": "Using active voice and clear actors",
+          "lessonIndex": 3,
+          "targetMinutes": 8,
+          "status": "planned"
+        },
+        {
+          "id": "content-plain-v05",
+          "title": "One idea per sentence and paragraph",
+          "lessonIndex": 4,
+          "targetMinutes": 8,
+          "status": "planned"
+        },
+        {
+          "id": "content-plain-v06",
+          "title": "Designing descriptive headings and lists",
+          "lessonIndex": 5,
+          "targetMinutes": 8,
+          "status": "planned"
+        },
+        {
+          "id": "content-plain-v07",
+          "title": "Writing clear conditions and warnings",
+          "lessonIndex": 6,
+          "targetMinutes": 8,
+          "status": "planned"
+        },
+        {
+          "id": "content-plain-v08",
+          "title": "Making steps actionable and testable",
+          "lessonIndex": 7,
+          "targetMinutes": 8,
+          "status": "planned"
+        },
+        {
+          "id": "content-plain-v09",
+          "title": "Explaining complex concepts with examples",
+          "lessonIndex": 8,
+          "targetMinutes": 8,
+          "status": "planned"
+        },
+        {
+          "id": "content-plain-v10",
+          "title": "Avoiding ambiguity, jargon and hidden assumptions",
+          "lessonIndex": 9,
+          "targetMinutes": 8,
+          "status": "planned"
+        },
+        {
+          "id": "content-plain-v11",
+          "title": "Editing for accessibility and comprehension",
+          "lessonIndex": 10,
+          "targetMinutes": 10,
+          "status": "planned"
+        },
+        {
+          "id": "content-plain-v12",
+          "title": "Plain-language editorial review workshop",
+          "lessonIndex": 11,
+          "targetMinutes": 10,
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "id": "content-micro",
+      "order": 4,
+      "title": "Writing Microcontent",
+      "level": "Intermediate",
+      "phase": "Core writing skills",
+      "scenario": "Noventra knowledge centre",
+      "access": "member",
+      "lessonCount": 12,
+      "deliverable": "Task-based copy experiment",
+      "videos": [
+        {
+          "id": "content-micro-v01",
+          "title": "Standalone content",
+          "lessonIndex": 0,
+          "targetMinutes": 8,
+          "status": "planned"
+        },
+        {
+          "id": "content-micro-v02",
+          "title": "Interface microcopy",
+          "lessonIndex": 1,
+          "targetMinutes": 8,
+          "status": "planned"
+        },
+        {
+          "id": "content-micro-v03",
+          "title": "Writing standalone answers for search results",
+          "lessonIndex": 2,
+          "targetMinutes": 8,
+          "status": "planned"
+        },
+        {
+          "id": "content-micro-v04",
+          "title": "Designing helpful page titles and summaries",
+          "lessonIndex": 3,
+          "targetMinutes": 8,
+          "status": "planned"
+        },
+        {
+          "id": "content-micro-v05",
+          "title": "Field labels, hints and helper text",
+          "lessonIndex": 4,
+          "targetMinutes": 8,
+          "status": "planned"
+        },
+        {
+          "id": "content-micro-v06",
+          "title": "Error messages with next steps",
+          "lessonIndex": 5,
+          "targetMinutes": 8,
+          "status": "planned"
+        },
+        {
+          "id": "content-micro-v07",
+          "title": "Success and confirmation messages",
+          "lessonIndex": 6,
+          "targetMinutes": 8,
+          "status": "planned"
+        },
+        {
+          "id": "content-micro-v08",
+          "title": "Progress indicators and status text",
+          "lessonIndex": 7,
+          "targetMinutes": 8,
+          "status": "planned"
+        },
+        {
+          "id": "content-micro-v09",
+          "title": "Notifications, reminders and alerts",
+          "lessonIndex": 8,
+          "targetMinutes": 8,
+          "status": "planned"
+        },
+        {
+          "id": "content-micro-v10",
+          "title": "Empty states and onboarding prompts",
+          "lessonIndex": 9,
+          "targetMinutes": 8,
+          "status": "planned"
+        },
+        {
+          "id": "content-micro-v11",
+          "title": "Writing for constrained mobile surfaces",
+          "lessonIndex": 10,
+          "targetMinutes": 8,
+          "status": "planned"
+        },
+        {
+          "id": "content-micro-v12",
+          "title": "Microcopy testing and revision",
+          "lessonIndex": 11,
+          "targetMinutes": 10,
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "id": "content-technical",
+      "order": 5,
+      "title": "Technical Language and Terminology",
+      "level": "Intermediate",
+      "phase": "Core writing skills",
+      "scenario": "Noventra knowledge centre",
+      "access": "member",
+      "lessonCount": 12,
+      "deliverable": "Terminology change log",
+      "videos": [
+        {
+          "id": "content-technical-v01",
+          "title": "Technical precision",
+          "lessonIndex": 0,
+          "targetMinutes": 8,
+          "status": "planned"
+        },
+        {
+          "id": "content-technical-v02",
+          "title": "Terminology consistency",
+          "lessonIndex": 1,
+          "targetMinutes": 8,
+          "status": "planned"
+        },
+        {
+          "id": "content-technical-v03",
+          "title": "Creating a controlled terminology list",
+          "lessonIndex": 2,
+          "targetMinutes": 8,
+          "status": "planned"
+        },
+        {
+          "id": "content-technical-v04",
+          "title": "Defining acronyms and domain concepts",
+          "lessonIndex": 3,
+          "targetMinutes": 8,
+          "status": "planned"
+        },
+        {
+          "id": "content-technical-v05",
+          "title": "Distinguishing concepts that sound alike",
+          "lessonIndex": 4,
+          "targetMinutes": 8,
+          "status": "planned"
+        },
+        {
+          "id": "content-technical-v06",
+          "title": "Writing unambiguous requirements",
+          "lessonIndex": 5,
+          "targetMinutes": 8,
+          "status": "planned"
+        },
+        {
+          "id": "content-technical-v07",
+          "title": "Using examples, parameters and units",
+          "lessonIndex": 6,
+          "targetMinutes": 8,
+          "status": "planned"
+        },
+        {
+          "id": "content-technical-v08",
+          "title": "Explaining APIs and integrations to mixed audiences",
+          "lessonIndex": 7,
+          "targetMinutes": 8,
+          "status": "planned"
+        },
+        {
+          "id": "content-technical-v09",
+          "title": "Managing product names and version differences",
+          "lessonIndex": 8,
+          "targetMinutes": 8,
+          "status": "planned"
+        },
+        {
+          "id": "content-technical-v10",
+          "title": "Handling regional and specialist variations",
+          "lessonIndex": 9,
+          "targetMinutes": 8,
+          "status": "planned"
+        },
+        {
+          "id": "content-technical-v11",
+          "title": "Reviewing technical accuracy with experts",
+          "lessonIndex": 10,
+          "targetMinutes": 10,
+          "status": "planned"
+        },
+        {
+          "id": "content-technical-v12",
+          "title": "Maintaining terminology across channels",
+          "lessonIndex": 11,
+          "targetMinutes": 8,
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "id": "content",
+      "order": 6,
+      "title": "Content creation and technical writing",
+      "level": "Foundation",
+      "phase": "Core writing skills",
+      "scenario": "Noventra knowledge centre",
+      "access": "member",
+      "lessonCount": 14,
+      "deliverable": "Channel publishing checklist",
+      "videos": [
+        {
+          "id": "content-v01",
+          "title": "Audience and task",
+          "lessonIndex": 0,
+          "targetMinutes": 8,
+          "status": "planned"
+        },
+        {
+          "id": "content-v02",
+          "title": "Structure and plain language",
+          "lessonIndex": 1,
+          "targetMinutes": 8,
+          "status": "planned"
+        },
+        {
+          "id": "content-v03",
+          "title": "Editorial quality",
+          "lessonIndex": 2,
+          "targetMinutes": 8,
+          "status": "planned"
+        },
+        {
+          "id": "content-v04",
+          "title": "Publishing and maintenance",
+          "lessonIndex": 3,
+          "targetMinutes": 8,
+          "status": "planned"
+        },
+        {
+          "id": "content-v05",
+          "title": "Conducting a content discovery and inventory",
+          "lessonIndex": 4,
+          "targetMinutes": 8,
+          "status": "planned"
+        },
+        {
+          "id": "content-v06",
+          "title": "Writing a content brief with acceptance criteria",
+          "lessonIndex": 5,
+          "targetMinutes": 8,
+          "status": "planned"
+        },
+        {
+          "id": "content-v07",
+          "title": "Planning article structure and hierarchy",
+          "lessonIndex": 6,
+          "targetMinutes": 8,
+          "status": "planned"
+        },
+        {
+          "id": "content-v08",
+          "title": "Writing introductions that answer user needs",
+          "lessonIndex": 7,
+          "targetMinutes": 8,
+          "status": "planned"
+        },
+        {
+          "id": "content-v09",
+          "title": "Developing examples and troubleshooting flows",
+          "lessonIndex": 8,
+          "targetMinutes": 8,
+          "status": "planned"
+        },
+        {
+          "id": "content-v10",
+          "title": "Writing for web scanning and mobile",
+          "lessonIndex": 9,
+          "targetMinutes": 8,
+          "status": "planned"
+        },
+        {
+          "id": "content-v11",
+          "title": "Using diagrams, screenshots and callouts",
+          "lessonIndex": 10,
+          "targetMinutes": 8,
+          "status": "planned"
+        },
+        {
+          "id": "content-v12",
+          "title": "Peer review and fact-checking",
+          "lessonIndex": 11,
+          "targetMinutes": 10,
+          "status": "planned"
+        },
+        {
+          "id": "content-v13",
+          "title": "Managing versions and editorial collaboration",
+          "lessonIndex": 12,
+          "targetMinutes": 8,
+          "status": "planned"
+        },
+        {
+          "id": "content-v14",
+          "title": "Publishing to multiple channels responsibly",
+          "lessonIndex": 13,
+          "targetMinutes": 8,
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "id": "sop",
+      "order": 7,
+      "title": "SOPs and knowledge articles",
+      "level": "Intermediate",
+      "phase": "Core writing skills",
+      "scenario": "Noventra knowledge centre",
+      "access": "member",
+      "lessonCount": 14,
+      "deliverable": "SOP lifecycle and retirement plan",
+      "videos": [
+        {
+          "id": "sop-v01",
+          "title": "Scope and exceptions",
+          "lessonIndex": 0,
+          "targetMinutes": 8,
+          "status": "planned"
+        },
+        {
+          "id": "sop-v02",
+          "title": "Procedure design",
+          "lessonIndex": 1,
+          "targetMinutes": 8,
+          "status": "planned"
+        },
+        {
+          "id": "sop-v03",
+          "title": "Validation",
+          "lessonIndex": 2,
+          "targetMinutes": 10,
+          "status": "planned"
+        },
+        {
+          "id": "sop-v04",
+          "title": "Lifecycle",
+          "lessonIndex": 3,
+          "targetMinutes": 8,
+          "status": "planned"
+        },
+        {
+          "id": "sop-v05",
+          "title": "Deciding when a standard operating procedure is needed",
+          "lessonIndex": 4,
+          "targetMinutes": 8,
+          "status": "planned"
+        },
+        {
+          "id": "sop-v06",
+          "title": "Defining a procedure owner and approval authority",
+          "lessonIndex": 5,
+          "targetMinutes": 8,
+          "status": "planned"
+        },
+        {
+          "id": "sop-v07",
+          "title": "Documenting prerequisites and safety checks",
+          "lessonIndex": 6,
+          "targetMinutes": 8,
+          "status": "planned"
+        },
+        {
+          "id": "sop-v08",
+          "title": "Mapping normal and exceptional workflows",
+          "lessonIndex": 7,
+          "targetMinutes": 10,
+          "status": "planned"
+        },
+        {
+          "id": "sop-v09",
+          "title": "Writing numbered steps with decisions",
+          "lessonIndex": 8,
+          "targetMinutes": 8,
+          "status": "planned"
+        },
+        {
+          "id": "sop-v10",
+          "title": "Capturing evidence and expected outcomes",
+          "lessonIndex": 9,
+          "targetMinutes": 8,
+          "status": "planned"
+        },
+        {
+          "id": "sop-v11",
+          "title": "Testing procedures with representative users",
+          "lessonIndex": 10,
+          "targetMinutes": 10,
+          "status": "planned"
+        },
+        {
+          "id": "sop-v12",
+          "title": "Writing incident and troubleshooting knowledge articles",
+          "lessonIndex": 11,
+          "targetMinutes": 8,
+          "status": "planned"
+        },
+        {
+          "id": "sop-v13",
+          "title": "Controlling versions, approvals and audit trail",
+          "lessonIndex": 12,
+          "targetMinutes": 10,
+          "status": "planned"
+        },
+        {
+          "id": "sop-v14",
+          "title": "Review, deprecation and replacement processes",
+          "lessonIndex": 13,
+          "targetMinutes": 10,
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "id": "content-research",
+      "order": 8,
+      "title": "Content Research, Discovery and Audit",
+      "level": "Intermediate",
+      "phase": "Research and strategy",
+      "scenario": "Noventra customer-service content discovery",
+      "access": "member",
+      "lessonCount": 10,
+      "deliverable": "Discovery findings presentation",
+      "videos": [
+        {
+          "id": "content-research-v01",
+          "title": "Planning a content research study",
+          "lessonIndex": 0,
+          "targetMinutes": 10,
+          "status": "planned"
+        },
+        {
+          "id": "content-research-v02",
+          "title": "Interviewing users and subject matter experts",
+          "lessonIndex": 1,
+          "targetMinutes": 8,
+          "status": "planned"
+        },
+        {
+          "id": "content-research-v03",
+          "title": "Reviewing customer questions and support tickets",
+          "lessonIndex": 2,
+          "targetMinutes": 10,
+          "status": "planned"
+        },
+        {
+          "id": "content-research-v04",
+          "title": "Building a content inventory",
+          "lessonIndex": 3,
+          "targetMinutes": 8,
+          "status": "planned"
+        },
+        {
+          "id": "content-research-v05",
+          "title": "Evaluating quality and usefulness",
+          "lessonIndex": 4,
+          "targetMinutes": 8,
+          "status": "planned"
+        },
+        {
+          "id": "content-research-v06",
+          "title": "Mapping duplication and contradictory guidance",
+          "lessonIndex": 5,
+          "targetMinutes": 8,
+          "status": "planned"
+        },
+        {
+          "id": "content-research-v07",
+          "title": "Identifying content gaps across journeys",
+          "lessonIndex": 6,
+          "targetMinutes": 8,
+          "status": "planned"
+        },
+        {
+          "id": "content-research-v08",
+          "title": "Prioritising by impact and effort",
+          "lessonIndex": 7,
+          "targetMinutes": 8,
+          "status": "planned"
+        },
+        {
+          "id": "content-research-v09",
+          "title": "Turning evidence into a content brief",
+          "lessonIndex": 8,
+          "targetMinutes": 8,
+          "status": "planned"
+        },
+        {
+          "id": "content-research-v10",
+          "title": "Presenting findings and recommendations",
+          "lessonIndex": 9,
+          "targetMinutes": 8,
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "id": "content-strategy",
+      "order": 9,
+      "title": "Content Strategy and Editorial Planning",
+      "level": "Intermediate",
+      "phase": "Research and strategy",
+      "scenario": "Noventra support-content improvement programme",
+      "access": "member",
+      "lessonCount": 10,
+      "deliverable": "Strategy review scorecard",
+      "videos": [
+        {
+          "id": "content-strategy-v01",
+          "title": "Defining a content strategy and desired outcomes",
+          "lessonIndex": 0,
+          "targetMinutes": 10,
+          "status": "planned"
+        },
+        {
+          "id": "content-strategy-v02",
+          "title": "Aligning content goals with business goals",
+          "lessonIndex": 1,
+          "targetMinutes": 8,
+          "status": "planned"
+        },
+        {
+          "id": "content-strategy-v03",
+          "title": "Designing a content operating model",
+          "lessonIndex": 2,
+          "targetMinutes": 10,
+          "status": "planned"
+        },
+        {
+          "id": "content-strategy-v04",
+          "title": "Defining content pillars and topic coverage",
+          "lessonIndex": 3,
+          "targetMinutes": 8,
+          "status": "planned"
+        },
+        {
+          "id": "content-strategy-v05",
+          "title": "Planning journeys and content gaps",
+          "lessonIndex": 4,
+          "targetMinutes": 8,
+          "status": "planned"
+        },
+        {
+          "id": "content-strategy-v06",
+          "title": "Prioritising high-value content work",
+          "lessonIndex": 5,
+          "targetMinutes": 8,
+          "status": "planned"
+        },
+        {
+          "id": "content-strategy-v07",
+          "title": "Establishing voice, tone and brand rules",
+          "lessonIndex": 6,
+          "targetMinutes": 8,
+          "status": "planned"
+        },
+        {
+          "id": "content-strategy-v08",
+          "title": "Building an editorial calendar",
+          "lessonIndex": 7,
+          "targetMinutes": 8,
+          "status": "planned"
+        },
+        {
+          "id": "content-strategy-v09",
+          "title": "Planning budgets, capacity and roles",
+          "lessonIndex": 8,
+          "targetMinutes": 8,
+          "status": "planned"
+        },
+        {
+          "id": "content-strategy-v10",
+          "title": "Evaluating and updating a content strategy",
+          "lessonIndex": 9,
+          "targetMinutes": 10,
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "id": "content-architecture",
+      "order": 10,
+      "title": "Information Architecture for Content Creators",
+      "level": "Intermediate",
+      "phase": "Design and structure",
+      "scenario": "Noventra knowledge centre navigation redesign",
+      "access": "member",
+      "lessonCount": 10,
+      "deliverable": "Taxonomy governance plan",
+      "videos": [
+        {
+          "id": "content-architecture-v01",
+          "title": "How information architecture supports tasks",
+          "lessonIndex": 0,
+          "targetMinutes": 8,
+          "status": "planned"
+        },
+        {
+          "id": "content-architecture-v02",
+          "title": "Grouping content around user needs",
+          "lessonIndex": 1,
+          "targetMinutes": 8,
+          "status": "planned"
+        },
+        {
+          "id": "content-architecture-v03",
+          "title": "Writing clear navigation labels",
+          "lessonIndex": 2,
+          "targetMinutes": 8,
+          "status": "planned"
+        },
+        {
+          "id": "content-architecture-v04",
+          "title": "Designing hierarchy and page relationships",
+          "lessonIndex": 3,
+          "targetMinutes": 8,
+          "status": "planned"
+        },
+        {
+          "id": "content-architecture-v05",
+          "title": "Creating tags, categories and controlled terms",
+          "lessonIndex": 4,
+          "targetMinutes": 8,
+          "status": "planned"
+        },
+        {
+          "id": "content-architecture-v06",
+          "title": "Defining useful metadata fields",
+          "lessonIndex": 5,
+          "targetMinutes": 8,
+          "status": "planned"
+        },
+        {
+          "id": "content-architecture-v07",
+          "title": "Designing content templates and patterns",
+          "lessonIndex": 6,
+          "targetMinutes": 8,
+          "status": "planned"
+        },
+        {
+          "id": "content-architecture-v08",
+          "title": "Mapping links and related content",
+          "lessonIndex": 7,
+          "targetMinutes": 8,
+          "status": "planned"
+        },
+        {
+          "id": "content-architecture-v09",
+          "title": "Testing findability through realistic tasks",
+          "lessonIndex": 8,
+          "targetMinutes": 10,
+          "status": "planned"
+        },
+        {
+          "id": "content-architecture-v10",
+          "title": "Maintaining architecture through change",
+          "lessonIndex": 9,
+          "targetMinutes": 8,
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "id": "content-structured",
+      "order": 11,
+      "title": "Structured, Modular and Reusable Content",
+      "level": "Advanced",
+      "phase": "Design and structure",
+      "scenario": "Noventra multi-channel support documentation",
+      "access": "member",
+      "lessonCount": 10,
+      "deliverable": "Modular change plan",
+      "videos": [
+        {
+          "id": "content-structured-v01",
+          "title": "Understanding structured versus unstructured content",
+          "lessonIndex": 0,
+          "targetMinutes": 8,
+          "status": "planned"
+        },
+        {
+          "id": "content-structured-v02",
+          "title": "Defining content types and components",
+          "lessonIndex": 1,
+          "targetMinutes": 8,
+          "status": "planned"
+        },
+        {
+          "id": "content-structured-v03",
+          "title": "Separating meaning from presentation",
+          "lessonIndex": 2,
+          "targetMinutes": 8,
+          "status": "planned"
+        },
+        {
+          "id": "content-structured-v04",
+          "title": "Designing reusable task and reference modules",
+          "lessonIndex": 3,
+          "targetMinutes": 8,
+          "status": "planned"
+        },
+        {
+          "id": "content-structured-v05",
+          "title": "Creating conditional content variants",
+          "lessonIndex": 4,
+          "targetMinutes": 8,
+          "status": "planned"
+        },
+        {
+          "id": "content-structured-v06",
+          "title": "Managing identifiers and dependencies",
+          "lessonIndex": 5,
+          "targetMinutes": 8,
+          "status": "planned"
+        },
+        {
+          "id": "content-structured-v07",
+          "title": "Single sourcing and controlled reuse",
+          "lessonIndex": 6,
+          "targetMinutes": 8,
+          "status": "planned"
+        },
+        {
+          "id": "content-structured-v08",
+          "title": "Structuring content for web and help systems",
+          "lessonIndex": 7,
+          "targetMinutes": 8,
+          "status": "planned"
+        },
+        {
+          "id": "content-structured-v09",
+          "title": "Validating content models with real tasks",
+          "lessonIndex": 8,
+          "targetMinutes": 10,
+          "status": "planned"
+        },
+        {
+          "id": "content-structured-v10",
+          "title": "Governing component change and versioning",
+          "lessonIndex": 9,
+          "targetMinutes": 8,
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "id": "content-ux",
+      "order": 12,
+      "title": "UX Writing and Content Design",
+      "level": "Intermediate",
+      "phase": "Design and structure",
+      "scenario": "Noventra employee self-service portal",
+      "access": "member",
+      "lessonCount": 10,
+      "deliverable": "Pattern library sample",
+      "videos": [
+        {
+          "id": "content-ux-v01",
+          "title": "Understanding UX writing and content design",
+          "lessonIndex": 0,
+          "targetMinutes": 8,
+          "status": "planned"
+        },
+        {
+          "id": "content-ux-v02",
+          "title": "Mapping a user journey and its friction",
+          "lessonIndex": 1,
+          "targetMinutes": 8,
+          "status": "planned"
+        },
+        {
+          "id": "content-ux-v03",
+          "title": "Designing navigation and onboarding text",
+          "lessonIndex": 2,
+          "targetMinutes": 8,
+          "status": "planned"
+        },
+        {
+          "id": "content-ux-v04",
+          "title": "Writing labels, errors and confirmations",
+          "lessonIndex": 3,
+          "targetMinutes": 8,
+          "status": "planned"
+        },
+        {
+          "id": "content-ux-v05",
+          "title": "Designing useful help at the point of need",
+          "lessonIndex": 4,
+          "targetMinutes": 8,
+          "status": "planned"
+        },
+        {
+          "id": "content-ux-v06",
+          "title": "Creating consistent product terminology",
+          "lessonIndex": 5,
+          "targetMinutes": 8,
+          "status": "planned"
+        },
+        {
+          "id": "content-ux-v07",
+          "title": "Writing for trust and informed choices",
+          "lessonIndex": 6,
+          "targetMinutes": 8,
+          "status": "planned"
+        },
+        {
+          "id": "content-ux-v08",
+          "title": "Working with designers and developers",
+          "lessonIndex": 7,
+          "targetMinutes": 8,
+          "status": "planned"
+        },
+        {
+          "id": "content-ux-v09",
+          "title": "Testing comprehension and task success",
+          "lessonIndex": 8,
+          "targetMinutes": 10,
+          "status": "planned"
+        },
+        {
+          "id": "content-ux-v10",
+          "title": "Building and maintaining a UX content pattern library",
+          "lessonIndex": 9,
+          "targetMinutes": 8,
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "id": "content-accessibility",
+      "order": 13,
+      "title": "Accessible and Inclusive Content",
+      "level": "Intermediate",
+      "phase": "Quality and inclusion",
+      "scenario": "Noventra employee portal accessibility review",
+      "access": "member",
+      "lessonCount": 10,
+      "deliverable": "Accessibility test report",
+      "videos": [
+        {
+          "id": "content-accessibility-v01",
+          "title": "Understanding barriers to content access",
+          "lessonIndex": 0,
+          "targetMinutes": 8,
+          "status": "planned"
+        },
+        {
+          "id": "content-accessibility-v02",
+          "title": "Structuring semantic headings and reading order",
+          "lessonIndex": 1,
+          "targetMinutes": 8,
+          "status": "planned"
+        },
+        {
+          "id": "content-accessibility-v03",
+          "title": "Writing meaningful links and instructions",
+          "lessonIndex": 2,
+          "targetMinutes": 8,
+          "status": "planned"
+        },
+        {
+          "id": "content-accessibility-v04",
+          "title": "Creating descriptive alternative text",
+          "lessonIndex": 3,
+          "targetMinutes": 8,
+          "status": "planned"
+        },
+        {
+          "id": "content-accessibility-v05",
+          "title": "Writing captions and transcripts for video",
+          "lessonIndex": 4,
+          "targetMinutes": 8,
+          "status": "planned"
+        },
+        {
+          "id": "content-accessibility-v06",
+          "title": "Accessible tables, lists and forms",
+          "lessonIndex": 5,
+          "targetMinutes": 8,
+          "status": "planned"
+        },
+        {
+          "id": "content-accessibility-v07",
+          "title": "Using plain language inclusively",
+          "lessonIndex": 6,
+          "targetMinutes": 8,
+          "status": "planned"
+        },
+        {
+          "id": "content-accessibility-v08",
+          "title": "Explaining cognitive load and comprehension",
+          "lessonIndex": 7,
+          "targetMinutes": 8,
+          "status": "planned"
+        },
+        {
+          "id": "content-accessibility-v09",
+          "title": "Reviewing multilingual and reading needs",
+          "lessonIndex": 8,
+          "targetMinutes": 10,
+          "status": "planned"
+        },
+        {
+          "id": "content-accessibility-v10",
+          "title": "Testing with assistive technology and users",
+          "lessonIndex": 9,
+          "targetMinutes": 10,
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "id": "content-visual",
+      "order": 14,
+      "title": "Visual Communication and Instructional Media",
+      "level": "Intermediate",
+      "phase": "Quality and inclusion",
+      "scenario": "Noventra support walkthrough and training clip",
+      "access": "member",
+      "lessonCount": 10,
+      "deliverable": "Media usability test",
+      "videos": [
+        {
+          "id": "content-visual-v01",
+          "title": "When to choose text, image, diagram or video",
+          "lessonIndex": 0,
+          "targetMinutes": 8,
+          "status": "planned"
+        },
+        {
+          "id": "content-visual-v02",
+          "title": "Designing effective explanatory diagrams",
+          "lessonIndex": 1,
+          "targetMinutes": 8,
+          "status": "planned"
+        },
+        {
+          "id": "content-visual-v03",
+          "title": "Creating task-focused screenshot sequences",
+          "lessonIndex": 2,
+          "targetMinutes": 8,
+          "status": "planned"
+        },
+        {
+          "id": "content-visual-v04",
+          "title": "Writing voice-over scripts for training",
+          "lessonIndex": 3,
+          "targetMinutes": 8,
+          "status": "planned"
+        },
+        {
+          "id": "content-visual-v05",
+          "title": "Storyboarding a short process video",
+          "lessonIndex": 4,
+          "targetMinutes": 8,
+          "status": "planned"
+        },
+        {
+          "id": "content-visual-v06",
+          "title": "Designing legible on-screen text",
+          "lessonIndex": 5,
+          "targetMinutes": 8,
+          "status": "planned"
+        },
+        {
+          "id": "content-visual-v07",
+          "title": "Using annotation and visual hierarchy",
+          "lessonIndex": 6,
+          "targetMinutes": 8,
+          "status": "planned"
+        },
+        {
+          "id": "content-visual-v08",
+          "title": "Planning captions and transcripts",
+          "lessonIndex": 7,
+          "targetMinutes": 8,
+          "status": "planned"
+        },
+        {
+          "id": "content-visual-v09",
+          "title": "Reviewing accuracy of technical demonstrations",
+          "lessonIndex": 8,
+          "targetMinutes": 10,
+          "status": "planned"
+        },
+        {
+          "id": "content-visual-v10",
+          "title": "Measuring whether media helps users succeed",
+          "lessonIndex": 9,
+          "targetMinutes": 8,
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "id": "content-localization",
+      "order": 15,
+      "title": "Localization and Multilingual Content",
+      "level": "Advanced",
+      "phase": "Production and publishing",
+      "scenario": "Noventra multilingual employee guidance",
+      "access": "member",
+      "lessonCount": 10,
+      "deliverable": "Translation update plan",
+      "videos": [
+        {
+          "id": "content-localization-v01",
+          "title": "Designing for multilingual audiences",
+          "lessonIndex": 0,
+          "targetMinutes": 8,
+          "status": "planned"
+        },
+        {
+          "id": "content-localization-v02",
+          "title": "Internationalisation versus localization",
+          "lessonIndex": 1,
+          "targetMinutes": 10,
+          "status": "planned"
+        },
+        {
+          "id": "content-localization-v03",
+          "title": "Preparing source content for translation",
+          "lessonIndex": 2,
+          "targetMinutes": 8,
+          "status": "planned"
+        },
+        {
+          "id": "content-localization-v04",
+          "title": "Terminology glossaries and style guides",
+          "lessonIndex": 3,
+          "targetMinutes": 8,
+          "status": "planned"
+        },
+        {
+          "id": "content-localization-v05",
+          "title": "Managing placeholders and product strings",
+          "lessonIndex": 4,
+          "targetMinutes": 8,
+          "status": "planned"
+        },
+        {
+          "id": "content-localization-v06",
+          "title": "Localising examples, dates and units",
+          "lessonIndex": 5,
+          "targetMinutes": 8,
+          "status": "planned"
+        },
+        {
+          "id": "content-localization-v07",
+          "title": "Working with translation workflows",
+          "lessonIndex": 6,
+          "targetMinutes": 10,
+          "status": "planned"
+        },
+        {
+          "id": "content-localization-v08",
+          "title": "Reviewing meaning and functional accuracy",
+          "lessonIndex": 7,
+          "targetMinutes": 10,
+          "status": "planned"
+        },
+        {
+          "id": "content-localization-v09",
+          "title": "Handling localized interface constraints",
+          "lessonIndex": 8,
+          "targetMinutes": 8,
+          "status": "planned"
+        },
+        {
+          "id": "content-localization-v10",
+          "title": "Maintaining translated content after change",
+          "lessonIndex": 9,
+          "targetMinutes": 8,
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "id": "content-ai",
+      "order": 16,
+      "title": "AI-Assisted Content Creation and Editorial Verification",
+      "level": "Advanced",
+      "phase": "Production and publishing",
+      "scenario": "Noventra draft knowledge-article workflow",
+      "access": "member",
+      "lessonCount": 10,
+      "deliverable": "AI editorial quality dashboard",
+      "videos": [
+        {
+          "id": "content-ai-v01",
+          "title": "Choosing appropriate and inappropriate AI writing tasks",
+          "lessonIndex": 0,
+          "targetMinutes": 8,
+          "status": "planned"
+        },
+        {
+          "id": "content-ai-v02",
+          "title": "Protecting confidential and personal information",
+          "lessonIndex": 1,
+          "targetMinutes": 8,
+          "status": "planned"
+        },
+        {
+          "id": "content-ai-v03",
+          "title": "Writing grounded content instructions",
+          "lessonIndex": 2,
+          "targetMinutes": 8,
+          "status": "planned"
+        },
+        {
+          "id": "content-ai-v04",
+          "title": "Separating source facts from generated suggestions",
+          "lessonIndex": 3,
+          "targetMinutes": 8,
+          "status": "planned"
+        },
+        {
+          "id": "content-ai-v05",
+          "title": "Checking hallucinations and unsupported claims",
+          "lessonIndex": 4,
+          "targetMinutes": 8,
+          "status": "planned"
+        },
+        {
+          "id": "content-ai-v06",
+          "title": "Reviewing tone, terminology and inclusivity",
+          "lessonIndex": 5,
+          "targetMinutes": 10,
+          "status": "planned"
+        },
+        {
+          "id": "content-ai-v07",
+          "title": "Avoiding copied or restricted source material",
+          "lessonIndex": 6,
+          "targetMinutes": 8,
+          "status": "planned"
+        },
+        {
+          "id": "content-ai-v08",
+          "title": "Working with human experts and approvers",
+          "lessonIndex": 7,
+          "targetMinutes": 8,
+          "status": "planned"
+        },
+        {
+          "id": "content-ai-v09",
+          "title": "Testing AI-assisted content with readers",
+          "lessonIndex": 8,
+          "targetMinutes": 10,
+          "status": "planned"
+        },
+        {
+          "id": "content-ai-v10",
+          "title": "Monitoring quality and updating AI workflows",
+          "lessonIndex": 9,
+          "targetMinutes": 10,
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "id": "content-publishing",
+      "order": 17,
+      "title": "Publishing Operations, CMS and Content Governance",
+      "level": "Intermediate",
+      "phase": "Production and publishing",
+      "scenario": "Noventra knowledge-article publishing workflow",
+      "access": "member",
+      "lessonCount": 10,
+      "deliverable": "Retirement and redirect plan",
+      "videos": [
+        {
+          "id": "content-publishing-v01",
+          "title": "Designing the editorial production workflow",
+          "lessonIndex": 0,
+          "targetMinutes": 10,
+          "status": "planned"
+        },
+        {
+          "id": "content-publishing-v02",
+          "title": "Selecting content management capabilities",
+          "lessonIndex": 1,
+          "targetMinutes": 8,
+          "status": "planned"
+        },
+        {
+          "id": "content-publishing-v03",
+          "title": "Defining authors, reviewers and approvers",
+          "lessonIndex": 2,
+          "targetMinutes": 10,
+          "status": "planned"
+        },
+        {
+          "id": "content-publishing-v04",
+          "title": "Planning content stages and workflow states",
+          "lessonIndex": 3,
+          "targetMinutes": 10,
+          "status": "planned"
+        },
+        {
+          "id": "content-publishing-v05",
+          "title": "Managing drafts, versions and rollback",
+          "lessonIndex": 4,
+          "targetMinutes": 8,
+          "status": "planned"
+        },
+        {
+          "id": "content-publishing-v06",
+          "title": "Checking links, media and metadata",
+          "lessonIndex": 5,
+          "targetMinutes": 8,
+          "status": "planned"
+        },
+        {
+          "id": "content-publishing-v07",
+          "title": "Managing permissions and embargoes",
+          "lessonIndex": 6,
+          "targetMinutes": 8,
+          "status": "planned"
+        },
+        {
+          "id": "content-publishing-v08",
+          "title": "Publishing across channels safely",
+          "lessonIndex": 7,
+          "targetMinutes": 8,
+          "status": "planned"
+        },
+        {
+          "id": "content-publishing-v09",
+          "title": "Handling corrections and incident updates",
+          "lessonIndex": 8,
+          "targetMinutes": 8,
+          "status": "planned"
+        },
+        {
+          "id": "content-publishing-v10",
+          "title": "Retiring, archiving and redirecting content",
+          "lessonIndex": 9,
+          "targetMinutes": 8,
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "id": "content-metrics",
+      "order": 18,
+      "title": "Content Measurement, Optimization and Lifecycle",
+      "level": "Advanced",
+      "phase": "Measurement and improvement",
+      "scenario": "Noventra knowledge-centre quality improvement cycle",
+      "access": "member",
+      "lessonCount": 10,
+      "deliverable": "Quarterly content improvement review",
+      "videos": [
+        {
+          "id": "content-metrics-v01",
+          "title": "Defining content outcomes and baselines",
+          "lessonIndex": 0,
+          "targetMinutes": 8,
+          "status": "planned"
+        },
+        {
+          "id": "content-metrics-v02",
+          "title": "Measuring content findability and task success",
+          "lessonIndex": 1,
+          "targetMinutes": 8,
+          "status": "planned"
+        },
+        {
+          "id": "content-metrics-v03",
+          "title": "Interpreting search queries and zero-results",
+          "lessonIndex": 2,
+          "targetMinutes": 8,
+          "status": "planned"
+        },
+        {
+          "id": "content-metrics-v04",
+          "title": "Gathering qualitative feedback responsibly",
+          "lessonIndex": 3,
+          "targetMinutes": 8,
+          "status": "planned"
+        },
+        {
+          "id": "content-metrics-v05",
+          "title": "Measuring accuracy, freshness and ownership",
+          "lessonIndex": 4,
+          "targetMinutes": 8,
+          "status": "planned"
+        },
+        {
+          "id": "content-metrics-v06",
+          "title": "Evaluating page behaviour without vanity metrics",
+          "lessonIndex": 5,
+          "targetMinutes": 8,
+          "status": "planned"
+        },
+        {
+          "id": "content-metrics-v07",
+          "title": "Running safe content experiments",
+          "lessonIndex": 6,
+          "targetMinutes": 8,
+          "status": "planned"
+        },
+        {
+          "id": "content-metrics-v08",
+          "title": "Identifying content debt and duplication",
+          "lessonIndex": 7,
+          "targetMinutes": 8,
+          "status": "planned"
+        },
+        {
+          "id": "content-metrics-v09",
+          "title": "Planning refresh and retirement cycles",
+          "lessonIndex": 8,
+          "targetMinutes": 8,
+          "status": "planned"
+        },
+        {
+          "id": "content-metrics-v10",
+          "title": "Demonstrating value and planning improvements",
+          "lessonIndex": 9,
+          "targetMinutes": 8,
+          "status": "planned"
+        }
+      ]
+    }
+  ],
+  "capstone": {
+    "title": "Noventra Content Design and Publishing Portfolio",
+    "description": "Build a complete, accessible, governed content experience for a fictional Noventra Technologies service journey, from research and strategy to content modeling, drafting, publication and measured improvement.",
+    "deliverables": [
+      "Evidence-based audience and task analysis",
+      "Content inventory, audit and prioritised backlog",
+      "Content strategy, taxonomy and page architecture",
+      "Plain-language instructions and task-based SOP",
+      "UX microcopy and accessible multimedia storyboard",
+      "Structured components, metadata and reusable patterns",
+      "Multilingual and AI-assisted editorial risk assessments",
+      "Review, approval, version and publishing workflow",
+      "Content quality scorecard and improvement proposal"
+    ]
+  }
+}
