@@ -10,8 +10,13 @@ if(!window.supabase?.createClient){setStatus("Secure member sign-in could not lo
 const client=window.supabase.createClient(apiUrl,publishableKey,{auth:{persistSession:true,autoRefreshToken:true,detectSessionInUrl:true}});
 let sessionUser=null,completed=new Set(),published=[],catalogue=[];
 const progressKey=(course,i)=>course+"|"+i;
+const capstones={
+"km-audit":{title:"Noventra knowledge audit findings pack",brief:"Noventra is experiencing repeated access-support escalations. Produce a focused knowledge audit with a justified intervention.",deliverables:["A written audit scope, audience and evidence plan","Inventory of authoritative knowledge assets and key experts","Current knowledge flow and handoff map","Priority knowledge risks and supporting evidence","Recommended actions, owners, success measures and follow-up date"]},
+"key-role":{title:"Noventra key user readiness portfolio",brief:"Show that a business key user can participate responsibly in an application rollout without exceeding role boundaries.",deliverables:["Key user responsibilities, limits and RACI","Business process map including exceptions","Support triage and escalation examples","Training, availability and stakeholder communication plan","Clear project-to-operations handover checklist"]},
+"content-types":{title:"Noventra content format recommendation pack",brief:"Improve the information experience for employees requesting and troubleshooting business-system access.",deliverables:["Audience and task needs for at least five scenarios","Justified choice of instruction, reference, explanation or transactional content","Sample task procedure and short contextual help message","Format, accessibility and maintenance decision matrix","Plan to test content comprehension and task success"]}
+};
 async function loadProgress(){if(!sessionUser)return;const response=await client.from("academy_learner_progress").select("course_id,lesson_index").eq("user_id",sessionUser.id).limit(2000);if(response.error){progress.textContent="Account progress is temporarily unavailable.";return}completed=new Set(response.data.map(x=>progressKey(x.course_id,x.lesson_index)));updateProgress()}
-function updateProgress(){const visible=published.filter(x=>completed.has(progressKey(x.course_id,x.lesson_index))).length;progress.textContent=visible+" of "+published.length+" published lessons marked studied. This is self-reported progress, not a certificate or assessed result."}
+function updateProgress(){const visible=published.filter(x=>completed.has(progressKey(x.course_id,x.lesson_index))).length;progress.textContent=visible+" of "+published.length+" published lessons marked studied. This is self-reported progress, not a certificate or assessed result.";const holder=$("academy-course-content"),selector=$("academy-course-picker");if(holder&&selector){const subset=published.filter(x=>x.course_id===selector.value);const done=subset.filter(x=>completed.has(progressKey(x.course_id,x.lesson_index))).length;const bar=holder.querySelector(".academy-course-progress");const label=holder.querySelector(".academy-course-progress-label");if(bar){bar.max=subset.length||1;bar.value=done}if(label)label.textContent=done+" of "+subset.length+" lessons studied"+(done===subset.length&&subset.length?" — course reading complete":"")}}
 const nameOf=id=>catalogue.find(c=>c.id===id)?.title||id;
 function lessonPanel(lesson){
  const {course_id:id,lesson_index:i,content:c}=lesson;
@@ -41,7 +46,10 @@ function showCourse(id){
  const related=published.filter(x=>x.course_id===id).sort((a,b)=>a.lesson_index-b.lesson_index);
  const host=$("academy-course-content");host.replaceChildren();
  const h=make("h3",nameOf(id));host.append(h,make("p",related.length+" written lessons · Noventra examples, exercises and knowledge checks. Narrated videos and formal grading are not yet available.","academy-course-note"));
+ const pLabel=make("p",null,"academy-course-progress-label"),bar=make("progress",null,"academy-course-progress");bar.setAttribute("aria-label",nameOf(id)+" study progress");bar.max=related.length||1;const done=related.filter(x=>completed.has(progressKey(id,x.lesson_index))).length;bar.value=done;pLabel.textContent=done+" of "+related.length+" lessons studied";host.append(pLabel,bar);
  for(const lesson of related)host.append(lessonPanel(lesson));
+ if(capstones[id]){const project=capstones[id],end=make("section",null,"academy-member-capstone");end.append(make("h3","Final practical assignment: "+project.title),make("p",project.brief),make("h4","Portfolio evidence to prepare"));const ul=make("ul");for(const item of project.deliverables)ul.append(make("li",item));end.append(ul,make("p","Use the lesson checklists to review your own work. Submissions and instructor assessment are not yet available.","academy-course-note"));host.append(end)}
+
 }
 function renderLibrary(){
  courseList.replaceChildren();
