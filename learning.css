@@ -94,3 +94,11 @@
 .content-pathway-promo p:not(.eyebrow){font-size:14px;line-height:1.6;color:#d4def5;margin:0}
 .content-pathway-promo>a{display:inline-block;background:#49C9E8;border-radius:9px;color:#101322;font-weight:750;padding:13px 18px;text-decoration:none}
 .content-pathway-promo>a:focus-visible{outline:3px solid #fff;outline-offset:3px}
+
+/* Additional Academy pathways: compact navigation to eight extended disciplines */
+.academy-other-pathways{margin:18px 0 28px;background:#fff;border:1px solid #dfe1ef;border-radius:16px;padding:24px;color:#101322}
+.academy-other-pathways h3{margin:0 0 17px;font-size:clamp(19px,2.4vw,25px)}
+.academy-pathway-links{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:10px}
+.academy-pathway-links a{display:flex;align-items:center;min-height:44px;background:#f2f1ff;border:1px solid #d8d1f6;border-radius:9px;padding:11px 14px;color:#413092;text-decoration:none;font-size:14px;font-weight:700}
+.academy-pathway-links a:hover,.academy-pathway-links a:focus-visible{background:#e8e4ff;border-color:#7865E8;color:#2e216f}
+.academy-pathway-links a:focus-visible{outline:3px solid #49C9E8;outline-offset:2px}
