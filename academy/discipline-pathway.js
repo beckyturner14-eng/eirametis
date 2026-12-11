@@ -23,7 +23,7 @@ id:c.id,title:c.title,order:c.courseOrder||c.order||0,level:c.level||"Foundation
 phase:c.phase||"Core learning",free:c.access==="free"||c.preview===true,lessonCount:c.lessonCount??c.lessons?.length??0,
 lessons:Array.isArray(c.lessons)?c.lessons.map(l=>({title:l.title,exercise:l.exerciseBrief||l.exercise||""})):[],
 videos:Array.isArray(video?.videos)?video.videos.map(v=>({title:v.title,minutes:v.targetMinutes})):[],
-scenario:c.scenario||""
+scenario:c.scenario||"",deliverable:video?.deliverable||c.deliverable||""
 });
 async function load(){
  if(slug==="knowledge-management"){
@@ -74,25 +74,22 @@ try{
  grid.replaceChildren();
  for(const c of courses){
  const card=make("article",null,"course-card");card.id=c.id;
- const top=make("div",null,"course-top");
- const number=make("span",String(c.order).padStart(2,"0"),"course-number");
- const body=make("div",null,"course-details");
- body.append(make("p",c.level+"  ·  "+c.phase,"course-eyebrow"),make("h3",c.title));
- top.append(number,body);card.append(top);
- if(c.description)card.append(make("p",c.description,"course-description"));
- const properties=make("div",null,"course-meta");
- properties.append(make("span",c.lessonCount+" lessons"),make("span",(c.videos.length||c.lessonCount)+" planned videos"));
- if(c.free)properties.append(make("span","Free access","free-pill"));
- card.append(properties);
+ card.append(make("div","COURSE "+String(c.order).padStart(2,"0")+" · "+c.phase,"meta"),make("h3",c.title));
+ if(c.description)card.append(make("p",c.description,"official"));
+ if(c.scenario)card.append(make("p","Scenario: "+c.scenario,"scenario"));
+ if(c.deliverable){const p=make("p",null,"artifact");p.append(make("strong","Portfolio activity: "),document.createTextNode(c.deliverable));card.append(p)}
+ const intro=make("p",c.lessonCount+" lessons · "+(c.videos.length||c.lessonCount)+" planned video topics","course-stat");
+ if(c.free)intro.append(make("span"," · Free access","free-pill"));
+ card.append(intro);
  const list=c.lessons.length?c.lessons:c.videos;
  if(list.length){
  const accordion=make("details");
- accordion.append(make("summary",c.lessons.length?"View lessons and practice activities":"Explore planned video topics"));
+ accordion.append(make("summary","Explore "+c.lessonCount+" lessons"));
  const ol=make("ol",null,"course-lessons");
  for(const item of list){const li=make("li");li.append(make("span",item.title));if(item.exercise)li.append(make("p","Practice: "+item.exercise,"lesson-exercise"));ol.append(li)}
  accordion.append(ol);card.append(accordion);
  }
- const route=make("a",c.free?"Open free course":"Membership access","course-access");
+ const route=make("a",c.free?"Open free course ↗":"Membership access ↗","course-access");
  route.href=c.free?"../learning-hub.html?course="+encodeURIComponent(c.id):"../academy-access.html";
  card.append(route);grid.append(card);
  }
