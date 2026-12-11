@@ -6,7 +6,7 @@
     "discipline": "Knowledge management",
     "level": "Foundation",
     "related": "hub-framework-lifecycle.html",
-    "lessonCount": 7,
+    "lessonCount": 9,
     "preview": true,
     "courseOrder": 3
   },
@@ -171,7 +171,7 @@
     "discipline": "Knowledge management",
     "level": "Foundation",
     "related": "hub-framework-lifecycle.html",
-    "lessonCount": 4,
+    "lessonCount": 6,
     "preview": true,
     "courseOrder": 1
   },
@@ -204,7 +204,7 @@
     "discipline": "Knowledge management",
     "level": "Foundation",
     "related": "knowledge-hub.html",
-    "lessonCount": 7,
+    "lessonCount": 9,
     "preview": true,
     "courseOrder": 2
   },
