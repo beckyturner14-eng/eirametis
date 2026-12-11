@@ -1,0 +1,861 @@
+{
+  "existing": {
+    "content-types": [
+      [
+        "Instructional vs reference vs explanatory content",
+        "Content purpose classification table"
+      ],
+      [
+        "Transactional content and service messages",
+        "Form-to-guidance map"
+      ],
+      [
+        "Policies, procedures, standards and guidelines",
+        "Document type decision tree"
+      ],
+      [
+        "Help articles, FAQs and troubleshooting guides",
+        "Support topic format matrix"
+      ],
+      [
+        "Learning materials and performance support",
+        "Learning versus job aid comparison"
+      ],
+      [
+        "Content for websites, apps and internal tools",
+        "Channel format inventory"
+      ],
+      [
+        "Short-form, long-form and modular content",
+        "Content length decision sheet"
+      ],
+      [
+        "Choosing media for the moment of need",
+        "Media selection matrix"
+      ],
+      [
+        "Evaluating content format effectiveness",
+        "Format usability checklist"
+      ],
+      [
+        "Content format decision workshop",
+        "Noventra format recommendations"
+      ]
+    ],
+    "content-audience": [
+      [
+        "Researching reader needs and tasks",
+        "Interview plan and findings"
+      ],
+      [
+        "Understanding novice and expert users",
+        "Novice/expert task profiles"
+      ],
+      [
+        "Mapping audience journeys and moments of need",
+        "Content journey map"
+      ],
+      [
+        "Recognising accessibility and language needs",
+        "Reader needs checklist"
+      ],
+      [
+        "Assessing context, device and time constraints",
+        "Reading context matrix"
+      ],
+      [
+        "Building responsible personas from evidence",
+        "Evidence-based persona"
+      ],
+      [
+        "Writing user stories and content requirements",
+        "Content user stories"
+      ],
+      [
+        "Adapting tone while preserving accuracy",
+        "Two-audience rewrite"
+      ],
+      [
+        "Testing content with representative readers",
+        "Five-task usability protocol"
+      ],
+      [
+        "Maintaining audience insights over time",
+        "Audience feedback register"
+      ]
+    ],
+    "content-plain": [
+      [
+        "Choosing familiar vocabulary without losing meaning",
+        "Plain-language terminology substitutions"
+      ],
+      [
+        "Using active voice and clear actors",
+        "Before-and-after instruction"
+      ],
+      [
+        "One idea per sentence and paragraph",
+        "Paragraph simplification exercise"
+      ],
+      [
+        "Designing descriptive headings and lists",
+        "Scannable article outline"
+      ],
+      [
+        "Writing clear conditions and warnings",
+        "Conditional instruction rewrite"
+      ],
+      [
+        "Making steps actionable and testable",
+        "Action-step checklist"
+      ],
+      [
+        "Explaining complex concepts with examples",
+        "Example and counterexample pair"
+      ],
+      [
+        "Avoiding ambiguity, jargon and hidden assumptions",
+        "Ambiguity review sheet"
+      ],
+      [
+        "Editing for accessibility and comprehension",
+        "Reader comprehension test"
+      ],
+      [
+        "Plain-language editorial review workshop",
+        "Annotated Noventra rewrite"
+      ]
+    ],
+    "content-micro": [
+      [
+        "Writing standalone answers for search results",
+        "50-word answer snippet"
+      ],
+      [
+        "Designing helpful page titles and summaries",
+        "Title and summary pair"
+      ],
+      [
+        "Field labels, hints and helper text",
+        "Noventra form label set"
+      ],
+      [
+        "Error messages with next steps",
+        "Recoverable error copy"
+      ],
+      [
+        "Success and confirmation messages",
+        "Confirmation message set"
+      ],
+      [
+        "Progress indicators and status text",
+        "Workflow status vocabulary"
+      ],
+      [
+        "Notifications, reminders and alerts",
+        "Notification severity guide"
+      ],
+      [
+        "Empty states and onboarding prompts",
+        "Empty-state copy examples"
+      ],
+      [
+        "Writing for constrained mobile surfaces",
+        "Mobile microcopy audit"
+      ],
+      [
+        "Microcopy testing and revision",
+        "Task-based copy experiment"
+      ]
+    ],
+    "content-technical": [
+      [
+        "Creating a controlled terminology list",
+        "Approved terminology register"
+      ],
+      [
+        "Defining acronyms and domain concepts",
+        "Acronym and definition guide"
+      ],
+      [
+        "Distinguishing concepts that sound alike",
+        "Concept comparison sheet"
+      ],
+      [
+        "Writing unambiguous requirements",
+        "Terminology-specific requirement rewrite"
+      ],
+      [
+        "Using examples, parameters and units",
+        "Example accuracy checklist"
+      ],
+      [
+        "Explaining APIs and integrations to mixed audiences",
+        "Technical explanation pair"
+      ],
+      [
+        "Managing product names and version differences",
+        "Version-specific terminology table"
+      ],
+      [
+        "Handling regional and specialist variations",
+        "Term variant mapping"
+      ],
+      [
+        "Reviewing technical accuracy with experts",
+        "Expert sign-off checklist"
+      ],
+      [
+        "Maintaining terminology across channels",
+        "Terminology change log"
+      ]
+    ],
+    "content": [
+      [
+        "Conducting a content discovery and inventory",
+        "Content inventory worksheet"
+      ],
+      [
+        "Writing a content brief with acceptance criteria",
+        "Task-based writing brief"
+      ],
+      [
+        "Planning article structure and hierarchy",
+        "Page outline and heading map"
+      ],
+      [
+        "Writing introductions that answer user needs",
+        "Task-first introduction"
+      ],
+      [
+        "Developing examples and troubleshooting flows",
+        "Noventra worked example"
+      ],
+      [
+        "Writing for web scanning and mobile",
+        "Responsive article outline"
+      ],
+      [
+        "Using diagrams, screenshots and callouts",
+        "Visual support brief"
+      ],
+      [
+        "Peer review and fact-checking",
+        "Accuracy review record"
+      ],
+      [
+        "Managing versions and editorial collaboration",
+        "Editorial revision record"
+      ],
+      [
+        "Publishing to multiple channels responsibly",
+        "Channel publishing checklist"
+      ]
+    ],
+    "sop": [
+      [
+        "Deciding when a standard operating procedure is needed",
+        "SOP eligibility checklist"
+      ],
+      [
+        "Defining a procedure owner and approval authority",
+        "Procedure RACI"
+      ],
+      [
+        "Documenting prerequisites and safety checks",
+        "Prerequisite and risk section"
+      ],
+      [
+        "Mapping normal and exceptional workflows",
+        "Branching workflow map"
+      ],
+      [
+        "Writing numbered steps with decisions",
+        "Task procedure draft"
+      ],
+      [
+        "Capturing evidence and expected outcomes",
+        "Verification checklist"
+      ],
+      [
+        "Testing procedures with representative users",
+        "Procedure walkthrough record"
+      ],
+      [
+        "Writing incident and troubleshooting knowledge articles",
+        "Knowledge article draft"
+      ],
+      [
+        "Controlling versions, approvals and audit trail",
+        "SOP change record"
+      ],
+      [
+        "Review, deprecation and replacement processes",
+        "SOP lifecycle and retirement plan"
+      ]
+    ]
+  },
+  "additional": [
+    [
+      "content-research",
+      "Content Research, Discovery and Audit",
+      "Intermediate",
+      "Research user needs, evaluate existing content, identify gaps and prioritise improvements.",
+      "hub-guide-audit.html",
+      "Research and strategy",
+      "Noventra customer-service content discovery",
+      [
+        [
+          "Planning a content research study",
+          "Research plan"
+        ],
+        [
+          "Interviewing users and subject matter experts",
+          "Interview guide"
+        ],
+        [
+          "Reviewing customer questions and support tickets",
+          "Question theme analysis"
+        ],
+        [
+          "Building a content inventory",
+          "Content inventory"
+        ],
+        [
+          "Evaluating quality and usefulness",
+          "Content audit rubric"
+        ],
+        [
+          "Mapping duplication and contradictory guidance",
+          "Duplication map"
+        ],
+        [
+          "Identifying content gaps across journeys",
+          "Gap analysis"
+        ],
+        [
+          "Prioritising by impact and effort",
+          "Prioritisation matrix"
+        ],
+        [
+          "Turning evidence into a content brief",
+          "Research-backed brief"
+        ],
+        [
+          "Presenting findings and recommendations",
+          "Discovery findings presentation"
+        ]
+      ]
+    ],
+    [
+      "content-strategy",
+      "Content Strategy and Editorial Planning",
+      "Intermediate",
+      "Link content work to business outcomes, audiences, governance and publishing priorities.",
+      "hub-framework-architecture.html",
+      "Research and strategy",
+      "Noventra support-content improvement programme",
+      [
+        [
+          "Defining a content strategy and desired outcomes",
+          "Strategy statement"
+        ],
+        [
+          "Aligning content goals with business goals",
+          "Outcome alignment matrix"
+        ],
+        [
+          "Designing a content operating model",
+          "Editorial operating model"
+        ],
+        [
+          "Defining content pillars and topic coverage",
+          "Topic architecture"
+        ],
+        [
+          "Planning journeys and content gaps",
+          "Journey-to-content map"
+        ],
+        [
+          "Prioritising high-value content work",
+          "Editorial backlog"
+        ],
+        [
+          "Establishing voice, tone and brand rules",
+          "Editorial principles"
+        ],
+        [
+          "Building an editorial calendar",
+          "Quarterly publication plan"
+        ],
+        [
+          "Planning budgets, capacity and roles",
+          "Production capacity plan"
+        ],
+        [
+          "Evaluating and updating a content strategy",
+          "Strategy review scorecard"
+        ]
+      ]
+    ],
+    [
+      "content-architecture",
+      "Information Architecture for Content Creators",
+      "Intermediate",
+      "Organise content so that readers can navigate, understand and retrieve it.",
+      "hub-guide-taxonomy.html",
+      "Design and structure",
+      "Noventra knowledge centre navigation redesign",
+      [
+        [
+          "How information architecture supports tasks",
+          "Findability problem statement"
+        ],
+        [
+          "Grouping content around user needs",
+          "Card-sort grouping proposal"
+        ],
+        [
+          "Writing clear navigation labels",
+          "Navigation label set"
+        ],
+        [
+          "Designing hierarchy and page relationships",
+          "Content hierarchy diagram"
+        ],
+        [
+          "Creating tags, categories and controlled terms",
+          "Taxonomy draft"
+        ],
+        [
+          "Defining useful metadata fields",
+          "Metadata schema worksheet"
+        ],
+        [
+          "Designing content templates and patterns",
+          "Template specification"
+        ],
+        [
+          "Mapping links and related content",
+          "Cross-linking plan"
+        ],
+        [
+          "Testing findability through realistic tasks",
+          "Tree-test scenario set"
+        ],
+        [
+          "Maintaining architecture through change",
+          "Taxonomy governance plan"
+        ]
+      ]
+    ],
+    [
+      "content-structured",
+      "Structured, Modular and Reusable Content",
+      "Advanced",
+      "Create reusable content components with clear models, variants and maintenance rules.",
+      "hub-framework-architecture.html",
+      "Design and structure",
+      "Noventra multi-channel support documentation",
+      [
+        [
+          "Understanding structured versus unstructured content",
+          "Structure comparison"
+        ],
+        [
+          "Defining content types and components",
+          "Component model"
+        ],
+        [
+          "Separating meaning from presentation",
+          "Semantic content sketch"
+        ],
+        [
+          "Designing reusable task and reference modules",
+          "Reusable module template"
+        ],
+        [
+          "Creating conditional content variants",
+          "Variant decision matrix"
+        ],
+        [
+          "Managing identifiers and dependencies",
+          "Content dependency map"
+        ],
+        [
+          "Single sourcing and controlled reuse",
+          "Reuse strategy"
+        ],
+        [
+          "Structuring content for web and help systems",
+          "Channel output matrix"
+        ],
+        [
+          "Validating content models with real tasks",
+          "Model acceptance test"
+        ],
+        [
+          "Governing component change and versioning",
+          "Modular change plan"
+        ]
+      ]
+    ],
+    [
+      "content-ux",
+      "UX Writing and Content Design",
+      "Intermediate",
+      "Improve product journeys through helpful instructions, accessible interfaces and tested language.",
+      "hub-article-human.html",
+      "Design and structure",
+      "Noventra employee self-service portal",
+      [
+        [
+          "Understanding UX writing and content design",
+          "Content design brief"
+        ],
+        [
+          "Mapping a user journey and its friction",
+          "Journey friction map"
+        ],
+        [
+          "Designing navigation and onboarding text",
+          "Onboarding copy outline"
+        ],
+        [
+          "Writing labels, errors and confirmations",
+          "Interface copy set"
+        ],
+        [
+          "Designing useful help at the point of need",
+          "Contextual help pattern"
+        ],
+        [
+          "Creating consistent product terminology",
+          "UX term list"
+        ],
+        [
+          "Writing for trust and informed choices",
+          "Consent and explanation rewrite"
+        ],
+        [
+          "Working with designers and developers",
+          "Content design handoff"
+        ],
+        [
+          "Testing comprehension and task success",
+          "UX content test plan"
+        ],
+        [
+          "Building and maintaining a UX content pattern library",
+          "Pattern library sample"
+        ]
+      ]
+    ],
+    [
+      "content-accessibility",
+      "Accessible and Inclusive Content",
+      "Intermediate",
+      "Write and structure understandable content for diverse abilities, devices and contexts.",
+      "hub-article-human.html",
+      "Quality and inclusion",
+      "Noventra employee portal accessibility review",
+      [
+        [
+          "Understanding barriers to content access",
+          "Accessibility barrier audit"
+        ],
+        [
+          "Structuring semantic headings and reading order",
+          "Heading and structure review"
+        ],
+        [
+          "Writing meaningful links and instructions",
+          "Link text rewrite"
+        ],
+        [
+          "Creating descriptive alternative text",
+          "Alternative text decision worksheet"
+        ],
+        [
+          "Writing captions and transcripts for video",
+          "Caption and transcript brief"
+        ],
+        [
+          "Accessible tables, lists and forms",
+          "Accessible content examples"
+        ],
+        [
+          "Using plain language inclusively",
+          "Inclusive language checklist"
+        ],
+        [
+          "Explaining cognitive load and comprehension",
+          "Cognitive load audit"
+        ],
+        [
+          "Reviewing multilingual and reading needs",
+          "Language access plan"
+        ],
+        [
+          "Testing with assistive technology and users",
+          "Accessibility test report"
+        ]
+      ]
+    ],
+    [
+      "content-visual",
+      "Visual Communication and Instructional Media",
+      "Intermediate",
+      "Use diagrams, screenshots, motion and narration to explain complex tasks clearly.",
+      "knowledge-hub.html",
+      "Quality and inclusion",
+      "Noventra support walkthrough and training clip",
+      [
+        [
+          "When to choose text, image, diagram or video",
+          "Media format decision"
+        ],
+        [
+          "Designing effective explanatory diagrams",
+          "Process diagram brief"
+        ],
+        [
+          "Creating task-focused screenshot sequences",
+          "Screenshot storyboard"
+        ],
+        [
+          "Writing voice-over scripts for training",
+          "Narration script"
+        ],
+        [
+          "Storyboarding a short process video",
+          "Six-scene storyboard"
+        ],
+        [
+          "Designing legible on-screen text",
+          "On-screen text rules"
+        ],
+        [
+          "Using annotation and visual hierarchy",
+          "Annotated visual draft"
+        ],
+        [
+          "Planning captions and transcripts",
+          "Accessibility production checklist"
+        ],
+        [
+          "Reviewing accuracy of technical demonstrations",
+          "Demonstration QA sheet"
+        ],
+        [
+          "Measuring whether media helps users succeed",
+          "Media usability test"
+        ]
+      ]
+    ],
+    [
+      "content-localization",
+      "Localization and Multilingual Content",
+      "Advanced",
+      "Plan translation, maintain terminology and support meaningful quality review across locales.",
+      "hub-article-human.html",
+      "Production and publishing",
+      "Noventra multilingual employee guidance",
+      [
+        [
+          "Designing for multilingual audiences",
+          "Locale needs matrix"
+        ],
+        [
+          "Internationalisation versus localization",
+          "Localization requirements"
+        ],
+        [
+          "Preparing source content for translation",
+          "Translation-ready source checklist"
+        ],
+        [
+          "Terminology glossaries and style guides",
+          "Bilingual glossary brief"
+        ],
+        [
+          "Managing placeholders and product strings",
+          "String context sheet"
+        ],
+        [
+          "Localising examples, dates and units",
+          "Locale adaptation log"
+        ],
+        [
+          "Working with translation workflows",
+          "Translation handoff"
+        ],
+        [
+          "Reviewing meaning and functional accuracy",
+          "In-context review checklist"
+        ],
+        [
+          "Handling localized interface constraints",
+          "Layout risk register"
+        ],
+        [
+          "Maintaining translated content after change",
+          "Translation update plan"
+        ]
+      ]
+    ],
+    [
+      "content-ai",
+      "AI-Assisted Content Creation and Editorial Verification",
+      "Advanced",
+      "Use generative tools responsibly, review accuracy and protect confidential material.",
+      "hub-article-ai-trust.html",
+      "Production and publishing",
+      "Noventra draft knowledge-article workflow",
+      [
+        [
+          "Choosing appropriate and inappropriate AI writing tasks",
+          "Use-case risk assessment"
+        ],
+        [
+          "Protecting confidential and personal information",
+          "Input safety checklist"
+        ],
+        [
+          "Writing grounded content instructions",
+          "Source-based drafting brief"
+        ],
+        [
+          "Separating source facts from generated suggestions",
+          "Source-to-claim trace"
+        ],
+        [
+          "Checking hallucinations and unsupported claims",
+          "Fact-check evidence sheet"
+        ],
+        [
+          "Reviewing tone, terminology and inclusivity",
+          "AI draft editorial review"
+        ],
+        [
+          "Avoiding copied or restricted source material",
+          "Rights and provenance checklist"
+        ],
+        [
+          "Working with human experts and approvers",
+          "Approval workflow"
+        ],
+        [
+          "Testing AI-assisted content with readers",
+          "Reader comprehension evaluation"
+        ],
+        [
+          "Monitoring quality and updating AI workflows",
+          "AI editorial quality dashboard"
+        ]
+      ]
+    ],
+    [
+      "content-publishing",
+      "Publishing Operations, CMS and Content Governance",
+      "Intermediate",
+      "Manage editorial workflow, approvals, content platforms and safe publication.",
+      "hub-framework-governance.html",
+      "Production and publishing",
+      "Noventra knowledge-article publishing workflow",
+      [
+        [
+          "Designing the editorial production workflow",
+          "Publishing process map"
+        ],
+        [
+          "Selecting content management capabilities",
+          "CMS requirements checklist"
+        ],
+        [
+          "Defining authors, reviewers and approvers",
+          "Publishing RACI"
+        ],
+        [
+          "Planning content stages and workflow states",
+          "Editorial state model"
+        ],
+        [
+          "Managing drafts, versions and rollback",
+          "Version and rollback plan"
+        ],
+        [
+          "Checking links, media and metadata",
+          "Pre-publication checklist"
+        ],
+        [
+          "Managing permissions and embargoes",
+          "Publication access matrix"
+        ],
+        [
+          "Publishing across channels safely",
+          "Channel release checklist"
+        ],
+        [
+          "Handling corrections and incident updates",
+          "Urgent correction protocol"
+        ],
+        [
+          "Retiring, archiving and redirecting content",
+          "Retirement and redirect plan"
+        ]
+      ]
+    ],
+    [
+      "content-metrics",
+      "Content Measurement, Optimization and Lifecycle",
+      "Advanced",
+      "Evaluate task success, findability and content health; prioritise evidence-based improvement.",
+      "hub-framework-maturity.html",
+      "Measurement and improvement",
+      "Noventra knowledge-centre quality improvement cycle",
+      [
+        [
+          "Defining content outcomes and baselines",
+          "Outcome scorecard"
+        ],
+        [
+          "Measuring content findability and task success",
+          "Findability test"
+        ],
+        [
+          "Interpreting search queries and zero-results",
+          "Search gap analysis"
+        ],
+        [
+          "Gathering qualitative feedback responsibly",
+          "Feedback interview guide"
+        ],
+        [
+          "Measuring accuracy, freshness and ownership",
+          "Content health dashboard"
+        ],
+        [
+          "Evaluating page behaviour without vanity metrics",
+          "Metric interpretation memo"
+        ],
+        [
+          "Running safe content experiments",
+          "Content experiment plan"
+        ],
+        [
+          "Identifying content debt and duplication",
+          "Content debt backlog"
+        ],
+        [
+          "Planning refresh and retirement cycles",
+          "Lifecycle review calendar"
+        ],
+        [
+          "Demonstrating value and planning improvements",
+          "Quarterly content improvement review"
+        ]
+      ]
+    ]
+  ]
+}
