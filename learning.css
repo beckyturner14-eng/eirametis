@@ -60,3 +60,17 @@
 #classroom #course-progress-bar::-webkit-progress-value{background:linear-gradient(90deg,#7865E8,#49C9E8);border-radius:99px;transition:width .25s ease}
 #classroom #course-progress-bar::-moz-progress-bar{background:#7865E8;border-radius:99px}
 #classroom #course-progress-count{font-size:12px;color:#414A65;line-height:1.45;margin:9px 0 0}
+
+/* Knowledge Management six-course learning pathway */
+.km-pathway-promo{display:flex;justify-content:space-between;align-items:center;gap:22px;flex-wrap:wrap;background:linear-gradient(115deg,#161a30,#322956);color:#eaf0ff;border-radius:16px;padding:24px clamp(22px,4vw,36px);margin:18px 0 28px}
+.km-pathway-promo>div{flex:1 1 330px;max-width:780px}
+.km-pathway-promo .eyebrow{font-size:11px;letter-spacing:.13em;color:#49C9E8;margin:0 0 6px}
+.km-pathway-promo h3{color:#eaf0ff;font-size:clamp(20px,2.4vw,27px);line-height:1.3;margin:6px 0 10px}
+.km-pathway-promo p:not(.eyebrow){font-size:14px;line-height:1.6;color:#d4def5;margin:0}
+.km-pathway-promo>a{display:inline-block;background:#49C9E8;border-radius:9px;color:#101322;font-weight:750;padding:13px 18px;text-decoration:none}
+.km-pathway-promo>a:focus-visible{outline:3px solid #fff;outline-offset:3px}
+#classroom .academy-video-syllabus{border:1px solid #d5d0ed;background:#f7f6fe;border-radius:12px;padding:13px 17px;margin:8px 0 20px;font-size:14px;color:#242239}
+#classroom .academy-video-syllabus summary{cursor:pointer;font-weight:700;color:#44339b}
+#classroom .academy-video-syllabus ol{padding-left:22px;margin:15px 0}
+#classroom .academy-video-syllabus li{margin:8px 0}
+#classroom .academy-video-syllabus a{color:#5140B0;font-weight:650}
