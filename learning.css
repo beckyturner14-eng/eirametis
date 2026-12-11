@@ -28,3 +28,22 @@
 #classroom .learning-actions{justify-content:space-between;margin-top:22px}
 @media(min-width:1050px){#classroom .learning-layout{grid-template-columns:230px minmax(0,1fr)}}
 @media(max-width:760px){.academy-player-frame{min-height:290px}.academy-player-heading h2{font-size:24px}.academy-player-empty{padding-bottom:25px}.academy-play-icon{width:58px;height:58px;font-size:22px}.academy-player-empty p{font-size:13px}}
+
+/* Course player layout refinement: vertical lesson menu, no top scrollbar */
+#classroom .learning-layout{grid-template-columns:minmax(245px,275px) minmax(0,1fr);align-items:start;gap:26px}
+#classroom .academy-course-sidebar{min-width:0;padding:24px 18px;position:sticky;top:24px;align-self:start;border-radius:16px;box-shadow:0 6px 22px #1013220d}
+#classroom .academy-sidebar-eyebrow{font-size:11px;font-weight:800;letter-spacing:.13em;color:#6654bc;margin:0 0 8px}
+#classroom .academy-course-sidebar h2{font-size:clamp(20px,1.8vw,25px);line-height:1.2;letter-spacing:-.02em;margin:0 0 10px;overflow-wrap:normal}
+#classroom .academy-sidebar-head>p:not(.academy-sidebar-eyebrow){font-size:13px;line-height:1.5;color:#414A65;margin:0 0 20px}
+#classroom .lesson-nav{display:flex;flex-direction:column;flex-wrap:nowrap;overflow-x:visible;overflow-y:visible;gap:7px;padding:0;margin:0 0 20px}
+#classroom .lesson-nav button{flex:none;width:100%;max-width:100%;white-space:normal;overflow:visible;text-overflow:clip;display:block;font-size:13px;line-height:1.4;padding:11px 12px;border:1px solid #d5d0ed;background:#f5f6fc;color:#242239;border-radius:9px;min-height:44px}
+#classroom .lesson-nav button[aria-pressed=true]{background:#5140B0;color:#fff;border-color:#5140B0;font-weight:650}
+#classroom .lesson-nav button:focus-visible,#classroom .academy-sidebar-actions a:focus-visible{outline:3px solid #49C9E8;outline-offset:3px}
+#classroom .academy-sidebar-actions{display:flex;flex-direction:column;align-items:stretch;gap:10px;border-top:1px solid #e4e6f4;padding-top:18px}
+#classroom .academy-sidebar-actions button{width:100%;font-size:13px;text-align:center;padding:11px 12px}
+#classroom .academy-sidebar-actions a{font-size:13px;line-height:1.4;overflow-wrap:anywhere;padding:5px 2px;color:#5140B0}
+#classroom .academy-classroom-main{width:100%;min-width:0}
+#classroom .academy-video{margin-top:0}
+@media(min-width:1200px){#classroom .learning-layout{grid-template-columns:270px minmax(0,1fr);gap:30px}}
+@media(max-width:900px){#classroom .learning-layout{grid-template-columns:1fr;gap:18px}#classroom .academy-course-sidebar{position:static;padding:18px}#classroom .academy-sidebar-head>p:not(.academy-sidebar-eyebrow){margin-bottom:14px}#classroom .lesson-nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}#classroom .academy-sidebar-actions{display:flex;flex-direction:row;flex-wrap:wrap;gap:10px;align-items:center}#classroom .academy-sidebar-actions button{width:auto}#classroom .academy-sidebar-actions a{padding:9px 2px}}
+@media(max-width:440px){#classroom .lesson-nav{grid-template-columns:1fr}#classroom .academy-sidebar-actions{align-items:stretch;flex-direction:column}#classroom .academy-sidebar-actions button{width:100%}}
