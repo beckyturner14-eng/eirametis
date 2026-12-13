@@ -181,3 +181,5 @@
 #my-academy>button{min-height:44px;background:#5140B0;color:#fff;border:0;border-radius:8px;padding:10px 16px;margin:0 10px 12px 0;font:inherit;cursor:pointer}
 #my-academy button:focus-visible,#my-academy a:focus-visible{outline:3px solid #49C9E8;outline-offset:3px}
 #my-academy .academy-grid a{color:#5140B0;text-decoration:underline}
+
+.academy-assessment{display:grid;gap:16px}.academy-assessment fieldset{min-width:0;border:1px solid #dfe0ef;border-radius:8px;padding:14px}.academy-assessment legend{font-weight:700;max-width:100%}.academy-assessment label{display:flex;align-items:flex-start;gap:10px;padding:10px 0;cursor:pointer}.academy-assessment input{flex:none;margin-top:5px;accent-color:#5140b0}.academy-assessment button{min-height:44px}.academy-assessment :focus-visible{outline:3px solid #49c9e8;outline-offset:3px}
