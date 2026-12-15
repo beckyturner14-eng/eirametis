@@ -401,3 +401,10 @@
  #classroom #lesson .academy-textbook-figure{padding:16px 14px}
  #classroom #lesson .academy-figure-item{flex-basis:135px}
 }
+
+/* Consistent textbook section hierarchy across courses. */
+#classroom #lesson .academy-reading-section h3{max-width:65ch}
+#classroom #lesson .academy-reading-section:has(>h3:first-child) > p + p{margin-top:13px!important}
+#classroom #lesson .academy-reading-activity{background:#f7f8fe;border-color:#e0e3f2}
+#classroom #lesson .academy-reading-activity>p{font-size:1.04rem;line-height:1.75}
+#classroom #lesson .academy-reading-section:has(>h3:first-child) > p{max-width:68ch}
