@@ -10,3 +10,10 @@ body>header.eirametis-site-header .v4-brand>span{display:flex;flex-direction:col
 body>header.eirametis-site-header .v4-brand small{display:block;letter-spacing:.12em;font-size:9px;font-weight:600;line-height:1.6;color:#49C9E8;text-transform:uppercase}
 body>header.eirametis-site-header .v4-brand:hover,body>header.eirametis-site-header .v4-brand:focus-visible{color:#EAF0FF}
 @media(max-width:540px){body>header.eirametis-site-header .v4-brand{gap:9px;font-size:19px}body>header.eirametis-site-header .v4-brand img{width:38px;height:38px;flex-basis:38px}body>header.eirametis-site-header .v4-brand small{font-size:8px;letter-spacing:.07em}}
+
+/* Refined option 2 woven brand: editorial wordmark and compact icon. */
+body>header.eirametis-site-header .v4-brand{gap:10px;font-family:Georgia,"Times New Roman",serif;font-size:clamp(20px,1.9vw,26px);font-weight:500;letter-spacing:-.035em}
+body>header.eirametis-site-header .v4-brand img{width:46px;height:46px;flex-basis:46px}
+body>header.eirametis-site-header .v4-brand>span{letter-spacing:-.035em}
+body>header.eirametis-site-header .v4-brand small{margin-top:2px;color:#b5a8f4;font-family:Georgia,"Times New Roman",serif;font-size:10px;line-height:1.35;font-style:italic;letter-spacing:.015em;font-weight:400;text-transform:none}
+@media(max-width:540px){body>header.eirametis-site-header .v4-brand{font-size:21px}body>header.eirametis-site-header .v4-brand img{width:40px;height:40px;flex-basis:40px}body>header.eirametis-site-header .v4-brand small{font-size:9px;letter-spacing:0}}
