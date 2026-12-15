@@ -110,3 +110,13 @@
 
 /* Article-card previews sourced from the actual article body. */
 .hub-result-list article .hub-article-excerpt{margin:12px 0 0;color:#414A65;line-height:1.55;font-size:.95rem;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;line-clamp:3;overflow:hidden}
+
+/* Related article links within inline and standalone knowledge articles. */
+.hub-related{padding:18px 0 4px!important;margin:24px 0 18px;border-top:1px solid #e1def1;background:transparent!important;color:#101322;scroll-margin-top:0}
+.hub-related h3{margin:0 0 12px!important;font-size:1.08rem;line-height:1.35}
+.hub-related ul{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:10px}
+.hub-related li{margin:0!important;padding:0!important}
+.hub-related li a{display:block;color:#5140B0;background:#f6f4ff;border:1px solid #e0dcf2;border-radius:9px;padding:12px 14px;text-decoration:none;font-size:.95rem;line-height:1.45;font-weight:600;transition:background .15s ease,border-color .15s ease}
+.hub-related li a:hover{background:#eeebff;border-color:#aaa0df;text-decoration:underline;text-underline-offset:3px}
+.hub-related li a:focus-visible{outline:3px solid #49C9E8;outline-offset:2px}
+@media(prefers-reduced-motion:reduce){.hub-related li a{transition:none}}
