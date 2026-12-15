@@ -32,7 +32,7 @@
 .hub-chat-launcher{border:0;border-radius:999px;background:#5140B0;color:#fff;box-shadow:0 6px 24px #10132240;padding:14px 20px;font-family:inherit;font-weight:600;font-size:1rem;cursor:pointer}
 .hub-chat-launcher:hover,.hub-chat-form button:hover{background:#3e308e}
 .hub-chat-launcher span{margin-right:6px;color:#49C9E8}
-.hub-chat-panel{position:absolute;bottom:calc(100% + 12px);right:0;width:min(520px,calc(100vw - 28px));height:calc(100dvh - 108px);display:flex;flex-direction:column;background:#fff;border:1px solid #7865E866;border-radius:16px;box-shadow:0 12px 40px #10132245;overflow:hidden}
+.hub-chat-panel{padding:0!important;box-sizing:border-box;min-width:0;max-width:calc(100vw - 24px);margin:0;position:absolute;bottom:calc(100% + 12px);right:0;width:min(520px,calc(100vw - 28px));height:calc(100dvh - 108px);display:flex;flex-direction:column;background:#fff;border:1px solid #7865E866;border-radius:16px;box-shadow:0 12px 40px #10132245;overflow:hidden}
 .hub-chat-panel[hidden]{display:none!important}
 .hub-chat-heading{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 16px;background:#101322;color:#fff}
 .hub-chat-heading strong,.hub-chat-heading small{display:block}
