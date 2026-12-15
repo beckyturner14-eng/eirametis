@@ -408,3 +408,6 @@
 #classroom #lesson .academy-reading-activity{background:#f7f8fe;border-color:#e0e3f2}
 #classroom #lesson .academy-reading-activity>p{font-size:1.04rem;line-height:1.75}
 #classroom #lesson .academy-reading-section:has(>h3:first-child) > p{max-width:68ch}
+
+/* Unobtrusive editorial status for protected draft chapters. */
+#classroom #lesson .academy-reading-header .academy-lesson-draft-note{margin:10px 0 0;color:#6b637e;font-size:.73rem;font-weight:600;line-height:1.5}
