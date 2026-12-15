@@ -92,3 +92,9 @@
 .about-refresh .about-name-story .about-model-outcome strong{font-size:clamp(1.5rem,2.5vw,2rem);letter-spacing:-.035em;color:#fff}
 .about-refresh .about-name-story .about-model-outcome p{margin:9px 0 0;color:#aeb8d3;font-size:.83rem;line-height:1.6}
 @media(max-width:450px){.about-refresh .about-name-piece{padding:14px 10px}.about-refresh .about-name-equation{gap:6px;grid-template-columns:minmax(0,1fr) 18px minmax(0,1fr)}.about-refresh .about-name-piece>span{font-size:.51rem}}
+
+/* Mythological name origins within the About hero. */
+.about-refresh .about-name-piece>p{margin:11px 0 0;color:#bbc4dc;font-size:.78rem;line-height:1.55}
+.about-refresh .about-name-piece>p em{color:#e0d9ff;font-style:normal;font-weight:700}
+.about-refresh .about-name-equation{align-items:stretch}
+.about-refresh .about-name-plus{align-self:center}
