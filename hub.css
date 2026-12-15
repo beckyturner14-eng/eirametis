@@ -235,3 +235,6 @@
 .hub-sidebar .hub-error-filter{gap:7px}
 .hub-sidebar .hub-error-filter input[type="search"]{padding:8px 10px}
 @media(max-width:760px){.hub-sidebar .hub-filter-options:not(.hub-region-tree){grid-template-columns:1fr!important}.hub-sidebar .hub-region-countries{display:none!important}.hub-sidebar .hub-region-branch:has(> .facet input:checked)>.hub-region-countries{display:flex!important}}
+
+/* Error reference cards now show only the error code and message. */
+.hub-error-reference p{margin:0!important}
