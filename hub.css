@@ -134,3 +134,15 @@
 
 /* Single-line team-specific internal guidance heading. */
 .hub-internal h3.hub-internal-heading{display:block;margin:0!important;font-size:1.08rem;line-height:1.4;font-weight:700;color:#342579;letter-spacing:0}
+
+/* Keep internal Customer Service guidance visually distinct in the demo chatbot. */
+.hub-chat-assistant>div{min-width:0}
+.hub-chat-assistant>div>strong{display:block;color:#101322;font-size:1rem;line-height:1.35;margin-bottom:8px}
+.hub-chat-assistant>div>p{margin:8px 0;white-space:normal;line-height:1.55}
+.hub-chat-internal{box-sizing:border-box;width:100%;margin:16px 0 12px;padding:14px 15px!important;border:1px solid #c8c0eb;border-left:4px solid #5140B0;border-radius:10px;background:#f1f0fc;color:#101322;white-space:normal}
+.hub-chat-internal h3{margin:0 0 6px!important;padding:0;color:#342579;font-size:.95rem;line-height:1.4;font-weight:700}
+.hub-chat-internal .hub-chat-internal-note{margin:0 0 10px!important;font-size:.76rem;line-height:1.45;color:#414A65}
+.hub-chat-internal ol{margin:0!important;padding:0 0 0 20px!important;white-space:normal;line-height:1.55}
+.hub-chat-internal li{margin:0 0 8px!important;padding:0;overflow-wrap:anywhere}
+.hub-chat-internal li:last-child{margin-bottom:0!important}
+.hub-chat-internal+ a{margin-top:12px}
