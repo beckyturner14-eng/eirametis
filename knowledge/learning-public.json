@@ -30,6 +30,14 @@
             "text": "Begin with a real decision or task. Name the user, the moment of need, the risk of a wrong answer and the evidence of successful performance."
           },
           {
+            "heading": "Deeper understanding",
+            "text": "Capability means that people can use the right knowledge at the moment of need. A library of documents is an input, not a result. Compare two measures: how many articles were published, and how often employees complete the intended task safely and correctly. The second measure is closer to the business outcome. A useful knowledge initiative therefore begins by observing the work, defining what good performance looks like and identifying where guidance, coaching or system changes would help."
+          },
+          {
+            "heading": "Apply the idea",
+            "text": "At Noventra, a support adviser has several password-reset instructions but cannot tell which one is approved. A sensible intervention is to assign an owner, remove obsolete alternatives, test the approved instructions with advisers and track successful first-time resolution. The result should be evaluated by task performance and user confidence, not by the number of pages added."
+          },
+          {
             "heading": "Noventra example",
             "text": "At fictional Noventra Technologies, a new support adviser can find the correct password-reset procedure and use it without escalating every routine query."
           },
@@ -38,7 +46,7 @@
             "text": "Do not assume more articles means better KM. Quality and use matter more than volume."
           }
         ],
-        "estimatedMinutes": 16,
+        "estimatedMinutes": 24,
         "prerequisites": "No prior specialist knowledge is required.",
         "workedExample": "Noventra believes a new knowledge portal will solve onboarding delays. A task study finds the real issue is conflicting versions of the access procedure.",
         "reflectionPrompt": "Reframe a technology request as a capability and task-success objective.",
@@ -72,6 +80,14 @@
             "text": "Activate delivers knowledge where it is needed; Govern assigns ownership and quality controls; Optimise uses evidence and feedback to improve. Governance is relevant throughout, and teams may revisit earlier stages."
           },
           {
+            "heading": "Deeper understanding",
+            "text": "The seven stages answer different questions. Discover asks what users struggle with; Strategise identifies priorities; Architect determines how knowledge is structured; Develop produces and validates it; Activate makes it usable; Govern keeps it trustworthy; and Optimise examines evidence for improvements. These activities can overlap. A changed policy may trigger new discovery even when an article has already been published."
+          },
+          {
+            "heading": "Apply the idea",
+            "text": "Imagine a service-desk guide that passes editorial review but produces repeated failed searches. The team should not only rewrite a sentence. It should inspect search terms and user tasks, review metadata and navigation, test a revised article, then monitor whether staff find and apply it successfully. Record what changed and who approved it."
+          },
+          {
             "heading": "Noventra example",
             "text": "Noventra spots failed searches after launching an article, revisits discovery and architecture, and then updates the guidance."
           },
@@ -80,7 +96,7 @@
             "text": "The lifecycle is a decision aid, not a rigid waterfall or a substitute for user research."
           }
         ],
-        "estimatedMinutes": 19,
+        "estimatedMinutes": 24,
         "prerequisites": "Complete or review the preceding lesson; return to its example if you need context.",
         "workedExample": "A draft onboarding guide moves from discovery through architecture, development, activation, governance and improvement, with feedback triggering earlier stages again.",
         "reflectionPrompt": "Map a knowledge asset through the organisation's seven-stage lifecycle.",
@@ -114,6 +130,14 @@
             "text": "Assign explicit responsibility, review triggers and escalation routes. Record who approves changes and when an article should be revised after system or policy changes."
           },
           {
+            "heading": "Deeper understanding",
+            "text": "Ownership combines accountability, authority and an operating routine. The accountable owner decides whether guidance is still valid, but may depend on technical experts for accuracy, writers for clarity and frontline users for usability feedback. Specify who can approve publication, who responds to reported errors and which system or policy changes trigger a review. Without these decision rights, a named owner alone does little to prevent outdated instructions."
+          },
+          {
+            "heading": "Apply the idea",
+            "text": "For an account recovery article, a service-desk specialist can draft the procedure, security can validate the safeguards and a service owner can approve publication. Ask who is responsible if a recovery method changes tomorrow. The answer should identify a person or role, a review route and a way to remove the obsolete instructions."
+          },
+          {
             "heading": "Noventra example",
             "text": "At Noventra, IT security approves the account-recovery procedure while the service desk tests whether ordinary employees understand the steps."
           },
@@ -122,7 +146,7 @@
             "text": "Ownership must be meaningful: a name without time, authority or review routines is insufficient."
           }
         ],
-        "estimatedMinutes": 22,
+        "estimatedMinutes": 24,
         "prerequisites": "Complete or review the preceding lesson; return to its example if you need context.",
         "workedExample": "A support team can author account recovery guidance, but IT security approves the security-sensitive steps and the service manager controls publishing.",
         "reflectionPrompt": "Draft accountable, responsible and consulted roles for the knowledge article.",
@@ -156,6 +180,14 @@
             "text": "Turn evidence into a focused objective, priority order and baseline. Consider frequency, user impact and risk. Define what you will not tackle in the first phase."
           },
           {
+            "heading": "Deeper understanding",
+            "text": "Discovery is evidence gathering before solution design. Observe real tasks, interview representative users, analyse failed searches and review existing knowledge for contradictions. Separate what people say they need from what their work reveals. A strategy converts those observations into a small number of measurable outcomes, such as faster onboarding or fewer avoidable escalations, with a named sponsor and clear scope."
+          },
+          {
+            "heading": "Apply the idea",
+            "text": "A team asks for a new knowledge portal because advisers are slow to resolve access issues. Watch several advisers complete the task. If the delay is caused by conflicting policies and unclear approvals, improving ownership and the decision pathway may deliver more value than replacing the portal. Write the baseline and the expected change before launching a pilot."
+          },
+          {
             "heading": "Noventra example",
             "text": "Noventra prioritises access requests for its new application because they affect most new users during launch week."
           },
@@ -164,7 +196,7 @@
             "text": "Avoid choosing a platform or promising organisation-wide content migration before the underlying need is understood."
           }
         ],
-        "estimatedMinutes": 16,
+        "estimatedMinutes": 24,
         "prerequisites": "Complete or review the preceding lesson; return to its example if you need context.",
         "workedExample": "Noventra has multiple knowledge problems. Interviews and support data show onboarding access guidance affects many users and offers a bounded first improvement.",
         "reflectionPrompt": "Write a short discovery and prioritisation brief.",
@@ -198,6 +230,14 @@
             "text": "Develop articles for user tasks. Provide prerequisites, numbered actions, expected results, exceptions and escalation. Validate accuracy with experts and clarity with representative users."
           },
           {
+            "heading": "Deeper understanding",
+            "text": "Information architecture gives knowledge a predictable structure: article types, meaningful titles, controlled vocabulary, metadata and connections between related subjects. Content development then turns approved expertise into task-focused guidance. A useful procedure tells the reader when it applies, what is needed, which steps to follow, how to check the outcome and when to stop or escalate. Structure should follow user needs rather than departmental filing habits."
+          },
+          {
+            "heading": "Apply the idea",
+            "text": "Compare two access articles: one titled General information and another titled Request access to a business application. The second is easier to recognise during a task. Add an owner, audience, region and review trigger; test it using common search terms and ask a new employee to follow it without expert prompting."
+          },
+          {
             "heading": "Noventra example",
             "text": "Noventra uses separate article templates for 'request access' and 'fix an access problem', both tagged with the relevant application."
           },
@@ -206,7 +246,7 @@
             "text": "A large manual with poor headings and no task structure may be technically complete but hard to reuse."
           }
         ],
-        "estimatedMinutes": 19,
+        "estimatedMinutes": 24,
         "prerequisites": "Complete or review the preceding lesson; return to its example if you need context.",
         "workedExample": "Staff call the same issue 'account lockout', 'cannot sign in' and 'credential blocked'. Noventra structures the article to work across user language and approved definitions.",
         "reflectionPrompt": "Sketch an article template, navigation terms and metadata.",
@@ -240,6 +280,14 @@
             "text": "Pilot the material with real learners. Ask users to complete a task using only the guidance. Provide a feedback route and respect role-based access controls."
           },
           {
+            "heading": "Deeper understanding",
+            "text": "Publishing is not the same as adoption. Guidance must appear where a person is already working, whether that is the service desk, onboarding process or approved workflow. Announce important changes, explain what employees should do differently and give people a way to report problems. Early users may need demonstrations and coaching even when the article is clear."
+          },
+          {
+            "heading": "Apply the idea",
+            "text": "Suppose Noventra publishes a revised incident handover checklist. First test it with the receiving team, make it available from the handover process and brief team leads on changes. During the first month, watch for missed items and requests for clarification. Adjust the checklist when evidence shows that staff cannot apply it reliably."
+          },
+          {
             "heading": "Noventra example",
             "text": "Noventra places help links inside the new application and trains key users to identify unclear steps."
           },
@@ -248,7 +296,7 @@
             "text": "Publishing a page is an output; successful use and improved performance are outcomes."
           }
         ],
-        "estimatedMinutes": 22,
+        "estimatedMinutes": 24,
         "prerequisites": "Complete or review the preceding lesson; return to its example if you need context.",
         "workedExample": "Noventra publishes better guidance, but agents keep using old saved copies. An activation plan adds in-workflow links, short demos and feedback.",
         "reflectionPrompt": "Build a staged launch and adoption plan.",
@@ -282,6 +330,14 @@
             "text": "Compare like-for-like tasks after rollout and combine numbers with feedback. Establish an owner and review cadence; investigate search failures and content that is out of date."
           },
           {
+            "heading": "Deeper understanding",
+            "text": "Measurement begins with a specific question. If the goal is faster access to correct guidance, define a representative set of tasks, measure current completion time and success, and repeat the same test after changes. Search volume, page views or article counts may help diagnose usage, but they do not prove that employees solved a problem. Interpret results alongside content quality, user feedback and changing workload."
+          },
+          {
+            "heading": "Apply the idea",
+            "text": "A service desk reports more article views and claims success. Check whether escalations, errors and task times have actually improved. Compare equivalent cases over a sensible period, note any staffing or policy changes, and use the findings to prioritise the next content review. Avoid presenting a single metric as proof of impact."
+          },
+          {
             "heading": "Noventra example",
             "text": "Noventra checks monthly whether employees complete three critical application tasks unaided and records reasons when they cannot."
           },
@@ -290,7 +346,7 @@
             "text": "Metrics need interpretation: an increase in page views may reflect adoption, confusion or a new problem."
           }
         ],
-        "estimatedMinutes": 16,
+        "estimatedMinutes": 24,
         "prerequisites": "Complete or review the preceding lesson; return to its example if you need context.",
         "workedExample": "A knowledge dashboard shows page views growing, but help desk task success remains flat. Noventra runs a practical task test before declaring success.",
         "reflectionPrompt": "Propose a balanced knowledge improvement scorecard.",
@@ -315,6 +371,14 @@
             "text": "Define expectations for accuracy, clarity, findability, currency and audience fit, then test them with real user tasks."
           },
           {
+            "heading": "Deeper understanding",
+            "text": "Governance creates a repeatable route from proposal to approved, usable guidance. Distinguish the contributor who provides information, the reviewer who verifies it, the owner who remains accountable and the publisher who makes it available. Quality checks should cover accuracy, actionability, audience, accessibility, permissions and review dates. High-risk instructions may require additional approvals and shorter review cycles."
+          },
+          {
+            "heading": "Apply the idea",
+            "text": "A security procedure becomes inaccurate after an authentication change. The owner should assess impact, obtain expert verification, approve the corrected instructions and make the former version unavailable through ordinary search. Keep an audit trail that explains what changed and when the next review is due."
+          },
+          {
             "heading": "Access and risk",
             "text": "Apply relevant confidentiality and access controls. Ensure sensitive knowledge is available only through authorised channels."
           },
@@ -332,7 +396,7 @@
         ],
         "correct": 0,
         "feedback": "Ownership, controlled updates and review processes sustain reliable guidance.",
-        "estimatedMinutes": 19,
+        "estimatedMinutes": 24,
         "prerequisites": "Complete or review the preceding lesson; return to its example if you need context.",
         "workedExample": "A runbook has no named reviewer after a product release; users discover its screenshots no longer match their environment. The governance process needs a triggered review.",
         "reflectionPrompt": "Write a governance check for a changed procedure.",
@@ -357,6 +421,14 @@
             "text": "Link content updates to service changes, incident reviews, staff onboarding, improvement requests and product releases."
           },
           {
+            "heading": "Deeper understanding",
+            "text": "An operating model explains how knowledge work continues after launch. It allocates time for maintenance, establishes intake and prioritisation routines, defines escalation paths and connects review work to organisational change. Roles should remain workable during staff absence or handover. Regular review meetings are only useful when they lead to recorded decisions and clear actions."
+          },
+          {
+            "heading": "Apply the idea",
+            "text": "Imagine a pilot knowledge base that depends on one enthusiastic editor. To make it sustainable, assign domain owners, define review triggers, provide backup coverage and add quality checks to normal service processes. Test the model by asking how a policy change would be discovered, approved, communicated and measured without relying on that one editor."
+          },
+          {
             "heading": "Resources and handover",
             "text": "Provide time, training, tooling and succession arrangements; do not rely indefinitely on one enthusiastic contributor."
           },
@@ -374,7 +446,7 @@
         ],
         "correct": 1,
         "feedback": "Sustained KM requires accountable routines embedded in everyday operations.",
-        "estimatedMinutes": 22,
+        "estimatedMinutes": 24,
         "prerequisites": "Complete or review the preceding lesson; return to its example if you need context.",
         "workedExample": "A team delivers a successful KM pilot, then the content owner moves roles. Without defined handover and operating cadence, the service begins to drift.",
         "reflectionPrompt": "Prepare a monthly operating review with decisions and owners.",
@@ -418,6 +490,14 @@
             "text": "The important distinction is between possessing information and enabling action. A knowledge base is one tool. A well-managed practice also needs people, ownership, processes and feedback."
           },
           {
+            "heading": "Deeper understanding",
+            "text": "The purpose of knowledge management is to make useful knowledge available and applicable when work requires it. This includes both documented material and opportunities for people to learn from each other. Begin with a performance gap: what work is difficult, where do employees hesitate and what happens when the wrong decision is made? The goal should be expressed as a better task or service outcome rather than simply a larger repository."
+          },
+          {
+            "heading": "Apply the idea",
+            "text": "If advisers repeat the same account questions, analyse the cause before writing more articles. They may lack reliable guidance, confidence in an existing answer or clear authority to act. Choose an intervention suited to the gap, then test whether people can answer correctly and escalate exceptional cases appropriately."
+          },
+          {
             "heading": "Noventra example",
             "text": "Noventra receives recurring access questions, but the useful outcome is not publishing an article: it is enabling employees to resolve approved tasks safely."
           },
@@ -426,7 +506,7 @@
             "text": "Do not treat KM as software procurement or a project to capture every document."
           }
         ],
-        "estimatedMinutes": 16,
+        "estimatedMinutes": 24,
         "prerequisites": "No prior specialist knowledge is required.",
         "workedExample": "A new help centre has hundreds of articles but still produces repeated calls. Noventra reframes success from the number of pages published to the number of tasks completed safely.",
         "reflectionPrompt": "State a task-level business problem rather than a technology purchase request.",
@@ -460,6 +540,14 @@
             "text": "Test each dimension separately: can users interpret the guidance, is there an accountable review process, and does the system surface the right content? A weakness in any one can undermine the others."
           },
           {
+            "heading": "Deeper understanding",
+            "text": "People contribute experience, judgement and feedback; processes define responsibility and review; technology supports capture, discovery and access. Weakness in any one of these areas can undermine the others. A powerful search engine cannot decide which of two conflicting policies is approved. Equally, a trusted article may go unused if employees cannot find it in their workflow."
+          },
+          {
+            "heading": "Apply the idea",
+            "text": "Draw three columns headed People, Process and Technology for a routine support task. Note who knows the answer, how it is approved and where a colleague encounters it. Identify one gap in each column, then decide which change would improve safe task completion most. Avoid treating every gap as a software requirement."
+          },
+          {
             "heading": "Noventra example",
             "text": "Noventra's search can locate the reset article, but only a knowledgeable owner can ensure it matches the current security process."
           },
@@ -468,7 +556,7 @@
             "text": "More advanced technology does not compensate for inaccurate guidance."
           }
         ],
-        "estimatedMinutes": 19,
+        "estimatedMinutes": 24,
         "prerequisites": "Complete or review the preceding lesson; return to its example if you need context.",
         "workedExample": "A good search interface links to an access article. The service owner must still approve its content and the team must build review into the release process.",
         "reflectionPrompt": "Draw three connected interventions: people, process and technology.",
@@ -502,6 +590,14 @@
             "text": "Look for breaks in the journey. An answer may be accurate but labelled with words nobody searches; people may apply it but have no way to report errors. Repair the bottleneck, not just the visible symptom."
           },
           {
+            "heading": "Deeper understanding",
+            "text": "Knowledge flow describes the journey from an observation or expert contribution to something another person can trust and apply. A contribution may be captured but not reviewed, approved but not discoverable, or read but not understood. Feedback closes the loop by revealing new questions and errors. The critical question is not only where knowledge is stored but where the flow breaks down."
+          },
+          {
+            "heading": "Apply the idea",
+            "text": "Trace a frequently repeated support question. Who first notices it? Who records a candidate answer? Who validates and publishes the guidance? How does the next adviser find it, and how can that adviser report a mistake? Mark any hand-off with no clear owner and propose a practical improvement."
+          },
+          {
             "heading": "Noventra example",
             "text": "Noventra tracks unsuccessful searches such as 'cannot get into account' and links them to the approved account-recovery guidance."
           },
@@ -510,7 +606,7 @@
             "text": "Do not remove necessary validation steps merely to increase publishing speed."
           }
         ],
-        "estimatedMinutes": 22,
+        "estimatedMinutes": 24,
         "prerequisites": "Complete or review the preceding lesson; return to its example if you need context.",
         "workedExample": "An incident is resolved in a private chat, but the next shift cannot find the explanation. The knowledge flow breaks between problem-solving and reusable guidance.",
         "reflectionPrompt": "Map the lifecycle of the answer across roles and systems.",
@@ -544,6 +640,14 @@
             "text": "Choose a starting measure, a time period and a comparison method. Use task completion, time to approved answer, avoidable rework and staff feedback; look for unintended consequences."
           },
           {
+            "heading": "Deeper understanding",
+            "text": "Benefits should be defined before measurement starts. Possible outcomes include faster completion of routine tasks, fewer avoidable mistakes, improved consistency and quicker onboarding. Choose indicators that reflect those outcomes and combine them with user observation. For example, an increase in article views could mean improved discovery or simply more incidents; the metric needs context."
+          },
+          {
+            "heading": "Apply the idea",
+            "text": "Select five representative onboarding questions and record how often employees find the correct approved answer without help. After revising guidance, repeat the exercise with comparable users and tasks. Report both successes and remaining points of confusion, and avoid claiming that a short-term improvement proves permanent impact."
+          },
+          {
             "heading": "Noventra example",
             "text": "Noventra compares the proportion of password requests solved safely without repeat contact before and after the improved guidance."
           },
@@ -552,7 +656,7 @@
             "text": "A single metric cannot prove causation and a high page count is not evidence of impact."
           }
         ],
-        "estimatedMinutes": 16,
+        "estimatedMinutes": 24,
         "prerequisites": "Complete or review the preceding lesson; return to its example if you need context.",
         "workedExample": "Search clicks rise after a new knowledge portal launches, yet repeat support contacts do not fall. Usage alone cannot establish task-level improvement.",
         "reflectionPrompt": "Propose a baseline and two outcome measures that test work performance.",
@@ -586,6 +690,14 @@
             "text": "Choose the transfer method to fit the form of knowledge. Write stable repeatable steps; use shadowing, peer coaching, demonstrations and reflection to share judgement. Encourage people to explain why an exception occurs."
           },
           {
+            "heading": "Deeper understanding",
+            "text": "Explicit knowledge is available in records such as procedures and diagrams. Tacit knowledge includes learned judgement, pattern recognition and practical skill. Documentation can preserve steps and decision criteria, but not every nuance of experience. Organisations therefore need both maintainable guidance and methods such as mentoring, demonstrations and reflection to transfer capability."
+          },
+          {
+            "heading": "Apply the idea",
+            "text": "Ask a skilled support adviser to demonstrate how they recognise an unusual access incident. Record the observable decision points and verified escalation conditions, then test the draft guidance with a less experienced colleague. Keep expert coaching for situations that cannot safely be reduced to a fixed checklist."
+          },
+          {
             "heading": "Noventra example",
             "text": "A Noventra support specialist documents the approved steps, then mentors new colleagues on recognising unusual cases that require escalation."
           },
@@ -594,7 +706,7 @@
             "text": "Not every form of tacit expertise can be fully documented or converted into a simple rule."
           }
         ],
-        "estimatedMinutes": 19,
+        "estimatedMinutes": 24,
         "prerequisites": "Complete or review the preceding lesson; return to its example if you need context.",
         "workedExample": "A support specialist follows a formal recovery procedure while watching for signs of an account compromise. The checklist and situational judgement need different learning approaches.",
         "reflectionPrompt": "Design a blended knowledge-transfer approach for one tricky case.",
@@ -628,6 +740,14 @@
             "text": "The team confirms the authorised security process, creates a clear task-based article, assigns an owner, publishes the guidance in an accessible knowledge base and collects user feedback. This is a managed knowledge flow rather than a one-off upload."
           },
           {
+            "heading": "Deeper understanding",
+            "text": "A case study should distinguish symptoms, causes, intervention and outcome. At fictional Noventra, repeated access questions are the symptom; inconsistent procedures, poor search labels or limited practice may be the cause. The response might include consolidating approved guidance, revising metadata and coaching advisers. Success requires evidence that appropriate cases are now handled correctly, without bypassing security requirements."
+          },
+          {
+            "heading": "Apply the idea",
+            "text": "Create a short case brief with four headings: Current problem, Evidence, Proposed intervention and Measures of success. Include at least one alternative explanation for the problem. State which team approves the guidance and which cases must still be escalated."
+          },
+          {
             "heading": "Noventra example",
             "text": "A new employee searches for 'reset password', follows the article and reports a confusing step, which the owner corrects."
           },
@@ -636,7 +756,7 @@
             "text": "Never suggest bypassing identity verification or sharing credentials as a shortcut to faster support."
           }
         ],
-        "estimatedMinutes": 22,
+        "estimatedMinutes": 24,
         "prerequisites": "Complete or review the preceding lesson; return to its example if you need context.",
         "workedExample": "A new Noventra starter uses the account-recovery article but cannot interpret a conditional instruction. The issue is flagged to the owner rather than edited without permission.",
         "reflectionPrompt": "Review a help article from a specific user's perspective.",
@@ -670,6 +790,14 @@
             "text": "Choose an intervention small enough to test: update a guide, improve its structure, create a mentoring session or add a feedback path. Assign an owner and decide what success will look like before launch."
           },
           {
+            "heading": "Deeper understanding",
+            "text": "A useful first KM project has a bounded scope, a real audience, an accountable owner and a clear completion measure. Interview people who perform the task, observe where they lose time and review the current sources they trust. Turn findings into a small set of changes, then test them under realistic conditions. Record decisions and feedback so improvements can be repeated."
+          },
+          {
+            "heading": "Apply the idea",
+            "text": "Choose one recurring task and write a pilot brief: the user group, the correct outcome, known risks, current obstacles, an approved source of truth and a simple test of success. Make the next action small enough that a responsible team could complete and review it."
+          },
+          {
             "heading": "Noventra example",
             "text": "For Noventra's new starters, a pilot might test a revised account-help article with five employees and compare successful completion against the baseline."
           },
@@ -678,7 +806,7 @@
             "text": "Begin with a manageable problem and iterate rather than launching a broad, unsupported content transformation."
           }
         ],
-        "estimatedMinutes": 16,
+        "estimatedMinutes": 24,
         "prerequisites": "Complete or review the preceding lesson; return to its example if you need context.",
         "workedExample": "Noventra pilots a revised article with five employees before making it the default. The project includes a known problem, training, a baseline and a decision date.",
         "reflectionPrompt": "Write a concise action proposal for one user task.",
@@ -703,6 +831,14 @@
             "text": "Provide a clear title, audience, prerequisites, steps, exceptions, escalation route and expected result, as appropriate."
           },
           {
+            "heading": "Deeper understanding",
+            "text": "Trust depends on more than writing style. Readers need to know whether an answer is suitable for their task, who approved it, what conditions apply and how current it is. Consistent titles, article types and metadata help discovery; clear steps and checkpoints help application. Feedback and ownership are essential because guidance can become inaccurate after systems or rules change."
+          },
+          {
+            "heading": "Apply the idea",
+            "text": "Take a procedure with a vague title and no owner. Rewrite its title around the user's task, add applicability and escalation conditions, and identify the authorising owner. Ask a new user to locate the instruction and complete a safe, representative task; record where they hesitate."
+          },
+          {
             "heading": "Build trust",
             "text": "Use named owners, review triggers, approved sources and accessible ways to flag outdated or confusing information."
           },
@@ -720,7 +856,7 @@
         ],
         "correct": 1,
         "feedback": "Task success and correct application are more meaningful than content volume or decoration.",
-        "estimatedMinutes": 19,
+        "estimatedMinutes": 24,
         "prerequisites": "Complete or review the preceding lesson; return to its example if you need context.",
         "workedExample": "A user searches 'cannot sign in' but the only article is titled 'credential remediation procedure'. Noventra improves language and adds an escalation step for suspicious cases.",
         "reflectionPrompt": "Create a task-based knowledge article structure and test findability.",
@@ -745,6 +881,14 @@
             "text": "Select one workflow and user group, establish an outcome baseline and ensure the necessary experts can validate the knowledge."
           },
           {
+            "heading": "Deeper understanding",
+            "text": "A pilot establishes whether an approach works for a selected use case; an operating practice makes its benefits repeatable. Before expanding, check the quality of the evidence, whether owners can maintain the content and whether the organisation can support new users. Expansion may require additional review capacity, governance rules and local adaptations. A pilot that succeeds only through extraordinary effort may not scale."
+          },
+          {
+            "heading": "Apply the idea",
+            "text": "Review a hypothetical pilot that reduced time to find an approved answer. Ask whether the benefit was measured consistently, whether the article is still current and whether another team could adopt it without the original pilot group. Write a go, revise or stop recommendation with the main reason."
+          },
+          {
             "heading": "Support adoption",
             "text": "Demonstrate the revised process, invite feedback, provide job aids and maintain an escalation route."
           },
@@ -762,7 +906,7 @@
         ],
         "correct": 1,
         "feedback": "A bounded, measurable business need helps the pilot demonstrate practical value.",
-        "estimatedMinutes": 22,
+        "estimatedMinutes": 24,
         "prerequisites": "Complete or review the preceding lesson; return to its example if you need context.",
         "workedExample": "A pilot produces fewer repeated queries for a selected service task, but one access exception remains confusing. Noventra records it as an open risk before scaling.",
         "reflectionPrompt": "Create a 30-day pilot review with evidence and action owners.",
@@ -876,6 +1020,14 @@
             "text": "Identify one repeatable step that should be documented and one judgement that requires practical coaching. Choose a method for each and explain how learners will demonstrate understanding."
           },
           {
+            "heading": "Deeper understanding",
+            "text": "Explicit and tacit knowledge are complementary rather than competing categories. A written checklist can make routine actions repeatable, while experience helps a practitioner interpret an unusual situation. Some tacit insights can be made more explicit through observation and explanation, but not all skill is captured by documentation. Learning therefore combines trustworthy reference material with guided practice and feedback."
+          },
+          {
+            "heading": "Apply the idea",
+            "text": "Picture a new employee following a troubleshooting guide. The guide identifies standard checks; a mentor explains why a symptom may indicate a different cause and when to escalate. Ask which parts should become reviewed instructions and which require demonstration or supervision."
+          },
+          {
             "heading": "Noventra example",
             "text": "Noventra documents an approved account recovery process, while experienced specialists coach new advisers on identifying unusual cases that require escalation."
           },
@@ -884,7 +1036,7 @@
             "text": "Do not treat every skill as something that can be captured completely in a document or assume personal experience is always accurate."
           }
         ],
-        "estimatedMinutes": 19,
+        "estimatedMinutes": 24,
         "prerequisites": "Complete or review the preceding lesson; return to its example if you need context.",
         "workedExample": "Two colleagues can follow the same approved step list, but only one recognises when a security exception requires escalation. The procedure is explicit; recognition of the unusual pattern has an experiential component.",
         "reflectionPrompt": "Pair a written procedure with coached practice covering an unusual case.",
@@ -922,6 +1074,14 @@
             "text": "Compare two procedures with different dates or operating environments. Identify which one applies to the current task and what further verification is needed."
           },
           {
+            "heading": "Deeper understanding",
+            "text": "Knowledge is useful only within suitable conditions. An answer may be accurate for one region, system version or user role and misleading elsewhere. Validation asks where the evidence came from, whether the source is authorised, how recent it is and what uncertainty remains. An experienced person's confidence is not a substitute for checking those conditions."
+          },
+          {
+            "heading": "Apply the idea",
+            "text": "Consider two access procedures for different countries. A colleague finds the first through search, but the article lacks a region label. Before using it, they should check scope, ownership and current policy. Add those details to the content and identify an escalation path when applicability remains uncertain."
+          },
+          {
             "heading": "Noventra example",
             "text": "An access procedure written for the previous application version must be reviewed before staff use it after a migration."
           },
@@ -930,7 +1090,7 @@
             "text": "Do not equate an answer's search ranking, confident tone or polished formatting with accuracy or authorisation."
           }
         ],
-        "estimatedMinutes": 22,
+        "estimatedMinutes": 24,
         "prerequisites": "Complete or review the preceding lesson; return to its example if you need context.",
         "workedExample": "Noventra finds a correct access guide from last year, but it refers to an application version that has since changed. The title alone does not establish current validity.",
         "reflectionPrompt": "Check audience, version, effective date, owner, evidence and escalation route.",
@@ -968,6 +1128,14 @@
             "text": "Map how a team handles an unfamiliar problem: who notices it, who has expertise, where approved guidance lives, how the answer is validated, and how others learn from the outcome."
           },
           {
+            "heading": "Deeper understanding",
+            "text": "An individual develops understanding through study and experience. A team develops collective knowledge when that understanding is shared, tested, combined with others' perspectives and embedded in routines or dependable records. Shared understanding can be stronger than a single person's memory, but it can also spread a mistaken assumption unless the team checks evidence and welcomes correction."
+          },
+          {
+            "heading": "Apply the idea",
+            "text": "Imagine that a long-serving colleague is leaving. Identify what the team might lose beyond files: relationships, decision criteria, exceptions and tacit troubleshooting skills. Plan a combination of shadowing, scenario practice, approved documentation and named owners so capability does not depend on one person."
+          },
+          {
             "heading": "Noventra example",
             "text": "After a specialist leaves, Noventra uses validated runbooks, peer learning, accessible expertise directories and incident reviews to maintain continuity."
           },
@@ -976,7 +1144,7 @@
             "text": "Do not assume publishing a repository automatically creates shared understanding or a culture in which people are comfortable asking questions."
           }
         ],
-        "estimatedMinutes": 16,
+        "estimatedMinutes": 24,
         "prerequisites": "Complete or review the preceding lesson; return to its example if you need context.",
         "workedExample": "A senior administrator leaves after years of being the only person who knows why a configuration was chosen. The team has documents but no decision history or trained deputy.",
         "reflectionPrompt": "Design a small team knowledge map and a handover plan.",
@@ -1005,6 +1173,14 @@
             "text": "The data–information–knowledge–wisdom model can support discussion, but real learning is not always linear; information and interpretation often evolve together."
           },
           {
+            "heading": "Deeper understanding",
+            "text": "A log entry records an observation; context explains where and when it occurred; knowledge helps interpret possible causes; judgement determines a responsible action under uncertainty. These activities interact, and the same record may support different conclusions in different circumstances. Avoid presenting the stages as a rigid ladder in which every observation automatically becomes correct knowledge."
+          },
+          {
+            "heading": "Apply the idea",
+            "text": "A failed login might indicate an incorrect credential, an expired account or a service issue. Before deciding, gather relevant evidence and check the approved procedure. Record which conclusions are supported, which remain hypotheses and when a specialist should take over."
+          },
+          {
             "heading": "Noventra application",
             "text": "A support dashboard shows a surge in failed sign-ins. The team must determine whether the cause is training, a system issue or a security concern before taking action."
           }
@@ -1018,7 +1194,7 @@
         ],
         "correct": 1,
         "feedback": "Responsible application involves context, evidence, judgement and appropriate authority.",
-        "estimatedMinutes": 19,
+        "estimatedMinutes": 24,
         "prerequisites": "Complete or review the preceding lesson; return to its example if you need context.",
         "workedExample": "Three failed sign-ins in one minute are data. A pattern across a new user group is information. Diagnosing the cause requires knowledge, evidence and authorised judgement.",
         "reflectionPrompt": "Create a four-column observation–context–interpretation–next step worksheet.",
@@ -1047,6 +1223,14 @@
             "text": "Before publishing an answer, check evidence and applicability, identify an owner and define how future changes or errors will be reported."
           },
           {
+            "heading": "Deeper understanding",
+            "text": "People learn through observation, explanation, practice, feedback and reflection. Sharing a tip can help others, but it should be checked for applicability and risk before it becomes official guidance. A learning culture encourages questions and treats mistakes as opportunities to improve processes without abandoning accountability."
+          },
+          {
+            "heading": "Apply the idea",
+            "text": "After an incident, ask the team what evidence they used, which decisions were difficult and whether any existing guidance was misleading. Validate proposed improvements with the responsible owner, revise the material and give colleagues a practical chance to apply the new learning."
+          },
+          {
             "heading": "Noventra application",
             "text": "A team converts recurring service questions into a reviewed knowledge article, then practices unusual exceptions with a senior colleague."
           }
@@ -1060,7 +1244,7 @@
         ],
         "correct": 1,
         "feedback": "Combining verified instructions with practice, coaching and feedback supports stronger learning.",
-        "estimatedMinutes": 22,
+        "estimatedMinutes": 24,
         "prerequisites": "Complete or review the preceding lesson; return to its example if you need context.",
         "workedExample": "Noventra staff repeatedly ask how to restore access. A senior adviser demonstrates the approved process, learners practise it and an owner publishes validated guidance.",
         "reflectionPrompt": "Design a 20-minute sharing session with a demonstration and retrieval check.",
