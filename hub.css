@@ -11,3 +11,18 @@
 .hub-results .hub-suggestions{margin-top:12px}
 .hub-results .hub-suggestions button{background:#eef0fc;color:#292b44;border-color:#c8c0f1}
 @media(max-width:760px){.hub-compact-hero{padding-top:20px!important;padding-bottom:18px!important}.hub-discovery{padding-top:18px!important}}
+
+/* Accessible collapsible filter panel and individual filter groups. */
+.hub-sidebar{padding:0;overflow:hidden}
+.hub-filter-panel>summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:18px 20px;font-size:1.3rem;font-weight:700}
+.hub-filter-panel>summary::-webkit-details-marker,.hub-filter-group>summary::-webkit-details-marker{display:none}
+.hub-filter-panel>summary::after,.hub-filter-group>summary::after{content:"";width:9px;height:9px;flex:none;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg);transition:transform .15s ease;margin-right:4px}
+.hub-filter-panel:not([open])>summary::after,.hub-filter-group:not([open])>summary::after{transform:rotate(-45deg)}
+.hub-filter-panel>summary:hover,.hub-filter-group>summary:hover{background:#f5f4ff}
+.hub-filter-panel summary:focus-visible{outline:2px solid #5140B0;outline-offset:-3px;border-radius:6px}
+.hub-filter-body{padding:0 20px 20px}
+.hub-filter-body .facet-heading{justify-content:flex-end;margin-bottom:4px}
+.hub-filter-group{border-top:1px solid #414A6540;margin-top:12px}
+.hub-filter-group>summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:16px 0;font-weight:700}
+.hub-filter-options{display:grid;grid-template-columns:1fr;gap:0;padding-bottom:4px}
+@media(max-width:760px){.hub-filter-options{grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:4px 12px}}
