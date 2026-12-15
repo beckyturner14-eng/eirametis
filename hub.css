@@ -131,3 +131,6 @@
 .hub-internal li{margin-bottom:8px}
 .hub-internal li:last-child{margin-bottom:0}
 @media(max-width:600px){.hub-internal{padding:16px;margin:20px 0 14px}}
+
+/* Single-line team-specific internal guidance heading. */
+.hub-internal h3.hub-internal-heading{display:block;margin:0!important;font-size:1.08rem;line-height:1.4;font-weight:700;color:#342579;letter-spacing:0}
