@@ -211,3 +211,27 @@
  .hub-discovery>.hub-layout>.hub-sidebar{grid-area:filters;position:static;min-width:0;width:100%;box-sizing:border-box}
  .hub-discovery>.hub-layout>.hub-results{grid-area:results;min-width:0;width:100%;box-sizing:border-box}
 }
+
+/* Compact filter panel: all filter categories fit in view without tiny text.
+   Keep the frequently used content-type and region controls open. */
+.hub-sidebar .hub-filter-panel>summary{padding:12px 16px;font-size:1.13rem}
+.hub-sidebar .hub-filter-body{padding:0 14px 14px}
+.hub-sidebar .hub-filter-body .facet-heading{margin-bottom:0}
+.hub-sidebar .hub-filter-body .facet-heading button{padding:5px 9px;font-size:.81rem}
+.hub-sidebar .hub-filter-group{margin-top:7px}
+.hub-sidebar .hub-filter-group>summary{padding:10px 0;font-size:.92rem;line-height:1.3}
+.hub-sidebar .hub-filter-options:not(.hub-region-tree){padding-bottom:2px}
+.hub-sidebar .hub-filter-options:not(.hub-region-tree)>.facet{min-height:32px;gap:7px;font-size:.85rem;line-height:1.3}
+.hub-sidebar .hub-filter-options:not(.hub-region-tree)>.facet input{width:15px;height:15px}
+.hub-sidebar .hub-filter-options .facet small{font-size:.76rem}
+.hub-sidebar .hub-region-tree{gap:3px;padding:0 0 3px}
+.hub-sidebar .hub-region-tree>.facet{min-height:34px;padding:4px 8px;font-size:.88rem}
+.hub-sidebar .hub-region-branch{padding:2px 5px 3px;border-radius:8px}
+.hub-sidebar .hub-region-branch>.facet{min-height:33px;padding:2px 5px;font-size:.87rem}
+.hub-sidebar .hub-region-countries{display:none;margin:0 0 2px 14px;padding:2px 0 2px 10px;gap:0}
+.hub-sidebar .hub-region-branch:has(> .facet input:checked)>.hub-region-countries{display:flex}
+.hub-sidebar .hub-region-countries .facet{min-height:30px;padding:4px 6px;font-size:.83rem}
+.hub-sidebar .hub-region-note{font-size:.71rem;line-height:1.35;margin:5px 0 0}
+.hub-sidebar .hub-error-filter{gap:7px}
+.hub-sidebar .hub-error-filter input[type="search"]{padding:8px 10px}
+@media(max-width:760px){.hub-sidebar .hub-filter-options:not(.hub-region-tree){grid-template-columns:1fr!important}.hub-sidebar .hub-region-countries{display:none!important}.hub-sidebar .hub-region-branch:has(> .facet input:checked)>.hub-region-countries{display:flex!important}}
