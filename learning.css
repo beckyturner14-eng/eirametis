@@ -279,3 +279,86 @@
 .academy-demo-catalogue #course-list.academy-grid>article{box-shadow:0 2px 10px #10132209}
 @media(max-width:900px){.academy-demo-catalogue .academy-filters{grid-template-columns:repeat(2,minmax(0,1fr))}.academy-demo-catalogue .academy-filters label:first-child{grid-column:1/-1}}
 @media(max-width:560px){.academy-demo-catalogue .academy-filters{grid-template-columns:minmax(0,1fr);padding:14px;gap:12px}.academy-demo-catalogue .academy-filters label:first-child{grid-column:auto}}
+
+/* Readable, structured lesson content, without changing the course material. */
+#classroom #lesson{
+ box-sizing:border-box;min-width:0;padding:0!important;overflow:hidden;
+ background:#fff;border:1px solid #e0ddec;border-radius:16px;
+ box-shadow:0 6px 26px rgba(27,25,67,.055);color:#24273b;
+}
+#classroom #lesson .academy-reading-header{
+ padding:clamp(22px,3vw,34px) clamp(22px,4vw,48px) 25px;
+ border-bottom:1px solid #e8e5f1;
+ background:linear-gradient(125deg,#faf9ff 0%,#fff 78%);
+}
+#classroom #lesson .academy-lesson-label{
+ margin:0 0 10px;color:#6250ad;font-weight:750;
+ font-size:.75rem;line-height:1.5;letter-spacing:.045em;
+}
+#classroom #lesson .academy-reading-header>h2{
+ max-width:790px;margin:0;color:#171a2f;letter-spacing:-.025em;
+ font-size:clamp(1.55rem,2.4vw,2.15rem);line-height:1.22;
+}
+#classroom #lesson .academy-reading-header .academy-lesson-time{
+ margin:15px 0 0;font-size:.75rem;padding:6px 10px;
+ background:#eeeaff;color:#42318b;border-radius:999px;
+}
+#classroom #lesson .academy-reading-body{
+ display:flex;flex-direction:column;gap:0;
+ padding:clamp(5px,1vw,12px) clamp(22px,4vw,48px) clamp(25px,3vw,40px);
+}
+#classroom #lesson .academy-reading-section{
+ max-width:800px;width:100%;box-sizing:border-box;
+ padding:20px 0 21px;margin:0;border-bottom:1px solid #eeecf4;
+}
+#classroom #lesson .academy-reading-section:last-child{border-bottom:0;padding-bottom:0}
+#classroom #lesson .academy-reading-section h3{
+ margin:0 0 11px;color:#282546;line-height:1.34;
+ font-size:clamp(1.05rem,1.35vw,1.2rem);font-weight:750;
+}
+#classroom #lesson .academy-reading-section>p{
+ max-width:72ch;margin:0!important;font-size:clamp(.96rem,1.15vw,1.04rem);
+ line-height:1.78;color:#343a4e;overflow-wrap:anywhere;white-space:pre-line;
+}
+#classroom #lesson .academy-reading-objective{
+ margin:17px 0 3px;padding:17px 20px;
+ border:1px solid #dcd7f6;border-left:4px solid #7662df;
+ border-radius:11px;background:#f8f6ff;
+}
+#classroom #lesson .academy-reading-objective h3{color:#443391}
+#classroom #lesson .academy-reading-activity h3{color:#3b327a}
+#classroom #lesson .academy-reading-section .academy-success-criteria{
+ margin:0!important;border-left:3px solid #7865e8;
+ background:#f6f4ff;padding:13px 15px;border-radius:0 9px 9px 0;
+}
+#classroom #lesson .academy-reading-takeaways{
+ padding:19px 21px 20px;margin-top:12px;
+ border:1px solid #dfe4f2;border-radius:12px;background:#f6f8fe;
+}
+#classroom #lesson .academy-reading-takeaways h3{margin-bottom:10px}
+#classroom #lesson .academy-takeaways{margin:0;padding-left:22px}
+#classroom #lesson .academy-takeaways li{
+ margin:9px 0;color:#343a4e;font-size:1rem;
+ line-height:1.65;padding-left:3px;
+}
+#classroom #lesson>.academy-materials,
+#classroom #lesson>details{
+ margin:0 clamp(22px,4vw,48px) 24px;
+ max-width:800px;box-sizing:border-box;
+}
+#classroom #lesson>.academy-materials{margin-top:0}
+#classroom #quiz{
+ margin-top:18px;border:1px solid #dfdbea;border-left:4px solid #7865e8;
+ border-radius:13px;padding:clamp(18px,2.5vw,26px);
+ box-shadow:0 3px 14px rgba(27,25,67,.04);
+}
+#classroom #quiz h3{font-size:1.17rem;line-height:1.4;margin-bottom:14px}
+#classroom #quiz button{line-height:1.45;border-radius:9px}
+@media(max-width:600px){
+ #classroom #lesson .academy-reading-header{padding:21px 20px 19px}
+ #classroom #lesson .academy-reading-body{padding:3px 20px 25px}
+ #classroom #lesson .academy-reading-section{padding:17px 0 18px}
+ #classroom #lesson .academy-reading-objective{padding:15px}
+ #classroom #lesson .academy-reading-takeaways{padding:15px}
+ #classroom #lesson>.academy-materials,#classroom #lesson>details{margin-left:20px;margin-right:20px}
+}
