@@ -276,7 +276,27 @@ function render(){
  if(current.successCriteria){const p=el("p",current.successCriteria);p.className="academy-success-criteria";parts.push(el("h3","Check your work"),p)}
  const takeaways=current.keyTakeaways||current.takeaways;
  if(Array.isArray(takeaways)&&takeaways.length){const ul=document.createElement("ul");ul.className="academy-takeaways";for(const t of takeaways)ul.append(el("li",t));parts.push(el("h3","Key takeaways"),ul)}
- lesson.append(...parts);
+ // Preserve the original lesson wording while giving each topic a readable section.
+ const lessonHead=document.createElement("header");lessonHead.className="academy-reading-header";
+ const lessonBody=document.createElement("div");lessonBody.className="academy-reading-body";
+ let activeSection=null;
+ for(const node of parts){
+  if(node.tagName==="H2"||node.classList.contains("academy-lesson-time")||node===parts[0]){
+   if(node===parts[0])node.className="academy-lesson-label";
+   lessonHead.append(node);
+  }else if(node.tagName==="H3"){
+   activeSection=document.createElement("section");activeSection.className="academy-reading-section";
+   const key=node.textContent.toLowerCase();
+   if(key==="learning objective")activeSection.classList.add("academy-reading-objective");
+   if(key==="key takeaways")activeSection.classList.add("academy-reading-takeaways");
+   if(key==="reflect and apply"||key==="practical exercise"||key==="check your work")activeSection.classList.add("academy-reading-activity");
+   activeSection.append(node);lessonBody.append(activeSection);
+  }else{
+   if(!activeSection){activeSection=document.createElement("section");activeSection.className="academy-reading-section academy-reading-intro";lessonBody.append(activeSection)}
+   activeSection.append(node);
+  }
+ }
+ lesson.append(lessonHead,lessonBody);
  const frame=document.createElement("div");frame.className="academy-player-frame";const header=document.createElement("div");header.className="academy-player-heading";header.append(el("small","EIRAMETIS ACADEMY · LESSON "+(li+1)+" / "+total),el("h2",current.title));frame.append(header);
  let embedded=false;
  if(current.videoUrl){try{const u=new URL(current.videoUrl,location.href);if((u.protocol==="https:"||u.origin===location.origin)&&/\.(mp4|webm)$/i.test(u.pathname)){const v=document.createElement("video");v.src=u.href;v.controls=true;v.preload="metadata";v.playsInline=true;v.setAttribute("aria-label",current.title+" video");if(current.captionsUrl){const t=document.createElement("track");t.kind="captions";t.srclang="en";t.label="English";t.src=current.captionsUrl;v.append(t)}frame.append(v);embedded=true}}catch{}}
