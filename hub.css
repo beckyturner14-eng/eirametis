@@ -199,3 +199,15 @@
 .hub-sidebar .hub-region-tree .facet input[type="radio"]{flex:none;margin:0;accent-color:#5140B0}
 .hub-sidebar .hub-region-tree .facet:focus-within{outline:2px solid #5140B0;outline-offset:1px}
 @media(max-width:760px){.hub-sidebar .hub-region-tree{display:flex!important;grid-template-columns:none!important}.hub-sidebar .hub-region-branch{width:auto}.hub-sidebar .hub-region-countries{display:flex!important}}
+
+/* Keep the knowledge filters in a dedicated LEFT desktop column. */
+@media(min-width:761px){
+ .hub-discovery>.hub-layout{display:grid!important;grid-template-columns:minmax(230px,270px) minmax(0,1fr)!important;grid-template-areas:"filters results";align-items:start;gap:28px;width:100%;max-width:100%;margin-inline:auto}
+ .hub-discovery>.hub-layout>.hub-sidebar{grid-area:filters;grid-column:1;grid-row:1;justify-self:stretch;align-self:start;min-width:0;width:100%;box-sizing:border-box;position:sticky;top:16px}
+ .hub-discovery>.hub-layout>.hub-results{grid-area:results;grid-column:2;grid-row:1;min-width:0;width:100%;box-sizing:border-box}
+}
+@media(max-width:760px){
+ .hub-discovery>.hub-layout{display:grid!important;grid-template-columns:minmax(0,1fr)!important;grid-template-areas:"filters" "results";gap:20px}
+ .hub-discovery>.hub-layout>.hub-sidebar{grid-area:filters;position:static;min-width:0;width:100%;box-sizing:border-box}
+ .hub-discovery>.hub-layout>.hub-results{grid-area:results;min-width:0;width:100%;box-sizing:border-box}
+}
