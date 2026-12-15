@@ -107,3 +107,6 @@
  .hub-results .hub-inline-article .hub-article-feedback{padding:18px}
  .hub-results .hub-inline-article .hub-article-content h2{font-size:clamp(1.45rem,6vw,1.85rem)}
 }
+
+/* Article-card previews sourced from the actual article body. */
+.hub-result-list article .hub-article-excerpt{margin:12px 0 0;color:#414A65;line-height:1.55;font-size:.95rem;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;line-clamp:3;overflow:hidden}
