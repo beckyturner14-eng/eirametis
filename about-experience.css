@@ -98,3 +98,49 @@
 .about-refresh .about-name-piece>p em{color:#e0d9ff;font-style:normal;font-weight:700}
 .about-refresh .about-name-equation{align-items:stretch}
 .about-refresh .about-name-plus{align-self:center}
+
+/* About showcase now mirrors the homepage's full visual preview cards. */
+.about-refresh .about-explore-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.about-refresh .about-explore-grid article.home-demo-card{display:block;min-width:0;padding:0;overflow:hidden;border:1px solid #e1e2ef;border-radius:16px;background:#fff;box-shadow:0 8px 26px #14162d09}
+.about-refresh .home-demo-card{padding:0;overflow:hidden;border:1px solid #e1e2ef;border-radius:16px;background:#fff;box-shadow:0 8px 26px #14162d09}
+.about-refresh .home-demo-art{height:250px;display:grid;place-items:end center;padding:27px 38px 0;background:#ebe9fa;overflow:hidden}
+.about-refresh .home-demo-academy{background:#e8effa}
+.about-refresh .home-demo-window{width:min(100%,470px);height:222px;border:1px solid #d5d0e7;border-bottom:0;border-radius:12px 12px 0 0;background:white;box-shadow:0 15px 34px #2b25451d;overflow:hidden}
+.about-refresh .home-demo-window-top{display:flex;align-items:center;gap:5px;height:35px;padding:0 13px;border-bottom:1px solid #e9e9f2;background:#fcfcff}
+.about-refresh .home-demo-window-top i{width:7px;height:7px;border-radius:50%;background:#c9c3e3}
+.about-refresh .home-demo-window-top span{margin-left:10px;color:#595275;font-size:.67rem;font-weight:750}
+.about-refresh .home-demo-search{margin:17px 18px 12px;padding:8px 12px;border:1px solid #c8c0eb;border-radius:7px;color:#8e88a6;font-size:.68rem}
+.about-refresh .home-demo-search span{font-size:1rem;color:#6654be;margin-right:8px}
+.about-refresh .home-demo-columns{display:grid;grid-template-columns:90px 1fr;gap:13px;padding:0 18px}
+.about-refresh .home-demo-filters,.about-refresh .home-demo-list{display:grid;align-content:start;gap:7px}
+.about-refresh .home-demo-filters b{width:100%;height:13px;background:#f0eef8;border-radius:4px}
+.about-refresh .home-demo-filters b:nth-child(2){width:76%}
+.about-refresh .home-demo-list b{height:24px;border:1px solid #e4e0f1;border-left:3px solid #7865e8;border-radius:4px;background:#fdfcff}
+.about-refresh .home-demo-lesson{padding:20px 24px}
+.about-refresh .home-demo-lesson>span{color:#7a69bc;font-size:.59rem;letter-spacing:.12em;font-weight:800}
+.about-refresh .home-demo-lesson>strong{display:block;margin:7px 0 15px;font-family:Georgia,serif;font-size:1.26rem;color:#23223d}
+.about-refresh .home-demo-lesson>div{display:grid;gap:7px}
+.about-refresh .home-demo-lesson>div b{height:7px;background:#e5e3ef;border-radius:4px}
+.about-refresh .home-demo-lesson>div b:nth-child(2){width:94%}
+.about-refresh .home-demo-lesson>div b:nth-child(3){width:67%}
+.about-refresh .home-demo-lesson>section{display:flex;gap:9px;margin:16px 0 0;padding:0;background:transparent}
+.about-refresh .home-demo-lesson>section b{flex:1;height:30px;background:#eae5fb;border-radius:5px}
+.about-refresh .home-demo-copy{padding:29px 30px 31px}
+.about-refresh .home-demo-type{display:flex;justify-content:space-between;gap:10px;margin-bottom:12px;color:#6854b3;font-size:.66rem;font-weight:800;letter-spacing:.12em}
+.about-refresh .home-demo-copy h3{font-size:clamp(1.45rem,2.1vw,1.85rem);color:#24233b;font-weight:750}
+.about-refresh .home-demo-copy p{min-height:74px;margin:12px 0 23px;color:#596174;line-height:1.65;font-size:.91rem}
+.about-refresh .home-demo-copy>a{display:flex;justify-content:space-between;gap:12px;padding-top:16px;border-top:1px solid #e9e8f2;text-decoration:none;color:#5140b0;font-size:.89rem;font-weight:750}
+.about-refresh .home-demo-copy>a:hover{text-decoration:underline;text-underline-offset:3px}
+.about-refresh .home-demo-art{height:220px;padding:20px 18px 0}
+.about-refresh .home-demo-window{height:206px}
+.about-refresh .home-demo-copy{padding:24px}
+.about-refresh .home-demo-copy p{min-height:0}
+.about-refresh .about-explore-grid .home-demo-copy>a{display:flex;justify-content:space-between;gap:12px;width:100%;margin-top:0;padding-top:16px;border-top:1px solid #e9e8f2;text-decoration:none;color:#5140b0;font-size:.89rem;font-weight:750}
+.about-refresh .about-explore-grid .home-demo-copy>a:hover{text-decoration:underline;text-underline-offset:3px}
+@media(max-width:610px){
+ .about-refresh .about-explore-grid{grid-template-columns:1fr}
+ .about-refresh .home-demo-art{height:220px;padding:20px 18px 0}
+ .about-refresh .home-demo-window{height:206px}
+ .about-refresh .home-demo-copy{padding:24px}
+ .about-refresh .home-demo-copy p{min-height:0}
+}
