@@ -343,7 +343,7 @@ function render(){
    const key=node.textContent.toLowerCase();
    if(key==="learning objective")activeSection.classList.add("academy-reading-objective");
    if(key==="key takeaways")activeSection.classList.add("academy-reading-takeaways");
-   if(key==="reflect and apply"||key==="practical exercise"||key==="check your work")activeSection.classList.add("academy-reading-activity");
+   if(key==="reflect and apply"||key==="practical exercise"||key==="check your work"||key==="apply the idea"||key==="practical workbook"||key==="self-check and reflection")activeSection.classList.add("academy-reading-activity");
    activeSection.append(node);lessonBody.append(activeSection);
   }else{
    if(!activeSection){activeSection=document.createElement("section");activeSection.className="academy-reading-section academy-reading-intro";lessonBody.append(activeSection)}
