@@ -252,3 +252,10 @@
 .hub-videos-body{padding:14px 16px 16px;border-top:1px solid #e6e1f3;background:#fff}
 .hub-videos-body p{margin:0 0 6px!important;font-size:.91rem;line-height:1.55}
 .hub-videos-body p:last-child{margin-bottom:0!important;color:#596078}
+
+/* Searchable article keyword facet; compact to fit the left desktop filter column. */
+.hub-sidebar .hub-keyword-filter{display:grid;gap:6px;padding:3px 0 7px}
+.hub-sidebar .hub-keyword-filter label{font-size:.77rem;font-weight:650;line-height:1.35;color:#414A65}
+.hub-sidebar .hub-keyword-filter input[type="search"]{box-sizing:border-box;width:100%;min-width:0;padding:9px 10px;border:1px solid #c9c4df;border-radius:8px;background:#fff;color:#101322;font:inherit;font-size:.85rem}
+.hub-sidebar .hub-keyword-filter input[type="search"]:focus-visible{outline:2px solid #5140B0;outline-offset:2px}
+.hub-sidebar .hub-keyword-filter .hub-region-note{margin:0;color:#60677a}
