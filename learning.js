@@ -10,7 +10,7 @@ const button=(text,handler)=>{const b=el("button",text);b.type="button";b.addEve
 let courses=[],kmVideoPlans=[];
 try{
  const [a,b]=await Promise.all([
- fetch("knowledge/learning-index.json?v=90",{cache:"no-store"}),
+ fetch("knowledge/learning-index.json?v=member-library1",{cache:"no-store"}),
  fetch("knowledge/learning-public.json?v=90",{cache:"no-store"})
  ]);
  if(!a.ok||!b.ok)throw Error("Course catalogue unavailable");
@@ -331,10 +331,11 @@ function render(){
  if(Array.isArray(takeaways)&&takeaways.length){const ul=document.createElement("ul");ul.className="academy-takeaways";for(const t of takeaways)ul.append(el("li",t));parts.push(el("h3","Key takeaways"),ul)}
  // Preserve the original lesson wording while giving each topic a readable section.
  const lessonHead=document.createElement("header");lessonHead.className="academy-reading-header";
+ if(!c.preview){const note=el("p","Member lesson · Draft content pending editorial review");note.className="academy-lesson-draft-note";parts.splice(1,0,note)}
  const lessonBody=document.createElement("div");lessonBody.className="academy-reading-body";
  let activeSection=null;
  for(const node of parts){
-  if(node.tagName==="H2"||node.classList.contains("academy-lesson-time")||node===parts[0]){
+  if(node.tagName==="H2"||node.classList.contains("academy-lesson-time")||node.classList.contains("academy-lesson-draft-note")||node===parts[0]){
    if(node===parts[0])node.className="academy-lesson-label";
    lessonHead.append(node);
   }else if(node.tagName==="H3"){
