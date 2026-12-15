@@ -13,7 +13,7 @@ close.addEventListener("click",shut);
 document.addEventListener("keydown",e=>{if(e.key==="Escape"&&!panel.hidden)shut()});
 function bubble(role,content){const item=document.createElement("div");item.className="hub-chat-message hub-chat-"+role;if(typeof content==="string")item.textContent=content;else item.append(content);messages.append(item);messages.scrollTop=messages.scrollHeight;return item;}
 async function loadArticles(){
- if(!articlesPromise)articlesPromise=fetch("demo-knowledge-articles.html?v=chat-fix-20261215",{credentials:"same-origin"}).then(r=>{if(!r.ok)throw Error("Articles unavailable");return r.text()}).then(html=>{
+ if(!articlesPromise)articlesPromise=fetch("demo-knowledge-articles.html?v=internal-note-removed1",{credentials:"same-origin"}).then(r=>{if(!r.ok)throw Error("Articles unavailable");return r.text()}).then(html=>{
   const doc=new DOMParser().parseFromString(html,"text/html");
   return [...doc.querySelectorAll("article[id]")].map(article=>{
    const title=article.querySelector("h2")?.textContent?.trim()||"Article";
@@ -61,7 +61,7 @@ async function answer(question){
    const section=document.createElement("section");section.className="hub-chat-internal";
    section.setAttribute("aria-label","Internal - "+top.internal.team);
    const heading=document.createElement("h3");heading.textContent="Internal - "+top.internal.team;section.append(heading);
-   const note=document.createElement("p");note.className="hub-chat-internal-note";note.textContent="Illustrative employee workflow · Visible to everyone in this demo";section.append(note);
+   
    const list=document.createElement("ol");top.internal.steps.forEach(step=>{const li=document.createElement("li");li.textContent=step;list.append(li)});section.append(list);
    box.append(section);
  }
