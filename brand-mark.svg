@@ -1,1 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#101322"/><g fill="none" stroke="#7865E8" stroke-width="2"><circle cx="32" cy="32" r="23"/><path d="M32 9 52 43 12 43Z M32 55 12 21 52 21Z"/></g><circle cx="32" cy="32" r="7" fill="#49C9E8"/><g fill="#49C9E8"><circle cx="32" cy="9" r="3"/><circle cx="52" cy="43" r="3"/><circle cx="12" cy="43" r="3"/></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="logo-title">
+<title id="logo-title">Eirametis woven knowledge symbol</title>
+<defs>
+ <linearGradient id="top" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#151d59"/><stop offset=".6" stop-color="#6754bd"/><stop offset="1" stop-color="#b3a5e8"/></linearGradient>
+ <linearGradient id="right" x1="1" y1="0" x2="0" y2="1"><stop stop-color="#2b226c"/><stop offset="1" stop-color="#a38de4"/></linearGradient>
+ <linearGradient id="bottom" x1="1" y1="1" x2="0" y2="0"><stop stop-color="#41318d"/><stop offset=".57" stop-color="#7767bf"/><stop offset="1" stop-color="#b5a9ee"/></linearGradient>
+ <linearGradient id="left" x1="0" y1=".9" x2="1" y2="0"><stop stop-color="#6de0e6"/><stop offset=".48" stop-color="#6f79bf"/><stop offset="1" stop-color="#2a256f"/></linearGradient>
+</defs>
+<!-- Four interlocking, gently folded ribbons: knowledge, care, guidance and capability. -->
+<path fill="url(#top)" d="M30 7C39 7 46 13 48 22C49 25 49 26 49 28C44 25 39 23 34 19C30 16 24 16 20 21L13 28C13 15 20 7 30 7Z"/>
+<path fill="url(#right)" d="M48 22C56 26 59 33 55 42C51 49 44 54 35 55L27 48C36 46 45 40 46 32C47 27 47 25 48 22Z"/>
+<path fill="url(#bottom)" d="M35 55C25 59 16 54 12 46C10 42 10 39 11 35C15 39 21 41 26 45C30 48 36 48 41 43L49 36C49 47 44 52 35 55Z"/>
+<path fill="url(#left)" d="M11 35C6 27 11 18 19 12C23 9 26 8 30 7C26 13 22 18 20 23C17 28 18 34 24 39L32 46C19 47 12 43 11 35Z"/>
+</svg>
