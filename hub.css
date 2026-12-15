@@ -29,7 +29,7 @@
 
 /* Demo Knowledge Hub article-powered chat */
 .hub-chat{position:fixed;z-index:60;right:22px;bottom:22px;font-family:inherit;color:#101322}
-.hub-chat-launcher{border:0;border-radius:999px;background:#5140B0;color:#fff;box-shadow:0 6px 24px #10132240;padding:14px 20px;font:600 1rem inherit;cursor:pointer}
+.hub-chat-launcher{border:0;border-radius:999px;background:#5140B0;color:#fff;box-shadow:0 6px 24px #10132240;padding:14px 20px;font-family:inherit;font-weight:600;font-size:1rem;cursor:pointer}
 .hub-chat-launcher:hover,.hub-chat-form button:hover{background:#3e308e}
 .hub-chat-launcher span{margin-right:6px;color:#49C9E8}
 .hub-chat-panel{position:absolute;bottom:calc(100% + 12px);right:0;width:min(390px,calc(100vw - 28px));height:min(540px,calc(100dvh - 110px));display:flex;flex-direction:column;background:#fff;border:1px solid #7865E866;border-radius:16px;box-shadow:0 12px 40px #10132245;overflow:hidden}
@@ -49,7 +49,7 @@
 .hub-chat-prompts button{white-space:nowrap;font:inherit;font-size:.75rem;background:#efedff;border:1px solid #cac3ed;border-radius:999px;color:#3e308e;padding:6px 10px;cursor:pointer}
 .hub-chat-form{display:flex;gap:8px;padding:10px 12px;background:#fff}
 .hub-chat-form input{flex:1;min-width:0;border:1px solid #b5accf;border-radius:8px;padding:10px;font:inherit}
-.hub-chat-form button{border:0;border-radius:8px;background:#5140B0;color:#fff;font:600 .9rem inherit;padding:10px 14px;cursor:pointer}
+.hub-chat-form button{border:0;border-radius:8px;background:#5140B0;color:#fff;font-family:inherit;font-weight:600;font-size:.9rem;padding:10px 14px;cursor:pointer}
 .hub-chat-privacy{margin:0;padding:0 12px 12px;background:#fff;color:#414A65;font-size:.72rem;line-height:1.4}
 .hub-chat-sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
 .hub-chat :focus-visible{outline:3px solid #49C9E8;outline-offset:2px}
