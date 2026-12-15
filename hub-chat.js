@@ -19,9 +19,11 @@ async function loadArticles(){
    const title=article.querySelector("h2")?.textContent?.trim()||"Article";
    const id=article.id;
    const content=[...article.querySelectorAll("p,li")].filter(el=>!el.classList.contains("eyebrow")&&!el.textContent.includes("Illustrative owner:")&&!el.textContent.includes("Back to knowledge base")&&!el.closest(".hub-internal,.hub-related")).map(el=>el.textContent.trim()).filter(Boolean);
-   const steps=[...article.querySelectorAll("ol>li")].map(li=>li.textContent.trim());
+   const steps=[...article.querySelectorAll("ol>li")].filter(li=>!li.closest(".hub-internal,.hub-related")).map(li=>li.textContent.trim());
+   const internalSection=article.querySelector(".hub-internal");
+   const internal=internalSection?{team:internalSection.dataset.team||"Customer Service",steps:[...internalSection.querySelectorAll("ol>li")].map(li=>li.textContent.trim())}:null;
    const card=[...document.querySelectorAll("#hub-library article")].find(el=>el.querySelector("a")?.getAttribute("href")?.endsWith("#"+id));
-   return {id,title,content,steps,type:card?.dataset.type||"",topics:card?.dataset.contentTopics||"",department:card?.dataset.topic||"",url:"knowledge-hub.html#"+encodeURIComponent(id),search:normalize([title,content.join(" "),card?.textContent||"",card?.dataset.contentTopics||""].join(" "))};
+   return {id,title,content,steps,internal,type:card?.dataset.type||"",topics:card?.dataset.contentTopics||"",department:card?.dataset.topic||"",url:"knowledge-hub.html#"+encodeURIComponent(id),search:normalize([title,content.join(" "),card?.textContent||"",card?.dataset.contentTopics||""].join(" "))};
   });
  }).catch(error=>{articlesPromise=null;throw error});
  return articlesPromise;
@@ -54,6 +56,14 @@ async function answer(question){
    const list=document.createElement("ol");top.steps.forEach(step=>{const li=document.createElement("li");li.textContent=step;list.append(li)});box.append(list);
  }else{
    const detail=document.createElement("p");detail.textContent=top.content.filter(c=>!c.includes("Illustrative owner")).slice(0,2).join(" ").slice(0,650);box.append(detail);
+ }
+ if(top.internal?.steps?.length){
+   const section=document.createElement("section");section.className="hub-chat-internal";
+   section.setAttribute("aria-label","Internal - "+top.internal.team);
+   const heading=document.createElement("h3");heading.textContent="Internal - "+top.internal.team;section.append(heading);
+   const note=document.createElement("p");note.className="hub-chat-internal-note";note.textContent="Illustrative employee workflow · Visible to everyone in this demo";section.append(note);
+   const list=document.createElement("ol");top.internal.steps.forEach(step=>{const li=document.createElement("li");li.textContent=step;list.append(li)});section.append(list);
+   box.append(section);
  }
  const link=document.createElement("a");link.href=top.url;link.textContent="Read the full article";box.append(link);
  if(ranked.length>1&&ranked[1].relevance>=top.relevance*0.75&&ranked[1].id!==top.id){const secondary=document.createElement("a");secondary.href=ranked[1].url;secondary.textContent="Related: "+ranked[1].title;box.append(secondary)}
