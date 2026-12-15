@@ -63,7 +63,7 @@
 .hub-inline-article{box-sizing:border-box;padding:0!important;margin:0 0 24px;min-width:0;background:#fff;border:1px solid #d5d0ed;border-radius:14px;overflow:hidden}
 .hub-inline-article[hidden],#hub-feedback-panel[hidden]{display:none!important}
 .hub-results.hub-view-open>.hub-toolbar,.hub-results.hub-view-open>.hub-usage-note,.hub-results.hub-view-open>#hub-active,.hub-results.hub-view-open>#hub-empty,.hub-results.hub-view-open>#hub-library{display:none!important}
-.hub-article-back{display:inline-block;margin:18px 22px 4px;background:transparent;border:0;color:#5140B0;font:600 .94rem inherit;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+.hub-article-back{display:inline-block;margin:18px 22px 4px;background:transparent;border:0;color:#5140B0;font-family:inherit;font-weight:600;font-size:.94rem;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
 .hub-article-content{padding:10px 24px 24px;color:#101322}
 .hub-article-content article{margin:0!important;scroll-margin-top:16px;max-width:760px}
 .hub-article-content h2{font-size:clamp(1.5rem,3vw,2.1rem);margin:.65rem 0 1rem}
