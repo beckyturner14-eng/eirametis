@@ -231,6 +231,56 @@ async function loadMemberCourse(i){
   c.lessons=[];gateMessage("Could not load protected lessons for this course. Please refresh your approval status and retry.","error");return false
  }finally{loadingCourse=false}
 }
+
+/* Textbook figures are built from the existing lesson concepts; no media download required. */
+const lessonFigures={
+ "km:Knowledge lifecycle":{
+  title:"The seven-stage knowledge lifecycle",kind:"flow",
+  labels:["Discover","Strategise","Architect","Develop","Activate","Govern","Optimise"],
+  caption:"A continuous improvement cycle: feedback and governance can send a team back to earlier stages."
+ },
+ "km:Knowledge ownership":{
+  title:"Shared responsibilities, clear accountability",kind:"cards",
+  labels:["Accountable owner","Subject expert","Content writer","Reviewer"],
+  caption:"The owner remains accountable, while specialists contribute expertise, clarity and validation."
+ },
+ "km-practice:People, process and technology":{
+  title:"The foundations of effective knowledge management",kind:"cards",
+  labels:["People","Processes","Technology"],
+  caption:"Strategy and governance connect all three; a tool on its own does not create capability."
+ },
+ "km-practice:Knowledge flow":{
+  title:"How knowledge moves through work",kind:"flow",
+  labels:["Create","Capture","Validate","Discover","Apply","Feedback"],
+  caption:"Each hand-off can help knowledge reach people—or become a bottleneck."
+ },
+ "knowledge-basics:Explicit and tacit knowledge":{
+  title:"Two complementary forms of knowledge",kind:"cards",
+  labels:["Explicit: documented guidance","Tacit: experience and judgement"],
+  caption:"Written instructions can be shared widely; experience also needs practice, conversation and context."
+ },
+ "knowledge-basics:Data, Information, Knowledge and Judgement":{
+  title:"From observation to informed action",kind:"flow",
+  labels:["Observation","Context","Understanding","Judgement"],
+  caption:"An illustration of increasing interpretation, not a rigid hierarchy that applies to every situation."
+ }
+};
+function makeTextbookFigure(courseId,lessonTitle){
+ const spec=lessonFigures[courseId+":"+lessonTitle];if(!spec)return null;
+ const figure=document.createElement("figure");figure.className="academy-textbook-figure academy-figure-"+spec.kind;
+ figure.setAttribute("aria-label",spec.title);
+ const head=el("div","FIGURE · "+spec.title);head.className="academy-figure-heading";figure.append(head);
+ const diagram=document.createElement("div");diagram.className="academy-figure-diagram";
+ for(let i=0;i<spec.labels.length;i++){
+  const item=document.createElement("div");item.className="academy-figure-item";
+  const number=el("span",String(i+1).padStart(2,"0"));number.className="academy-figure-number";
+  item.append(number,el("span",spec.labels[i]));diagram.append(item);
+ }
+ figure.append(diagram);
+ const caption=el("figcaption",spec.caption);figure.append(caption);
+ return figure;
+}
+
 async function open(i,l=0){
  const c=courses[i];if(!c)return;
  if(!c.preview&&c.contentStatus==="written_v1"&&(memberStatus!=="approved"||!authUser)){
@@ -264,11 +314,14 @@ function render(){
   const slugs={"Knowledge management":"knowledge-management","Key user training":"key-user-training","Content creation":"content-creation","Artificial intelligence":"artificial-intelligence","Human capability":"human-capability","Information architecture":"information-architecture","Governance":"governance","Knowledge technology":"knowledge-technology","Development & integration":"development-integration","Project management":"project-management","Future-proofing":"future-proofing"};
   a.href="academy/"+(slugs[c.discipline]||"knowledge-management")+"-pathway.html#"+encodeURIComponent(c.id);lesson.append(a);return;
  }
- const current=c.lessons[li],parts=[el("p",c.title+" · Lesson "+(li+1)+" of "+total),el("h2",current.title)];
+ const current=c.lessons[li],parts=[el("p","CHAPTER "+String(li+1).padStart(2,"0")+" / "+total+" · "+c.title),el("h2",current.title)];
  if(current.estimatedMinutes){const p=el("p","Suggested study time: "+current.estimatedMinutes+" minutes");p.className="academy-lesson-time";parts.push(p)}
  if(current.prerequisites)parts.push(el("h3","Before you begin"),el("p",current.prerequisites));
  if(current.objective)parts.push(el("h3","Learning objective"),el("p",current.objective));
- if(current.body)parts.push(el("p",current.body));
+ if(current.body){
+ const bodyParts=String(current.body).split(/\n\s*\n/).map(x=>x.trim()).filter(Boolean);
+ for(const paragraph of bodyParts){const p=el("p",paragraph);p.className="academy-chapter-opening";parts.push(p)}
+}
  if(Array.isArray(current.sections))for(const s of current.sections)if(s.text&&s.text!==current.body)parts.push(el("h3",s.heading||"Topic"),el("p",s.text));
  if(current.workedExample)parts.push(el("h3","Worked Noventra scenario"),el("p",current.workedExample));
  if(current.reflectionPrompt)parts.push(el("h3","Reflect and apply"),el("p",current.reflectionPrompt));
@@ -286,6 +339,7 @@ function render(){
    lessonHead.append(node);
   }else if(node.tagName==="H3"){
    activeSection=document.createElement("section");activeSection.className="academy-reading-section";
+   activeSection.dataset.section=String(lessonBody.querySelectorAll(".academy-reading-section").length+1).padStart(2,"0");
    const key=node.textContent.toLowerCase();
    if(key==="learning objective")activeSection.classList.add("academy-reading-objective");
    if(key==="key takeaways")activeSection.classList.add("academy-reading-takeaways");
@@ -295,6 +349,13 @@ function render(){
    if(!activeSection){activeSection=document.createElement("section");activeSection.className="academy-reading-section academy-reading-intro";lessonBody.append(activeSection)}
    activeSection.append(node);
   }
+ }
+ // A figure follows the opening exposition and learning objective, before the detailed chapter sections.
+ const figure=makeTextbookFigure(c.id,current.title);
+ if(figure){
+  const firstChapter=lessonBody.querySelector(".academy-reading-section:not(.academy-reading-intro):not(.academy-reading-objective)");
+  if(firstChapter)lessonBody.insertBefore(figure,firstChapter);
+  else lessonBody.append(figure);
  }
  lesson.append(lessonHead,lessonBody);
  const frame=document.createElement("div");frame.className="academy-player-frame";const header=document.createElement("div");header.className="academy-player-heading";header.append(el("small","EIRAMETIS ACADEMY · LESSON "+(li+1)+" / "+total),el("h2",current.title));frame.append(header);
