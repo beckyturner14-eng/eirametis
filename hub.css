@@ -120,3 +120,14 @@
 .hub-related li a:hover{background:#eeebff;border-color:#aaa0df;text-decoration:underline;text-underline-offset:3px}
 .hub-related li a:focus-visible{outline:3px solid #49C9E8;outline-offset:2px}
 @media(prefers-reduced-motion:reduce){.hub-related li a{transition:none}}
+
+/* Customer Service demo handling steps, visually separate from user-facing guidance. */
+.hub-internal{box-sizing:border-box;max-width:100%;margin:24px 0 18px;padding:20px 22px;background:#f1f0fc;border:1px solid #c8c0eb;border-left:4px solid #5140B0;border-radius:12px;color:#101322}
+.hub-internal-heading{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.hub-internal-heading h3{margin:0!important;font-size:1.08rem;line-height:1.4}
+.hub-internal-badge{display:inline-flex;align-items:center;flex:none;border-radius:6px;padding:4px 9px;background:#5140B0;color:#fff!important;font-size:.74rem!important;font-weight:700;letter-spacing:.03em}
+.hub-internal-note{color:#414A65;font-size:.86rem;line-height:1.5;margin:10px 0 14px!important}
+.hub-internal ol{margin:0!important;padding-left:23px;max-width:800px;line-height:1.7}
+.hub-internal li{margin-bottom:8px}
+.hub-internal li:last-child{margin-bottom:0}
+@media(max-width:600px){.hub-internal{padding:16px;margin:20px 0 14px}}
