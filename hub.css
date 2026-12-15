@@ -55,3 +55,6 @@
 .hub-chat :focus-visible{outline:3px solid #49C9E8;outline-offset:2px}
 @media(max-width:480px){.hub-chat{right:12px;bottom:12px}.hub-chat-panel{width:calc(100vw - 24px);height:calc(100dvh - 100px)}.hub-chat-launcher{padding:12px 16px}}
 @media(prefers-reduced-motion:reduce){.hub-chat *{scroll-behavior:auto!important}}
+
+.hub-region-note{font-size:.76rem;line-height:1.45;color:#414A65;margin:4px 0 0}
+.hub-filter-options input[type="radio"]{accent-color:#5140B0}
