@@ -12,6 +12,10 @@ function filter(){
  const matchesType=x=>!types.length||types.includes(x.c.dataset.type);
  const matchesError=x=>(!selectedErrors||!!x.c.dataset.errorMessage)&&(!errorQuery||!!x.c.dataset.errorMessage&&norm(x.c.dataset.errorMessage).includes(errorQuery));
  const matchesOther=x=>matchesKeyword(x)&&matchesType(x)&&matchesTopic(x,topics)&&matchesRegion(x,region)&&matchesCountry(x,country)&&matchesError(x);
+ const activeCount=boxes.filter(b=>b.checked&&b.name!=="country"&&!(b.name==="region"&&b.value==="All")).length+(country!=="All"?1:0)+(keywordQuery?1:0)+(errorQuery?1:0)+(q?1:0);
+ const resetButton=$("hub-reset"),filterStatus=$("hub-filter-status");
+ resetButton.disabled=activeCount===0;
+ filterStatus.textContent=activeCount?activeCount+" active "+(activeCount===1?"filter":"filters"):"No active filters";
  const ranked=cards.map(x=>({...x,score:score(x,q)}));
  const visible=ranked.filter(x=>x.score>0&&matchesOther(x));
  const shown=new Set(visible.map(x=>x.c));cards.forEach(x=>x.c.hidden=!shown.has(x.c));
