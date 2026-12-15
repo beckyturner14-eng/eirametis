@@ -171,3 +171,12 @@
 .hub-error-reference p{margin:0 0 7px!important;line-height:1.55}
 .hub-error-reference code{font:600 .88rem ui-monospace,SFMono-Regular,Consolas,monospace;color:#6b4313;background:#fff3dd;border-radius:5px;padding:3px 6px}
 .hub-error-reference small{display:block;font-size:.76rem;line-height:1.5;color:#6e5d45}
+
+/* Countries nested directly under their parent region. */
+.hub-region-tree{display:block}
+.hub-region-branch{margin:4px 0 8px}
+.hub-region-branch>.facet{font-weight:600}
+.hub-region-countries{display:grid;gap:0;margin:0 0 4px 18px;padding:0 0 0 13px;border-left:2px solid #e6e2f5}
+.hub-region-countries .facet{min-height:34px;font-size:.88rem;color:#414A65;cursor:pointer}
+.hub-region-countries .facet input{width:16px;height:16px}
+.hub-region-countries .facet:has(input:checked){color:#342579;font-weight:600}
