@@ -6,7 +6,7 @@ if(!view||!content||!results||!form)return;
 let articleId=null,articleTitle="",cachedArticles=null,returnScroll=0,requestId=0;
 const validId=id=>/^[A-Z]{2,3}-\d{3}$/.test(id);
 function loadArticles(){
- if(!cachedArticles)cachedArticles=fetch("demo-knowledge-articles.html?v=internal-note-removed1",{credentials:"same-origin"}).then(response=>{if(!response.ok)throw Error("Unable to load articles");return response.text()}).then(markup=>new DOMParser().parseFromString(markup,"text/html")).catch(error=>{cachedArticles=null;throw error});
+ if(!cachedArticles)cachedArticles=fetch("demo-knowledge-articles.html?v=error-message1",{credentials:"same-origin"}).then(response=>{if(!response.ok)throw Error("Unable to load articles");return response.text()}).then(markup=>new DOMParser().parseFromString(markup,"text/html")).catch(error=>{cachedArticles=null;throw error});
  return cachedArticles;
 }
 function resetFeedback(){form.reset();panel.hidden=true;toggle.setAttribute("aria-expanded","false");status.textContent="";}
