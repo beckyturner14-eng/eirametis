@@ -21,7 +21,7 @@ async function loadArticles(){
    const content=[...article.querySelectorAll("p,li")].filter(el=>!el.classList.contains("eyebrow")&&!el.textContent.includes("Illustrative owner:")&&!el.textContent.includes("Back to knowledge base")).map(el=>el.textContent.trim()).filter(Boolean);
    const steps=[...article.querySelectorAll("ol>li")].map(li=>li.textContent.trim());
    const card=[...document.querySelectorAll("#hub-library article")].find(el=>el.querySelector("a")?.getAttribute("href")?.endsWith("#"+id));
-   return {id,title,content,steps,type:card?.dataset.type||"",topics:card?.dataset.contentTopics||"",department:card?.dataset.topic||"",url:"demo-knowledge-articles.html#"+encodeURIComponent(id),search:normalize([title,content.join(" "),card?.textContent||"",card?.dataset.contentTopics||""].join(" "))};
+   return {id,title,content,steps,type:card?.dataset.type||"",topics:card?.dataset.contentTopics||"",department:card?.dataset.topic||"",url:"knowledge-hub.html#"+encodeURIComponent(id),search:normalize([title,content.join(" "),card?.textContent||"",card?.dataset.contentTopics||""].join(" "))};
   });
  }).catch(error=>{articlesPromise=null;throw error});
  return articlesPromise;
