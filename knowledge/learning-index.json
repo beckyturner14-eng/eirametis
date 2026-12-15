@@ -19,7 +19,9 @@
     "related": "hub-framework-readiness.html",
     "lessonCount": 13,
     "preview": false,
-    "courseOrder": 1
+    "courseOrder": 1,
+    "contentStatus": "written_v1",
+    "reviewStatus": "editorial_review_pending"
   },
   {
     "id": "people",
@@ -30,7 +32,9 @@
     "related": "hub-article-human.html",
     "lessonCount": 13,
     "preview": false,
-    "courseOrder": 1
+    "courseOrder": 1,
+    "contentStatus": "written_v1",
+    "reviewStatus": "editorial_review_pending"
   },
   {
     "id": "content",
@@ -41,7 +45,9 @@
     "related": "hub-guide-audit.html",
     "lessonCount": 14,
     "preview": false,
-    "courseOrder": 6
+    "courseOrder": 6,
+    "contentStatus": "written_v1",
+    "reviewStatus": "editorial_review_pending"
   },
   {
     "id": "sop",
@@ -52,7 +58,9 @@
     "related": "hub-guide-audit.html",
     "lessonCount": 14,
     "preview": false,
-    "courseOrder": 7
+    "courseOrder": 7,
+    "contentStatus": "written_v1",
+    "reviewStatus": "editorial_review_pending"
   },
   {
     "id": "architecture",
@@ -63,7 +71,9 @@
     "related": "hub-guide-taxonomy.html",
     "lessonCount": 14,
     "preview": false,
-    "courseOrder": 1
+    "courseOrder": 1,
+    "contentStatus": "written_v1",
+    "reviewStatus": "editorial_review_pending"
   },
   {
     "id": "graph",
@@ -74,7 +84,9 @@
     "related": "service-ai-3.html",
     "lessonCount": 14,
     "preview": false,
-    "courseOrder": 2
+    "courseOrder": 2,
+    "contentStatus": "written_v1",
+    "reviewStatus": "editorial_review_pending"
   },
   {
     "id": "governance",
@@ -85,7 +97,9 @@
     "related": "hub-framework-governance.html",
     "lessonCount": 14,
     "preview": false,
-    "courseOrder": 1
+    "courseOrder": 1,
+    "contentStatus": "written_v1",
+    "reviewStatus": "editorial_review_pending"
   },
   {
     "id": "search",
@@ -96,7 +110,9 @@
     "related": "service-ai-2.html",
     "lessonCount": 14,
     "preview": false,
-    "courseOrder": 1
+    "courseOrder": 1,
+    "contentStatus": "written_v1",
+    "reviewStatus": "editorial_review_pending"
   },
   {
     "id": "rag",
@@ -107,7 +123,9 @@
     "related": "service-ai-1.html",
     "lessonCount": 14,
     "preview": false,
-    "courseOrder": 3
+    "courseOrder": 3,
+    "contentStatus": "written_v1",
+    "reviewStatus": "editorial_review_pending"
   },
   {
     "id": "agents",
@@ -118,7 +136,9 @@
     "related": "service-ai-5.html",
     "lessonCount": 14,
     "preview": false,
-    "courseOrder": 4
+    "courseOrder": 4,
+    "contentStatus": "written_v1",
+    "reviewStatus": "editorial_review_pending"
   },
   {
     "id": "api",
@@ -129,7 +149,9 @@
     "related": "intelligence-explorer.html",
     "lessonCount": 14,
     "preview": false,
-    "courseOrder": 1
+    "courseOrder": 1,
+    "contentStatus": "written_v1",
+    "reviewStatus": "editorial_review_pending"
   },
   {
     "id": "webhooks",
@@ -140,7 +162,9 @@
     "related": "intelligence-explorer.html",
     "lessonCount": 14,
     "preview": false,
-    "courseOrder": 2
+    "courseOrder": 2,
+    "contentStatus": "written_v1",
+    "reviewStatus": "editorial_review_pending"
   },
   {
     "id": "prompt",
@@ -151,7 +175,9 @@
     "related": "service-ai-8.html",
     "lessonCount": 14,
     "preview": false,
-    "courseOrder": 2
+    "courseOrder": 2,
+    "contentStatus": "written_v1",
+    "reviewStatus": "editorial_review_pending"
   },
   {
     "id": "strategy",
@@ -163,7 +189,8 @@
     "lessonCount": 4,
     "preview": false,
     "courseOrder": 6,
-    "contentStatus": "written_v1"
+    "contentStatus": "written_v1",
+    "reviewStatus": "editorial_review_pending"
   },
   {
     "id": "knowledge-basics",
@@ -186,7 +213,8 @@
     "lessonCount": 4,
     "preview": false,
     "courseOrder": 4,
-    "contentStatus": "written_v1"
+    "contentStatus": "written_v1",
+    "reviewStatus": "editorial_review_pending"
   },
   {
     "id": "knowledge-types",
@@ -198,7 +226,8 @@
     "lessonCount": 4,
     "preview": false,
     "courseOrder": 5,
-    "contentStatus": "written_v1"
+    "contentStatus": "written_v1",
+    "reviewStatus": "editorial_review_pending"
   },
   {
     "id": "km-practice",
@@ -220,7 +249,9 @@
     "related": "knowledge-hub.html",
     "lessonCount": 13,
     "preview": false,
-    "courseOrder": 1
+    "courseOrder": 1,
+    "contentStatus": "written_v1",
+    "reviewStatus": "editorial_review_pending"
   },
   {
     "id": "pm-planning",
@@ -231,7 +262,9 @@
     "related": "knowledge-hub.html",
     "lessonCount": 13,
     "preview": false,
-    "courseOrder": 2
+    "courseOrder": 2,
+    "contentStatus": "written_v1",
+    "reviewStatus": "editorial_review_pending"
   },
   {
     "id": "pm-agile",
@@ -242,7 +275,9 @@
     "related": "knowledge-hub.html",
     "lessonCount": 13,
     "preview": false,
-    "courseOrder": 3
+    "courseOrder": 3,
+    "contentStatus": "written_v1",
+    "reviewStatus": "editorial_review_pending"
   },
   {
     "id": "pm-stakeholders",
@@ -253,7 +288,9 @@
     "related": "knowledge-hub.html",
     "lessonCount": 13,
     "preview": false,
-    "courseOrder": 4
+    "courseOrder": 4,
+    "contentStatus": "written_v1",
+    "reviewStatus": "editorial_review_pending"
   },
   {
     "id": "key-role",
@@ -265,7 +302,8 @@
     "lessonCount": 13,
     "preview": false,
     "courseOrder": 1,
-    "contentStatus": "written_v1"
+    "contentStatus": "written_v1",
+    "reviewStatus": "editorial_review_pending"
   },
   {
     "id": "key-uat",
@@ -276,7 +314,9 @@
     "related": "knowledge-hub.html",
     "lessonCount": 13,
     "preview": false,
-    "courseOrder": 7
+    "courseOrder": 7,
+    "contentStatus": "written_v1",
+    "reviewStatus": "editorial_review_pending"
   },
   {
     "id": "key-training",
@@ -287,7 +327,9 @@
     "related": "knowledge-hub.html",
     "lessonCount": 13,
     "preview": false,
-    "courseOrder": 10
+    "courseOrder": 10,
+    "contentStatus": "written_v1",
+    "reviewStatus": "editorial_review_pending"
   },
   {
     "id": "key-release",
@@ -298,7 +340,9 @@
     "related": "knowledge-hub.html",
     "lessonCount": 13,
     "preview": false,
-    "courseOrder": 12
+    "courseOrder": 12,
+    "contentStatus": "written_v1",
+    "reviewStatus": "editorial_review_pending"
   },
   {
     "id": "content-types",
@@ -310,7 +354,8 @@
     "lessonCount": 12,
     "preview": false,
     "courseOrder": 1,
-    "contentStatus": "written_v1"
+    "contentStatus": "written_v1",
+    "reviewStatus": "editorial_review_pending"
   },
   {
     "id": "content-audience",
@@ -321,7 +366,9 @@
     "related": "hub-guide-audit.html",
     "lessonCount": 12,
     "preview": false,
-    "courseOrder": 2
+    "courseOrder": 2,
+    "contentStatus": "written_v1",
+    "reviewStatus": "editorial_review_pending"
   },
   {
     "id": "content-micro",
@@ -332,7 +379,9 @@
     "related": "hub-guide-audit.html",
     "lessonCount": 12,
     "preview": false,
-    "courseOrder": 4
+    "courseOrder": 4,
+    "contentStatus": "written_v1",
+    "reviewStatus": "editorial_review_pending"
   },
   {
     "id": "content-plain",
@@ -343,7 +392,9 @@
     "related": "hub-guide-audit.html",
     "lessonCount": 12,
     "preview": false,
-    "courseOrder": 3
+    "courseOrder": 3,
+    "contentStatus": "written_v1",
+    "reviewStatus": "editorial_review_pending"
   },
   {
     "id": "content-technical",
@@ -354,7 +405,9 @@
     "related": "hub-guide-audit.html",
     "lessonCount": 12,
     "preview": false,
-    "courseOrder": 5
+    "courseOrder": 5,
+    "contentStatus": "written_v1",
+    "reviewStatus": "editorial_review_pending"
   },
   {
     "id": "future-foundations",
@@ -365,7 +418,9 @@
     "related": "knowledge-hub.html",
     "lessonCount": 12,
     "preview": false,
-    "courseOrder": 1
+    "courseOrder": 1,
+    "contentStatus": "written_v1",
+    "reviewStatus": "editorial_review_pending"
   },
   {
     "id": "future-content",
@@ -376,7 +431,9 @@
     "related": "knowledge-hub.html",
     "lessonCount": 12,
     "preview": false,
-    "courseOrder": 2
+    "courseOrder": 2,
+    "contentStatus": "written_v1",
+    "reviewStatus": "editorial_review_pending"
   },
   {
     "id": "future-modular",
@@ -387,7 +444,9 @@
     "related": "knowledge-hub.html",
     "lessonCount": 12,
     "preview": false,
-    "courseOrder": 3
+    "courseOrder": 3,
+    "contentStatus": "written_v1",
+    "reviewStatus": "editorial_review_pending"
   },
   {
     "id": "future-ai-content",
@@ -398,7 +457,9 @@
     "related": "knowledge-hub.html",
     "lessonCount": 12,
     "preview": false,
-    "courseOrder": 4
+    "courseOrder": 4,
+    "contentStatus": "written_v1",
+    "reviewStatus": "editorial_review_pending"
   },
   {
     "id": "future-systems",
@@ -409,7 +470,9 @@
     "related": "knowledge-hub.html",
     "lessonCount": 12,
     "preview": false,
-    "courseOrder": 5
+    "courseOrder": 5,
+    "contentStatus": "written_v1",
+    "reviewStatus": "editorial_review_pending"
   },
   {
     "id": "future-interoperability",
@@ -420,7 +483,9 @@
     "related": "knowledge-hub.html",
     "lessonCount": 12,
     "preview": false,
-    "courseOrder": 6
+    "courseOrder": 6,
+    "contentStatus": "written_v1",
+    "reviewStatus": "editorial_review_pending"
   },
   {
     "id": "future-migration",
@@ -431,7 +496,9 @@
     "related": "knowledge-hub.html",
     "lessonCount": 12,
     "preview": false,
-    "courseOrder": 7
+    "courseOrder": 7,
+    "contentStatus": "written_v1",
+    "reviewStatus": "editorial_review_pending"
   },
   {
     "id": "future-strategy",
@@ -442,7 +509,9 @@
     "related": "knowledge-hub.html",
     "lessonCount": 12,
     "preview": false,
-    "courseOrder": 8
+    "courseOrder": 8,
+    "contentStatus": "written_v1",
+    "reviewStatus": "editorial_review_pending"
   },
   {
     "id": "key-process",
@@ -453,7 +522,9 @@
     "related": "knowledge-hub.html",
     "lessonCount": 12,
     "preview": false,
-    "courseOrder": 2
+    "courseOrder": 2,
+    "contentStatus": "written_v1",
+    "reviewStatus": "editorial_review_pending"
   },
   {
     "id": "key-requirements",
@@ -464,7 +535,9 @@
     "related": "knowledge-hub.html",
     "lessonCount": 12,
     "preview": false,
-    "courseOrder": 4
+    "courseOrder": 4,
+    "contentStatus": "written_v1",
+    "reviewStatus": "editorial_review_pending"
   },
   {
     "id": "key-data",
@@ -475,7 +548,9 @@
     "related": "knowledge-hub.html",
     "lessonCount": 12,
     "preview": false,
-    "courseOrder": 5
+    "courseOrder": 5,
+    "contentStatus": "written_v1",
+    "reviewStatus": "editorial_review_pending"
   },
   {
     "id": "key-config",
@@ -486,7 +561,9 @@
     "related": "knowledge-hub.html",
     "lessonCount": 12,
     "preview": false,
-    "courseOrder": 6
+    "courseOrder": 6,
+    "contentStatus": "written_v1",
+    "reviewStatus": "editorial_review_pending"
   },
   {
     "id": "key-test-design",
@@ -497,7 +574,9 @@
     "related": "knowledge-hub.html",
     "lessonCount": 12,
     "preview": false,
-    "courseOrder": 8
+    "courseOrder": 8,
+    "contentStatus": "written_v1",
+    "reviewStatus": "editorial_review_pending"
   },
   {
     "id": "key-documentation",
@@ -508,7 +587,9 @@
     "related": "knowledge-hub.html",
     "lessonCount": 12,
     "preview": false,
-    "courseOrder": 9
+    "courseOrder": 9,
+    "contentStatus": "written_v1",
+    "reviewStatus": "editorial_review_pending"
   },
   {
     "id": "key-support",
@@ -519,7 +600,9 @@
     "related": "knowledge-hub.html",
     "lessonCount": 12,
     "preview": false,
-    "courseOrder": 11
+    "courseOrder": 11,
+    "contentStatus": "written_v1",
+    "reviewStatus": "editorial_review_pending"
   },
   {
     "id": "key-access",
@@ -530,7 +613,9 @@
     "related": "knowledge-hub.html",
     "lessonCount": 12,
     "preview": false,
-    "courseOrder": 3
+    "courseOrder": 3,
+    "contentStatus": "written_v1",
+    "reviewStatus": "editorial_review_pending"
   },
   {
     "id": "key-adoption",
@@ -541,7 +626,9 @@
     "related": "knowledge-hub.html",
     "lessonCount": 12,
     "preview": false,
-    "courseOrder": 13
+    "courseOrder": 13,
+    "contentStatus": "written_v1",
+    "reviewStatus": "editorial_review_pending"
   },
   {
     "id": "key-network",
@@ -552,7 +639,9 @@
     "related": "knowledge-hub.html",
     "lessonCount": 12,
     "preview": false,
-    "courseOrder": 14
+    "courseOrder": 14,
+    "contentStatus": "written_v1",
+    "reviewStatus": "editorial_review_pending"
   },
   {
     "id": "km-audit",
@@ -564,7 +653,8 @@
     "lessonCount": 5,
     "preview": false,
     "courseOrder": 7,
-    "contentStatus": "written_v1"
+    "contentStatus": "written_v1",
+    "reviewStatus": "editorial_review_pending"
   },
   {
     "id": "km-capture",
@@ -575,7 +665,9 @@
     "related": "publication-knowledge-continuity.html",
     "lessonCount": 6,
     "preview": false,
-    "courseOrder": 8
+    "courseOrder": 8,
+    "contentStatus": "written_v1",
+    "reviewStatus": "editorial_review_pending"
   },
   {
     "id": "km-sharing",
@@ -586,7 +678,9 @@
     "related": "hub-article-human.html",
     "lessonCount": 6,
     "preview": false,
-    "courseOrder": 9
+    "courseOrder": 9,
+    "contentStatus": "written_v1",
+    "reviewStatus": "editorial_review_pending"
   },
   {
     "id": "km-governance",
@@ -597,7 +691,9 @@
     "related": "hub-framework-governance.html",
     "lessonCount": 6,
     "preview": false,
-    "courseOrder": 10
+    "courseOrder": 10,
+    "contentStatus": "written_v1",
+    "reviewStatus": "editorial_review_pending"
   },
   {
     "id": "km-operations",
@@ -608,7 +704,9 @@
     "related": "knowledge-hub.html",
     "lessonCount": 6,
     "preview": false,
-    "courseOrder": 11
+    "courseOrder": 11,
+    "contentStatus": "written_v1",
+    "reviewStatus": "editorial_review_pending"
   },
   {
     "id": "km-implementation",
@@ -619,7 +717,9 @@
     "related": "hub-framework-readiness.html",
     "lessonCount": 6,
     "preview": false,
-    "courseOrder": 12
+    "courseOrder": 12,
+    "contentStatus": "written_v1",
+    "reviewStatus": "editorial_review_pending"
   },
   {
     "id": "km-measure",
@@ -630,7 +730,9 @@
     "related": "hub-framework-maturity.html",
     "lessonCount": 6,
     "preview": false,
-    "courseOrder": 13
+    "courseOrder": 13,
+    "contentStatus": "written_v1",
+    "reviewStatus": "editorial_review_pending"
   },
   {
     "id": "km-ai-ready",
@@ -641,7 +743,9 @@
     "related": "hub-article-ai-trust.html",
     "lessonCount": 6,
     "preview": false,
-    "courseOrder": 14
+    "courseOrder": 14,
+    "contentStatus": "written_v1",
+    "reviewStatus": "editorial_review_pending"
   },
   {
     "id": "km-lessons",
@@ -652,7 +756,9 @@
     "related": "hub-framework-lifecycle.html",
     "lessonCount": 5,
     "preview": false,
-    "courseOrder": 15
+    "courseOrder": 15,
+    "contentStatus": "written_v1",
+    "reviewStatus": "editorial_review_pending"
   },
   {
     "id": "content-research",
@@ -663,7 +769,9 @@
     "related": "hub-guide-audit.html",
     "lessonCount": 10,
     "preview": false,
-    "courseOrder": 8
+    "courseOrder": 8,
+    "contentStatus": "written_v1",
+    "reviewStatus": "editorial_review_pending"
   },
   {
     "id": "content-strategy",
@@ -674,7 +782,9 @@
     "related": "hub-framework-architecture.html",
     "lessonCount": 10,
     "preview": false,
-    "courseOrder": 9
+    "courseOrder": 9,
+    "contentStatus": "written_v1",
+    "reviewStatus": "editorial_review_pending"
   },
   {
     "id": "content-architecture",
@@ -685,7 +795,9 @@
     "related": "hub-guide-taxonomy.html",
     "lessonCount": 10,
     "preview": false,
-    "courseOrder": 10
+    "courseOrder": 10,
+    "contentStatus": "written_v1",
+    "reviewStatus": "editorial_review_pending"
   },
   {
     "id": "content-structured",
@@ -696,7 +808,9 @@
     "related": "hub-framework-architecture.html",
     "lessonCount": 10,
     "preview": false,
-    "courseOrder": 11
+    "courseOrder": 11,
+    "contentStatus": "written_v1",
+    "reviewStatus": "editorial_review_pending"
   },
   {
     "id": "content-ux",
@@ -707,7 +821,9 @@
     "related": "hub-article-human.html",
     "lessonCount": 10,
     "preview": false,
-    "courseOrder": 12
+    "courseOrder": 12,
+    "contentStatus": "written_v1",
+    "reviewStatus": "editorial_review_pending"
   },
   {
     "id": "content-accessibility",
@@ -718,7 +834,9 @@
     "related": "hub-article-human.html",
     "lessonCount": 10,
     "preview": false,
-    "courseOrder": 13
+    "courseOrder": 13,
+    "contentStatus": "written_v1",
+    "reviewStatus": "editorial_review_pending"
   },
   {
     "id": "content-visual",
@@ -729,7 +847,9 @@
     "related": "knowledge-hub.html",
     "lessonCount": 10,
     "preview": false,
-    "courseOrder": 14
+    "courseOrder": 14,
+    "contentStatus": "written_v1",
+    "reviewStatus": "editorial_review_pending"
   },
   {
     "id": "content-localization",
@@ -740,7 +860,9 @@
     "related": "hub-article-human.html",
     "lessonCount": 10,
     "preview": false,
-    "courseOrder": 15
+    "courseOrder": 15,
+    "contentStatus": "written_v1",
+    "reviewStatus": "editorial_review_pending"
   },
   {
     "id": "content-ai",
@@ -751,7 +873,9 @@
     "related": "hub-article-ai-trust.html",
     "lessonCount": 10,
     "preview": false,
-    "courseOrder": 16
+    "courseOrder": 16,
+    "contentStatus": "written_v1",
+    "reviewStatus": "editorial_review_pending"
   },
   {
     "id": "content-publishing",
@@ -762,7 +886,9 @@
     "related": "hub-framework-governance.html",
     "lessonCount": 10,
     "preview": false,
-    "courseOrder": 17
+    "courseOrder": 17,
+    "contentStatus": "written_v1",
+    "reviewStatus": "editorial_review_pending"
   },
   {
     "id": "content-metrics",
@@ -773,7 +899,9 @@
     "related": "hub-framework-maturity.html",
     "lessonCount": 10,
     "preview": false,
-    "courseOrder": 18
+    "courseOrder": 18,
+    "contentStatus": "written_v1",
+    "reviewStatus": "editorial_review_pending"
   },
   {
     "id": "ai-literacy",
@@ -784,7 +912,9 @@
     "related": "ai-solutions.html",
     "lessonCount": 10,
     "preview": false,
-    "courseOrder": 5
+    "courseOrder": 5,
+    "contentStatus": "written_v1",
+    "reviewStatus": "editorial_review_pending"
   },
   {
     "id": "ai-governance",
@@ -795,7 +925,9 @@
     "related": "hub-article-ai-trust.html",
     "lessonCount": 10,
     "preview": false,
-    "courseOrder": 6
+    "courseOrder": 6,
+    "contentStatus": "written_v1",
+    "reviewStatus": "editorial_review_pending"
   },
   {
     "id": "ai-opportunities",
@@ -806,7 +938,9 @@
     "related": "hub-framework-readiness.html",
     "lessonCount": 10,
     "preview": false,
-    "courseOrder": 7
+    "courseOrder": 7,
+    "contentStatus": "written_v1",
+    "reviewStatus": "editorial_review_pending"
   },
   {
     "id": "ai-evaluation",
@@ -817,7 +951,9 @@
     "related": "hub-article-ai-trust.html",
     "lessonCount": 10,
     "preview": false,
-    "courseOrder": 8
+    "courseOrder": 8,
+    "contentStatus": "written_v1",
+    "reviewStatus": "editorial_review_pending"
   },
   {
     "id": "ai-operations",
@@ -828,7 +964,9 @@
     "related": "intelligence-lab.html",
     "lessonCount": 10,
     "preview": false,
-    "courseOrder": 9
+    "courseOrder": 9,
+    "contentStatus": "written_v1",
+    "reviewStatus": "editorial_review_pending"
   },
   {
     "id": "ai-adoption",
@@ -839,7 +977,9 @@
     "related": "hub-article-human.html",
     "lessonCount": 10,
     "preview": false,
-    "courseOrder": 10
+    "courseOrder": 10,
+    "contentStatus": "written_v1",
+    "reviewStatus": "editorial_review_pending"
   },
   {
     "id": "human-learning",
@@ -850,7 +990,9 @@
     "related": "hub-article-human.html",
     "lessonCount": 10,
     "preview": false,
-    "courseOrder": 2
+    "courseOrder": 2,
+    "contentStatus": "written_v1",
+    "reviewStatus": "editorial_review_pending"
   },
   {
     "id": "human-skills",
@@ -861,7 +1003,9 @@
     "related": "hub-article-human.html",
     "lessonCount": 10,
     "preview": false,
-    "courseOrder": 3
+    "courseOrder": 3,
+    "contentStatus": "written_v1",
+    "reviewStatus": "editorial_review_pending"
   },
   {
     "id": "human-mentoring",
@@ -872,7 +1016,9 @@
     "related": "publication-knowledge-continuity.html",
     "lessonCount": 10,
     "preview": false,
-    "courseOrder": 4
+    "courseOrder": 4,
+    "contentStatus": "written_v1",
+    "reviewStatus": "editorial_review_pending"
   },
   {
     "id": "human-change",
@@ -883,7 +1029,9 @@
     "related": "hub-article-human.html",
     "lessonCount": 10,
     "preview": false,
-    "courseOrder": 5
+    "courseOrder": 5,
+    "contentStatus": "written_v1",
+    "reviewStatus": "editorial_review_pending"
   },
   {
     "id": "human-facilitation",
@@ -894,7 +1042,9 @@
     "related": "hub-article-human.html",
     "lessonCount": 10,
     "preview": false,
-    "courseOrder": 6
+    "courseOrder": 6,
+    "contentStatus": "written_v1",
+    "reviewStatus": "editorial_review_pending"
   },
   {
     "id": "human-performance",
@@ -905,7 +1055,9 @@
     "related": "hub-article-human.html",
     "lessonCount": 10,
     "preview": false,
-    "courseOrder": 7
+    "courseOrder": 7,
+    "contentStatus": "written_v1",
+    "reviewStatus": "editorial_review_pending"
   },
   {
     "id": "ia-foundations",
@@ -916,7 +1068,9 @@
     "related": "hub-guide-taxonomy.html",
     "lessonCount": 10,
     "preview": false,
-    "courseOrder": 3
+    "courseOrder": 3,
+    "contentStatus": "written_v1",
+    "reviewStatus": "editorial_review_pending"
   },
   {
     "id": "ia-research",
@@ -927,7 +1081,9 @@
     "related": "hub-guide-taxonomy.html",
     "lessonCount": 10,
     "preview": false,
-    "courseOrder": 4
+    "courseOrder": 4,
+    "contentStatus": "written_v1",
+    "reviewStatus": "editorial_review_pending"
   },
   {
     "id": "ia-modeling",
@@ -938,7 +1094,9 @@
     "related": "hub-framework-architecture.html",
     "lessonCount": 10,
     "preview": false,
-    "courseOrder": 5
+    "courseOrder": 5,
+    "contentStatus": "written_v1",
+    "reviewStatus": "editorial_review_pending"
   },
   {
     "id": "ia-metadata",
@@ -949,7 +1107,9 @@
     "related": "hub-guide-taxonomy.html",
     "lessonCount": 10,
     "preview": false,
-    "courseOrder": 6
+    "courseOrder": 6,
+    "contentStatus": "written_v1",
+    "reviewStatus": "editorial_review_pending"
   },
   {
     "id": "ia-search",
@@ -960,7 +1120,9 @@
     "related": "knowledge-hub.html",
     "lessonCount": 10,
     "preview": false,
-    "courseOrder": 7
+    "courseOrder": 7,
+    "contentStatus": "written_v1",
+    "reviewStatus": "editorial_review_pending"
   },
   {
     "id": "ia-ontology",
@@ -971,7 +1133,9 @@
     "related": "hub-framework-architecture.html",
     "lessonCount": 10,
     "preview": false,
-    "courseOrder": 8
+    "courseOrder": 8,
+    "contentStatus": "written_v1",
+    "reviewStatus": "editorial_review_pending"
   },
   {
     "id": "gov-operating",
@@ -982,7 +1146,9 @@
     "related": "hub-framework-governance.html",
     "lessonCount": 10,
     "preview": false,
-    "courseOrder": 2
+    "courseOrder": 2,
+    "contentStatus": "written_v1",
+    "reviewStatus": "editorial_review_pending"
   },
   {
     "id": "gov-policy",
@@ -993,7 +1159,9 @@
     "related": "hub-framework-governance.html",
     "lessonCount": 10,
     "preview": false,
-    "courseOrder": 3
+    "courseOrder": 3,
+    "contentStatus": "written_v1",
+    "reviewStatus": "editorial_review_pending"
   },
   {
     "id": "gov-risk",
@@ -1004,7 +1172,9 @@
     "related": "hub-article-ai-trust.html",
     "lessonCount": 10,
     "preview": false,
-    "courseOrder": 4
+    "courseOrder": 4,
+    "contentStatus": "written_v1",
+    "reviewStatus": "editorial_review_pending"
   },
   {
     "id": "gov-quality",
@@ -1015,7 +1185,9 @@
     "related": "hub-framework-governance.html",
     "lessonCount": 10,
     "preview": false,
-    "courseOrder": 5
+    "courseOrder": 5,
+    "contentStatus": "written_v1",
+    "reviewStatus": "editorial_review_pending"
   },
   {
     "id": "gov-audit",
@@ -1026,7 +1198,9 @@
     "related": "hub-framework-governance.html",
     "lessonCount": 10,
     "preview": false,
-    "courseOrder": 6
+    "courseOrder": 6,
+    "contentStatus": "written_v1",
+    "reviewStatus": "editorial_review_pending"
   },
   {
     "id": "gov-lifecycle",
@@ -1037,7 +1211,9 @@
     "related": "hub-framework-lifecycle.html",
     "lessonCount": 10,
     "preview": false,
-    "courseOrder": 7
+    "courseOrder": 7,
+    "contentStatus": "written_v1",
+    "reviewStatus": "editorial_review_pending"
   },
   {
     "id": "kt-platform",
@@ -1048,7 +1224,9 @@
     "related": "knowledge-hub.html",
     "lessonCount": 10,
     "preview": false,
-    "courseOrder": 2
+    "courseOrder": 2,
+    "contentStatus": "written_v1",
+    "reviewStatus": "editorial_review_pending"
   },
   {
     "id": "kt-searchops",
@@ -1059,7 +1237,9 @@
     "related": "knowledge-hub.html",
     "lessonCount": 10,
     "preview": false,
-    "courseOrder": 3
+    "courseOrder": 3,
+    "contentStatus": "written_v1",
+    "reviewStatus": "editorial_review_pending"
   },
   {
     "id": "kt-retrieval",
@@ -1070,7 +1250,9 @@
     "related": "hub-article-ai-trust.html",
     "lessonCount": 10,
     "preview": false,
-    "courseOrder": 4
+    "courseOrder": 4,
+    "contentStatus": "written_v1",
+    "reviewStatus": "editorial_review_pending"
   },
   {
     "id": "kt-analytics",
@@ -1081,7 +1263,9 @@
     "related": "hub-framework-maturity.html",
     "lessonCount": 10,
     "preview": false,
-    "courseOrder": 5
+    "courseOrder": 5,
+    "contentStatus": "written_v1",
+    "reviewStatus": "editorial_review_pending"
   },
   {
     "id": "kt-migration",
@@ -1092,7 +1276,9 @@
     "related": "hub-framework-lifecycle.html",
     "lessonCount": 10,
     "preview": false,
-    "courseOrder": 6
+    "courseOrder": 6,
+    "contentStatus": "written_v1",
+    "reviewStatus": "editorial_review_pending"
   },
   {
     "id": "kt-service",
@@ -1103,7 +1289,9 @@
     "related": "hub-framework-governance.html",
     "lessonCount": 10,
     "preview": false,
-    "courseOrder": 7
+    "courseOrder": 7,
+    "contentStatus": "written_v1",
+    "reviewStatus": "editorial_review_pending"
   },
   {
     "id": "dev-foundations",
@@ -1114,7 +1302,9 @@
     "related": "knowledge-hub.html",
     "lessonCount": 10,
     "preview": false,
-    "courseOrder": 3
+    "courseOrder": 3,
+    "contentStatus": "written_v1",
+    "reviewStatus": "editorial_review_pending"
   },
   {
     "id": "dev-apidesign",
@@ -1125,7 +1315,9 @@
     "related": "knowledge-hub.html",
     "lessonCount": 10,
     "preview": false,
-    "courseOrder": 4
+    "courseOrder": 4,
+    "contentStatus": "written_v1",
+    "reviewStatus": "editorial_review_pending"
   },
   {
     "id": "dev-security",
@@ -1136,7 +1328,9 @@
     "related": "hub-article-ai-trust.html",
     "lessonCount": 10,
     "preview": false,
-    "courseOrder": 5
+    "courseOrder": 5,
+    "contentStatus": "written_v1",
+    "reviewStatus": "editorial_review_pending"
   },
   {
     "id": "dev-testing",
@@ -1147,7 +1341,9 @@
     "related": "intelligence-explorer.html",
     "lessonCount": 10,
     "preview": false,
-    "courseOrder": 6
+    "courseOrder": 6,
+    "contentStatus": "written_v1",
+    "reviewStatus": "editorial_review_pending"
   },
   {
     "id": "dev-events",
@@ -1158,7 +1354,9 @@
     "related": "knowledge-hub.html",
     "lessonCount": 10,
     "preview": false,
-    "courseOrder": 7
+    "courseOrder": 7,
+    "contentStatus": "written_v1",
+    "reviewStatus": "editorial_review_pending"
   },
   {
     "id": "dev-data",
@@ -1169,7 +1367,9 @@
     "related": "hub-framework-architecture.html",
     "lessonCount": 10,
     "preview": false,
-    "courseOrder": 8
+    "courseOrder": 8,
+    "contentStatus": "written_v1",
+    "reviewStatus": "editorial_review_pending"
   },
   {
     "id": "pm-initiation",
@@ -1180,7 +1380,9 @@
     "related": "consultancy-methodology.html",
     "lessonCount": 10,
     "preview": false,
-    "courseOrder": 5
+    "courseOrder": 5,
+    "contentStatus": "written_v1",
+    "reviewStatus": "editorial_review_pending"
   },
   {
     "id": "pm-risk",
@@ -1191,7 +1393,9 @@
     "related": "consultancy-roadmap.html",
     "lessonCount": 10,
     "preview": false,
-    "courseOrder": 6
+    "courseOrder": 6,
+    "contentStatus": "written_v1",
+    "reviewStatus": "editorial_review_pending"
   },
   {
     "id": "pm-delivery",
@@ -1202,7 +1406,9 @@
     "related": "consultancy-roadmap.html",
     "lessonCount": 10,
     "preview": false,
-    "courseOrder": 7
+    "courseOrder": 7,
+    "contentStatus": "written_v1",
+    "reviewStatus": "editorial_review_pending"
   },
   {
     "id": "pm-communication",
@@ -1213,7 +1419,9 @@
     "related": "hub-article-human.html",
     "lessonCount": 10,
     "preview": false,
-    "courseOrder": 8
+    "courseOrder": 8,
+    "contentStatus": "written_v1",
+    "reviewStatus": "editorial_review_pending"
   },
   {
     "id": "pm-close",
@@ -1224,7 +1432,9 @@
     "related": "consultancy-engagements.html",
     "lessonCount": 10,
     "preview": false,
-    "courseOrder": 9
+    "courseOrder": 9,
+    "contentStatus": "written_v1",
+    "reviewStatus": "editorial_review_pending"
   },
   {
     "id": "pm-transformation",
@@ -1235,7 +1445,9 @@
     "related": "consultancy-roadmap.html",
     "lessonCount": 10,
     "preview": false,
-    "courseOrder": 10
+    "courseOrder": 10,
+    "contentStatus": "written_v1",
+    "reviewStatus": "editorial_review_pending"
   },
   {
     "id": "future-scenarios",
@@ -1246,7 +1458,9 @@
     "related": "consultancy-roadmap.html",
     "lessonCount": 10,
     "preview": false,
-    "courseOrder": 9
+    "courseOrder": 9,
+    "contentStatus": "written_v1",
+    "reviewStatus": "editorial_review_pending"
   },
   {
     "id": "future-resilience",
@@ -1257,7 +1471,9 @@
     "related": "publication-knowledge-continuity.html",
     "lessonCount": 10,
     "preview": false,
-    "courseOrder": 10
+    "courseOrder": 10,
+    "contentStatus": "written_v1",
+    "reviewStatus": "editorial_review_pending"
   },
   {
     "id": "future-portability",
@@ -1268,7 +1484,9 @@
     "related": "hub-framework-architecture.html",
     "lessonCount": 10,
     "preview": false,
-    "courseOrder": 11
+    "courseOrder": 11,
+    "contentStatus": "written_v1",
+    "reviewStatus": "editorial_review_pending"
   },
   {
     "id": "future-ai-change",
@@ -1279,7 +1497,9 @@
     "related": "hub-article-ai-trust.html",
     "lessonCount": 10,
     "preview": false,
-    "courseOrder": 12
+    "courseOrder": 12,
+    "contentStatus": "written_v1",
+    "reviewStatus": "editorial_review_pending"
   },
   {
     "id": "future-innovation",
@@ -1290,7 +1510,9 @@
     "related": "hub-framework-maturity.html",
     "lessonCount": 10,
     "preview": false,
-    "courseOrder": 13
+    "courseOrder": 13,
+    "contentStatus": "written_v1",
+    "reviewStatus": "editorial_review_pending"
   },
   {
     "id": "future-governance",
@@ -1301,6 +1523,8 @@
     "related": "hub-framework-governance.html",
     "lessonCount": 10,
     "preview": false,
-    "courseOrder": 14
+    "courseOrder": 14,
+    "contentStatus": "written_v1",
+    "reviewStatus": "editorial_review_pending"
   }
 ]
