@@ -144,3 +144,8 @@
  .about-refresh .home-demo-copy{padding:24px}
  .about-refresh .home-demo-copy p{min-height:0}
 }
+
+/* About page location: distinct but understated geographical detail. */
+.about-refresh .about-location{display:inline-flex;align-items:center;gap:11px;max-width:100%;margin:23px 0 0;padding:10px 14px;border:1px solid #6f668c;border-radius:9px;background:#ffffff0b;color:#cbd2e6;font-size:.81rem;line-height:1.55}
+.about-refresh .about-location>span:first-child{display:inline-grid;place-items:center;flex:none;width:24px;height:24px;border-radius:7px;background:#8b7bda30;color:#a8e8f4;font-size:1.3rem;line-height:1}
+.about-refresh .about-location strong{color:#f9f8ff;font-weight:750}
