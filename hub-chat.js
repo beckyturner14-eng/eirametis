@@ -13,12 +13,12 @@ close.addEventListener("click",shut);
 document.addEventListener("keydown",e=>{if(e.key==="Escape"&&!panel.hidden)shut()});
 function bubble(role,content){const item=document.createElement("div");item.className="hub-chat-message hub-chat-"+role;if(typeof content==="string")item.textContent=content;else item.append(content);messages.append(item);messages.scrollTop=messages.scrollHeight;return item;}
 async function loadArticles(){
- if(!articlesPromise)articlesPromise=fetch("demo-knowledge-articles.html?v=related-articles1",{credentials:"same-origin"}).then(r=>{if(!r.ok)throw Error("Articles unavailable");return r.text()}).then(html=>{
+ if(!articlesPromise)articlesPromise=fetch("demo-knowledge-articles.html?v=internal-steps1",{credentials:"same-origin"}).then(r=>{if(!r.ok)throw Error("Articles unavailable");return r.text()}).then(html=>{
   const doc=new DOMParser().parseFromString(html,"text/html");
   return [...doc.querySelectorAll("article[id]")].map(article=>{
    const title=article.querySelector("h2")?.textContent?.trim()||"Article";
    const id=article.id;
-   const content=[...article.querySelectorAll("p,li")].filter(el=>!el.classList.contains("eyebrow")&&!el.textContent.includes("Illustrative owner:")&&!el.textContent.includes("Back to knowledge base")).map(el=>el.textContent.trim()).filter(Boolean);
+   const content=[...article.querySelectorAll("p,li")].filter(el=>!el.classList.contains("eyebrow")&&!el.textContent.includes("Illustrative owner:")&&!el.textContent.includes("Back to knowledge base")&&!el.closest(".hub-internal,.hub-related")).map(el=>el.textContent.trim()).filter(Boolean);
    const steps=[...article.querySelectorAll("ol>li")].map(li=>li.textContent.trim());
    const card=[...document.querySelectorAll("#hub-library article")].find(el=>el.querySelector("a")?.getAttribute("href")?.endsWith("#"+id));
    return {id,title,content,steps,type:card?.dataset.type||"",topics:card?.dataset.contentTopics||"",department:card?.dataset.topic||"",url:"knowledge-hub.html#"+encodeURIComponent(id),search:normalize([title,content.join(" "),card?.textContent||"",card?.dataset.contentTopics||""].join(" "))};
