@@ -238,3 +238,17 @@
 
 /* Error reference cards now show only the error code and message. */
 .hub-error-reference p{margin:0!important}
+
+/* Expandable demo video resource beneath article guidance and above related articles. */
+.hub-videos{margin:22px 0 20px;border:1px solid #d6d0ed;border-radius:12px;background:#faf9ff;overflow:hidden;color:#101322}
+.hub-videos>summary{display:flex;align-items:center;gap:10px;padding:14px 16px;cursor:pointer;list-style:none;font-size:.98rem;font-weight:650;color:#342579}
+.hub-videos>summary::-webkit-details-marker{display:none}
+.hub-videos>summary::after{content:"";margin-left:auto;width:8px;height:8px;border-right:2px solid #5140B0;border-bottom:2px solid #5140B0;transform:rotate(45deg);transition:transform .15s ease}
+.hub-videos[open]>summary::after{transform:rotate(225deg)}
+.hub-videos>summary:hover{background:#f1edfc}
+.hub-videos>summary:focus-visible{outline:2px solid #5140B0;outline-offset:-3px}
+.hub-videos-icon{display:inline-flex;align-items:center;justify-content:center;width:27px;height:27px;flex:none;border-radius:8px;background:#e9e3fb;color:#5140B0;font-size:.75rem}
+.hub-videos-demo{font-weight:500;font-size:.82rem;color:#596078}
+.hub-videos-body{padding:14px 16px 16px;border-top:1px solid #e6e1f3;background:#fff}
+.hub-videos-body p{margin:0 0 6px!important;font-size:.91rem;line-height:1.55}
+.hub-videos-body p:last-child{margin-bottom:0!important;color:#596078}
