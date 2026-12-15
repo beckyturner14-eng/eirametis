@@ -248,3 +248,11 @@
 @media(max-width:1000px){.academy-demo-catalogue .academy-pathway-links{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:580px){.academy-demo-catalogue .academy-other-pathways>summary{min-height:65px;padding:12px 14px}.academy-demo-catalogue .academy-pathway-summary-symbol{width:34px;height:34px}.academy-demo-catalogue .academy-pathway-summary-title{gap:9px}.academy-demo-catalogue .academy-pathway-summary-copy strong{font-size:.9rem}.academy-demo-catalogue .academy-pathway-summary-copy small{font-size:.71rem}.academy-demo-catalogue .academy-pathway-summary-trailing{gap:10px}.academy-demo-catalogue .academy-pathway-count{display:none}.academy-demo-catalogue .academy-pathways-content{padding:13px 14px 16px!important}.academy-demo-catalogue .academy-pathway-links{grid-template-columns:1fr;gap:8px}.academy-demo-catalogue .academy-pathway-links a{min-height:53px;padding:10px 12px}}
 @media(prefers-reduced-motion:reduce){.academy-demo-catalogue .academy-pathway-summary-chevron{transition:none}}
+
+/* Simplified course catalogue heading and more balanced search spacing. */
+.academy-demo-catalogue .academy-catalogue-header{margin:0 0 16px;max-width:760px}
+.academy-demo-catalogue .academy-catalogue-header h2{font-size:clamp(1.55rem,2.4vw,2rem);line-height:1.2;letter-spacing:-.02em;margin:0 0 7px}
+.academy-demo-catalogue .academy-catalogue-header>p{margin:0;font-size:.9rem;line-height:1.55;color:#51576d}
+.academy-demo-catalogue .academy-filters{margin:0 0 20px;align-items:end;gap:12px}
+.academy-demo-catalogue .academy-filters label{gap:7px}
+@media(max-width:600px){.academy-demo-catalogue .academy-catalogue-header{margin-bottom:13px}.academy-demo-catalogue .academy-filters{gap:10px}}
