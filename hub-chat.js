@@ -13,13 +13,13 @@ close.addEventListener("click",shut);
 document.addEventListener("keydown",e=>{if(e.key==="Escape"&&!panel.hidden)shut()});
 function bubble(role,content){const item=document.createElement("div");item.className="hub-chat-message hub-chat-"+role;if(typeof content==="string")item.textContent=content;else item.append(content);messages.append(item);messages.scrollTop=messages.scrollHeight;return item;}
 async function loadArticles(){
- if(!articlesPromise)articlesPromise=fetch("demo-knowledge-articles.html?v=customer-faq1",{credentials:"same-origin"}).then(r=>{if(!r.ok)throw Error("Articles unavailable");return r.text()}).then(html=>{
+ if(!articlesPromise)articlesPromise=fetch("demo-knowledge-articles.html?v=chat-fix-20261215",{credentials:"same-origin"}).then(r=>{if(!r.ok)throw Error("Articles unavailable");return r.text()}).then(html=>{
   const doc=new DOMParser().parseFromString(html,"text/html");
   return [...doc.querySelectorAll("article[id]")].map(article=>{
    const title=article.querySelector("h2")?.textContent?.trim()||"Article";
    const id=article.id;
    const content=[...article.querySelectorAll("p,li")].filter(el=>!el.classList.contains("eyebrow")&&!el.textContent.includes("Illustrative owner:")&&!el.textContent.includes("Back to knowledge base")&&!el.closest(".hub-internal,.hub-related")).map(el=>el.textContent.trim()).filter(Boolean);
-   const steps=[...article.querySelectorAll("ol>li")].filter(li=>!li.closest(".hub-internal,.hub-related")).map(li=>li.textContent.trim());
+   const steps=[...article.querySelectorAll(":scope > ol > li")].map(li=>li.textContent.trim());
    const internalSection=article.querySelector(".hub-internal");
    const internal=internalSection?{team:internalSection.dataset.team||"Customer Service",steps:[...internalSection.querySelectorAll("ol>li")].map(li=>li.textContent.trim())}:null;
    const card=[...document.querySelectorAll("#hub-library article")].find(el=>el.querySelector("a")?.getAttribute("href")?.endsWith("#"+id));
