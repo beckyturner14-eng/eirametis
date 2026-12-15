@@ -63,6 +63,19 @@ function renderLibrary(){
  const request=new URLSearchParams(location.search).get("course");if(request&&listIds.includes(request))select.value=request;
  showCourse(select.value)
 }
+async function fetchProtectedLibrary(){
+ const rows=[],pageSize=400;
+ for(let start=0;start<20000;start+=pageSize){
+  const res=await client.from("academy_member_lessons")
+   .select("course_id,lesson_index,content")
+   .order("course_id").order("lesson_index")
+   .range(start,start+pageSize-1);
+  if(res.error)return {data:[],error:res.error};
+  rows.push(...(res.data||[]));
+  if(!res.data||res.data.length<pageSize)break;
+ }
+ return {data:rows,error:null};
+}
 async function refresh(){
  let user=null;
  try{const session=await client.auth.getSession();if(session.error)throw session.error;if(session.data?.session){const r=await client.auth.getUser();if(r.error)throw r.error;user=r.data.user}}
@@ -79,8 +92,8 @@ async function refresh(){
  if(state!=="approved"){courseList.replaceChildren(make("p","Member lessons are available only after manual approval."));progress.replaceChildren();return}
  courseList.replaceChildren(make("p","Loading the secure lesson library…"));
  const [library,catalogueResult]=await Promise.all([
- client.from("academy_member_lessons").select("course_id,lesson_index,content").order("course_id").order("lesson_index").limit(1000),
- fetch("knowledge/learning-index.json?v=86",{cache:"no-store"}).then(x=>x.ok?x.json():[]).catch(()=>[])
+ fetchProtectedLibrary(),
+ fetch("knowledge/learning-index.json?v=member-library1",{cache:"no-store"}).then(x=>x.ok?x.json():[]).catch(()=>[])
  ]);
  if(library.error){courseList.replaceChildren(make("p","Could not load protected lessons."));return}
  catalogue=Array.isArray(catalogueResult)?catalogueResult:[];
