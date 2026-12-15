@@ -80,3 +80,15 @@
 @media(max-width:890px){.about-refresh .about-hero-grid,.about-refresh .about-perspective-grid{grid-template-columns:1fr}.about-refresh .about-hero-model{max-width:660px}.about-refresh .about-intro-grid{grid-template-columns:1fr;gap:15px}.about-refresh .about-heading{flex-direction:column;align-items:flex-start;gap:13px}.about-refresh .about-heading>p{max-width:650px}.about-refresh .about-values{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:610px){.about-refresh .about-hero{padding:55px 0!important}.about-refresh .about-hero h1{font-size:clamp(2.8rem,11vw,4.5rem)}.about-refresh .about-hero-actions{flex-direction:column}.about-refresh .about-hero-actions .about-button{width:100%}.about-refresh .about-values,.about-refresh .about-explore-grid{grid-template-columns:1fr}.about-refresh .about-values article{padding:24px}.about-refresh .about-contact-row{flex-direction:column;align-items:flex-start}.about-refresh .about-footer>.about-container{grid-template-columns:1fr}.about-refresh .about-footer nav{justify-content:flex-start}.about-refresh .about-intro h2{font-size:2.1rem}}
 @media(prefers-reduced-motion:reduce){.about-refresh .about-button{transition:none!important}}
+
+/* About hero: tell the story of the Eira + Metis name. */
+.about-refresh .about-name-intro{margin:22px 0 18px;font-size:.94rem;line-height:1.6;color:#c3cae0}
+.about-refresh .about-name-intro strong{font-weight:760;color:#fff}
+.about-refresh .about-name-equation{display:grid;grid-template-columns:minmax(0,1fr) 25px minmax(0,1fr);align-items:center;gap:10px;margin-bottom:22px}
+.about-refresh .about-name-piece{min-width:0;padding:19px 15px;border:1px solid #ffffff27;border-radius:12px;background:#ffffff0b}
+.about-refresh .about-name-piece>span{display:block;color:#aab1d1;font-size:.6rem;font-weight:750;letter-spacing:.08em}
+.about-refresh .about-name-piece>strong{display:block;margin-top:8px;font-size:clamp(1.7rem,3vw,2.4rem);line-height:1.1;letter-spacing:-.04em;color:#d7cdff;font-weight:750}
+.about-refresh .about-name-plus{text-align:center;color:#8ce2eb;font-size:1.5rem;font-weight:600}
+.about-refresh .about-name-story .about-model-outcome strong{font-size:clamp(1.5rem,2.5vw,2rem);letter-spacing:-.035em;color:#fff}
+.about-refresh .about-name-story .about-model-outcome p{margin:9px 0 0;color:#aeb8d3;font-size:.83rem;line-height:1.6}
+@media(max-width:450px){.about-refresh .about-name-piece{padding:14px 10px}.about-refresh .about-name-equation{gap:6px;grid-template-columns:minmax(0,1fr) 18px minmax(0,1fr)}.about-refresh .about-name-piece>span{font-size:.51rem}}
