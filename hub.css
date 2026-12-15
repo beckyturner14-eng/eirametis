@@ -159,3 +159,15 @@
 .hub-country-filter select{display:block;width:100%;min-width:0;background:#fff;border:1px solid #a6a0c9;border-radius:8px;color:#101322;padding:10px 12px;font:inherit;font-size:.92rem}
 .hub-country-filter select:focus-visible{outline:3px solid #49C9E8;outline-offset:2px}
 .hub-country-filter .hub-region-note{margin:0}
+
+/* Example error-message search and reference snippets. */
+.hub-error-filter{display:grid;gap:10px;padding:8px 0 4px}
+.hub-error-filter .facet{min-height:32px}
+.hub-error-filter input[type="search"]{box-sizing:border-box;width:100%;min-width:0;border:1px solid #a6a0c9;border-radius:8px;background:#fff;color:#101322;padding:10px 12px;font:inherit;font-size:.88rem}
+.hub-error-filter input[type="search"]:focus-visible{outline:3px solid #49C9E8;outline-offset:2px}
+.hub-error-filter .hub-region-note{margin:0}
+.hub-error-reference{margin:20px 0;padding:14px 18px;background:#fff8ee;border:1px solid #ebd5b3;border-left:4px solid #b87b2c;border-radius:10px;color:#332d27}
+.hub-error-reference strong{display:block;font-size:.94rem;margin-bottom:8px}
+.hub-error-reference p{margin:0 0 7px!important;line-height:1.55}
+.hub-error-reference code{font:600 .88rem ui-monospace,SFMono-Regular,Consolas,monospace;color:#6b4313;background:#fff3dd;border-radius:5px;padding:3px 6px}
+.hub-error-reference small{display:block;font-size:.76rem;line-height:1.5;color:#6e5d45}
