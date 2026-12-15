@@ -13,7 +13,7 @@ close.addEventListener("click",shut);
 document.addEventListener("keydown",e=>{if(e.key==="Escape"&&!panel.hidden)shut()});
 function bubble(role,content){const item=document.createElement("div");item.className="hub-chat-message hub-chat-"+role;if(typeof content==="string")item.textContent=content;else item.append(content);messages.append(item);messages.scrollTop=messages.scrollHeight;return item;}
 async function loadArticles(){
- if(!articlesPromise)articlesPromise=fetch("demo-knowledge-articles.html?v=internal-note-removed1",{credentials:"same-origin"}).then(r=>{if(!r.ok)throw Error("Articles unavailable");return r.text()}).then(html=>{
+ if(!articlesPromise)articlesPromise=fetch("demo-knowledge-articles.html?v=error-message1",{credentials:"same-origin"}).then(r=>{if(!r.ok)throw Error("Articles unavailable");return r.text()}).then(html=>{
   const doc=new DOMParser().parseFromString(html,"text/html");
   return [...doc.querySelectorAll("article[id]")].map(article=>{
    const title=article.querySelector("h2")?.textContent?.trim()||"Article";
