@@ -9,7 +9,7 @@
     "lessons": [
       {
         "title": "Knowledge as capability",
-        "body": "Knowledge management connects people, processes and information to improve work. Start with a business task, identify the knowledge needed, and measure whether people can complete it.",
+        "body": "Knowledge management is a practical capability, not simply a place to store documents. It connects people, processes and trusted information so that a person can complete a task or make a better decision.\\n\\nBegin with the work itself: who needs the answer, when do they need it, and how will you know the guidance helped?",
         "question": "What should drive a KM initiative?",
         "options": [
           "A business need",
@@ -51,7 +51,7 @@
       },
       {
         "title": "Knowledge lifecycle",
-        "body": "Discover, Strategise, Architect, Develop, Activate, Govern and Optimise form a continuous lifecycle. Governance and feedback should inform every stage.",
+        "body": "The knowledge lifecycle has seven connected stages: Discover, Strategise, Architect, Develop, Activate, Govern and Optimise. Together they describe how knowledge needs are identified, guidance is designed and published, and quality is maintained.\\n\\nTreat the lifecycle as a cycle rather than a checklist. User feedback, a change in policy or a failed search may call for revisiting an earlier stage.",
         "question": "What follows activation in our lifecycle?",
         "options": [
           "Retirement",
@@ -439,7 +439,7 @@
       },
       {
         "title": "People, process and technology",
-        "body": "KM combines human practices, operating processes and enabling technology. Governance and strategy connect these elements.",
+        "body": "Knowledge management depends on people who contribute and use expertise, processes that make guidance reliable, and technology that helps users access it. Strategy and governance connect these elements.\\n\\nA searchable platform is useful, but it does not replace clear responsibilities, review routines or the skills needed to put knowledge into practice.",
         "exercise": "Identify one intervention in each area for a fictional team.",
         "question": "Which approach is balanced?",
         "options": [
@@ -851,7 +851,7 @@
       },
       {
         "title": "Explicit and tacit knowledge",
-        "body": "Explicit knowledge can be articulated in documents or models. Tacit knowledge includes experience and judgement that may be difficult to express fully.",
+        "body": "Explicit knowledge can be expressed in documents, instructions and models. Tacit knowledge includes experience and judgement that people may find difficult to describe fully.\\n\\nBoth matter. A procedure can provide consistent steps, while practice and conversation help people recognise exceptions and apply those steps appropriately.",
         "exercise": "Interview an experienced colleague about exceptions to a procedure.",
         "question": "Which is an example of tacit knowledge?",
         "options": [
