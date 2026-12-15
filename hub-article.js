@@ -4,14 +4,14 @@ const view=byId("hub-article-view"),content=byId("hub-article-content"),results=
 const back=byId("hub-article-back"),toggle=byId("hub-feedback-toggle"),panel=byId("hub-feedback-panel"),form=byId("hub-feedback-form"),status=byId("hub-feedback-status");
 if(!view||!content||!results||!form)return;
 let articleId=null,articleTitle="",cachedArticles=null,returnScroll=0,requestId=0;
-const validId=id=>/^[A-Z]{2,3}-\\d{3}$/.test(id);
+const validId=id=>/^[A-Z]{2,3}-\d{3}$/.test(id);
 function loadArticles(){
  if(!cachedArticles)cachedArticles=fetch("demo-knowledge-articles.html",{credentials:"same-origin"}).then(response=>{if(!response.ok)throw Error("Unable to load articles");return response.text()}).then(markup=>new DOMParser().parseFromString(markup,"text/html")).catch(error=>{cachedArticles=null;throw error});
  return cachedArticles;
 }
 function resetFeedback(){form.reset();panel.hidden=true;toggle.setAttribute("aria-expanded","false");status.textContent="";}
 function readFeedback(){return {articleId,articleTitle,reason:byId("hub-feedback-reason").value,priority:byId("hub-feedback-priority").value,comments:byId("hub-feedback-comments").value.trim(),createdAt:new Date().toISOString()};}
-function formatFeedback(f){return ["Knowledge Hub article feedback","Article: "+f.articleId+" — "+f.articleTitle,"Reason: "+f.reason,"Priority: "+f.priority,"Comments: "+f.comments].join("\\n");}
+function formatFeedback(f){return ["Knowledge Hub article feedback","Article: "+f.articleId+" — "+f.articleTitle,"Reason: "+f.reason,"Priority: "+f.priority,"Comments: "+f.comments].join("\n");}
 async function showArticle(id,updateHistory=true){
  if(!validId(id))return;
  const request=++requestId;
