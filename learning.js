@@ -53,47 +53,6 @@ function matchesCourse(c,{query,discipline,level}){
 }
 
 const nextLesson=i=>Math.max(0,Array.from({length:totalFor(i)},(_,n)=>n).find(n=>!isPassed(i,n))??0);
-function renderAcademy(){
- const panel=$("my-academy");
- if(!panel)return;
- panel.hidden=!(authUser&&memberStatus==="approved");
- panel.replaceChildren();
- if(panel.hidden)return;
- const released=courses.map((c,i)=>({c,i})).filter(x=>ready(x.c));
- const activeFilters=courseFilters(),matchedReleased=released.filter(x=>matchesCourse(x.c,activeFilters));
- const isFiltering=Boolean(activeFilters.query||activeFilters.discipline||activeFilters.level);
-
- const total=released.reduce((n,x)=>n+totalFor(x.i),0),done=released.reduce((n,x)=>n+count(x.i),0);
- const complete=x=>totalFor(x.i)>0&&count(x.i)===totalFor(x.i);
- panel.append(el("h2","My Academy"),el("p","Your member learning journey across all disciplines. Free-course progress is tracked separately."));
- const stats=el("div");stats.className="learning-stats";
- for(const [value,label] of [[released.filter(complete).length+"/"+released.length,"Member courses completed"],[done+"/"+total,"Released member lessons studied"],[(total?Math.round(done/total*100):0)+"%","Released member progress"]]){
-  const item=el("article");item.append(el("strong",value),document.createTextNode(label));stats.append(item);
- }
- panel.append(stats);
- const recent=released.find(x=>x.c.id===lastViewed?.course_id);
- if(recent)panel.append(button("Resume last viewed lesson",async()=>{if(await loadMemberCourse(recent.i)){const n=courses[recent.i].lessons.findIndex((l,i)=>(l.index??i)===lastViewed?.lesson_index);await open(recent.i,Math.max(0,n))}}));
- const target=released.find(x=>count(x.i)>0&&!complete(x))||released.find(x=>!complete(x));
- if(target)panel.append(button("Continue my learning",()=>open(target.i,nextLesson(target.i))));
- panel.append(el("h3",isFiltering?"My matching courses ("+matchedReleased.length+")":"My available courses"));
- const list=el("div");list.className="academy-grid";
- if(!matchedReleased.length)panel.append(el("p","No member courses match these filters. Try another keyword, discipline or level."));
- for(const x of matchedReleased){
-  const n=count(x.i),t=totalFor(x.i),card=el("article");
-  card.append(el("small",displayDiscipline(x.c.discipline)),el("h3",x.c.title),el("p",(complete(x)?"Completed":n?"In progress":"Ready to study")+" · "+n+"/"+t+" lessons"));
-  const bar=el("progress");bar.max=t||1;bar.value=n;bar.setAttribute("aria-label",x.c.title+" progress");card.append(bar,button(complete(x)?"Review course":n?"Continue course":"Start course",()=>open(x.i,nextLesson(x.i))));list.append(card);
- }
- panel.append(list);
- if(isFiltering)return;
- panel.append(el("h3","Explore all learning pathways"));
- const pathways=el("div");pathways.className="academy-grid";
- for(const d of [...new Set(courses.map(c=>c.discipline))].sort()){
-  const all=courses.filter(c=>c.discipline===d),available=all.filter(ready).length,free=all.filter(c=>c.preview).length;
-  const card=el("article");card.append(el("h3",displayDiscipline(d)),el("p",available+" released member · "+free+" free · "+(all.length-available-free)+" in development"));
-  const link=el("a","Explore courses ↗");link.href="learning-hub.html?discipline="+encodeURIComponent(d)+"#catalogue";card.append(link);pathways.append(card);
- }
- panel.append(pathways);
-}
 const freeTotal=()=>courses.filter(c=>c.preview).reduce((n,c)=>n+c.lessons.length,0);
 const displayDiscipline=s=>s.replace(/\b[a-z]/g,ch=>ch.toUpperCase());
 function save(){
@@ -196,7 +155,6 @@ function picker(){
  select.value=current?.id||free[0]?.id||"";
 }
 function catalogue(){
- renderAcademy();
  const filters=courseFilters(),d=filters.discipline,items=[];
  courses.forEach((c,i)=>{
   if(!matchesCourse(c,filters))return;
