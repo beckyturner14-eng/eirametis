@@ -510,7 +510,7 @@
       {
         "title": "People, process and technology",
         "body": "Knowledge management depends on people who contribute and use expertise, processes that make guidance reliable, and technology that helps users access it. Strategy and governance connect these elements.\\n\\nA searchable platform is useful, but it does not replace clear responsibilities, review routines or the skills needed to put knowledge into practice.",
-        "exercise": "Identify one intervention in each area for a fictional team.",
+        "exercise": "Identify one intervention in each area for your team.",
         "question": "Which approach is balanced?",
         "options": [
           "Technology alone",
@@ -704,9 +704,9 @@
         ]
       },
       {
-        "title": "your company case study",
-        "body": "your company is a fictional technology services organisation. Its support team repeatedly answers account access questions. Specialists capture the approved procedure, an accountable owner validates it, and employees find it in the demo knowledge base. Feedback reveals unclear instructions and triggers review. This transforms individual expertise into shared capability without bypassing security checks.",
-        "exercise": "Open the your company demo knowledge base and review the password reset article. Identify the audience, owner, task and one improvement.",
+        "title": "A knowledge challenge at your company",
+        "body": "Consider a recurring question your team handles, such as account access. Check whether colleagues rely on different instructions, identify the approved process and its owner, and evaluate whether people can find and apply the guidance correctly. Use feedback from actual users to improve it without bypassing security requirements.",
+        "exercise": "Choose an article or procedure used in your company, such as account recovery. Identify the audience, owner, task and one improvement; do not include confidential information.",
         "question": "What makes this more than document creation?",
         "options": [
           "Validation, discovery, application and feedback",
@@ -715,11 +715,11 @@
         ],
         "correct": 0,
         "feedback": "A managed knowledge flow creates sustainable capability.",
-        "objective": "Analyse a fictional KM case from problem through improvement.",
+        "objective": "Analyse a knowledge challenge in your company from problem through improvement.",
         "sections": [
           {
             "heading": "Understand the concept",
-            "text": "your company is a fictional technology services business. Support advisers repeatedly answer access questions using inconsistent personal notes."
+            "text": "Think of a recurring support question in your company. Compare how your agents currently find answers, where the instructions differ and how you can verify the authorised procedure."
           },
           {
             "heading": "Apply it at work",
@@ -743,11 +743,11 @@
           }
         ],
         "estimatedMinutes": 24,
-        "workedExample": "A new your company starter uses the account-recovery article but cannot interpret a conditional instruction. The issue is flagged to the owner rather than edited without permission.",
+        "workedExample": "If a new colleague cannot understand a conditional step in an access-recovery article, ask the responsible owner to review it rather than changing security-sensitive guidance without approval.",
         "reflectionPrompt": "Review a help article from a specific user's perspective.",
         "successCriteria": "Identify the journey, missing context, appropriate feedback and an accountable owner.",
         "keyTakeaways": [
-          "Analyse a fictional KM case from problem through improvement.",
+          "Analyse a knowledge challenge in your company from problem through improvement.",
           "Never suggest bypassing identity verification or sharing credentials as a shortcut to faster support.",
           "Use this exercise with a situation from your team to produce a reviewable, task-focused output."
         ]
@@ -953,7 +953,7 @@
           },
           {
             "heading": "Practical workbook",
-            "text": "Choose a workplace task or the your company service desk. Record the activity, available information, required understanding, experience and judgement, continuity risks and improvement opportunities. Identify one documented source and one skill that needs practice. Explain how a colleague could demonstrate successful application and when they should escalate."
+            "text": "Choose a workplace task or your company's service desk. Record the activity, available information, required understanding, experience and judgement, continuity risks and improvement opportunities. Identify one documented source and one skill that needs practice. Explain how a colleague could demonstrate successful application and when they should escalate."
           },
           {
             "heading": "Self-check and reflection",
