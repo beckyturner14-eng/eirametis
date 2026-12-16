@@ -43,6 +43,15 @@ const isPassed=(c,n)=>courses[c].preview?passed[courses[c].id+"-"+n]===true:memb
 const totalFor=c=>courses[c].preview?courses[c].lessons.length:(memberLoaded.has(courses[c].id)?courses[c].lessons.length:Number(courses[c].lessonCount)||0);
 const count=c=>Array.from({length:totalFor(c)},(_,i)=>isPassed(c,i)?1:0).reduce((a,b)=>a+b,0);
 const ready=c=>!c.preview&&c.contentStatus==="written_v1";
+function courseFilters(){
+ return {query:$("course-search").value.trim().toLocaleLowerCase(),discipline:$("discipline").value,level:$("level").value};
+}
+function matchesCourse(c,{query,discipline,level}){
+ return (!discipline||c.discipline===discipline)
+  &&(!level||c.level===level)
+  &&(!query||[c.title,c.description,c.discipline,c.level].filter(Boolean).join(" ").toLocaleLowerCase().includes(query));
+}
+
 const nextLesson=i=>Math.max(0,Array.from({length:totalFor(i)},(_,n)=>n).find(n=>!isPassed(i,n))??0);
 function renderAcademy(){
  const panel=$("my-academy");
@@ -51,6 +60,9 @@ function renderAcademy(){
  panel.replaceChildren();
  if(panel.hidden)return;
  const released=courses.map((c,i)=>({c,i})).filter(x=>ready(x.c));
+ const activeFilters=courseFilters(),matchedReleased=released.filter(x=>matchesCourse(x.c,activeFilters));
+ const isFiltering=Boolean(activeFilters.query||activeFilters.discipline||activeFilters.level);
+
  const total=released.reduce((n,x)=>n+totalFor(x.i),0),done=released.reduce((n,x)=>n+count(x.i),0);
  const complete=x=>totalFor(x.i)>0&&count(x.i)===totalFor(x.i);
  panel.append(el("h2","My Academy"),el("p","Your member learning journey across all disciplines. Free-course progress is tracked separately."));
@@ -63,14 +75,17 @@ function renderAcademy(){
  if(recent)panel.append(button("Resume last viewed lesson",async()=>{if(await loadMemberCourse(recent.i)){const n=courses[recent.i].lessons.findIndex((l,i)=>(l.index??i)===lastViewed?.lesson_index);await open(recent.i,Math.max(0,n))}}));
  const target=released.find(x=>count(x.i)>0&&!complete(x))||released.find(x=>!complete(x));
  if(target)panel.append(button("Continue my learning",()=>open(target.i,nextLesson(target.i))));
- panel.append(el("h3","My available courses"));
+ panel.append(el("h3",isFiltering?"My matching courses ("+matchedReleased.length+")":"My available courses"));
  const list=el("div");list.className="academy-grid";
- for(const x of released){
+ if(!matchedReleased.length)panel.append(el("p","No member courses match these filters. Try another keyword, discipline or level."));
+ for(const x of matchedReleased){
   const n=count(x.i),t=totalFor(x.i),card=el("article");
   card.append(el("small",displayDiscipline(x.c.discipline)),el("h3",x.c.title),el("p",(complete(x)?"Completed":n?"In progress":"Ready to study")+" · "+n+"/"+t+" lessons"));
   const bar=el("progress");bar.max=t||1;bar.value=n;bar.setAttribute("aria-label",x.c.title+" progress");card.append(bar,button(complete(x)?"Review course":n?"Continue course":"Start course",()=>open(x.i,nextLesson(x.i))));list.append(card);
  }
- panel.append(list,el("h3","Explore all learning pathways"));
+ panel.append(list);
+ if(isFiltering)return;
+ panel.append(el("h3","Explore all learning pathways"));
  const pathways=el("div");pathways.className="academy-grid";
  for(const d of [...new Set(courses.map(c=>c.discipline))].sort()){
   const all=courses.filter(c=>c.discipline===d),available=all.filter(ready).length,free=all.filter(c=>c.preview).length;
@@ -182,9 +197,9 @@ function picker(){
 }
 function catalogue(){
  renderAcademy();
- const q=$("course-search").value.toLowerCase(),d=$("discipline").value,l=$("level").value,items=[];
+ const filters=courseFilters(),d=filters.discipline,items=[];
  courses.forEach((c,i)=>{
-  if(d&&c.discipline!==d||l&&c.level!==l||![c.title,c.description,c.discipline].join(" ").toLowerCase().includes(q))return;
+  if(!matchesCourse(c,filters))return;
   const card=el("article",""),heading=el("h3",""),link=el("a",c.title);
   link.href="learning-hub.html?course="+encodeURIComponent(c.id);
   link.className="academy-course-title-link";
@@ -205,6 +220,7 @@ function catalogue(){
  });
  items.sort((a,b)=>d?a.order-b.order||a.title.localeCompare(b.title):a.discipline.localeCompare(b.discipline)||a.order-b.order||a.title.localeCompare(b.title));
  $("course-list").replaceChildren(...items.map(x=>x.card));
+ if(!items.length)$("course-list").append(el("p","No courses match your search. Try another keyword or clear the discipline and level filters."));
  $("catalogue-count").textContent=items.length+" of "+courses.length+" courses";
 }
 async function loadMemberCourse(i){
