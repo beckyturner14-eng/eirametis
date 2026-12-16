@@ -47,7 +47,6 @@
           }
         ],
         "estimatedMinutes": 24,
-        "prerequisites": "No prior specialist knowledge is required.",
         "workedExample": "Noventra believes a new knowledge portal will solve onboarding delays. A task study finds the real issue is conflicting versions of the access procedure.",
         "reflectionPrompt": "Reframe a technology request as a capability and task-success objective.",
         "successCriteria": "Describe the user task, trusted asset, owner and success measure.",
@@ -97,7 +96,6 @@
           }
         ],
         "estimatedMinutes": 24,
-        "prerequisites": "Complete or review the preceding lesson; return to its example if you need context.",
         "workedExample": "A draft onboarding guide moves from discovery through architecture, development, activation, governance and improvement, with feedback triggering earlier stages again.",
         "reflectionPrompt": "Map a knowledge asset through the organisation's seven-stage lifecycle.",
         "successCriteria": "Show how user feedback can restart discovery, content review or redesign.",
@@ -147,7 +145,6 @@
           }
         ],
         "estimatedMinutes": 24,
-        "prerequisites": "Complete or review the preceding lesson; return to its example if you need context.",
         "workedExample": "A support team can author account recovery guidance, but IT security approves the security-sensitive steps and the service manager controls publishing.",
         "reflectionPrompt": "Draft accountable, responsible and consulted roles for the knowledge article.",
         "successCriteria": "Make approval and review authority explicit without assigning conflicting rights.",
@@ -197,7 +194,6 @@
           }
         ],
         "estimatedMinutes": 24,
-        "prerequisites": "Complete or review the preceding lesson; return to its example if you need context.",
         "workedExample": "Noventra has multiple knowledge problems. Interviews and support data show onboarding access guidance affects many users and offers a bounded first improvement.",
         "reflectionPrompt": "Write a short discovery and prioritisation brief.",
         "successCriteria": "Use at least two evidence sources, one user task and an outcome baseline.",
@@ -247,7 +243,6 @@
           }
         ],
         "estimatedMinutes": 24,
-        "prerequisites": "Complete or review the preceding lesson; return to its example if you need context.",
         "workedExample": "Staff call the same issue 'account lockout', 'cannot sign in' and 'credential blocked'. Noventra structures the article to work across user language and approved definitions.",
         "reflectionPrompt": "Sketch an article template, navigation terms and metadata.",
         "successCriteria": "Show user vocabulary, owner, review trigger and how someone retrieves the answer.",
@@ -297,7 +292,6 @@
           }
         ],
         "estimatedMinutes": 24,
-        "prerequisites": "Complete or review the preceding lesson; return to its example if you need context.",
         "workedExample": "Noventra publishes better guidance, but agents keep using old saved copies. An activation plan adds in-workflow links, short demos and feedback.",
         "reflectionPrompt": "Build a staged launch and adoption plan.",
         "successCriteria": "Include pilot audience, communication, practice, feedback and named follow-up ownership.",
@@ -347,7 +341,6 @@
           }
         ],
         "estimatedMinutes": 24,
-        "prerequisites": "Complete or review the preceding lesson; return to its example if you need context.",
         "workedExample": "A knowledge dashboard shows page views growing, but help desk task success remains flat. Noventra runs a practical task test before declaring success.",
         "reflectionPrompt": "Propose a balanced knowledge improvement scorecard.",
         "successCriteria": "Use outcome and quality measures, define baselines and avoid unsupported attribution.",
@@ -397,7 +390,6 @@
         "correct": 0,
         "feedback": "Ownership, controlled updates and review processes sustain reliable guidance.",
         "estimatedMinutes": 24,
-        "prerequisites": "Complete or review the preceding lesson; return to its example if you need context.",
         "workedExample": "A runbook has no named reviewer after a product release; users discover its screenshots no longer match their environment. The governance process needs a triggered review.",
         "reflectionPrompt": "Write a governance check for a changed procedure.",
         "successCriteria": "Cover accountability, access, evidence, applicability, review and retirement.",
@@ -447,7 +439,6 @@
         "correct": 1,
         "feedback": "Sustained KM requires accountable routines embedded in everyday operations.",
         "estimatedMinutes": 24,
-        "prerequisites": "Complete or review the preceding lesson; return to its example if you need context.",
         "workedExample": "A team delivers a successful KM pilot, then the content owner moves roles. Without defined handover and operating cadence, the service begins to drift.",
         "reflectionPrompt": "Prepare a monthly operating review with decisions and owners.",
         "successCriteria": "Include resource continuity, content changes, support feedback and a measurable improvement backlog.",
@@ -507,7 +498,6 @@
           }
         ],
         "estimatedMinutes": 24,
-        "prerequisites": "No prior specialist knowledge is required.",
         "workedExample": "A new help centre has hundreds of articles but still produces repeated calls. Noventra reframes success from the number of pages published to the number of tasks completed safely.",
         "reflectionPrompt": "State a task-level business problem rather than a technology purchase request.",
         "successCriteria": "Identify a specific user, task, barrier, owner and observable outcome.",
@@ -557,7 +547,6 @@
           }
         ],
         "estimatedMinutes": 24,
-        "prerequisites": "Complete or review the preceding lesson; return to its example if you need context.",
         "workedExample": "A good search interface links to an access article. The service owner must still approve its content and the team must build review into the release process.",
         "reflectionPrompt": "Draw three connected interventions: people, process and technology.",
         "successCriteria": "Explain how all three depend on each other and who has accountability.",
@@ -607,7 +596,6 @@
           }
         ],
         "estimatedMinutes": 24,
-        "prerequisites": "Complete or review the preceding lesson; return to its example if you need context.",
         "workedExample": "An incident is resolved in a private chat, but the next shift cannot find the explanation. The knowledge flow breaks between problem-solving and reusable guidance.",
         "reflectionPrompt": "Map the lifecycle of the answer across roles and systems.",
         "successCriteria": "Include creation, verification, publishing, retrieval, feedback and escalation points.",
@@ -657,7 +645,6 @@
           }
         ],
         "estimatedMinutes": 24,
-        "prerequisites": "Complete or review the preceding lesson; return to its example if you need context.",
         "workedExample": "Search clicks rise after a new knowledge portal launches, yet repeat support contacts do not fall. Usage alone cannot establish task-level improvement.",
         "reflectionPrompt": "Propose a baseline and two outcome measures that test work performance.",
         "successCriteria": "Explain how to avoid confusing more activity with actual business value.",
@@ -707,7 +694,6 @@
           }
         ],
         "estimatedMinutes": 24,
-        "prerequisites": "Complete or review the preceding lesson; return to its example if you need context.",
         "workedExample": "A support specialist follows a formal recovery procedure while watching for signs of an account compromise. The checklist and situational judgement need different learning approaches.",
         "reflectionPrompt": "Design a blended knowledge-transfer approach for one tricky case.",
         "successCriteria": "Name the documented steps, judgement calls, coaching method and review gate.",
@@ -757,7 +743,6 @@
           }
         ],
         "estimatedMinutes": 24,
-        "prerequisites": "Complete or review the preceding lesson; return to its example if you need context.",
         "workedExample": "A new Noventra starter uses the account-recovery article but cannot interpret a conditional instruction. The issue is flagged to the owner rather than edited without permission.",
         "reflectionPrompt": "Review a help article from a specific user's perspective.",
         "successCriteria": "Identify the journey, missing context, appropriate feedback and an accountable owner.",
@@ -807,7 +792,6 @@
           }
         ],
         "estimatedMinutes": 24,
-        "prerequisites": "Complete or review the preceding lesson; return to its example if you need context.",
         "workedExample": "Noventra pilots a revised article with five employees before making it the default. The project includes a known problem, training, a baseline and a decision date.",
         "reflectionPrompt": "Write a concise action proposal for one user task.",
         "successCriteria": "Set a success test, owner, limited audience, feedback loop and stop/change/scale decision.",
@@ -857,7 +841,6 @@
         "correct": 1,
         "feedback": "Task success and correct application are more meaningful than content volume or decoration.",
         "estimatedMinutes": 24,
-        "prerequisites": "Complete or review the preceding lesson; return to its example if you need context.",
         "workedExample": "A user searches 'cannot sign in' but the only article is titled 'credential remediation procedure'. Noventra improves language and adds an escalation step for suspicious cases.",
         "reflectionPrompt": "Create a task-based knowledge article structure and test findability.",
         "successCriteria": "Include descriptive title, prerequisites, steps, exceptions, owner and feedback channel.",
@@ -907,7 +890,6 @@
         "correct": 1,
         "feedback": "A bounded, measurable business need helps the pilot demonstrate practical value.",
         "estimatedMinutes": 24,
-        "prerequisites": "Complete or review the preceding lesson; return to its example if you need context.",
         "workedExample": "A pilot produces fewer repeated queries for a selected service task, but one access exception remains confusing. Noventra records it as an open risk before scaling.",
         "reflectionPrompt": "Create a 30-day pilot review with evidence and action owners.",
         "successCriteria": "Compare results against baseline, note risks and make a justified rollout recommendation.",
@@ -983,7 +965,6 @@
           }
         ],
         "estimatedMinutes": 40,
-        "prerequisites": "No prior specialist knowledge is required.",
         "workedExample": "A novice sees a support log marked 'login denied' and treats it as proof of a password error. An experienced colleague checks the application, account status and policy before deciding what evidence is missing.",
         "reflectionPrompt": "Ask which interpretation is supported, what context is absent, and who is authorised to act.",
         "successCriteria": "A useful explanation must distinguish an observation from a justified conclusion and identify its limits.",
@@ -1037,7 +1018,6 @@
           }
         ],
         "estimatedMinutes": 24,
-        "prerequisites": "Complete or review the preceding lesson; return to its example if you need context.",
         "workedExample": "Two colleagues can follow the same approved step list, but only one recognises when a security exception requires escalation. The procedure is explicit; recognition of the unusual pattern has an experiential component.",
         "reflectionPrompt": "Pair a written procedure with coached practice covering an unusual case.",
         "successCriteria": "Show one explicit asset, one tacit judgement and a realistic way to transfer each.",
@@ -1091,7 +1071,6 @@
           }
         ],
         "estimatedMinutes": 24,
-        "prerequisites": "Complete or review the preceding lesson; return to its example if you need context.",
         "workedExample": "Noventra finds a correct access guide from last year, but it refers to an application version that has since changed. The title alone does not establish current validity.",
         "reflectionPrompt": "Check audience, version, effective date, owner, evidence and escalation route.",
         "successCriteria": "A sound validity check must record both the source and the context in which it applies.",
@@ -1145,7 +1124,6 @@
           }
         ],
         "estimatedMinutes": 24,
-        "prerequisites": "Complete or review the preceding lesson; return to its example if you need context.",
         "workedExample": "A senior administrator leaves after years of being the only person who knows why a configuration was chosen. The team has documents but no decision history or trained deputy.",
         "reflectionPrompt": "Design a small team knowledge map and a handover plan.",
         "successCriteria": "Cover people, approved records, transfer opportunities and continuity after a departure.",
@@ -1195,7 +1173,6 @@
         "correct": 1,
         "feedback": "Responsible application involves context, evidence, judgement and appropriate authority.",
         "estimatedMinutes": 24,
-        "prerequisites": "Complete or review the preceding lesson; return to its example if you need context.",
         "workedExample": "Three failed sign-ins in one minute are data. A pattern across a new user group is information. Diagnosing the cause requires knowledge, evidence and authorised judgement.",
         "reflectionPrompt": "Create a four-column observation–context–interpretation–next step worksheet.",
         "successCriteria": "Separate what was measured from assumptions; include a safer alternative if evidence is uncertain.",
@@ -1245,7 +1222,6 @@
         "correct": 1,
         "feedback": "Combining verified instructions with practice, coaching and feedback supports stronger learning.",
         "estimatedMinutes": 24,
-        "prerequisites": "Complete or review the preceding lesson; return to its example if you need context.",
         "workedExample": "Noventra staff repeatedly ask how to restore access. A senior adviser demonstrates the approved process, learners practise it and an owner publishes validated guidance.",
         "reflectionPrompt": "Design a 20-minute sharing session with a demonstration and retrieval check.",
         "successCriteria": "Include preparation, participation, review ownership and evidence of successful application.",
