@@ -297,7 +297,7 @@ function render(){
  for(const paragraph of bodyParts){const p=el("p",paragraph);p.className="academy-chapter-opening";parts.push(p)}
 }
  if(Array.isArray(current.sections))for(const s of current.sections)if(s.text&&s.text!==current.body)parts.push(el("h3",s.heading||"Topic"),el("p",s.text));
- if(current.workedExample)parts.push(el("h3","Worked Noventra scenario"),el("p",current.workedExample));
+ if(current.workedExample)parts.push(el("h3","Put it into practice"),el("p",current.workedExample));
  if(current.reflectionPrompt)parts.push(el("h3","Reflect and apply"),el("p",current.reflectionPrompt));
  if(current.exercise)parts.push(el("h3","Practical exercise"),el("p",current.exercise));
  if(current.successCriteria){const p=el("p",current.successCriteria);p.className="academy-success-criteria";parts.push(el("h3","Check your work"),p)}
