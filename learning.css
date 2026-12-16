@@ -404,3 +404,6 @@
 
 /* Unobtrusive editorial status for protected draft chapters. */
 #classroom #lesson .academy-reading-header .academy-lesson-draft-note{margin:10px 0 0;color:#6b637e;font-size:.73rem;font-weight:600;line-height:1.5}
+
+/* Keep the start of the new lesson comfortably visible after navigation. */
+#classroom #lesson{scroll-margin-top:24px}
