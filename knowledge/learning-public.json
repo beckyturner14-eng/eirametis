@@ -35,11 +35,11 @@
           },
           {
             "heading": "Apply the idea",
-            "text": "In your organisation, a support adviser has several password-reset instructions but cannot tell which one is approved. A sensible intervention is to assign an owner, remove obsolete alternatives, test the approved instructions with advisers and track successful first-time resolution. The result should be evaluated by task performance and user confidence, not by the number of pages added."
+            "text": "In your company, a support adviser has several password-reset instructions but cannot tell which one is approved. A sensible intervention is to assign an owner, remove obsolete alternatives, test the approved instructions with advisers and track successful first-time resolution. The result should be evaluated by task performance and user confidence, not by the number of pages added."
           },
           {
             "heading": "Apply it to your team",
-            "text": "At fictional your organisation, a new support adviser can find the correct password-reset procedure and use it without escalating every routine query."
+            "text": "At your company, a new support adviser can find the correct password-reset procedure and use it without escalating every routine query."
           },
           {
             "heading": "Common mistake to avoid",
@@ -47,13 +47,13 @@
           }
         ],
         "estimatedMinutes": 24,
-        "workedExample": "your organisation believes a new knowledge portal will solve onboarding delays. A task study finds the real issue is conflicting versions of the access procedure.",
+        "workedExample": "your company believes a new knowledge portal will solve onboarding delays. A task study finds the real issue is conflicting versions of the access procedure.",
         "reflectionPrompt": "Reframe a technology request as a capability and task-success objective.",
         "successCriteria": "Describe the user task, trusted asset, owner and success measure.",
         "keyTakeaways": [
           "Explain knowledge as a capability, rather than a collection of files.",
           "Do not assume more articles means better KM. Quality and use matter more than volume.",
-          "Use the your organisation exercise to produce a reviewable, task-focused output."
+          "Use this exercise with a situation from your team to produce a reviewable, task-focused output."
         ]
       },
       {
@@ -88,7 +88,7 @@
           },
           {
             "heading": "Apply it to your team",
-            "text": "your organisation spots failed searches after launching an article, revisits discovery and architecture, and then updates the guidance."
+            "text": "your company spots failed searches after launching an article, revisits discovery and architecture, and then updates the guidance."
           },
           {
             "heading": "Common mistake to avoid",
@@ -102,7 +102,7 @@
         "keyTakeaways": [
           "Describe the seven stages and their continuous nature.",
           "The lifecycle is a decision aid, not a rigid waterfall or a substitute for user research.",
-          "Use the your organisation exercise to produce a reviewable, task-focused output."
+          "Use this exercise with a situation from your team to produce a reviewable, task-focused output."
         ]
       },
       {
@@ -137,7 +137,7 @@
           },
           {
             "heading": "Apply it to your team",
-            "text": "In your organisation, IT security approves the account-recovery procedure while the service desk tests whether ordinary employees understand the steps."
+            "text": "In your company, IT security approves the account-recovery procedure while the service desk tests whether ordinary employees understand the steps."
           },
           {
             "heading": "Common mistake to avoid",
@@ -151,12 +151,12 @@
         "keyTakeaways": [
           "Identify owners, contributors and reviewers for guidance.",
           "Ownership must be meaningful: a name without time, authority or review routines is insufficient.",
-          "Use the your organisation exercise to produce a reviewable, task-focused output."
+          "Use this exercise with a situation from your team to produce a reviewable, task-focused output."
         ]
       },
       {
         "title": "Strategy and discovery",
-        "body": "Start with a business outcome and investigate the current experience. Interview users, observe tasks and sample existing guidance. Distinguish missing knowledge from poor search, unclear ownership or a broken process. Prioritise by impact, frequency and risk. In your organisation, a new application rollout makes accurate guidance for critical transactions more urgent than rewriting every legacy article.",
+        "body": "Start with a business outcome and investigate the current experience. Interview users, observe tasks and sample existing guidance. Distinguish missing knowledge from poor search, unclear ownership or a broken process. Prioritise by impact, frequency and risk. In your company, a new application rollout makes accurate guidance for critical transactions more urgent than rewriting every legacy article.",
         "exercise": "Create a discovery brief with three questions, two evidence sources and one measurable outcome.",
         "question": "What should discovery establish first?",
         "options": [
@@ -186,7 +186,7 @@
           },
           {
             "heading": "Apply it to your team",
-            "text": "your organisation prioritises access requests for its new application because they affect most new users during launch week."
+            "text": "your company prioritises access requests for its new application because they affect most new users during launch week."
           },
           {
             "heading": "Common mistake to avoid",
@@ -194,18 +194,18 @@
           }
         ],
         "estimatedMinutes": 24,
-        "workedExample": "your organisation has multiple knowledge problems. Interviews and support data show onboarding access guidance affects many users and offers a bounded first improvement.",
+        "workedExample": "your company has multiple knowledge problems. Interviews and support data show onboarding access guidance affects many users and offers a bounded first improvement.",
         "reflectionPrompt": "Write a short discovery and prioritisation brief.",
         "successCriteria": "Use at least two evidence sources, one user task and an outcome baseline.",
         "keyTakeaways": [
           "Plan a KM initiative using evidence and business priorities.",
           "Avoid choosing a platform or promising organisation-wide content migration before the underlying need is understood.",
-          "Use the your organisation exercise to produce a reviewable, task-focused output."
+          "Use this exercise with a situation from your team to produce a reviewable, task-focused output."
         ]
       },
       {
         "title": "Architecture and development",
-        "body": "Architecture defines content types, vocabulary, metadata and relationships. Develop task-based articles with prerequisites, steps, exceptions and escalation routes. Validate with a subject expert and representative user. For your organisation, distinguish application access requests from troubleshooting and tag both with the application and audience.",
+        "body": "Architecture defines content types, vocabulary, metadata and relationships. Develop task-based articles with prerequisites, steps, exceptions and escalation routes. Validate with a subject expert and representative user. For your company, distinguish application access requests from troubleshooting and tag both with the application and audience.",
         "exercise": "Design an article template and five metadata fields for a new application.",
         "question": "Which design best supports reuse?",
         "options": [
@@ -235,7 +235,7 @@
           },
           {
             "heading": "Apply it to your team",
-            "text": "your organisation uses separate article templates for 'request access' and 'fix an access problem', both tagged with the relevant application."
+            "text": "your company uses separate article templates for 'request access' and 'fix an access problem', both tagged with the relevant application."
           },
           {
             "heading": "Common mistake to avoid",
@@ -243,13 +243,13 @@
           }
         ],
         "estimatedMinutes": 24,
-        "workedExample": "Staff call the same issue 'account lockout', 'cannot sign in' and 'credential blocked'. your organisation structures the article to work across user language and approved definitions.",
+        "workedExample": "Staff call the same issue 'account lockout', 'cannot sign in' and 'credential blocked'. your company structures the article to work across user language and approved definitions.",
         "reflectionPrompt": "Sketch an article template, navigation terms and metadata.",
         "successCriteria": "Show user vocabulary, owner, review trigger and how someone retrieves the answer.",
         "keyTakeaways": [
           "Design structured, reusable, user-centred knowledge content.",
           "A large manual with poor headings and no task structure may be technically complete but hard to reuse.",
-          "Use the your organisation exercise to produce a reviewable, task-focused output."
+          "Use this exercise with a situation from your team to produce a reviewable, task-focused output."
         ]
       },
       {
@@ -280,11 +280,11 @@
           },
           {
             "heading": "Apply the idea",
-            "text": "Suppose your organisation publishes a revised incident handover checklist. First test it with the receiving team, make it available from the handover process and brief team leads on changes. During the first month, watch for missed items and requests for clarification. Adjust the checklist when evidence shows that staff cannot apply it reliably."
+            "text": "Suppose your company publishes a revised incident handover checklist. First test it with the receiving team, make it available from the handover process and brief team leads on changes. During the first month, watch for missed items and requests for clarification. Adjust the checklist when evidence shows that staff cannot apply it reliably."
           },
           {
             "heading": "Apply it to your team",
-            "text": "your organisation places help links inside the new application and trains key users to identify unclear steps."
+            "text": "your company places help links inside the new application and trains key users to identify unclear steps."
           },
           {
             "heading": "Common mistake to avoid",
@@ -292,18 +292,18 @@
           }
         ],
         "estimatedMinutes": 24,
-        "workedExample": "your organisation publishes better guidance, but agents keep using old saved copies. An activation plan adds in-workflow links, short demos and feedback.",
+        "workedExample": "your company publishes better guidance, but agents keep using old saved copies. An activation plan adds in-workflow links, short demos and feedback.",
         "reflectionPrompt": "Build a staged launch and adoption plan.",
         "successCriteria": "Include pilot audience, communication, practice, feedback and named follow-up ownership.",
         "keyTakeaways": [
           "Move published guidance into real use.",
           "Publishing a page is an output; successful use and improved performance are outcomes.",
-          "Use the your organisation exercise to produce a reviewable, task-focused output."
+          "Use this exercise with a situation from your team to produce a reviewable, task-focused output."
         ]
       },
       {
         "title": "Optimisation and measurement",
-        "body": "Define a baseline, measurement period and comparable tasks. Track successful completion, time to find approved guidance, repeated support requests and accuracy. Combine metrics with qualitative feedback; changes may reflect other factors. In your organisation, review recurring failed searches monthly and assign owners to investigate.",
+        "body": "Define a baseline, measurement period and comparable tasks. Track successful completion, time to find approved guidance, repeated support requests and accuracy. Combine metrics with qualitative feedback; changes may reflect other factors. In your company, review recurring failed searches monthly and assign owners to investigate.",
         "exercise": "Create a 90-day measurement plan with baseline, target, owner and review cadence.",
         "question": "Which measure is most meaningful?",
         "options": [
@@ -333,7 +333,7 @@
           },
           {
             "heading": "Apply it to your team",
-            "text": "your organisation checks monthly whether employees complete three critical application tasks unaided and records reasons when they cannot."
+            "text": "your company checks monthly whether employees complete three critical application tasks unaided and records reasons when they cannot."
           },
           {
             "heading": "Common mistake to avoid",
@@ -341,13 +341,13 @@
           }
         ],
         "estimatedMinutes": 24,
-        "workedExample": "A knowledge dashboard shows page views growing, but help desk task success remains flat. your organisation runs a practical task test before declaring success.",
+        "workedExample": "A knowledge dashboard shows page views growing, but help desk task success remains flat. your company runs a practical task test before declaring success.",
         "reflectionPrompt": "Propose a balanced knowledge improvement scorecard.",
         "successCriteria": "Use outcome and quality measures, define baselines and avoid unsupported attribution.",
         "keyTakeaways": [
           "Measure KM outcomes and improve over time.",
           "Metrics need interpretation: an increase in page views may reflect adoption, confusion or a new problem.",
-          "Use the your organisation exercise to produce a reviewable, task-focused output."
+          "Use this exercise with a situation from your team to produce a reviewable, task-focused output."
         ]
       },
       {
@@ -380,7 +380,7 @@
             "text": "Use periodic and event-triggered reviews, change records and an archive process to prevent outdated answers from remaining active."
           }
         ],
-        "exercise": "Create a your organisation governance checklist covering owner, approval, applicable audience, last review, access and retirement triggers.",
+        "exercise": "Create a company-specific governance checklist covering owner, approval, applicable audience, last review, access and retirement triggers.",
         "question": "What most strengthens long-term trust in a knowledge base?",
         "options": [
           "An assigned owner and reliable review process",
@@ -396,7 +396,7 @@
         "keyTakeaways": [
           "Explain how ownership, review standards and permissions support trustworthy knowledge over time.",
           "Apply relevant confidentiality and access controls. Ensure sensitive knowledge is available only through authorised channels.",
-          "Use the your organisation exercise to produce a reviewable, task-focused output."
+          "Use this exercise with a situation from your team to produce a reviewable, task-focused output."
         ]
       },
       {
@@ -429,7 +429,7 @@
             "text": "Review examples of failed searches, stale content, task success and feedback to prioritise the next cycle of changes."
           }
         ],
-        "exercise": "Design a lightweight monthly KM operating review agenda for your organisation, including participants, inputs, decisions and action owners.",
+        "exercise": "Design a lightweight monthly KM operating review agenda for your company, including participants, inputs, decisions and action owners.",
         "question": "Which practice is most likely to sustain KM after its initial rollout?",
         "options": [
           "Treat KM as a temporary documentation project",
@@ -445,7 +445,7 @@
         "keyTakeaways": [
           "Connect roles, routines, resources and improvement measures into an ongoing KM service.",
           "Check the evidence and applicability before putting guidance into practice.",
-          "Use the your organisation exercise to produce a reviewable, task-focused output."
+          "Use this exercise with a situation from your team to produce a reviewable, task-focused output."
         ]
       }
     ]
@@ -455,7 +455,7 @@
     "title": "What is Knowledge Management?",
     "discipline": "Knowledge management",
     "level": "Foundation",
-    "description": "Explore the purpose of KM, knowledge types, people, processes, technology and a practical your organisation case study.",
+    "description": "Explore the purpose of KM, knowledge types, people, processes, technology and a practical your company case study.",
     "related": "knowledge-hub.html",
     "lessons": [
       {
@@ -490,7 +490,7 @@
           },
           {
             "heading": "Apply it to your team",
-            "text": "your organisation receives recurring access questions, but the useful outcome is not publishing an article: it is enabling employees to resolve approved tasks safely."
+            "text": "your company receives recurring access questions, but the useful outcome is not publishing an article: it is enabling employees to resolve approved tasks safely."
           },
           {
             "heading": "Common mistake to avoid",
@@ -498,13 +498,13 @@
           }
         ],
         "estimatedMinutes": 24,
-        "workedExample": "A new help centre has hundreds of articles but still produces repeated calls. your organisation reframes success from the number of pages published to the number of tasks completed safely.",
+        "workedExample": "A new help centre has hundreds of articles but still produces repeated calls. your company reframes success from the number of pages published to the number of tasks completed safely.",
         "reflectionPrompt": "State a task-level business problem rather than a technology purchase request.",
         "successCriteria": "Identify a specific user, task, barrier, owner and observable outcome.",
         "keyTakeaways": [
           "Define KM in relation to a practical workplace problem.",
           "Do not treat KM as software procurement or a project to capture every document.",
-          "Use the your organisation exercise to produce a reviewable, task-focused output."
+          "Use this exercise with a situation from your team to produce a reviewable, task-focused output."
         ]
       },
       {
@@ -553,7 +553,7 @@
         "keyTakeaways": [
           "Connect people, processes and technology to a shared goal.",
           "More advanced technology does not compensate for inaccurate guidance.",
-          "Use the your organisation exercise to produce a reviewable, task-focused output."
+          "Use this exercise with a situation from your team to produce a reviewable, task-focused output."
         ]
       },
       {
@@ -588,7 +588,7 @@
           },
           {
             "heading": "Apply it to your team",
-            "text": "your organisation tracks unsuccessful searches such as 'cannot get into account' and links them to the approved account-recovery guidance."
+            "text": "your company tracks unsuccessful searches such as 'cannot get into account' and links them to the approved account-recovery guidance."
           },
           {
             "heading": "Common mistake to avoid",
@@ -602,7 +602,7 @@
         "keyTakeaways": [
           "Trace the journey from knowledge creation to feedback.",
           "Do not remove necessary validation steps merely to increase publishing speed.",
-          "Use the your organisation exercise to produce a reviewable, task-focused output."
+          "Use this exercise with a situation from your team to produce a reviewable, task-focused output."
         ]
       },
       {
@@ -637,7 +637,7 @@
           },
           {
             "heading": "Apply it to your team",
-            "text": "your organisation compares the proportion of password requests solved safely without repeat contact before and after the improved guidance."
+            "text": "your company compares the proportion of password requests solved safely without repeat contact before and after the improved guidance."
           },
           {
             "heading": "Common mistake to avoid",
@@ -651,7 +651,7 @@
         "keyTakeaways": [
           "Distinguish measures of activity from measures of value.",
           "A single metric cannot prove causation and a high page count is not evidence of impact.",
-          "Use the your organisation exercise to produce a reviewable, task-focused output."
+          "Use this exercise with a situation from your team to produce a reviewable, task-focused output."
         ]
       },
       {
@@ -686,7 +686,7 @@
           },
           {
             "heading": "Apply it to your team",
-            "text": "A your organisation support specialist documents the approved steps, then mentors new colleagues on recognising unusual cases that require escalation."
+            "text": "A company-specific support specialist documents the approved steps, then mentors new colleagues on recognising unusual cases that require escalation."
           },
           {
             "heading": "Common mistake to avoid",
@@ -700,13 +700,13 @@
         "keyTakeaways": [
           "Identify explicit and tacit knowledge and suitable transfer methods.",
           "Not every form of tacit expertise can be fully documented or converted into a simple rule.",
-          "Use the your organisation exercise to produce a reviewable, task-focused output."
+          "Use this exercise with a situation from your team to produce a reviewable, task-focused output."
         ]
       },
       {
-        "title": "your organisation case study",
-        "body": "your organisation is a fictional technology services organisation. Its support team repeatedly answers account access questions. Specialists capture the approved procedure, an accountable owner validates it, and employees find it in the demo knowledge base. Feedback reveals unclear instructions and triggers review. This transforms individual expertise into shared capability without bypassing security checks.",
-        "exercise": "Open the your organisation demo knowledge base and review the password reset article. Identify the audience, owner, task and one improvement.",
+        "title": "your company case study",
+        "body": "your company is a fictional technology services organisation. Its support team repeatedly answers account access questions. Specialists capture the approved procedure, an accountable owner validates it, and employees find it in the demo knowledge base. Feedback reveals unclear instructions and triggers review. This transforms individual expertise into shared capability without bypassing security checks.",
+        "exercise": "Open the your company demo knowledge base and review the password reset article. Identify the audience, owner, task and one improvement.",
         "question": "What makes this more than document creation?",
         "options": [
           "Validation, discovery, application and feedback",
@@ -719,7 +719,7 @@
         "sections": [
           {
             "heading": "Understand the concept",
-            "text": "your organisation is a fictional technology services business. Support advisers repeatedly answer access questions using inconsistent personal notes."
+            "text": "your company is a fictional technology services business. Support advisers repeatedly answer access questions using inconsistent personal notes."
           },
           {
             "heading": "Apply it at work",
@@ -727,7 +727,7 @@
           },
           {
             "heading": "Deeper understanding",
-            "text": "A case study should distinguish symptoms, causes, intervention and outcome. In your organisation, repeated access questions are the symptom; inconsistent procedures, poor search labels or limited practice may be the cause. The response might include consolidating approved guidance, revising metadata and coaching advisers. Success requires evidence that appropriate cases are now handled correctly, without bypassing security requirements."
+            "text": "A case study should distinguish symptoms, causes, intervention and outcome. In your company, repeated access questions are the symptom; inconsistent procedures, poor search labels or limited practice may be the cause. The response might include consolidating approved guidance, revising metadata and coaching advisers. Success requires evidence that appropriate cases are now handled correctly, without bypassing security requirements."
           },
           {
             "heading": "Apply the idea",
@@ -743,13 +743,13 @@
           }
         ],
         "estimatedMinutes": 24,
-        "workedExample": "A new your organisation starter uses the account-recovery article but cannot interpret a conditional instruction. The issue is flagged to the owner rather than edited without permission.",
+        "workedExample": "A new your company starter uses the account-recovery article but cannot interpret a conditional instruction. The issue is flagged to the owner rather than edited without permission.",
         "reflectionPrompt": "Review a help article from a specific user's perspective.",
         "successCriteria": "Identify the journey, missing context, appropriate feedback and an accountable owner.",
         "keyTakeaways": [
           "Analyse a fictional KM case from problem through improvement.",
           "Never suggest bypassing identity verification or sharing credentials as a shortcut to faster support.",
-          "Use the your organisation exercise to produce a reviewable, task-focused output."
+          "Use this exercise with a situation from your team to produce a reviewable, task-focused output."
         ]
       },
       {
@@ -792,13 +792,13 @@
           }
         ],
         "estimatedMinutes": 24,
-        "workedExample": "your organisation pilots a revised article with five employees before making it the default. The project includes a known problem, training, a baseline and a decision date.",
+        "workedExample": "your company pilots a revised article with five employees before making it the default. The project includes a known problem, training, a baseline and a decision date.",
         "reflectionPrompt": "Write a concise action proposal for one user task.",
         "successCriteria": "Set a success test, owner, limited audience, feedback loop and stop/change/scale decision.",
         "keyTakeaways": [
           "Propose a small KM intervention with a success measure.",
           "Begin with a manageable problem and iterate rather than launching a broad, unsupported content transformation.",
-          "Use the your organisation exercise to produce a reviewable, task-focused output."
+          "Use this exercise with a situation from your team to produce a reviewable, task-focused output."
         ]
       },
       {
@@ -831,7 +831,7 @@
             "text": "Test whether representative users can find and correctly apply the answer, not merely whether the article has views."
           }
         ],
-        "exercise": "Draft an outline for a your organisation password-recovery knowledge article, including prerequisites, decision points, escalation and owner.",
+        "exercise": "Draft an outline for a company-specific password-recovery knowledge article, including prerequisites, decision points, escalation and owner.",
         "question": "Which measure most directly tests whether a knowledge article works?",
         "options": [
           "Number of files uploaded",
@@ -841,13 +841,13 @@
         "correct": 1,
         "feedback": "Task success and correct application are more meaningful than content volume or decoration.",
         "estimatedMinutes": 24,
-        "workedExample": "A user searches 'cannot sign in' but the only article is titled 'credential remediation procedure'. your organisation improves language and adds an escalation step for suspicious cases.",
+        "workedExample": "A user searches 'cannot sign in' but the only article is titled 'credential remediation procedure'. your company improves language and adds an escalation step for suspicious cases.",
         "reflectionPrompt": "Create a task-based knowledge article structure and test findability.",
         "successCriteria": "Include descriptive title, prerequisites, steps, exceptions, owner and feedback channel.",
         "keyTakeaways": [
           "Describe the qualities of knowledge content that people can find, trust and use.",
           "Check the evidence and applicability before putting guidance into practice.",
-          "Use the your organisation exercise to produce a reviewable, task-focused output."
+          "Use this exercise with a situation from your team to produce a reviewable, task-focused output."
         ]
       },
       {
@@ -880,7 +880,7 @@
             "text": "Compare the pilot against its baseline while considering other changes. Record improvements, unresolved risks and the decision to stop, adjust or scale."
           }
         ],
-        "exercise": "Write a one-page your organisation pilot plan containing the problem, users, content owners, two measures, risks and a review date.",
+        "exercise": "Write a one-page your company pilot plan containing the problem, users, content owners, two measures, risks and a review date.",
         "question": "What is the best first step for a KM pilot?",
         "options": [
           "Purchase the most expensive platform",
@@ -890,13 +890,13 @@
         "correct": 1,
         "feedback": "A bounded, measurable business need helps the pilot demonstrate practical value.",
         "estimatedMinutes": 24,
-        "workedExample": "A pilot produces fewer repeated queries for a selected service task, but one access exception remains confusing. your organisation records it as an open risk before scaling.",
+        "workedExample": "A pilot produces fewer repeated queries for a selected service task, but one access exception remains confusing. your company records it as an open risk before scaling.",
         "reflectionPrompt": "Create a 30-day pilot review with evidence and action owners.",
         "successCriteria": "Compare results against baseline, note risks and make a justified rollout recommendation.",
         "keyTakeaways": [
           "Plan the first steps of a manageable KM improvement initiative.",
           "Check the evidence and applicability before putting guidance into practice.",
-          "Use the your organisation exercise to produce a reviewable, task-focused output."
+          "Use this exercise with a situation from your team to produce a reviewable, task-focused output."
         ]
       }
     ]
@@ -944,8 +944,8 @@
             "text": "Reliable knowledge can reduce repeated work, improve service consistency, support decisions, strengthen risk controls, accelerate employee development and enable innovation. It also provides useful context for AI-supported retrieval. These benefits depend on currency, relevance, authorised access and appropriate application; they are not automatic outcomes of storing more information."
           },
           {
-            "heading": "your organisation case study",
-            "text": "At fictional your organisation, service desk advisers repeatedly escalate routine incidents despite having manuals and incident histories. Management proposes more documentation. Investigation reveals that advisers cannot reliably interpret symptoms, select the applicable procedure or recognise escalation conditions. your organisation combines reviewed guidance, coached demonstrations, supervised practice and feedback. It evaluates whether advisers can explain their reasoning and resolve suitable cases without bypassing security controls."
+            "heading": "your company case study",
+            "text": "At your company, service desk advisers repeatedly escalate routine incidents despite having manuals and incident histories. Management proposes more documentation. Investigation reveals that advisers cannot reliably interpret symptoms, select the applicable procedure or recognise escalation conditions. your company combines reviewed guidance, coached demonstrations, supervised practice and feedback. It evaluates whether advisers can explain their reasoning and resolve suitable cases without bypassing security controls."
           },
           {
             "heading": "Worked example: from observation to action",
@@ -953,11 +953,11 @@
           },
           {
             "heading": "Practical workbook",
-            "text": "Choose a workplace task or the your organisation service desk. Record the activity, available information, required understanding, experience and judgement, continuity risks and improvement opportunities. Identify one documented source and one skill that needs practice. Explain how a colleague could demonstrate successful application and when they should escalate."
+            "text": "Choose a workplace task or the your company service desk. Record the activity, available information, required understanding, experience and judgement, continuity risks and improvement opportunities. Identify one documented source and one skill that needs practice. Explain how a colleague could demonstrate successful application and when they should escalate."
           },
           {
             "heading": "Self-check and reflection",
-            "text": "Explain why a manual alone does not establish competency. Identify a continuity risk. Describe how your organisation should improve capability. Explain why experience does not guarantee a correct decision. Compare your answers with the principles above: practice and feedback, transfer of expertise, validated guidance, and checking evidence and context."
+            "text": "Explain why a manual alone does not establish competency. Identify a continuity risk. Describe how your company should improve capability. Explain why experience does not guarantee a correct decision. Compare your answers with the principles above: practice and feedback, transfer of expertise, validated guidance, and checking evidence and context."
           },
           {
             "heading": "Further reading",
@@ -1010,7 +1010,7 @@
           },
           {
             "heading": "Apply it to your team",
-            "text": "your organisation documents an approved account recovery process, while experienced specialists coach new advisers on identifying unusual cases that require escalation."
+            "text": "your company documents an approved account recovery process, while experienced specialists coach new advisers on identifying unusual cases that require escalation."
           },
           {
             "heading": "Common mistake to avoid",
@@ -1024,7 +1024,7 @@
         "keyTakeaways": [
           "Distinguish explicit and tacit knowledge and select appropriate methods for sharing each.",
           "Do not treat every skill as something that can be captured completely in a document or assume personal experience is always accurate.",
-          "Use the your organisation exercise to produce a reviewable, task-focused output."
+          "Use this exercise with a situation from your team to produce a reviewable, task-focused output."
         ]
       },
       {
@@ -1071,13 +1071,13 @@
           }
         ],
         "estimatedMinutes": 24,
-        "workedExample": "your organisation finds a correct access guide from last year, but it refers to an application version that has since changed. The title alone does not establish current validity.",
+        "workedExample": "your company finds a correct access guide from last year, but it refers to an application version that has since changed. The title alone does not establish current validity.",
         "reflectionPrompt": "Check audience, version, effective date, owner, evidence and escalation route.",
         "successCriteria": "A sound validity check must record both the source and the context in which it applies.",
         "keyTakeaways": [
           "Evaluate whether knowledge is trustworthy, current and applicable in a specific situation.",
           "Do not equate an answer's search ranking, confident tone or polished formatting with accuracy or authorisation.",
-          "Use the your organisation exercise to produce a reviewable, task-focused output."
+          "Use this exercise with a situation from your team to produce a reviewable, task-focused output."
         ]
       },
       {
@@ -1116,7 +1116,7 @@
           },
           {
             "heading": "Apply it to your team",
-            "text": "After a specialist leaves, your organisation uses validated runbooks, peer learning, accessible expertise directories and incident reviews to maintain continuity."
+            "text": "After a specialist leaves, your company uses validated runbooks, peer learning, accessible expertise directories and incident reviews to maintain continuity."
           },
           {
             "heading": "Common mistake to avoid",
@@ -1130,7 +1130,7 @@
         "keyTakeaways": [
           "Explain how individuals and teams build collective knowledge and reduce reliance on single experts.",
           "Do not assume publishing a repository automatically creates shared understanding or a culture in which people are comfortable asking questions.",
-          "Use the your organisation exercise to produce a reviewable, task-focused output."
+          "Use this exercise with a situation from your team to produce a reviewable, task-focused output."
         ]
       },
       {
@@ -1159,11 +1159,11 @@
             "text": "A failed login might indicate an incorrect credential, an expired account or a service issue. Before deciding, gather relevant evidence and check the approved procedure. Record which conclusions are supported, which remain hypotheses and when a specialist should take over."
           },
           {
-            "heading": "your organisation application",
+            "heading": "your company application",
             "text": "A support dashboard shows a surge in failed sign-ins. The team must determine whether the cause is training, a system issue or a security concern before taking action."
           }
         ],
-        "exercise": "Choose one your organisation support metric and explain what it measures, what context it requires, what further evidence is needed, and which actions would need approval.",
+        "exercise": "Choose one your company support metric and explain what it measures, what context it requires, what further evidence is needed, and which actions would need approval.",
         "question": "Which statement best reflects knowledge applied responsibly?",
         "options": [
           "A metric automatically proves which action to take",
@@ -1179,7 +1179,7 @@
         "keyTakeaways": [
           "Distinguish observations, contextualised information and applied understanding without treating DIKW as a rigid law.",
           "Check the evidence and applicability before putting guidance into practice.",
-          "Use the your organisation exercise to produce a reviewable, task-focused output."
+          "Use this exercise with a situation from your team to produce a reviewable, task-focused output."
         ]
       },
       {
@@ -1208,7 +1208,7 @@
             "text": "After an incident, ask the team what evidence they used, which decisions were difficult and whether any existing guidance was misleading. Validate proposed improvements with the responsible owner, revise the material and give colleagues a practical chance to apply the new learning."
           },
           {
-            "heading": "your organisation application",
+            "heading": "your company application",
             "text": "A team converts recurring service questions into a reviewed knowledge article, then practices unusual exceptions with a senior colleague."
           }
         ],
@@ -1222,13 +1222,13 @@
         "correct": 1,
         "feedback": "Combining verified instructions with practice, coaching and feedback supports stronger learning.",
         "estimatedMinutes": 24,
-        "workedExample": "your organisation staff repeatedly ask how to restore access. A senior adviser demonstrates the approved process, learners practise it and an owner publishes validated guidance.",
+        "workedExample": "your company staff repeatedly ask how to restore access. A senior adviser demonstrates the approved process, learners practise it and an owner publishes validated guidance.",
         "reflectionPrompt": "Design a 20-minute sharing session with a demonstration and retrieval check.",
         "successCriteria": "Include preparation, participation, review ownership and evidence of successful application.",
         "keyTakeaways": [
           "Identify ways knowledge develops through practice, reflection, collaboration and validated documentation.",
           "Check the evidence and applicability before putting guidance into practice.",
-          "Use the your organisation exercise to produce a reviewable, task-focused output."
+          "Use this exercise with a situation from your team to produce a reviewable, task-focused output."
         ]
       }
     ]
