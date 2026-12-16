@@ -11,7 +11,7 @@ let courses=[],kmVideoPlans=[];
 try{
  const [a,b]=await Promise.all([
  fetch("knowledge/learning-index.json?v=member-library1",{cache:"no-store"}),
- fetch("knowledge/learning-public.json?v=real-company2",{cache:"no-store"})
+ fetch("knowledge/learning-public.json?v=objective-top2",{cache:"no-store"})
  ]);
  if(!a.ok||!b.ok)throw Error("Course catalogue unavailable");
  const index=await a.json(),free=await b.json();
@@ -291,12 +291,14 @@ function render(){
  const current=c.lessons[li],parts=[el("p","CHAPTER "+String(li+1).padStart(2,"0")+" / "+total+" · "+c.title),el("h2",current.title)];
  if(current.estimatedMinutes){const p=el("p","Suggested study time: "+current.estimatedMinutes+" minutes");p.className="academy-lesson-time";parts.push(p)}
  if(current.prerequisites&&!/^(no prior specialist knowledge is required\.|complete or review the preceding lesson; return to its example if you need context\.)$/i.test(current.prerequisites.trim()))parts.push(el("h3","Before you begin"),el("p",current.prerequisites));
- if(current.objective)parts.push(el("h3","Learning objective"),el("p",current.objective));
+ // Learning objectives are presented once, in the highlighted panel above the main reading.
+ const detailedObjectives=current.learningObjectives||(current.sections||[]).find(s=>/^learning objectives?$/i.test(s.heading||""))?.text;
+ const objectiveText=String(detailedObjectives||current.objective||"").trim();
  if(current.body){
  const bodyParts=String(current.body).split(/\n\s*\n/).map(x=>x.trim()).filter(Boolean);
  for(const paragraph of bodyParts){const p=el("p",paragraph);p.className="academy-chapter-opening";parts.push(p)}
 }
- if(Array.isArray(current.sections))for(const s of current.sections)if(s.text&&s.text!==current.body)parts.push(el("h3",s.heading||"Topic"),el("p",s.text));
+ if(Array.isArray(current.sections))for(const s of current.sections)if(s.text&&s.text!==current.body&&!/^learning objectives?$/i.test(s.heading||""))parts.push(el("h3",s.heading||"Topic"),el("p",s.text));
  if(current.workedExample)parts.push(el("h3","Put it into practice"),el("p",current.workedExample));
  if(current.reflectionPrompt)parts.push(el("h3","Reflect and apply"),el("p",current.reflectionPrompt));
  if(current.exercise)parts.push(el("h3","Practical exercise"),el("p",current.exercise));
@@ -325,7 +327,19 @@ function render(){
    activeSection.append(node);
   }
  }
- // A figure follows the opening exposition and learning objective, before the detailed chapter sections.
+ if(objectiveText){
+  const objectiveBox=document.createElement("section");objectiveBox.className="academy-reading-section academy-reading-objective";
+  objectiveBox.setAttribute("aria-label","Learning objectives");
+  objectiveBox.append(el("h3","Learning objectives"));
+  const objectives=objectiveText.split(/;\s*/).map(s=>s.trim()).filter(Boolean);
+  if(objectives.length>1){
+   const list=document.createElement("ul");list.className="academy-objective-list";
+   for(const item of objectives)list.append(el("li",item.charAt(0).toUpperCase()+item.slice(1)));
+   objectiveBox.append(list);
+  }else objectiveBox.append(el("p",objectiveText));
+  lessonBody.prepend(objectiveBox);
+ }
+ // Place teaching figures after the introduction and objectives, before the main teaching sections.
  const figure=makeTextbookFigure(c.id,current.title);
  if(figure){
   const firstChapter=lessonBody.querySelector(".academy-reading-section:not(.academy-reading-intro):not(.academy-reading-objective)");
