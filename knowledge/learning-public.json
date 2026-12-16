@@ -911,7 +911,7 @@
     "lessons": [
       {
         "title": "Meaning of knowledge",
-        "body": "Knowledge is understanding that enables people to interpret evidence, exercise judgement and act appropriately. Organisations may possess extensive information without having the capability to apply it. This lesson explores how knowledge develops and why it matters.",
+        "body": "A company may have extensive documentation yet still struggle to make sound decisions. This lesson examines how experience, evidence and context shape what people actually do at work.",
         "exercise": "Complete the six-part knowledge mapping workbook: activity, information, understanding, judgement, risks and improvements. Include an authorised escalation route and a way to demonstrate competency.",
         "question": "Which example demonstrates applied knowledge?",
         "options": [
@@ -923,10 +923,6 @@
         "feedback": "Knowledge involves understanding that can inform judgement and action. A written statement can represent knowledge, but using it appropriately requires context.",
         "objective": "Explain knowledge as understanding used to interpret situations, exercise judgement and support action.",
         "sections": [
-          {
-            "heading": "Learning objectives",
-            "text": "Explain knowledge in an organisational context; distinguish information from applied understanding; recognise the roles of experience, context and judgement; identify organisational value and knowledge continuity risks."
-          },
           {
             "heading": "Understanding knowledge",
             "text": "Knowledge develops through education, observation, experience, investigation, collaboration and reflection. Information provides evidence; experience helps recognise patterns; context establishes relevance; understanding supports interpretation; judgement helps select an appropriate action. These factors interact rather than form a fixed sequence. Knowledge is fallible: evidence, uncertainty and authority must still be checked."
@@ -972,7 +968,8 @@
           "Knowledge enables interpretation and action; information access alone does not establish competency.",
           "Experience, context, evidence and judgement interact, and conclusions remain open to validation.",
           "Organisations should combine reliable guidance with practice, knowledge transfer and feedback."
-        ]
+        ],
+        "learningObjectives": "Explain knowledge in an organisational context; distinguish information from applied understanding; recognise the roles of experience, context and judgement; identify organisational value and knowledge continuity risks."
       },
       {
         "title": "Explicit and tacit knowledge",
