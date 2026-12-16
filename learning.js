@@ -290,7 +290,7 @@ function render(){
  }
  const current=c.lessons[li],parts=[el("p","CHAPTER "+String(li+1).padStart(2,"0")+" / "+total+" · "+c.title),el("h2",current.title)];
  if(current.estimatedMinutes){const p=el("p","Suggested study time: "+current.estimatedMinutes+" minutes");p.className="academy-lesson-time";parts.push(p)}
- if(current.prerequisites)parts.push(el("h3","Before you begin"),el("p",current.prerequisites));
+ if(current.prerequisites&&!/^(no prior specialist knowledge is required\.|complete or review the preceding lesson; return to its example if you need context\.)$/i.test(current.prerequisites.trim()))parts.push(el("h3","Before you begin"),el("p",current.prerequisites));
  if(current.objective)parts.push(el("h3","Learning objective"),el("p",current.objective));
  if(current.body){
  const bodyParts=String(current.body).split(/\n\s*\n/).map(x=>x.trim()).filter(Boolean);
