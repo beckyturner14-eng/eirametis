@@ -389,7 +389,7 @@ $("academy-course-select").addEventListener("change",e=>{const i=courses.findInd
 $("resume").addEventListener("click",()=>{const c=courses[ci];if(c&&!c.preview){const next=c.lessons.findIndex((_,i)=>!isPassed(ci,i));open(ci,Math.max(0,next))}else resume()});
 $("resume-top").addEventListener("click",resume);
 $("previous").addEventListener("click",()=>{if(li>0){li--;save();render()}});
-$("next").addEventListener("click",()=>{if(li+1<courses[ci].lessons.length){li++;save();render()}});
+$("next").addEventListener("click",()=>{if(li+1<courses[ci].lessons.length){li++;save();render();$("lesson").scrollIntoView({block:"start",behavior:"auto"})}});
 $("reset-learning").addEventListener("click",()=>{if(confirm("Reset free-course progress on this browser? Member account progress will remain unchanged.")){passed={};save();render()}});
 ["course-search","discipline","level"].forEach(x=>$(x).addEventListener(x==="course-search"?"input":"change",catalogue));
 memberGate();picker();renderStats();catalogue();
