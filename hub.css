@@ -281,3 +281,17 @@
 .hub-sidebar .hub-filter-toolbar #hub-reset:disabled{background:#f9f9fc;border-color:#e9e9f1;color:#9a9aab;cursor:default}
 .hub-sidebar .hub-filter-toolbar #hub-reset>span{font-size:1.05rem;font-weight:500;line-height:1}
 .hub-sidebar .hub-filter-toolbar+.hub-filter-group{border-top:0;margin-top:0}
+
+/* Knowledge Hub: refined sorting control to match the lavender filter UI. */
+.hub-toolbar{gap:14px 20px;align-items:center}
+.hub-toolbar #hub-count{margin:0;color:#575c75;font-size:.92rem;font-weight:600;line-height:1.5}
+.hub-toolbar .hub-sort-field{display:flex;align-items:center;justify-content:flex-end;gap:12px;min-width:0;margin-left:auto}
+.hub-toolbar .hub-sort-field>label{display:block;flex:none;margin:0;color:#5140b0;font-size:.82rem;font-weight:750;line-height:1.3}
+.hub-toolbar .hub-sort-select{position:relative;min-width:215px;max-width:min(100%,290px);flex:0 1 270px}
+.hub-toolbar .hub-sort-select::after{content:"";position:absolute;right:17px;top:50%;width:8px;height:8px;border-right:2px solid #6251b5;border-bottom:2px solid #6251b5;transform:translateY(-70%) rotate(45deg);pointer-events:none}
+.hub-toolbar .hub-sort-select select{display:block;appearance:none;-webkit-appearance:none;box-sizing:border-box;width:100%;max-width:none;min-height:44px;margin:0;padding:10px 38px 10px 15px;border:1px solid #cbc3ed;border-radius:11px;background:#fff;color:#292442;box-shadow:0 2px 8px #2c216409;font:650 .86rem/1.35 system-ui,-apple-system,"Segoe UI",sans-serif;cursor:pointer;transition:border-color .15s,background-color .15s,box-shadow .15s}
+.hub-toolbar .hub-sort-select select:hover{border-color:#9584dc;background:#faf9ff}
+.hub-toolbar .hub-sort-select select:focus-visible{outline:2px solid #6652c5;outline-offset:3px;border-color:#6652c5}
+.hub-toolbar .hub-sort-select select option{background:#fff;color:#292442;font-weight:500}
+@media(max-width:600px){.hub-toolbar .hub-sort-field{width:100%;margin-left:0;justify-content:space-between}.hub-toolbar .hub-sort-select{flex:1 1 200px;min-width:0;max-width:290px}}
+@media(prefers-reduced-motion:reduce){.hub-toolbar .hub-sort-select select{transition:none}}
