@@ -407,3 +407,31 @@
 
 /* Keep the start of the new lesson comfortably visible after navigation. */
 #classroom #lesson{scroll-margin-top:24px}
+
+/* Lesson objectives: a single, clear lavender panel before the teaching content. */
+#classroom #lesson .academy-reading-body>.academy-reading-objective:first-child{
+  margin:2px 0 24px;
+  padding:20px 24px;
+  border:1px solid #dcd2f6;
+  border-left:4px solid #7865e8;
+  border-radius:12px;
+  background:#f4f0fe;
+  max-width:780px;
+}
+#classroom #lesson .academy-reading-body>.academy-reading-objective:first-child h3{
+  margin:0 0 9px;
+  color:#47338f;
+  font-family:system-ui,-apple-system,"Segoe UI",sans-serif;
+  font-size:1rem;
+  font-weight:750;
+}
+#classroom #lesson .academy-reading-objective .academy-objective-list{
+  margin:7px 0 0;
+  padding-left:20px;
+  color:#342d55;
+  font-size:clamp(.97rem,1.1vw,1.05rem);
+  line-height:1.6;
+}
+#classroom #lesson .academy-reading-objective .academy-objective-list li{padding-left:3px;margin:6px 0}
+#classroom #lesson .academy-reading-objective .academy-objective-list li::marker{color:#7865e8}
+@media(max-width:600px){#classroom #lesson .academy-reading-body>.academy-reading-objective:first-child{padding:16px 18px}}
