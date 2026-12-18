@@ -10,8 +10,8 @@ const button=(text,handler)=>{const b=el("button",text);b.type="button";b.addEve
 let courses=[],kmVideoPlans=[];
 try{
  const [a,b]=await Promise.all([
- fetch("knowledge/learning-index.json?v=support-team1",{cache:"no-store"}),
- fetch("knowledge/learning-public.json?v=support-team1",{cache:"no-store"})
+ fetch("knowledge/learning-index.json?v=support-discipline1",{cache:"no-store"}),
+ fetch("knowledge/learning-public.json?v=support-discipline1",{cache:"no-store"})
  ]);
  if(!a.ok||!b.ok)throw Error("Course catalogue unavailable");
  const index=await a.json(),free=await b.json();
@@ -145,7 +145,7 @@ function picker(){
  }
  if(memberStatus==="approved")group("MEMBER COURSES · READY TO STUDY",memberReady);
  // Keep free courses together in the course selector.
- group("FREE KNOWLEDGE MANAGEMENT COURSES",free);
+ group("FREE COURSES",free);
  // A catalogue course without published lessons may still be selected from its catalogue card.
  if(current&&!current.preview&&current.contentStatus!=="written_v1"){
   const pending=document.createElement("optgroup");pending.label="COURSE IN DEVELOPMENT";
@@ -160,7 +160,7 @@ function courseThumbnail(c){
  const topic=(c.discipline||"").toLowerCase();
  if(topic.includes("artificial intelligence")||topic.includes("ai "))return "ai";
  if(topic.includes("information architecture")||topic.includes("content creation"))return "architecture";
- if(topic.includes("human capability")||topic.includes("key user")||topic.includes("learning"))return "people";
+ if(topic.includes("human capability")||topic.includes("key user")||topic.includes("learning")||topic.includes("support team"))return "people";
  if(topic.includes("governance")||topic.includes("future-proofing"))return "governance";
  if(topic.includes("project")||topic.includes("development")||topic.includes("technology"))return "delivery";
  return "knowledge";
@@ -197,7 +197,8 @@ function catalogue(){
   card.append(button(title,()=>open(i,available&&memberStatus==="approved"?nextLesson(i):0)));
   if(c.discipline==="Key user training"){const a=el("a","View lesson curriculum ↗");a.className="academy-course-pathway-link";a.href="academy/key-user-training-pathway.html#"+encodeURIComponent(c.id);card.append(a)}
   if(c.discipline==="Content creation"){const a=el("a","View lesson curriculum ↗");a.className="academy-course-pathway-link";a.href="academy/content-creation-pathway.html#"+encodeURIComponent(c.id);card.append(a)}
-  if(c.discipline==="Knowledge management"){const a=el("a",c.id==="support-knowledge"?"View support-team pathway ↗":"View lesson curriculum ↗");a.className="academy-course-pathway-link";a.href=c.id==="support-knowledge"?"academy/support-team-knowledge-pathway.html":"academy/knowledge-management-pathway.html#"+encodeURIComponent(c.id);card.append(a)}
+  if(c.discipline==="Knowledge management"){const a=el("a","View lesson curriculum ↗");a.className="academy-course-pathway-link";a.href="academy/knowledge-management-pathway.html#"+encodeURIComponent(c.id);card.append(a)}
+  if(c.id==="support-knowledge"){const a=el("a","View support-team pathway ↗");a.className="academy-course-pathway-link";a.href="academy/support-team-knowledge-pathway.html";card.append(a)}
   const other={"Artificial intelligence":"artificial-intelligence","Human capability":"human-capability","Information architecture":"information-architecture","Governance":"governance","Knowledge technology":"knowledge-technology","Development & integration":"development-integration","Project management":"project-management","Future-proofing":"future-proofing"};
   if(other[c.discipline]){const a=el("a","View lesson curriculum ↗");a.className="academy-course-pathway-link";a.href="academy/"+other[c.discipline]+"-pathway.html#"+encodeURIComponent(c.id);card.append(a)}
   items.push({card,discipline:c.discipline,order:c.courseOrder||999,title:c.title});
