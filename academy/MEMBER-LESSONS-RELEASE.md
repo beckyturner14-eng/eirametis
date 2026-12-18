@@ -41,3 +41,12 @@ The three introductory **free Knowledge Management** courses contain a separate 
 5. Log in with a separate pending account and verify the protected library is blocked.
 6. Verify all three initial courses can be accessed from the Course Catalogue through their individual links.
 7. Confirm no protected answers, admin tokens, secret keys or personally identifying learner details are committed to public GitHub Pages files.
+
+
+## Content depth pass — 18 December 2026
+
+- Audited all **1,214 protected lessons across 115 member courses**. Expanded the short lesson records and standardised the minimum structure: at least seven teaching sections, a worked example, prerequisites, estimated study time, three key takeaways and a formative knowledge check with feedback.
+- The protected library now has no lessons below 5,000 characters; the shortest lesson is 5,695 characters. The median lesson is 6,976 characters.
+- Reviewed and expanded all **30 public lessons across four free courses**. Each now has at least seven structured sections, a worked example, prerequisites, estimated study time and three key takeaways. The shortest public lesson is 5,861 characters.
+- Existing substantial lessons were retained rather than padded with repetitive text. All content remains a written draft and still requires subject-matter review, copy editing, assessment validation and accessibility QA before being described as final training.
+- The learner-facing renderer continues to omit the previously removed “Put it into practice”, “Practical exercise” and “Check your work” sections.
