@@ -11,7 +11,7 @@ let courses=[],kmVideoPlans=[];
 try{
  const [a,b]=await Promise.all([
  fetch("knowledge/learning-index.json?v=lesson1-chapter1",{cache:"no-store"}),
- fetch("knowledge/learning-public.json?v=lesson1-chapter1",{cache:"no-store"})
+ fetch("knowledge/learning-public.json?v=course-content-cleanup1",{cache:"no-store"})
  ]);
  if(!a.ok||!b.ok)throw Error("Course catalogue unavailable");
  const index=await a.json(),free=await b.json();
@@ -245,6 +245,11 @@ const lessonFigures={
   labels:["Availability","Findability","Clarity","Trust & currency","Applicability","Process fit"],
   caption:"Use these lenses to investigate a real support task. More than one failure point may be present."
  },
+ "support-knowledge:Turn resolved tickets into trusted knowledge":{title:"From a resolved case to trusted guidance",kind:"flow",labels:["Select case","Verify facts","Structure steps","Owner validates","Agent tests","Publish & review"],caption:"A ticket becomes reusable knowledge only after the resolution and its boundaries have been checked."},
+ "support-knowledge:Make knowledge findable during a live interaction":{title:"The support agent's retrieval journey",kind:"flow",labels:["Real request","Search language","Relevant result","Check scope","Apply or escalate"],caption:"Findability includes recognising that the result is approved and relevant—not just locating a page."},
+ "support-knowledge:Handle exceptions and escalate safely":{title:"A safe support decision has clear boundaries",kind:"cards",labels:["Standard case","Missing evidence","Failed verification","Unclear authority","Security concern"],caption:"The right route depends on evidence, permissions and risk. Exceptions need an explicit stop or escalation path."},
+ "support-knowledge:Coach agents and create a feedback loop":{title:"Close the knowledge feedback loop",kind:"flow",labels:["Agent flags issue","Owner triages","Expert verifies","Content updated","Agent tests","Team informed"],caption:"Feedback creates improvement only when the decision and outcome are communicated back to the team."},
+ "support-knowledge:Measure improvement and present your team plan":{title:"Measure the outcome, not just the activity",kind:"cards",labels:["Findability","Resolution quality","Repeat contact","Escalation quality","Agent confidence","Safety"],caption:"Use balanced measures so speed does not come at the expense of correct and safe support."},
  "km:Knowledge ownership":{
   title:"Shared responsibilities, clear accountability",kind:"cards",
   labels:["Accountable owner","Subject expert","Content writer","Reviewer"],
@@ -330,7 +335,13 @@ function render(){
  const bodyParts=String(current.body).split(/\n\s*\n/).map(x=>x.trim()).filter(Boolean);
  for(const paragraph of bodyParts){const p=el("p",paragraph);p.className="academy-chapter-opening";parts.push(p)}
 }
- if(Array.isArray(current.sections))for(const s of current.sections)if(s.text&&s.text!==current.body&&!/^learning objectives?$/i.test(s.heading||""))parts.push(el("h3",s.heading||"Topic"),el("p",s.text));
+ if(Array.isArray(current.sections))for(const s of current.sections)if((s.text||s.bullets?.length||s.steps?.length)&&s.text!==current.body&&!/^learning objectives?$/i.test(s.heading||"")){
+  parts.push(el("h3",s.heading||"Topic"));
+  if(s.text)for(const paragraph of s.text.split(/\n{2,}/).map(x=>x.trim()).filter(Boolean))parts.push(el("p",paragraph));
+  if(Array.isArray(s.bullets)&&s.bullets.length){const list=document.createElement("ul");list.className="academy-section-bullets";for(const item of s.bullets){const li=document.createElement("li");if(typeof item==="string")li.textContent=item;else li.append(el("strong",item.label||""),document.createTextNode(item.label?" — "+(item.text||""):(item.text||"")));list.append(li)}parts.push(list)}
+  if(Array.isArray(s.steps)&&s.steps.length){const list=document.createElement("ol");list.className="academy-section-steps";for(const item of s.steps)list.append(el("li",item));parts.push(list)}
+  if(s.closing)parts.push(el("p",s.closing));
+ }
  if(current.workedExample)parts.push(el("h3","Put it into practice"),el("p",current.workedExample));
  if(current.reflectionPrompt)parts.push(el("h3","Reflect and apply"),el("p",current.reflectionPrompt));
  if(current.exercise)parts.push(el("h3","Practical exercise"),el("p",current.exercise));
