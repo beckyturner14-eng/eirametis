@@ -335,7 +335,7 @@ function render(){
  const bodyParts=String(current.body).split(/\n\s*\n/).map(x=>x.trim()).filter(Boolean);
  for(const paragraph of bodyParts){const p=el("p",paragraph);p.className="academy-chapter-opening";parts.push(p)}
 }
- if(Array.isArray(current.sections))for(const s of current.sections)if((s.text||s.bullets?.length||s.steps?.length)&&s.text!==current.body&&!/^learning objectives?$/i.test(s.heading||"")){
+ if(Array.isArray(current.sections))for(const s of current.sections)if((s.text||s.bullets?.length||s.steps?.length)&&s.text!==current.body&&!/^learning objectives?$/i.test(s.heading||"")&&!/^(put it into practice|practical exercise|check your work)$/i.test(String(s.heading||"").trim())){
   parts.push(el("h3",s.heading||"Topic"));
   // Keep explanatory prose as paragraphs; only render actual list items as lists.
   const appendTextBlocks=(value)=>{
@@ -378,10 +378,7 @@ function render(){
   }
   if(s.closing)appendTextBlocks(s.closing);
  }
- if(current.workedExample)parts.push(el("h3","Put it into practice"),el("p",current.workedExample));
  if(current.reflectionPrompt)parts.push(el("h3","Reflect and apply"),el("p",current.reflectionPrompt));
- if(current.exercise)parts.push(el("h3","Practical exercise"),el("p",current.exercise));
- if(current.successCriteria){const p=el("p",current.successCriteria);p.className="academy-success-criteria";parts.push(el("h3","Check your work"),p)}
  const takeaways=current.keyTakeaways||current.takeaways;
  if(Array.isArray(takeaways)&&takeaways.length){const ul=document.createElement("ul");ul.className="academy-takeaways";for(const t of takeaways)ul.append(el("li",t));parts.push(el("h3","Key takeaways"),ul)}
  // Preserve the original lesson wording while giving each topic a readable section.
