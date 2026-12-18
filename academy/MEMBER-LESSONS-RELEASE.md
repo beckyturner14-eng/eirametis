@@ -47,6 +47,6 @@ The three introductory **free Knowledge Management** courses contain a separate 
 
 - Audited all **1,214 protected lessons across 115 member courses**. Expanded the short lesson records and standardised the minimum structure: at least seven teaching sections, a worked example, prerequisites, estimated study time, three key takeaways and a formative knowledge check with feedback.
 - The protected library now has no lessons below 5,000 characters; the shortest lesson is 5,695 characters. The median lesson is 6,976 characters.
-- Reviewed and expanded all **30 public lessons across four free courses**. Each now has at least seven structured sections, a worked example, prerequisites, estimated study time and three key takeaways. The shortest public lesson is 5,861 characters.
+- Reviewed all **30 public lessons across four free courses**; expanded the 28 shorter lessons and retained two already substantial lessons. All 30 now have at least seven structured sections, a worked example, prerequisites, estimated study time and three key takeaways. The shortest public lesson is 5,861 characters.
 - Existing substantial lessons were retained rather than padded with repetitive text. All content remains a written draft and still requires subject-matter review, copy editing, assessment validation and accessibility QA before being described as final training.
 - The learner-facing renderer continues to omit the previously removed “Put it into practice”, “Practical exercise” and “Check your work” sections.
