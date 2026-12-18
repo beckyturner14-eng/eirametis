@@ -10,8 +10,8 @@ const button=(text,handler)=>{const b=el("button",text);b.type="button";b.addEve
 let courses=[],kmVideoPlans=[];
 try{
  const [a,b]=await Promise.all([
- fetch("knowledge/learning-index.json?v=member-library1",{cache:"no-store"}),
- fetch("knowledge/learning-public.json?v=objective-top2",{cache:"no-store"})
+ fetch("knowledge/learning-index.json?v=support-team1",{cache:"no-store"}),
+ fetch("knowledge/learning-public.json?v=support-team1",{cache:"no-store"})
  ]);
  if(!a.ok||!b.ok)throw Error("Course catalogue unavailable");
  const index=await a.json(),free=await b.json();
@@ -73,7 +73,7 @@ function memberGate(){
  }else{
   $("academy-member-gate").classList.remove("is-approved");
   title.textContent="Sign in to unlock your approved courses";
-  msg.textContent="The three introductory Knowledge Management courses are free. Approved members can study released courses here without leaving the catalogue.";
+  msg.textContent="Four practical Knowledge Management courses are free. Approved members can study released courses here without leaving the catalogue.";
   toggle.hidden=false;toggle.textContent="Member sign in";signout.hidden=true;
  }
 }
@@ -144,7 +144,7 @@ function picker(){
   select.append(node)
  }
  if(memberStatus==="approved")group("MEMBER COURSES · READY TO STUDY",memberReady);
- // Keep the three free courses together at the bottom, as in the original course selector.
+ // Keep free courses together in the course selector.
  group("FREE KNOWLEDGE MANAGEMENT COURSES",free);
  // A catalogue course without published lessons may still be selected from its catalogue card.
  if(current&&!current.preview&&current.contentStatus!=="written_v1"){
@@ -386,6 +386,10 @@ function render(){
  if(c.preview){
   const mat=document.createElement("section");mat.className="academy-materials";mat.append(el("h3","Practice and study resources"));
   for(const [text,href] of [["Open workbook and exercise sheet ↗","academy/km-practice-workbooks.html?course="+encodeURIComponent(c.id)],["Take course practice assessment ↗","academy/km-practice-assessments.html?course="+encodeURIComponent(c.id)],["Study guide · Print or save as PDF ↗",({"km":"academy/guides/knowledge-management-foundations.html","km-practice":"academy/guides/what-is-knowledge-management.html","knowledge-basics":"academy/guides/what-is-knowledge.html"})[c.id]]]){const a=el("a",text);a.className="academy-resource";a.href=href;if(text.startsWith("Study guide")){a.target="_blank";a.rel="noopener noreferrer"}mat.append(a)}
+  if(c.id==="support-knowledge"){
+   const demo=el("a","Practise with Knowledge Hub demo articles ↗");
+   demo.className="academy-resource";demo.href="knowledge-hub.html";mat.append(demo);
+  }
   lesson.append(mat)
  }
  if(current.transcript){const d=document.createElement("details");d.append(el("summary","Video transcript"),el("p",current.transcript));lesson.append(d)}
