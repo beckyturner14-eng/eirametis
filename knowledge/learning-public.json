@@ -1421,14 +1421,14 @@
         "title": "Individual and collective knowledge",
         "body": "Organisations develop shared knowledge through routines, relationships, records and collaboration. Collective capability is not simply the sum of documents.",
         "exercise": "Map how a team resolves an unfamiliar issue.",
-        "question": "What supports collective knowledge?",
+        "question": "A critical process depends on one experienced colleague. What is the strongest continuity response?",
         "options": [
-          "Isolated files only",
-          "Shared practices and feedback",
-          "Removing collaboration"
+          "Ask the colleague to remain available indefinitely.",
+          "Combine documented guidance with paired work, supervised practice, clear ownership and a trained deputy.",
+          "Assume another employee will learn the process when an incident occurs."
         ],
         "correct": 1,
-        "feedback": "Organisations develop shared knowledge through routines, relationships, records and collaboration. Collective capability is not simply the sum of documents.",
+        "feedback": "Correct. Continuity requires more than naming a backup. The deputy needs access, practice, feedback and a clear route to make or escalate decisions.",
         "objective": "Explain how individuals and teams build collective knowledge and reduce reliance on single experts.",
         "sections": [
           {
@@ -1458,17 +1458,34 @@
           {
             "heading": "Common mistake to avoid",
             "text": "Do not assume publishing a repository automatically creates shared understanding or a culture in which people are comfortable asking questions."
+          },
+          {
+            "heading": "Understand individual knowledge and collective capability",
+            "text": "Individual knowledge includes a person's understanding, experience, skills and judgement. Collective knowledge exists across a group through shared language, routines, relationships, records and coordinated ways of working. It is not simply the sum of what each person knows. Teams need ways to make relevant knowledge available to others and to agree which decisions or practices are authoritative.\n\nAn organisation may have several capable individuals yet still lack collective capability if each person uses different methods, knowledge is not shared or no one can explain why a process works. Shared capability develops when people can coordinate, challenge assumptions and apply validated knowledge consistently."
+          },
+          {
+            "heading": "Build collective knowledge through interaction",
+            "text": "Knowledge is created and improved through conversations, collaboration, peer review, communities of practice, mentoring, after-action reviews and cross-functional work. These interactions allow people to compare experience, recognise patterns and identify where guidance needs to change. A community of practice should have a purpose, facilitation and a route for turning useful learning into approved resources or process improvements.\n\nNot every discussion should become a formal document. Capture what is reusable and important, preserve context and respect confidentiality. Make it clear when a discussion is exploratory and when a decision has been approved. This prevents informal advice from being mistaken for policy."
+          },
+          {
+            "heading": "Preserve organisational memory and continuity",
+            "text": "Organisational memory includes decisions, rationale, lessons, procedures, expertise networks and the history needed to understand current practice. It is vulnerable when specialists leave, teams reorganise, systems change or records are stored in personal locations. A document repository alone may preserve files but not the context or skill required to apply them.\n\nIdentify critical tasks that depend on one person or informal contact. Use paired work, structured handovers, decision records, mentoring and cross-training to reduce exposure. Ensure backups have appropriate permissions and supervised practice. Record why a decision was made, which evidence supported it and what conditions would require a review."
+          },
+          {
+            "heading": "Govern shared knowledge without erasing expertise",
+            "text": "Collective guidance should be validated and owned. Process owners approve business rules, subject-matter experts validate specialist detail and content owners maintain the published resource. Preserve appropriate room for professional judgement while making boundaries and escalation routes explicit. Do not turn one person's preferred method into a mandatory standard without review.\n\nEvaluate whether colleagues can access and apply the shared knowledge, whether important exceptions are recognised and whether critical expertise is becoming less concentrated. Review the network when roles or processes change. Collective knowledge is strongest when it combines individual expertise with reliable, reviewable ways of working."
           }
         ],
-        "estimatedMinutes": 24,
+        "estimatedMinutes": 34,
         "workedExample": "A senior administrator leaves after years of being the only person who knows why a configuration was chosen. The team has documents but no decision history or trained deputy.",
         "reflectionPrompt": "Design a small team knowledge map and a handover plan.",
         "successCriteria": "Cover people, approved records, transfer opportunities and continuity after a departure.",
         "keyTakeaways": [
-          "Explain how individuals and teams build collective knowledge and reduce reliance on single experts.",
-          "Do not assume publishing a repository automatically creates shared understanding or a culture in which people are comfortable asking questions.",
-          "Use this exercise with a situation from your team to produce a reviewable, task-focused output."
-        ]
+          "Individual knowledge becomes collective capability when it can be shared, challenged and applied across a team.",
+          "Communities, routines, decision records and handovers help preserve organisational memory.",
+          "Reduce single-person dependencies while respecting expertise, privacy and decision rights."
+        ],
+        "prerequisites": "Review the lessons on explicit and tacit knowledge. Bring an example of a task where several people or teams contribute knowledge."
       },
       {
         "title": "Data, Information, Knowledge and Judgement",
@@ -1498,26 +1515,43 @@
           {
             "heading": "your company application",
             "text": "A support dashboard shows a surge in failed sign-ins. The team must determine whether the cause is training, a system issue or a security concern before taking action."
+          },
+          {
+            "heading": "Distinguish observations, information and applied understanding",
+            "text": "Data is a recorded observation, such as a timestamp, count, status or transaction. Information organises data in relation to a question by adding definitions, context, comparison and meaning. Knowledge uses evidence, experience and understanding to interpret a situation and support action. Judgement considers the consequences, uncertainty, ethics and authority involved in choosing what to do.\n\nThese concepts are related, but they do not form an automatic ladder. A larger dataset does not necessarily create better information, and a detailed report does not guarantee sound knowledge. The quality of each stage depends on purpose, source, context and the way the evidence is interpreted."
+          },
+          {
+            "heading": "Use DIKW as a thinking aid, not a fixed law",
+            "text": "The data–information–knowledge–wisdom model can help learners ask what is known and what is still needed. It is not a universal scientific sequence or a guarantee that every observation can be transformed into wisdom. Real work moves back and forth: a decision may reveal a missing data point, a new context may change an interpretation and feedback may challenge prior knowledge.\n\nUse the model to structure questions. What was observed? How was it defined? What context makes it meaningful? Which explanation is supported? What action is authorised? What consequences and uncertainties remain? This approach is more useful than labelling every stage without testing the evidence."
+          },
+          {
+            "heading": "Interpret evidence and test competing explanations",
+            "text": "A report of failed sign-ins is an observation, not a diagnosis. Segment the events by application, release, user group, time and error type. Check whether collection methods changed and whether the same people or systems are affected. Compare approved change records, identity-service status and other evidence. Consider alternative causes such as expired credentials, account lockout, policy changes or an external service issue.\n\nRecord verified facts separately from hypotheses and identify evidence that could disprove the leading explanation. Avoid false certainty or action based only on correlation. Where the issue affects security or access, use the authorised incident route and preserve relevant evidence."
+          },
+          {
+            "heading": "Apply judgement with responsibility and limits",
+            "text": "Judgement considers the quality of evidence, possible consequences, fairness, privacy, security, policy and the decision-maker's authority. A technically possible action may still be inappropriate. A frontline employee may identify a likely cause but lack permission to change access controls or approve an exception. Escalating uncertainty can be the correct outcome.\n\nDocument the decision, rationale, source evidence, assumptions and review trigger for significant matters. After action, compare the result with expectations and update the knowledge if the lesson is validated. Good judgement is not simply confidence; it is the ability to act proportionately, explain the reasoning and recognise when further authority or evidence is required."
           }
         ],
         "exercise": "Choose one your company support metric and explain what it measures, what context it requires, what further evidence is needed, and which actions would need approval.",
-        "question": "Which statement best reflects knowledge applied responsibly?",
+        "question": "A report shows a sudden rise in failed sign-ins. What is the best next step?",
         "options": [
-          "A metric automatically proves which action to take",
-          "A person checks context and evidence before choosing an authorised response",
-          "A dashboard is always more reliable than an expert"
+          "Assume the most recent system change caused the failures.",
+          "Use the data as a signal, segment and validate the evidence, consider alternative explanations and follow the authorised investigation route.",
+          "Change access settings immediately to reduce the count."
         ],
         "correct": 1,
-        "feedback": "Responsible application involves context, evidence, judgement and appropriate authority.",
-        "estimatedMinutes": 24,
+        "feedback": "Correct. The observation needs context and investigation before a cause or action is justified. Consider alternative explanations and preserve security controls while the issue is assessed.",
+        "estimatedMinutes": 35,
         "workedExample": "Three failed sign-ins in one minute are data. A pattern across a new user group is information. Diagnosing the cause requires knowledge, evidence and authorised judgement.",
         "reflectionPrompt": "Create a four-column observation–context–interpretation–next step worksheet.",
         "successCriteria": "Separate what was measured from assumptions; include a safer alternative if evidence is uncertain.",
         "keyTakeaways": [
-          "Distinguish observations, contextualised information and applied understanding without treating DIKW as a rigid law.",
-          "Check the evidence and applicability before putting guidance into practice.",
-          "Use this exercise with a situation from your team to produce a reviewable, task-focused output."
-        ]
+          "Data records observations, information adds context, knowledge supports interpretation and judgement weighs consequences and authority.",
+          "DIKW is a useful conceptual lens, not a rigid or universal sequence.",
+          "Good decisions distinguish evidence from assumptions and recognise uncertainty and escalation boundaries."
+        ],
+        "prerequisites": "Review data, information and knowledge. Bring an example of a report or observation that needs interpretation before someone can make a decision."
       },
       {
         "title": "Creating, Learning and Sharing Knowledge",
@@ -1547,26 +1581,43 @@
           {
             "heading": "your company application",
             "text": "A team converts recurring service questions into a reviewed knowledge article, then practices unusual exceptions with a senior colleague."
+          },
+          {
+            "heading": "Understand how knowledge is created through experience",
+            "text": "Knowledge develops through education, observation, investigation, practice, collaboration and reflection. People learn when they connect new information to experience, test an idea, receive feedback and adapt their understanding. A successful outcome can reveal a useful method, while a failure can expose an assumption or missing control. Both require careful interpretation before the lesson is shared.\n\nExperience alone does not guarantee accuracy. Repeated practice can reinforce an unsafe shortcut, and a one-off success may depend on conditions that no longer exist. Encourage people to explain the evidence and context behind a lesson rather than recording only the final action."
+          },
+          {
+            "heading": "Use collaboration and reflection to improve understanding",
+            "text": "Peer discussion, mentoring, communities of practice, case reviews and cross-functional workshops allow people to compare perspectives and challenge assumptions. Reflection asks what happened, why it happened, what evidence supports the explanation and what should change next time. A structured review can reveal whether the lesson is reusable or specific to one situation.\n\nCreate an environment where people can ask questions and report errors without hiding uncertainty. Distinguish a learning discussion from a formal decision. Where a lesson affects policy, safety, access or process design, involve the accountable owner before turning it into official guidance."
+          },
+          {
+            "heading": "Choose an appropriate way to share knowledge",
+            "text": "Use documentation for stable facts and repeatable steps, demonstrations for visible techniques, coached practice for skills, mentoring for judgement and communities for shared problem-solving. Decision records preserve rationale; handovers preserve continuity; searchable articles support retrieval. Select a method based on the audience, moment of need, complexity and risk.\n\nMake shared knowledge accessible through approved channels and use consistent terminology. Include enough context for others to understand when the lesson applies and when it does not. Do not share confidential case details or personal information that is not required for learning. Provide links to authoritative sources where a formal rule exists."
+          },
+          {
+            "heading": "Validate, maintain and learn from what is shared",
+            "text": "Before publishing a lesson, check the source, evidence, owner, authority, scope and limitations. Ask a qualified reviewer to confirm specialist or process details. Test the guidance with a representative user and include an exception scenario where appropriate. If the lesson is uncertain, label it as a hypothesis or learning note rather than approved instruction.\n\nAssign an owner and review trigger. Collect feedback from people who use the knowledge and update it when evidence or context changes. Retire obsolete guidance and communicate corrections. Knowledge sharing is a continuous cycle: creation, validation, application, feedback and improvement."
           }
         ],
         "exercise": "Plan a short knowledge-sharing activity that combines a practical demonstration, one reusable job aid and a feedback step.",
-        "question": "Which approach best shares a task that requires both a procedure and judgement?",
+        "question": "A team has learned a useful workaround during a service incident. What should happen before it becomes general guidance?",
         "options": [
-          "Publish an unreviewed document only",
-          "Use mentoring or practice alongside a validated procedure",
-          "Ask learners to memorise every exception without context"
+          "Publish it immediately so everyone can use it.",
+          "Validate the cause, safety and authority with the relevant owner, document the conditions and limits, and test the guidance before publication.",
+          "Share it only in a private chat so it never needs review."
         ],
         "correct": 1,
-        "feedback": "Combining verified instructions with practice, coaching and feedback supports stronger learning.",
-        "estimatedMinutes": 24,
+        "feedback": "Correct. An incident workaround may not be safe or appropriate as a standard solution. Validate it with the accountable owner, document where it applies and test it before wider use.",
+        "estimatedMinutes": 35,
         "workedExample": "your company staff repeatedly ask how to restore access. A senior adviser demonstrates the approved process, learners practise it and an owner publishes validated guidance.",
         "reflectionPrompt": "Design a 20-minute sharing session with a demonstration and retrieval check.",
         "successCriteria": "Include preparation, participation, review ownership and evidence of successful application.",
         "keyTakeaways": [
-          "Identify ways knowledge develops through practice, reflection, collaboration and validated documentation.",
-          "Check the evidence and applicability before putting guidance into practice.",
-          "Use this exercise with a situation from your team to produce a reviewable, task-focused output."
-        ]
+          "Knowledge grows through practice, reflection, collaboration and validated documentation.",
+          "Choose sharing methods that fit the knowledge, audience, risk and task.",
+          "Feedback and review prevent shared knowledge from becoming inaccurate or detached from practice."
+        ],
+        "prerequisites": "Review explicit and tacit knowledge and collective knowledge. Bring an example of a lesson learned through experience that could help another colleague."
       }
     ]
   },
