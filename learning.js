@@ -341,18 +341,20 @@ function render(){
  const lessonHead=document.createElement("header");lessonHead.className="academy-reading-header";
  if(!c.preview){const note=el("p","Member lesson · Draft content pending editorial review");note.className="academy-lesson-draft-note";parts.splice(1,0,note)}
  const lessonBody=document.createElement("div");lessonBody.className="academy-reading-body";
- let activeSection=null;
+ let activeSection=null,sectionNumber=0;
  for(const node of parts){
   if(node.tagName==="H2"||node.classList.contains("academy-lesson-time")||node.classList.contains("academy-lesson-draft-note")||node===parts[0]){
    if(node===parts[0])node.className="academy-lesson-label";
    lessonHead.append(node);
   }else if(node.tagName==="H3"){
    activeSection=document.createElement("section");activeSection.className="academy-reading-section";
-   activeSection.dataset.section=String(lessonBody.querySelectorAll(".academy-reading-section").length+1).padStart(2,"0");
-   const key=node.textContent.toLowerCase();
-   if(key==="learning objective")activeSection.classList.add("academy-reading-objective");
+   const heading=node.textContent.replace(/^\\d+[.)]\\s*/,"").trim();node.textContent=heading;
+   const key=heading.toLowerCase();
+   if(key==="learning objective"||key==="learning objectives")activeSection.classList.add("academy-reading-objective");
    if(key==="key takeaways")activeSection.classList.add("academy-reading-takeaways");
-   if(key==="reflect and apply"||key==="practical exercise"||key==="check your work"||key==="apply the idea"||key==="practical workbook"||key==="self-check and reflection")activeSection.classList.add("academy-reading-activity");
+   const isActivity=key==="put it into practice"||key==="reflect and apply"||key==="practical exercise"||key==="check your work"||key==="apply the idea"||key==="practical workbook"||key==="self-check and reflection";
+   if(isActivity)activeSection.classList.add("academy-reading-activity");
+   else if(!activeSection.classList.contains("academy-reading-objective")&&!activeSection.classList.contains("academy-reading-takeaways"))activeSection.dataset.section=String(++sectionNumber);
    activeSection.append(node);lessonBody.append(activeSection);
   }else{
    if(!activeSection){activeSection=document.createElement("section");activeSection.className="academy-reading-section academy-reading-intro";lessonBody.append(activeSection)}
