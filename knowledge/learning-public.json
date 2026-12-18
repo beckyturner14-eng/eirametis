@@ -1275,7 +1275,8 @@
           "Experience, context, evidence and judgement interact, and conclusions remain open to validation.",
           "Organisations should combine reliable guidance with practice, knowledge transfer and feedback."
         ],
-        "learningObjectives": "Explain knowledge in an organisational context; distinguish information from applied understanding; recognise the roles of experience, context and judgement; identify organisational value and knowledge continuity risks."
+        "learningObjectives": "Explain knowledge in an organisational context; distinguish information from applied understanding; recognise the roles of experience, context and judgement; identify organisational value and knowledge continuity risks.",
+        "prerequisites": "No prior specialist knowledge is required. Bring an example of a decision that depends on evidence, experience and context."
       },
       {
         "title": "Explicit and tacit knowledge",
@@ -1790,7 +1791,8 @@
             "correct": 2,
             "feedback": "Correct. Combining evidence sources helps distinguish the actual failure point from assumptions."
           }
-        ]
+        ],
+        "prerequisites": "Review a basic support workflow and how agents use approved knowledge. Bring an anonymised example of a request where an agent struggled to find, trust or apply guidance."
       },
       {
         "title": "Turn resolved tickets into trusted knowledge",
