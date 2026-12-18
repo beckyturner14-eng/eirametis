@@ -388,7 +388,11 @@ function render(){
    if(key==="key takeaways")activeSection.classList.add("academy-reading-takeaways");
    const isActivity=key==="put it into practice"||key==="reflect and apply"||key==="practical exercise"||key==="check your work"||key==="apply the idea"||key==="practical workbook"||key==="self-check and reflection";
    if(isActivity)activeSection.classList.add("academy-reading-activity");
-   else if(!activeSection.classList.contains("academy-reading-objective")&&!activeSection.classList.contains("academy-reading-takeaways"))activeSection.dataset.section=String(++sectionNumber);
+   else if(!activeSection.classList.contains("academy-reading-objective")&&!activeSection.classList.contains("academy-reading-takeaways")){
+    sectionNumber++;
+    node.textContent=sectionNumber+". "+heading;
+    activeSection.dataset.section=String(sectionNumber);
+   }
    activeSection.append(node);lessonBody.append(activeSection);
   }else{
    if(!activeSection){activeSection=document.createElement("section");activeSection.className="academy-reading-section academy-reading-intro";lessonBody.append(activeSection)}
