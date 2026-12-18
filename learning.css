@@ -371,8 +371,8 @@
 #classroom #lesson .academy-reading-objective{background:#f7f4fc;border-color:#e2d9f6;border-left-color:#7865e8;padding:18px 22px}
 #classroom #lesson .academy-reading-objective h3,#classroom #lesson .academy-reading-takeaways h3{font-family:inherit;font-size:.99rem;font-weight:750}
 #classroom #lesson .academy-reading-section[data-section] h3{display:flex;align-items:baseline;gap:11px}
-#classroom #lesson .academy-reading-section[data-section]:not(.academy-reading-intro):not(.academy-reading-objective):not(.academy-reading-takeaways):not(.academy-reading-activity)>h3::before{
- content:attr(data-section);font:700 .69rem/1.5 ui-sans-serif,system-ui,sans-serif;letter-spacing:.07em;color:#8b7ab8;
+#classroom #lesson .academy-reading-section[data-section]>h3::before{
+ content:attr(data-section) ".";flex:none;font:inherit;font-weight:750;color:#7865e8;
 }
 #classroom #lesson .academy-reading-activity{padding:19px 22px;margin:9px 0;background:#f6f7fc;border:1px solid #e1e4f0;border-radius:10px}
 #classroom #lesson .academy-reading-activity h3{font-family:inherit;font-size:1.05rem}
