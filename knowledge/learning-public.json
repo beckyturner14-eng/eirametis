@@ -1796,7 +1796,7 @@
         "title": "Turn resolved tickets into trusted knowledge",
         "body": "A closed support ticket is a record of one situation. A useful knowledge article is guidance that another agent can apply to the right situation, without guessing or copying a one-off workaround. The difference is validation.\n\nThis lesson shows how to select a repeatable case, reconstruct what actually resolved it, write a clear Work Instruction and validate it with the people responsible for the process. The goal is not to publish every interesting ticket. It is to reuse reliable knowledge safely.",
         "objective": "Convert a repeatable, approved resolution into a reusable work instruction with clear ownership and escalation boundaries.",
-        "estimatedMinutes": 35,
+        "estimatedMinutes": 40,
         "sections": [
           {
             "heading": "Choose a case worth reusing",
@@ -1848,6 +1848,22 @@
               "Record the approver, owner, version and next review trigger."
             ],
             "closing": "Publish only through your company's approved knowledge process. If the underlying process changes, review the instruction rather than quietly editing around the change."
+          },
+          {
+            "heading": "Separate a resolved case from reusable knowledge",
+            "text": "A support ticket records what happened in one situation. It may contain incomplete information, an untested assumption, a temporary workaround or an action that was appropriate only for that user. A knowledge article must be suitable for other people and other cases within a clearly defined scope. Do not copy a ticket into the knowledge base simply because it is closed or the original agent is experienced.\n\nSelect cases that reveal a recurring task, a validated resolution or a meaningful exception. Check whether the problem is repeatable, whether the steps are authorised and whether the same outcome can reasonably be expected under stated conditions. If the cause is uncertain, keep the case as an investigation record rather than publishing it as a solution."
+          },
+          {
+            "heading": "Reconstruct the resolution with evidence",
+            "text": "Review the original symptoms, context, checks performed, evidence observed, actions taken and outcome. Separate verified facts from assumptions and retrospective interpretation. Confirm whether the resolution depended on a particular application version, user role, permission, service state or policy condition. Ask the process owner or subject-matter expert to verify the reasoning where the issue affects a controlled activity.\n\nRemove personal and confidential details that are not necessary for reuse. Use an anonymised scenario and approved source information. If the resolution involved a one-off exception, explain the conditions and authority that allowed it. Do not present an exception as the normal route or encourage users to repeat an undocumented workaround."
+          },
+          {
+            "heading": "Write and validate the work instruction",
+            "text": "Structure the article around the agent's task. Include a descriptive title, intended audience, prerequisites, approved steps, expected result, decision points, exceptions and escalation route. Use the language agents search for, but retain precise terminology where it matters. State what evidence should be checked and what the agent must not do.\n\nAsk a second agent to test the draft with a representative case. Check whether they can find it, recognise when it applies and complete the task without relying on the original author. The content owner and process owner should approve the parts within their authority. Record version, source, owner and review trigger before publication."
+          },
+          {
+            "heading": "Maintain the article and learn from reuse",
+            "text": "After publication, monitor feedback, repeat contacts, failed searches and reports that the instruction does not match the live process. Assign an owner to review the article after relevant policy, system or workflow changes. If a correction is needed, use the approved update process and make the new version visible.\n\nTrack whether the article helps agents complete the task accurately, not just how many times it is opened. If agents continue to escalate, determine whether the article is difficult to find, unclear, too narrow or describing a process that needs redesign. A trusted article is maintained through evidence and feedback, not treated as a permanent transcript of one resolved ticket."
           }
         ],
         "workedExample": "An agent resolves a recurring VPN sign-in issue. Reconnecting the approved client restored access, but that alone is not enough to publish an instruction. The team confirms which symptoms the steps apply to, checks the approved route with the service owner, adds the expected result and explains when to stop and escalate. A second agent tests the draft before publication.",
@@ -1867,13 +1883,14 @@
           "The original agent is experienced"
         ],
         "correct": 1,
-        "feedback": "Good. Focus on reliable answers, clear responsibility and safe decisions."
+        "feedback": "Correct. A closed ticket is only a record of one case. Reuse requires a validated cause, repeatable steps, defined applicability, an accountable owner and approval for the intended audience.",
+        "prerequisites": "Review the support knowledge failure points lesson. Bring an anonymised example of a resolved case that may contain a repeatable learning point."
       },
       {
         "title": "Make knowledge findable during a live interaction",
         "body": "Support agents rarely search in ideal conditions. They may be handling a live interaction, switching between systems and using the words a customer has just used. Knowledge is findable when language, structure and search help an agent reach the right approved answer and recognise that it applies.\n\nThis lesson focuses on the complete retrieval experience: the words agents use, the way content is labelled, how results are presented and how to test whether a colleague can find and use the correct guidance.",
         "objective": "Improve the labels, structure and search pathways agents use to retrieve the correct guidance at the moment of need.",
-        "estimatedMinutes": 30,
+        "estimatedMinutes": 38,
         "sections": [
           {
             "heading": "Understand the search moment",
@@ -1921,6 +1938,22 @@
               "Change one title, keyword or structural element, then repeat the same test."
             ],
             "closing": "Use a small number of realistic tests to find friction; do not treat one test as proof that search works for every team."
+          },
+          {
+            "heading": "Understand search in the live support context",
+            "text": "During a live interaction, an agent often has limited time and is switching between the customer's words, the support system and internal guidance. They may search for a symptom, an error phrase, a product name or a task description. A knowledge base is findable when these real terms lead to the right approved resource and the agent can quickly recognise whether it applies.\n\nObserve the search moment rather than guessing what users type. Review anonymised query logs, failed searches, repeated queries and agent feedback. Ask agents to demonstrate how they search during a representative task. Include new and experienced users because their vocabulary and assumptions may differ."
+          },
+          {
+            "heading": "Design titles, synonyms and metadata for retrieval",
+            "text": "Use titles that describe the task or problem in language familiar to users. Include approved synonyms and common phrases in metadata where the platform supports them, while retaining formal product and policy terms in the body. Avoid vague titles such as “Information” or internal project codes that reveal little about the content.\n\nMetadata should distinguish audience, process, product, version, content type, owner and status where those fields help retrieval or governance. Keep controlled values consistent and maintain them when content changes. Do not add a large number of keywords without testing whether they improve results; irrelevant metadata can make search noisy."
+          },
+          {
+            "heading": "Structure the answer for rapid recognition",
+            "text": "A search result should help the agent decide whether the resource is relevant before opening it. Use a concise summary, clear title and visible status. Within the article, put the purpose, applicability, prerequisites and key warning near the beginning. Use headings that match the questions agents ask and keep exception routes easy to find.\n\nAvoid duplicate articles with slightly different titles when they describe the same approved answer. Duplication can split feedback, create conflicting versions and make it unclear which result is authoritative. Where several resources are needed, link them by task and explain the relationship between a quick answer, a full procedure and a reference."
+          },
+          {
+            "heading": "Test retrieval and improve the search journey",
+            "text": "Create a set of realistic search tasks using the words agents actually use, including synonyms, misspellings or common error messages where appropriate. Ask representative users to find the correct article and explain why it applies. Record time, success, irrelevant results and whether the agent can recognise the approved version.\n\nReview zero-result queries and repeated searches regularly. Decide whether the cause is missing content, a poor title, metadata, taxonomy, permissions or an underlying process problem. Assign an owner to the improvement and retest after changes. Search performance is meaningful when agents reach and correctly apply the right guidance, not simply when the result list contains more pages."
           }
         ],
         "workedExample": "An agent searches “account locked” but the relevant article is titled “Identity entitlement remediation”. Search logs show the everyday phrase is common. The content owner updates the title and approved keywords while retaining technical terminology in the body. A colleague tests the same query and confirms that the intended article is easy to recognise.",
@@ -1940,13 +1973,14 @@
           "Duplicate every article under different names"
         ],
         "correct": 1,
-        "feedback": "Good. Focus on reliable answers, clear responsibility and safe decisions."
+        "feedback": "Correct. Search should reflect the language agents use and lead to an approved resource they can recognise as applicable. Test retrieval with realistic tasks rather than relying on metadata volume or duplicate pages.",
+        "prerequisites": "Review the support knowledge failure points and content ownership. Bring a common search query or task phrase that agents use during a live interaction."
       },
       {
         "title": "Handle exceptions and escalate safely",
         "body": "Good support guidance makes routine work easier without encouraging agents to make decisions beyond their authority. Every instruction needs a clear boundary: when it applies, what evidence is required, when the agent can proceed and when the work must stop for review or escalation.\n\nThis lesson shows how to make those boundaries visible, design useful hand-offs and test both standard cases and exceptions. The aim is safe, consistent judgement—not forcing every request through the same happy path.",
         "objective": "Help agents recognise when guidance applies, when human judgement is needed and when a request must be escalated.",
-        "estimatedMinutes": 35,
+        "estimatedMinutes": 40,
         "sections": [
           {
             "heading": "Define when the instruction applies",
@@ -1994,6 +2028,22 @@
               "One case where escalation is the correct final outcome."
             ],
             "closing": "Ask a colleague to explain why they chose each route. If they cannot identify the stop condition or approval boundary, revise the instruction."
+          },
+          {
+            "heading": "Define applicability before the action steps",
+            "text": "A support instruction should state which users, systems, versions and request types it applies to. Include prerequisites such as role, permission, identity verification, required evidence and service state. Make it easy for the agent to recognise when the guidance does not apply. If the article assumes a condition that has not been confirmed, the agent should not proceed as if it were true.\n\nSeparate routine cases from exceptions. A standard access request may follow a defined approval path, while a failed identity check, unusual account state or suspected compromise may require a different route. The content owner should validate these boundaries with the process and control owners."
+          },
+          {
+            "heading": "Make decision points and stop conditions visible",
+            "text": "Use explicit decision questions that help an agent choose the correct next step. State what evidence to check, what result is acceptable, what action is permitted and what condition requires the agent to stop. Put warnings beside the step they affect rather than hiding them at the end of a long article.\n\nAvoid vague instructions such as “use judgement” without explaining the limits of that judgement. If the agent cannot determine whether a condition is met, the article should direct them to the approved specialist route. Never encourage credential sharing, bypassing identity checks or making an unauthorised change to speed up service."
+          },
+          {
+            "heading": "Design a safe escalation hand-off",
+            "text": "A useful escalation includes the request type, user task, symptoms, impact, checks performed, relevant evidence and the decision or assistance needed. Tell the receiving team what has already been verified and what remains uncertain. Use approved systems and avoid including passwords, authentication codes or unnecessary personal information.\n\nExplain to the requester what will happen next, who owns the next step and whether they should pause the task. Do not promise a resolution time unless an approved service commitment supports it. A clear hand-off reduces repetition and helps the specialist make a safe decision."
+          },
+          {
+            "heading": "Review exceptions and update guidance responsibly",
+            "text": "Repeated exceptions may reveal a missing decision rule, an unclear process, a system defect or a need for better training. Review anonymised cases with the process owner and identify whether the normal route should change. Do not convert an exception into a standard step without approval.\n\nTest revised guidance with both routine and exception scenarios. Confirm that agents can identify the stop condition and route the work correctly. Record the owner, approval, version and review trigger. Measure whether the update improves safe resolution and reduces avoidable delay without discouraging legitimate escalation."
           }
         ],
         "workedExample": "A requester asks for application access but cannot complete the required identity check. The article should not offer a shortcut. It should tell the agent to stop the access change, explain the approved verification or escalation route, record only permitted information and tell the requester what happens next.",
@@ -2013,13 +2063,14 @@
           "Ask another agent to share credentials"
         ],
         "correct": 1,
-        "feedback": "Good. Focus on reliable answers, clear responsibility and safe decisions."
+        "feedback": "Correct. An unsuccessful identity check is a stop condition. The agent should follow the approved verification or escalation route, preserve the control and explain the next step without sharing credentials or bypassing policy.",
+        "prerequisites": "Review the lessons on knowledge failure points and support triage. Bring an example of a task with a normal route and at least one exception."
       },
       {
         "title": "Coach agents and create a feedback loop",
         "body": "Knowledge stays useful when people doing the work can report problems and those responsible for content can act on feedback. Without a feedback loop, outdated steps remain in use, recurring questions are answered repeatedly and agents stop trusting the knowledge base.\n\nA practical feedback process does not need to be complicated. It needs a clear route to raise an issue, a way to prioritise it, an accountable owner, a verification step and a response to the person who reported it.",
         "objective": "Build a simple routine for agents to flag knowledge problems, learn from corrections and keep guidance trustworthy.",
-        "estimatedMinutes": 30,
+        "estimatedMinutes": 38,
         "sections": [
           {
             "heading": "Make feedback easy to provide",
@@ -2067,6 +2118,22 @@
               "Share the approved learning with the rest of the team."
             ],
             "closing": "Do not use coaching to shift responsibility for unclear processes onto individual agents. Improve the system and the guidance as well as individual capability."
+          },
+          {
+            "heading": "Create a feedback culture agents can trust",
+            "text": "Agents are often the first to notice that an article is unclear, a search term fails or a process has changed. Make it easy to report a problem from the point of work. The feedback route should ask for the resource, affected task, issue, expected outcome and any safe supporting evidence. It should not require agents to write a full replacement article before they can raise a concern.\n\nExplain what happens after feedback is submitted, who reviews it and how the reporter will receive an update. Encourage people to report uncertainty and near misses as well as obvious errors. If feedback is ignored or difficult to submit, agents may return to informal workarounds and the knowledge base will lose credibility."
+          },
+          {
+            "heading": "Triage feedback by impact and risk",
+            "text": "Not every suggestion has the same urgency. Classify feedback as a possible accuracy issue, outdated content, missing step, findability problem, process gap, system defect, training need or enhancement request. Consider frequency, number of users affected, business impact, risk and whether a temporary safe route is needed.\n\nPotential security, privacy or safety issues should follow the designated urgent escalation route rather than wait in a routine content queue. Distinguish an individual preference from a repeated problem supported by evidence. Assign each item to the role that can decide or act, and record its status and next step."
+          },
+          {
+            "heading": "Verify, approve and test changes",
+            "text": "The content owner should review the evidence and consult the process or subject-matter owner where the change affects business rules, technical accuracy or control requirements. Update only the information that is justified by the evidence. Keep version history and record the reason for the change.\n\nTest the revised article with a representative agent and relevant scenario. Confirm that the correction solves the reported problem and does not create a new ambiguity or remove an important warning. Publish through the approved route and ensure that linked articles, training materials and search metadata remain consistent."
+          },
+          {
+            "heading": "Close the loop and use patterns for coaching",
+            "text": "Tell the person who raised the feedback what was decided, what changed or why the suggestion was not adopted. If the issue remains open, explain the owner and next step. This closure shows that reporting problems leads to action and helps agents distinguish approved guidance from informal discussion.\n\nReview recurring feedback themes with team leaders and content owners. Use coaching to explain corrections and build judgement, not simply to tell agents to read more articles. Where the same question appears repeatedly, consider whether the article, search experience, workflow or training needs improvement. Track whether the change reduces confusion and improves task outcomes."
           }
         ],
         "workedExample": "Several agents report that a troubleshooting article refers to an old application screen. The content owner checks the current process with the service owner, updates the steps, asks a second agent to test the revised version, records the review and tells the agents who raised the issue that the correction is live.",
@@ -2086,13 +2153,14 @@
           "Wait until annual documentation review"
         ],
         "correct": 1,
-        "feedback": "Good. Focus on reliable answers, clear responsibility and safe decisions."
+        "feedback": "Correct. Feedback should be verified and approved by the accountable owner, tested with users and communicated back to the people who raised it. Automatic publication can introduce errors or unauthorised process changes.",
+        "prerequisites": "Review support knowledge ownership and content feedback. Bring an example of a correction or question raised by a frontline agent."
       },
       {
         "title": "Measure improvement and present your team plan",
         "body": "A larger knowledge base does not automatically mean better support. The value of knowledge is visible in the work it enables: agents find the right guidance, complete appropriate requests accurately, recognise exceptions and give consistent answers.\n\nThis final lesson helps you define a useful outcome, establish a baseline, run a small improvement pilot and present a recommendation that your company can act on. It brings the earlier lessons together in a practical team plan.",
         "objective": "Create a small, evidence-led support knowledge improvement plan with meaningful performance and quality measures.",
-        "estimatedMinutes": 40,
+        "estimatedMinutes": 42,
         "sections": [
           {
             "heading": "Define the outcome before choosing a metric",
@@ -2162,6 +2230,22 @@
               "Decision: what do you need agreed, and when will the pilot be reviewed?"
             ],
             "closing": "Separate observed results from estimates and assumptions. Be transparent about small samples, missing data and other factors that may have influenced the outcome."
+          },
+          {
+            "heading": "Define outcomes for the support task",
+            "text": "A support knowledge plan should begin with the work the team needs to improve. Examples include helping agents find approved guidance on the first search, completing eligible requests correctly, recognising exceptions, reducing avoidable repeat contacts or preserving knowledge when specialists are unavailable. State the task and intended outcome in plain language.\n\nSeparate the activity from the result. Publishing a revised article is an output; agents using it to complete the task accurately is an outcome. A training session is an activity; improved capability in a representative scenario is an outcome. This distinction keeps the plan focused on service improvement rather than content production alone."
+          },
+          {
+            "heading": "Establish a baseline and balanced indicators",
+            "text": "Record how the task performs before the change. Select measures such as first-search success, task completion, accuracy, repeat contacts, avoidable escalation, time to find the approved answer and user feedback. Define the population, period, calculation and source for each measure. Include quality and risk indicators alongside efficiency so the team is not rewarded for skipping necessary checks.\n\nUse a manageable baseline that can be repeated after the pilot. Note changes in staffing, demand, policy or systems that may affect the result. If data is incomplete, state the limitation and use observation or case review to supplement it. Do not claim causation from a simple before-and-after comparison without considering other factors."
+          },
+          {
+            "heading": "Run a controlled pilot and review the evidence",
+            "text": "Choose a bounded group, process or article set. Confirm the owner, approval route, participant support, risk controls and decision date. Test normal cases and important exceptions. Give users a clear route to report problems and ensure that the process owner can respond if the pilot exposes an unsafe instruction or unresolved policy question.\n\nAt the review, compare results with the baseline and success criteria. Ask whether users found the guidance, understood it, completed the task and escalated appropriately. Examine errors and unintended effects. Decide whether to revise, adopt, extend or stop, and record the rationale."
+          },
+          {
+            "heading": "Present a decision-ready team plan",
+            "text": "A useful recommendation explains the problem, evidence, proposed intervention, audience, owner, required approval, resources, risks, measures, timeline and decision requested. Include what will not change and which issues remain open. Keep the plan proportionate: a small content and search improvement may be more appropriate than a new platform or broad migration.\n\nBefore scaling, confirm ongoing maintenance, training, support and handover. Retire obsolete guidance and communicate the authoritative source. Set a review date and report outcomes to the relevant stakeholders. The team plan should help decision-makers understand what they are approving and how success will be verified."
           }
         ],
         "workedExample": "Your team pilots a clearer access-request Work Instruction for two weeks. Before the pilot, agents record how often they find the correct article on the first search, whether eligible requests are completed correctly and whether exceptions are escalated appropriately. During the pilot, the team tests revised title and steps with standard and exception cases. The review considers retrieval and quality together; it does not reward agents for bypassing verification.",
@@ -2181,7 +2265,8 @@
           "Number of times the knowledge portal was opened"
         ],
         "correct": 1,
-        "feedback": "Good. Focus on reliable answers, clear responsibility and safe decisions."
+        "feedback": "Correct. Correct resolution using trusted guidance is closer to service value than publication or portal traffic. Pair task success with quality and risk indicators so speed or volume targets do not encourage unsafe behaviour.",
+        "prerequisites": "Review the support knowledge lessons on task diagnosis, findability, exception handling and feedback. Bring one improvement idea and a measure that could show whether it helps."
       }
     ]
   }
