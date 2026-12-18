@@ -813,14 +813,14 @@
         "title": "Value and measurement",
         "body": "Measure outcomes such as task success, time to find approved guidance and reduced rework, using a defined baseline.",
         "exercise": "Design a baseline for a help desk knowledge initiative.",
-        "question": "Which is an outcome measure?",
+        "question": "A new knowledge portal receives more visits, but repeated support contacts remain unchanged. What should the team investigate?",
         "options": [
-          "Number of folders",
-          "Successful task completion",
-          "Number of fonts"
+          "Declare success because traffic increased.",
+          "Test whether users can find and correctly apply the guidance, then compare task outcomes with a baseline.",
+          "Publish more pages to increase visits further."
         ],
         "correct": 1,
-        "feedback": "Measure outcomes such as task success, time to find approved guidance and reduced rework, using a defined baseline.",
+        "feedback": "Correct. Visits show activity, not necessarily value. Task testing and outcome measures reveal whether the portal helps people complete work. Investigate content, findability and underlying process barriers before expanding.",
         "objective": "Distinguish measures of activity from measures of value.",
         "sections": [
           {
@@ -846,30 +846,47 @@
           {
             "heading": "Common mistake to avoid",
             "text": "A single metric cannot prove causation and a high page count is not evidence of impact."
+          },
+          {
+            "heading": "Define value before selecting measures",
+            "text": "Knowledge value is the contribution that trusted knowledge makes to organisational work. It may appear as more accurate decisions, faster task completion, reduced rework, safer handling of exceptions, stronger continuity or improved customer experience. Begin by defining the outcome the organisation wants to improve and the users or processes affected.\n\nAvoid choosing a measure simply because it is easy to collect. Article counts, training attendance and page views describe activity or reach. They may help explain adoption, but they do not prove that a person understood the content or completed the task correctly. Link every measure to a question that someone needs to answer."
+          },
+          {
+            "heading": "Build a balanced measurement set",
+            "text": "Select a small set of indicators that cover effectiveness, quality, experience and risk. Task success may show whether users complete the intended work; accuracy and error rates show quality; time to find approved guidance indicates retrieval effort; repeat contacts may reveal unresolved confusion; and review status may indicate governance health. Define each measure precisely, including its source, population, period and exclusions.\n\nUse a baseline before changing the service. Compare equivalent periods or groups where possible and note changes in workload, staffing, policy or reporting. Avoid targets that encourage unsafe behaviour, such as reducing escalations when escalation is sometimes the correct action. Balance speed with accuracy and control."
+          },
+          {
+            "heading": "Combine quantitative measures with user evidence",
+            "text": "Numbers show patterns, but they rarely explain the cause. Combine analytics with interviews, observation, case review and representative task tests. A high search count may indicate importance or repeated difficulty; a low count may indicate low demand or poor findability. Ask users what they were trying to do and whether the answer helped.\n\nCheck for alternative explanations before attributing an outcome to a KM intervention. A reduction in support contacts may reflect a product fix, a change in demand or a new reporting route. State what the evidence supports and what remains uncertain. Where the sample is small, avoid strong conclusions and consider a further test."
+          },
+          {
+            "heading": "Use measurement to decide what to improve",
+            "text": "Review results with the accountable service and process owners. Identify which part of the knowledge journey needs attention: content accuracy, search, access, ownership, learning, workflow or technology. Prioritise actions by impact and risk, assign an owner and define how the change will be verified.\n\nRetire measures that no longer inform a decision and revise definitions when the service changes. Share findings in language suited to the audience and make limitations visible. Measurement creates value when it leads to a better decision and a tested improvement, not when it produces a dashboard that no one uses."
           }
         ],
-        "estimatedMinutes": 24,
+        "estimatedMinutes": 34,
         "workedExample": "Search clicks rise after a new knowledge portal launches, yet repeat support contacts do not fall. Usage alone cannot establish task-level improvement.",
         "reflectionPrompt": "Propose a baseline and two outcome measures that test work performance.",
         "successCriteria": "Explain how to avoid confusing more activity with actual business value.",
         "keyTakeaways": [
-          "Distinguish measures of activity from measures of value.",
-          "A single metric cannot prove causation and a high page count is not evidence of impact.",
-          "Use this exercise with a situation from your team to produce a reviewable, task-focused output."
-        ]
+          "Measure knowledge by the work and decisions it enables, not by publication volume alone.",
+          "Use a defined baseline and balanced indicators for task success, quality, efficiency and risk.",
+          "Interpret metrics with qualitative evidence and review alternative explanations."
+        ],
+        "prerequisites": "Review the purpose of KM and knowledge flow. Bring an example of a measure used to judge whether a knowledge resource or service is effective."
       },
       {
         "title": "Explicit and tacit knowledge",
         "body": "Explicit knowledge can be expressed in documents, diagrams and instructions. Tacit knowledge includes experience, judgement and skills that are difficult to articulate fully. An experienced support specialist may recognise a pattern that a novice misses. Combine approved documentation with mentoring, demonstrations and practice; not every aspect of expertise can be captured in text.",
         "exercise": "Identify two examples of each form of knowledge and propose a transfer method.",
-        "question": "How can tacit expertise best be shared?",
+        "question": "A specialist uses experience to recognise an unusual case. How should the organisation preserve the insight?",
         "options": [
-          "Delete old notes",
-          "Require every insight to fit a template",
-          "Combine mentoring, practice and documentation"
+          "Ask the specialist to write a rule and publish it without review.",
+          "Combine observation and explanation with peer validation, document the conditions and limits, and arrange supervised practice where needed.",
+          "Assume the expertise will transfer automatically when colleagues read the procedure."
         ],
-        "correct": 2,
-        "feedback": "Tacit knowledge often requires interaction and experience.",
+        "correct": 1,
+        "feedback": "Correct. Expert insight should be made explicit where possible, validated by the accountable owner and supported by practice. A single person's experience should not become policy without review.",
         "objective": "Identify explicit and tacit knowledge and suitable transfer methods.",
         "sections": [
           {
@@ -895,30 +912,47 @@
           {
             "heading": "Common mistake to avoid",
             "text": "Not every form of tacit expertise can be fully documented or converted into a simple rule."
+          },
+          {
+            "heading": "Understand explicit knowledge and its strengths",
+            "text": "Explicit knowledge can be expressed in words, diagrams, tables, procedures, policies, decision records and other reusable resources. It is easier to store, search, review and share than knowledge that remains only in someone's experience. Explicit resources support consistency, onboarding and continuity, especially when they have clear ownership and version status.\n\nDocumentation still has limits. A procedure may explain the normal route but not every unusual condition. A reference table may provide a threshold but not the judgement needed when evidence is incomplete. Explicit knowledge is most useful when it preserves context and connects to the people and processes that apply it."
+          },
+          {
+            "heading": "Understand tacit knowledge and its limits",
+            "text": "Tacit knowledge includes experience, practical skill, pattern recognition and judgement that a person may find difficult to describe completely. An experienced specialist may notice subtle signals, understand why a workaround is risky or know which question to ask next. This expertise can be valuable, but it can also be difficult to transfer and may be influenced by outdated assumptions or personal habits.\n\nDo not treat tacit knowledge as automatically correct or impossible to share. Some elements can be explained through stories, demonstrations, decision records and reflection. Others require practice and feedback. The aim is to make useful reasoning more visible while recognising that competence may require supervised experience."
+          },
+          {
+            "heading": "Choose transfer methods that fit the knowledge",
+            "text": "Use documentation for stable facts and repeatable steps, demonstrations for visible techniques, mentoring for judgement and context, communities of practice for shared problem-solving, and scenario practice for decisions and exceptions. Combine methods where necessary. For example, a critical support procedure may need an approved runbook, a demonstration, a coached exercise and a clear escalation route.\n\nAsk experts to explain what they noticed, what evidence they checked, which alternatives they ruled out and when they would stop. Record the conditions under which the insight applies and the situations where it should not be used. Avoid capturing personal or confidential details that are not needed for learning."
+          },
+          {
+            "heading": "Validate, practise and maintain transferred knowledge",
+            "text": "Before publishing an expert's insight as organisational guidance, ask another qualified practitioner and the accountable process owner to validate it. Check it against current policy, technical evidence and real task conditions. Mark uncertainty and avoid turning one person's preference into a universal rule.\n\nTest transfer by asking another person to apply the guidance in a representative scenario and explain the reasoning. Provide feedback and further practice where needed. Review the resource when systems, policy or context changes. A successful transfer is demonstrated by safe, consistent application—not merely by the existence of a written record."
           }
         ],
-        "estimatedMinutes": 24,
+        "estimatedMinutes": 35,
         "workedExample": "A support specialist follows a formal recovery procedure while watching for signs of an account compromise. The checklist and situational judgement need different learning approaches.",
         "reflectionPrompt": "Design a blended knowledge-transfer approach for one tricky case.",
         "successCriteria": "Name the documented steps, judgement calls, coaching method and review gate.",
         "keyTakeaways": [
-          "Identify explicit and tacit knowledge and suitable transfer methods.",
-          "Not every form of tacit expertise can be fully documented or converted into a simple rule.",
-          "Use this exercise with a situation from your team to produce a reviewable, task-focused output."
-        ]
+          "Explicit knowledge can be documented; tacit knowledge includes experience and judgement that may be difficult to articulate fully.",
+          "Choose transfer methods that fit the type of knowledge and the risk of the task.",
+          "Validate expert insight before turning it into shared guidance or a rule."
+        ],
+        "prerequisites": "Review knowledge as capability and knowledge flow. Bring an example of a task where written guidance and personal experience both matter."
       },
       {
         "title": "A knowledge challenge at your company",
         "body": "Consider a recurring question your team handles, such as account access. Check whether colleagues rely on different instructions, identify the approved process and its owner, and evaluate whether people can find and apply the guidance correctly. Use feedback from actual users to improve it without bypassing security requirements.",
         "exercise": "Choose an article or procedure used in your company, such as account recovery. Identify the audience, owner, task and one improvement; do not include confidential information.",
-        "question": "What makes this more than document creation?",
+        "question": "Several colleagues give different answers to the same recurring question. What should the team do first?",
         "options": [
-          "Validation, discovery, application and feedback",
-          "A longer article",
-          "A new folder"
+          "Publish whichever answer is most popular.",
+          "Identify the task, compare the answers with the approved process and confirm the authoritative decision with the owner.",
+          "Create a new platform before investigating the difference."
         ],
-        "correct": 0,
-        "feedback": "A managed knowledge flow creates sustainable capability.",
+        "correct": 1,
+        "feedback": "Correct. Conflicting answers may reflect outdated copies, unclear ownership or different local practices. Validate the rule and source of truth before publishing another version.",
         "objective": "Analyse a knowledge challenge in your company from problem through improvement.",
         "sections": [
           {
@@ -944,30 +978,47 @@
           {
             "heading": "Common mistake to avoid",
             "text": "Never suggest bypassing identity verification or sharing credentials as a shortcut to faster support."
+          },
+          {
+            "heading": "Describe the challenge from the user's perspective",
+            "text": "Start by identifying the task people are trying to complete and the outcome they need. Record who is affected, when the problem occurs, what they search for, what information they receive and what happens next. Use interviews, observation and anonymised examples to understand the experience rather than relying only on a proposed solution.\n\nA recurring question may arise because guidance is missing, search language is poor, a process is unclear, a system is inaccessible or people lack the authority to act. Separate observed facts from assumptions and define the scope of the problem before selecting an intervention."
+          },
+          {
+            "heading": "Identify the authoritative process and evidence",
+            "text": "When colleagues give different answers, identify the policy, process owner or approved source that determines the correct route. Compare existing articles, local copies, training materials and informal advice. Check version, audience, effective date and exception conditions. Ask the accountable owner to resolve genuine ambiguity rather than allowing a majority opinion to become an unofficial rule.\n\nIf the issue involves security, privacy, access or regulated activity, use the appropriate control and approval route. Do not test a shortcut on live users or publish a proposed answer before validation. Record the evidence and any unresolved question so that the improvement can be reviewed."
+          },
+          {
+            "heading": "Choose a bounded intervention",
+            "text": "Select an action that addresses the diagnosed cause. It may be a revised procedure, improved title and metadata, a clearer exception route, a coached demonstration, a role clarification or a system change. Define the intended audience, owner, approval requirements, expected outcome and dependencies. Keep the scope small enough to test, but large enough to reflect the real task.\n\nMake sure the intervention is usable in the moment of need. A training session may help people understand a concept, while a quick reference may be needed during a live task. If several resources are required, link them and keep the authoritative rule consistent across channels."
+          },
+          {
+            "heading": "Test, measure and improve the solution",
+            "text": "Test the intervention with representative users using both a normal scenario and an important exception. Observe whether they can find the resource, understand the instructions, complete the task and recognise when to escalate. Define a baseline and measures such as task success, repeated questions, errors or time to find approved guidance.\n\nAfter the test, review the evidence with the owner and make a decision to revise, adopt, extend or stop the intervention. Communicate the outcome to users, retire obsolete alternatives and set a review trigger. A knowledge improvement is complete only when it is approved, usable and maintained."
           }
         ],
-        "estimatedMinutes": 24,
+        "estimatedMinutes": 35,
         "workedExample": "If a new colleague cannot understand a conditional step in an access-recovery article, ask the responsible owner to review it rather than changing security-sensitive guidance without approval.",
         "reflectionPrompt": "Review a help article from a specific user's perspective.",
         "successCriteria": "Identify the journey, missing context, appropriate feedback and an accountable owner.",
         "keyTakeaways": [
-          "Analyse a knowledge challenge in your company from problem through improvement.",
-          "Never suggest bypassing identity verification or sharing credentials as a shortcut to faster support.",
-          "Use this exercise with a situation from your team to produce a reviewable, task-focused output."
-        ]
+          "Diagnose the real task and cause before choosing a knowledge intervention.",
+          "Validate sensitive or process-critical guidance with the accountable owner.",
+          "A useful improvement includes a test, a measure and a route for ongoing feedback."
+        ],
+        "prerequisites": "Review the purpose of KM, knowledge flow and explicit and tacit knowledge. Bring a recurring work problem where people struggle to find or apply a reliable answer."
       },
       {
         "title": "Putting KM into practice",
         "body": "Choose a recurring task where people struggle to find reliable answers. Identify the audience, existing knowledge, gaps and risk. Select a small intervention: validate a procedure, improve findability or arrange peer learning. Assign an owner and agree how to evaluate results. Start small and improve based on evidence.",
         "exercise": "Write a one-page KM proposal with problem, audience, intervention, owner and success measure.",
-        "question": "Which is the strongest first step?",
+        "question": "A team wants to launch a large knowledge portal immediately. What is the strongest first step?",
         "options": [
-          "Buy an AI assistant immediately",
-          "Identify a specific task and knowledge gap",
-          "Capture all documents"
+          "Migrate all existing documents before speaking to users.",
+          "Choose one important task, establish the baseline, validate the need and run a controlled pilot with an owner and success criteria.",
+          "Buy the platform with the most features."
         ],
         "correct": 1,
-        "feedback": "A focused business need guides the intervention.",
+        "feedback": "Correct. A bounded pilot tests the problem and proposed intervention before the organisation commits to wider migration, cost and maintenance. Evidence should guide whether and how to scale.",
         "objective": "Propose a small KM intervention with a success measure.",
         "sections": [
           {
@@ -993,17 +1044,34 @@
           {
             "heading": "Common mistake to avoid",
             "text": "Begin with a manageable problem and iterate rather than launching a broad, unsupported content transformation."
+          },
+          {
+            "heading": "Choose a problem that is important and manageable",
+            "text": "A practical KM initiative begins with a defined task or knowledge gap that matters to users and the organisation. Choose a problem with observable impact, a clear audience and a scope that can be investigated. Examples include repeated questions during onboarding, difficulty finding an approved procedure or a critical process that depends on one specialist.\n\nAvoid starting with a broad ambition such as “capture all organisational knowledge”. Identify the task, the users, the risk of failure and the decision that the initiative should improve. Confirm that the issue is genuinely related to knowledge and not solely a process, staffing or system problem."
+          },
+          {
+            "heading": "Design a pilot with clear ownership and controls",
+            "text": "Define the pilot's scope, sponsor, process owner, content owner, contributors, participants, timeline and dependencies. State what is included and excluded. Identify the source material, approval route, access controls and any privacy or security considerations. Provide enough capacity for content development, validation, user support and evaluation.\n\nChoose a small intervention that addresses the cause, such as revising one procedure, improving search terms or creating a structured handover. Agree acceptance criteria before work begins. If the pilot changes a controlled process, obtain the required approval and plan how to return to the previous safe state if the test reveals a problem."
+          },
+          {
+            "heading": "Establish a baseline and test with real users",
+            "text": "Before implementation, record how the task currently performs. This may include completion quality, repeat questions, avoidable escalation, time to find guidance, error patterns or user confidence supported by observation. Define each measure and note limitations. Select participants who represent the intended audience and test realistic scenarios, including an exception where relevant.\n\nObserve whether users can find the resource, understand its scope, apply the steps and identify when to stop. Collect feedback and record errors without blaming participants. A pilot should test the content and the surrounding process, including access, ownership and support."
+          },
+          {
+            "heading": "Decide whether to adopt, adapt or stop",
+            "text": "Compare the pilot results with the baseline and success criteria. Review quality and risk alongside efficiency. Identify unintended effects, unresolved issues and the effort required to maintain the change. Ask the accountable owner to decide whether to adopt, revise, extend or stop the intervention. Record the rationale and any conditions for wider rollout.\n\nIf the pilot is successful, plan communication, training, support, content maintenance and handover before scaling. Remove obsolete guidance and ensure that new users can access the approved source. If the pilot is not successful, revisit the diagnosis and learn from the evidence rather than scaling a weak intervention. A pilot creates value by reducing uncertainty and informing a responsible decision."
           }
         ],
-        "estimatedMinutes": 24,
+        "estimatedMinutes": 35,
         "workedExample": "your company pilots a revised article with five employees before making it the default. The project includes a known problem, training, a baseline and a decision date.",
         "reflectionPrompt": "Write a concise action proposal for one user task.",
         "successCriteria": "Set a success test, owner, limited audience, feedback loop and stop/change/scale decision.",
         "keyTakeaways": [
-          "Propose a small KM intervention with a success measure.",
-          "Begin with a manageable problem and iterate rather than launching a broad, unsupported content transformation.",
-          "Use this exercise with a situation from your team to produce a reviewable, task-focused output."
-        ]
+          "Start with a bounded problem and an observable outcome rather than an organisation-wide transformation.",
+          "A pilot needs an owner, baseline, representative users, risk controls and a decision date.",
+          "Scale only when evidence shows that the intervention works and can be maintained."
+        ],
+        "prerequisites": "Review the purpose, value and knowledge challenge lessons. Bring a small, well-defined problem that could be improved through content, process, learning or better access to expertise."
       },
       {
         "title": "Building a Trustworthy Knowledge Base",
