@@ -308,17 +308,34 @@
           {
             "heading": "Common mistake to avoid",
             "text": "A large manual with poor headings and no task structure may be technically complete but hard to reuse."
+          },
+          {
+            "heading": "Design architecture around user journeys",
+            "text": "Knowledge architecture is the structure that helps people understand what information exists, how it is organised and where to go next. It includes content types, information hierarchy, taxonomy, metadata, relationships, navigation and governance rules. Begin with the user's questions and tasks rather than mirroring the organisation chart or the structure of an old shared drive.\n\nMap the common journeys: what people search for, which terms they use, what they need to compare and what decision follows. A structure that makes sense to authors may not make sense to a new employee or frontline adviser. Test labels and navigation with representative users before applying them across a large collection."
+          },
+          {
+            "heading": "Define content types, templates and metadata",
+            "text": "Content types provide a consistent structure for resources with similar purposes. A procedure may need audience, prerequisites, steps, decision points, exceptions, owner and review date; a reference entry may need a definition, source, scope, units and effective date. Templates help authors include essential information and help readers find it in familiar places.\n\nMetadata should support retrieval, governance and reuse. Select fields that answer practical questions such as who the content is for, which process it supports, what system or version it applies to, who owns it and when it needs review. Avoid adding fields that authors cannot maintain or users do not need. Define controlled values and explain how new terms are approved."
+          },
+          {
+            "heading": "Build terminology and relationships that support findability",
+            "text": "A taxonomy groups and labels content so that users can browse and search consistently. Use the language people actually use, including approved synonyms for common phrases, while preserving precise technical terms where necessary. Distinguish concepts that sound similar and define terms that have a specific organisational meaning. Do not rely on internal project names as the only route to a resource.\n\nConnect related resources through meaningful links: policy to procedure, procedure to form, troubleshooting guide to known issue, and training to job aid. Identify the authoritative source for shared rules so that linked resources do not become conflicting copies. Review search queries and failed retrievals to refine labels and relationships."
+          },
+          {
+            "heading": "Develop and validate reusable content",
+            "text": "A well-structured draft still needs accurate content. Use a brief that defines the audience, task, source material, owner, required format and acceptance criteria. Authors should distinguish verified facts from assumptions and avoid inventing policy or technical steps. Subject-matter experts validate specialist detail; process owners approve workflow and authority; representative users test whether the content can be applied.\n\nCheck clarity, completeness, accessibility, links, version status and exception handling before publication. Test the content using realistic scenarios, including one where the normal route does not apply. Record review decisions and changes. Architecture and development are successful when users can locate and apply trusted guidance—not simply when every page fits a template."
           }
         ],
-        "estimatedMinutes": 24,
+        "estimatedMinutes": 35,
         "workedExample": "Staff call the same issue 'account lockout', 'cannot sign in' and 'credential blocked'. your company structures the article to work across user language and approved definitions.",
         "reflectionPrompt": "Sketch an article template, navigation terms and metadata.",
         "successCriteria": "Show user vocabulary, owner, review trigger and how someone retrieves the answer.",
         "keyTakeaways": [
-          "Design structured, reusable, user-centred knowledge content.",
-          "A large manual with poor headings and no task structure may be technically complete but hard to reuse.",
-          "Use this exercise with a situation from your team to produce a reviewable, task-focused output."
-        ]
+          "Architecture defines how users navigate, interpret and connect knowledge across resources.",
+          "Templates, metadata and controlled terminology improve reuse only when they reflect real user tasks.",
+          "Development must include subject-matter validation and testing with representative readers."
+        ],
+        "prerequisites": "Review the knowledge lifecycle and strategy lessons. Bring a topic that needs consistent structure, terminology and a clear approval route."
       },
       {
         "title": "Activation and adoption",
@@ -357,17 +374,34 @@
           {
             "heading": "Common mistake to avoid",
             "text": "Publishing a page is an output; successful use and improved performance are outcomes."
+          },
+          {
+            "heading": "Distinguish publication from activation",
+            "text": "Publication makes a resource available; activation helps the intended audience discover, understand and use it in real work. A page can be live and still have no effect if users do not know it exists, cannot find it, do not trust it or cannot access it at the moment of need. Activation therefore needs to be planned alongside content development.\n\nIdentify who needs the guidance, when they need it and where they work. A frontline adviser may need an in-workflow link and a short demonstration; a manager may need a briefing on changed responsibilities; a new starter may need the guidance embedded in onboarding. Match the activation method to the audience and task."
+          },
+          {
+            "heading": "Prepare the audience and support channels",
+            "text": "Explain what has changed, why it matters, who is affected and what action users should take. Use channels that reach people in their normal workflow: team briefings, release notes, internal help centres, onboarding, product notifications or manager communications. Provide a clear contact or feedback route for questions. Do not rely on a single announcement that users may miss.\n\nCoordinate with service owners and support teams before release. Confirm that the guidance is approved, accessible and consistent with the live process. Make sure users can reach the source with their normal permissions and that support colleagues know where to direct questions. For significant changes, plan a transition period and identify how obsolete material will be withdrawn."
+          },
+          {
+            "heading": "Build trust and support sustained adoption",
+            "text": "People use guidance when it is relevant, reliable and easier to apply than informal alternatives. Keep titles and search terms close to user language, show ownership and review status, and make the scope and exception route clear. Ask respected practitioners to demonstrate the approved approach, but do not let local champions create unofficial variants of controlled instructions.\n\nAdoption may require coaching, short demonstrations, peer support or refresher learning. Give users a simple way to report missing or confusing content and explain how feedback will be handled. Responding to feedback builds trust; collecting it without follow-up can reduce confidence in the knowledge service."
+          },
+          {
+            "heading": "Measure use and remove competing versions",
+            "text": "Evaluate activation through task outcomes. Can representative users find the new resource, recognise that it applies, complete the task correctly and identify when to escalate? Monitor failed searches, repeated questions, outdated links, feedback and task quality. Views and clicks may help locate interest, but they do not prove correct use.\n\nIdentify old copies in shared folders, bookmarks, printed guides and local team spaces. Retire or redirect them through the approved process and make the current source easy to recognise. Review adoption after the initial launch and again after normal work has resumed. If usage remains low, investigate whether the issue is communication, relevance, access, trust or content design before adding more promotion."
           }
         ],
-        "estimatedMinutes": 24,
+        "estimatedMinutes": 33,
         "workedExample": "your company publishes better guidance, but agents keep using old saved copies. An activation plan adds in-workflow links, short demos and feedback.",
         "reflectionPrompt": "Build a staged launch and adoption plan.",
         "successCriteria": "Include pilot audience, communication, practice, feedback and named follow-up ownership.",
         "keyTakeaways": [
-          "Move published guidance into real use.",
-          "Publishing a page is an output; successful use and improved performance are outcomes.",
-          "Use this exercise with a situation from your team to produce a reviewable, task-focused output."
-        ]
+          "Activation connects approved knowledge to the channels, routines and people who need it.",
+          "Adoption depends on findability, trust, relevance, communication and support—not publication alone.",
+          "Test task use and retire obsolete alternatives so old guidance does not compete with the current source."
+        ],
+        "prerequisites": "Review the knowledge architecture and development lesson. Bring an example of approved guidance that exists but is not consistently used."
       },
       {
         "title": "Optimisation and measurement",
@@ -406,17 +440,34 @@
           {
             "heading": "Common mistake to avoid",
             "text": "Metrics need interpretation: an increase in page views may reflect adoption, confusion or a new problem."
+          },
+          {
+            "heading": "Treat optimisation as a learning cycle",
+            "text": "Optimisation is the ongoing process of checking whether knowledge continues to meet user and business needs, identifying weaknesses and making controlled improvements. It begins with a question about performance: can people find the right answer, apply it correctly and achieve the intended result? It does not begin with a dashboard or a target to increase page views.\n\nUse a repeatable cycle: define the outcome, establish a baseline, gather evidence, identify a cause, choose an improvement, test it, review the result and decide what to do next. Record the rationale so that future owners understand why a change was made."
+          },
+          {
+            "heading": "Choose measures that reflect task success",
+            "text": "Select a small group of measures that cover task completion, accuracy, user experience, efficiency and risk. Examples include successful first-time completion, repeated contacts, time to find approved guidance, error rates, avoidable escalation, content freshness and user comprehension. Define the numerator, denominator, population, period, source and exclusions for each measure.\n\nBalance efficiency with quality. A shorter handling time may be harmful if users skip identity checks; fewer escalations may indicate better guidance or reluctance to seek necessary approval. Combine quantitative measures with case review, user interviews and observation. State limitations and avoid claiming causation when other changes may explain the result."
+          },
+          {
+            "heading": "Use feedback and analytics to identify causes",
+            "text": "Search terms, zero-result queries, article feedback, support cases and usage patterns can reveal where knowledge is failing. Interpret them in context. A high number of views may mean that a resource is important, difficult to understand or repeatedly needed because the underlying process is broken. A low view count may indicate low demand, poor findability or a rare but critical task.\n\nTriangulate signals with representative user tasks and process-owner input. Identify whether the issue is missing content, unclear language, outdated guidance, access, workflow design, skills or ownership. Record the observed problem separately from the proposed explanation and test the explanation before committing to a large intervention."
+          },
+          {
+            "heading": "Prioritise, test and govern improvements",
+            "text": "Prioritise improvements by impact, risk, frequency, feasibility and dependency. Choose a bounded change that can be tested, such as a revised title, clearer exception route, updated procedure or improved ownership. Define success criteria before the test and include scenarios where the normal route does not apply. Obtain approval for changes that affect policy, security or process authority.\n\nAssign an owner and review date to each action. After the change, compare results with the baseline and check for unintended effects. Update linked resources and retire obsolete versions. Optimisation is continuous because users, systems and business needs change; the service should keep learning without sacrificing governance or consistency."
           }
         ],
-        "estimatedMinutes": 24,
+        "estimatedMinutes": 35,
         "workedExample": "A knowledge dashboard shows page views growing, but help desk task success remains flat. your company runs a practical task test before declaring success.",
         "reflectionPrompt": "Propose a balanced knowledge improvement scorecard.",
         "successCriteria": "Use outcome and quality measures, define baselines and avoid unsupported attribution.",
         "keyTakeaways": [
-          "Measure KM outcomes and improve over time.",
-          "Metrics need interpretation: an increase in page views may reflect adoption, confusion or a new problem.",
-          "Use this exercise with a situation from your team to produce a reviewable, task-focused output."
-        ]
+          "Optimisation uses task outcomes, user feedback and quality evidence to improve knowledge continuously.",
+          "Metrics need clear definitions, a baseline and balanced interpretation; activity is not the same as value.",
+          "Assign owners to improvement actions and revisit the measure when the process or audience changes."
+        ],
+        "prerequisites": "Review activation and adoption. Bring an example of a knowledge service or content set that needs to be measured or improved."
       },
       {
         "title": "Knowledge Governance and Quality",
@@ -446,6 +497,22 @@
           {
             "heading": "Review and retirement",
             "text": "Use periodic and event-triggered reviews, change records and an archive process to prevent outdated answers from remaining active."
+          },
+          {
+            "heading": "Define the purpose and scope of knowledge governance",
+            "text": "Knowledge governance establishes the rules and responsibilities that keep organisational knowledge trustworthy, appropriately accessible and fit for use. It covers who may create, review, approve, publish, change and retire content; what evidence is required; how conflicts are resolved; and how access and risk are managed. It should support work rather than create unnecessary bureaucracy.\n\nStart by identifying the knowledge services and content types that need governance. A public FAQ, internal procedure and privileged-access runbook may require different controls. Match the review and approval effort to the consequences of error, the sensitivity of the information and the rate at which the underlying process changes."
+          },
+          {
+            "heading": "Set ownership, approval and quality criteria",
+            "text": "Assign an accountable owner for each critical resource or content set. Define the role of authors, subject-matter reviewers, process owners, risk specialists and publishers. State which person or function can approve the underlying rule and who can make editorial changes. A content owner should not be able to override a policy simply by editing an article.\n\nUse quality criteria that cover accuracy, completeness, applicability, clarity, accessibility, source traceability and exception handling. Make the current status visible to readers. Define how urgent corrections are requested and how a disputed instruction is escalated. Governance should make it easier to identify trusted content and safer to challenge material that appears wrong."
+          },
+          {
+            "heading": "Control access, confidentiality and retention",
+            "text": "Not all knowledge should be available to every user. Classify information according to organisational rules and apply access controls based on legitimate need. Consider personal data, customer information, security procedures, commercial sensitivity and legal or contractual restrictions. Do not copy restricted information into a general knowledge base simply because it would be convenient.\n\nSet retention and disposal rules for records and content. Keep approved operational guidance available to its intended audience while removing unnecessary or obsolete copies. Where a user needs restricted information, provide an approved request or escalation route. Check access during role changes and periodically review whether permissions remain appropriate."
+          },
+          {
+            "heading": "Maintain quality through review and retirement",
+            "text": "Set scheduled review dates and event-based triggers such as policy changes, incidents, system releases, audit findings or organisational changes. Review should confirm that the resource remains accurate and useful, not merely that someone has opened the page. Where content is no longer valid, withdraw it or redirect users to the authoritative version through a controlled process.\n\nMonitor quality signals such as overdue reviews, conflicting versions, repeated feedback, failed searches and errors linked to outdated guidance. Assign actions to accountable owners and verify that corrections are effective. Governance is successful when people can identify the trusted source, understand its authority and rely on it without being exposed to stale or unauthorised instructions."
           }
         ],
         "exercise": "Create a company-specific governance checklist covering owner, approval, applicable audience, last review, access and retirement triggers.",
@@ -457,15 +524,16 @@
         ],
         "correct": 0,
         "feedback": "Ownership, controlled updates and review processes sustain reliable guidance.",
-        "estimatedMinutes": 24,
+        "estimatedMinutes": 35,
         "workedExample": "A runbook has no named reviewer after a product release; users discover its screenshots no longer match their environment. The governance process needs a triggered review.",
         "reflectionPrompt": "Write a governance check for a changed procedure.",
         "successCriteria": "Cover accountability, access, evidence, applicability, review and retirement.",
         "keyTakeaways": [
-          "Explain how ownership, review standards and permissions support trustworthy knowledge over time.",
-          "Apply relevant confidentiality and access controls. Ensure sensitive knowledge is available only through authorised channels.",
-          "Use this exercise with a situation from your team to produce a reviewable, task-focused output."
-        ]
+          "Governance makes authority, ownership, access, quality and lifecycle controls explicit.",
+          "Review triggers should reflect risk and change, not calendar dates alone.",
+          "Retire obsolete guidance and protect restricted knowledge while keeping approved resources usable."
+        ],
+        "prerequisites": "Review knowledge ownership and governance principles. Bring an example of content whose accuracy, approval or access needs to be controlled."
       },
       {
         "title": "Sustaining a KM Operating Model",
