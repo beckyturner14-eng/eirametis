@@ -1101,26 +1101,43 @@
           {
             "heading": "Measure findability",
             "text": "Test whether representative users can find and correctly apply the answer, not merely whether the article has views."
+          },
+          {
+            "heading": "Design the knowledge base around user tasks",
+            "text": "A trustworthy knowledge base helps people find and apply approved information to complete work. Organise content around the questions and tasks users have, not simply the teams that authored the material. Use descriptive titles, familiar language, clear categories and navigation that reflects how people think about the task. Avoid making internal project names or department structures the only way to locate guidance.\n\nEach resource should state its intended audience, purpose, scope and prerequisites. A reader should be able to decide quickly whether the article applies to their situation. If the task involves a controlled decision, make the authority and exception route visible before the user acts."
+          },
+          {
+            "heading": "Structure content for scanning and application",
+            "text": "Use a consistent template appropriate to the content type. A procedure may need prerequisites, ordered steps, decision points, expected results and escalation; a reference entry may need definitions, values, units and sources; a troubleshooting guide may need symptoms, safe checks and stop conditions. Use headings that describe the information below them and avoid long blocks of unrelated content.\n\nInclude examples where they clarify a difficult concept, but distinguish examples from policy. Provide accessible text alternatives for diagrams and media. Check that links work and that users can reach the source with their normal permissions. A well-structured article should reduce cognitive load without omitting information that changes the decision."
+          },
+          {
+            "heading": "Build trust through ownership and governance",
+            "text": "Every important resource needs an accountable owner, an authoritative source, an approval status and a review trigger. Show when it was last reviewed and what process or system version it applies to. Separate authorship from approval where required. Provide a clear way to report a suspected error and explain how conflicts between resources will be resolved.\n\nControl access according to the sensitivity of the content. Restricted procedures, customer information and security details should be available only to authorised users. Avoid copying confidential case data into general articles. When content is superseded, retire or redirect it through an approved process so that old copies do not continue to appear as valid search results."
+          },
+          {
+            "heading": "Evaluate findability, trust and task success",
+            "text": "Test the knowledge base with representative users and real search language. Ask them to locate a resource, confirm that it applies, follow the guidance and explain what they would do if the situation differed. Review failed searches, repeated questions, feedback, outdated content and task errors. Page views alone cannot show whether the right answer was found or used correctly.\n\nUse the evidence to improve titles, metadata, structure, ownership or the underlying process. Assign actions to accountable owners and review them after implementation. A trustworthy knowledge base is not finished when content is uploaded; it remains reliable because the organisation monitors, validates and improves it."
           }
         ],
         "exercise": "Draft an outline for a company-specific password-recovery knowledge article, including prerequisites, decision points, escalation and owner.",
-        "question": "Which measure most directly tests whether a knowledge article works?",
+        "question": "A knowledge base contains many articles, but users cannot tell which version is approved. What is the best first improvement?",
         "options": [
-          "Number of files uploaded",
-          "Whether users can find and apply the right guidance to a task",
-          "How many colours appear in the article"
+          "Add more articles to increase coverage.",
+          "Make ownership, approval status, version and authoritative source visible, then review conflicting copies.",
+          "Hide the review dates so the interface looks simpler."
         ],
         "correct": 1,
-        "feedback": "Task success and correct application are more meaningful than content volume or decoration.",
-        "estimatedMinutes": 24,
+        "feedback": "Correct. Trust depends on authority and currency as well as findability. Users need to recognise which resource is approved and who can resolve a conflict.",
+        "estimatedMinutes": 36,
         "workedExample": "A user searches 'cannot sign in' but the only article is titled 'credential remediation procedure'. your company improves language and adds an escalation step for suspicious cases.",
         "reflectionPrompt": "Create a task-based knowledge article structure and test findability.",
         "successCriteria": "Include descriptive title, prerequisites, steps, exceptions, owner and feedback channel.",
         "keyTakeaways": [
-          "Describe the qualities of knowledge content that people can find, trust and use.",
-          "Check the evidence and applicability before putting guidance into practice.",
-          "Use this exercise with a situation from your team to produce a reviewable, task-focused output."
-        ]
+          "A trustworthy knowledge base is task-centred, searchable, authoritative, accessible and maintained.",
+          "Clear ownership, review status and source links help users distinguish approved guidance from outdated copies.",
+          "Test retrieval and task performance, not just page views or content volume."
+        ],
+        "prerequisites": "Review knowledge architecture, ownership and the knowledge challenge lessons. Bring an example of a knowledge base that people use or avoid."
       },
       {
         "title": "From KM Pilot to Everyday Practice",
@@ -1150,26 +1167,43 @@
           {
             "heading": "Review and decide",
             "text": "Compare the pilot against its baseline while considering other changes. Record improvements, unresolved risks and the decision to stop, adjust or scale."
+          },
+          {
+            "heading": "Evaluate the pilot before committing to scale",
+            "text": "A pilot provides evidence about whether an intervention solves the problem for a defined group and task. Review the original objective, baseline, success criteria, user feedback, quality results and risks. Check whether the improvement worked for different user groups and whether important exceptions were handled safely. Identify limitations in the sample or conditions that may affect the result.\n\nDecide whether to adopt, adapt, extend or stop. Do not scale simply because the pilot delivered on time or produced a polished resource. If the outcome improved only because the pilot team provided extra support, determine whether that support can be sustained in normal operations."
+          },
+          {
+            "heading": "Move ownership into normal operations",
+            "text": "Before wider release, name the service owner, process owner, content owner, approver, publisher and support route. Agree who will respond to feedback, maintain the resource, review it after changes and retire obsolete versions. Confirm that responsibilities are accepted and that the people involved have the time and authority to perform them.\n\nCreate a handover that includes the rationale, approved content, decision history, known issues, measures, open risks and review triggers. Ensure the operational team can access the systems and evidence needed. A project folder handed over without context or ownership is not a sustainable operating model."
+          },
+          {
+            "heading": "Integrate the improvement into everyday work",
+            "text": "Place the approved guidance where users perform the task and update related training, forms, search terms and support routes. Communicate what changed, who is affected, what action is expected and where to find the authoritative resource. Provide coaching or demonstrations where the change affects judgement or responsibilities.\n\nCoordinate the retirement of old copies and local workarounds. Give users a clear route to ask questions and report problems. Monitor early use and be ready to correct defects. Adoption is more likely when the new approach fits the workflow and is visibly supported by managers and process owners."
+          },
+          {
+            "heading": "Monitor performance and adapt the service",
+            "text": "Continue to track task success, quality, user experience, repeated questions, review status and risks after the pilot team has left. Compare results with the baseline and investigate any decline or unintended effect. Review feedback with operational owners and assign improvement actions.\n\nRevisit the operating model when users, systems, policies or business priorities change. Keep the scope and measures proportionate and avoid expanding into a large transformation without evidence. A successful pilot becomes everyday practice when the organisation can maintain the improvement, support users and demonstrate that it continues to create value."
           }
         ],
         "exercise": "Write a one-page your company pilot plan containing the problem, users, content owners, two measures, risks and a review date.",
-        "question": "What is the best first step for a KM pilot?",
+        "question": "A KM pilot improves task success, but the original project team is disbanding. What must happen before the change is scaled?",
         "options": [
-          "Purchase the most expensive platform",
-          "Choose a specific business task and define a measurable problem",
-          "Publish hundreds of pages before interviewing users"
+          "Assume users will maintain the content themselves.",
+          "Confirm operational ownership, review routines, support, capacity and handover, then plan the wider rollout.",
+          "Keep the pilot informal so no one needs to approve it."
         ],
         "correct": 1,
-        "feedback": "A bounded, measurable business need helps the pilot demonstrate practical value.",
-        "estimatedMinutes": 24,
+        "feedback": "Correct. A pilot is not sustainable without an operating owner, resources and governance. Handover and maintenance must be planned before the project team leaves.",
+        "estimatedMinutes": 35,
         "workedExample": "A pilot produces fewer repeated queries for a selected service task, but one access exception remains confusing. your company records it as an open risk before scaling.",
         "reflectionPrompt": "Create a 30-day pilot review with evidence and action owners.",
         "successCriteria": "Compare results against baseline, note risks and make a justified rollout recommendation.",
         "keyTakeaways": [
-          "Plan the first steps of a manageable KM improvement initiative.",
-          "Check the evidence and applicability before putting guidance into practice.",
-          "Use this exercise with a situation from your team to produce a reviewable, task-focused output."
-        ]
+          "A pilot becomes everyday practice through clear ownership, integration into workflows, support and maintenance.",
+          "Scale only after evidence shows the change is useful, safe and sustainable.",
+          "Communicate the new source of truth and retire obsolete alternatives."
+        ],
+        "prerequisites": "Review the applied KM pilot lesson. Bring a small improvement idea and the evidence that suggests it may be worth continuing."
       }
     ]
   },
@@ -1247,14 +1281,14 @@
         "title": "Explicit and tacit knowledge",
         "body": "Explicit knowledge can be expressed in documents, instructions and models. Tacit knowledge includes experience and judgement that people may find difficult to describe fully.\\n\\nBoth matter. A procedure can provide consistent steps, while practice and conversation help people recognise exceptions and apply those steps appropriately.",
         "exercise": "Interview an experienced colleague about exceptions to a procedure.",
-        "question": "Which is an example of tacit knowledge?",
+        "question": "A technician can follow a manual but cannot diagnose an unusual fault. Which approach best develops the missing capability?",
         "options": [
-          "A published checklist",
-          "A database field",
-          "Recognising a fault from subtle cues"
+          "Provide more pages of generic reference material only.",
+          "Combine an expert demonstration, guided practice, reflection and a validated explanation of the decision cues.",
+          "Ask the technician to copy the expert's actions without understanding them."
         ],
-        "correct": 2,
-        "feedback": "Explicit knowledge can be articulated in documents or models. Tacit knowledge includes experience and judgement that may be difficult to express fully.",
+        "correct": 1,
+        "feedback": "Correct. The gap involves practical judgement and pattern recognition as well as information. Demonstration, coached practice and reflection help transfer the skill while documentation supports consistent reference.",
         "objective": "Distinguish explicit and tacit knowledge and select appropriate methods for sharing each.",
         "sections": [
           {
@@ -1284,30 +1318,47 @@
           {
             "heading": "Common mistake to avoid",
             "text": "Do not treat every skill as something that can be captured completely in a document or assume personal experience is always accurate."
+          },
+          {
+            "heading": "Recognise explicit knowledge and how it is represented",
+            "text": "Explicit knowledge can be expressed in a form that others can store, search, review and reuse. Examples include policies, procedures, diagrams, definitions, checklists, decision records and training materials. It is valuable for communicating stable facts and repeatable steps, supporting consistency and preserving organisational memory.\n\nExplicit knowledge still needs context. A procedure should state its audience, scope, prerequisites and exception route. A definition should identify its source and meaning. A decision record should explain the evidence and conditions that shaped the decision. Without this context, a document may be easy to find but difficult or unsafe to apply."
+          },
+          {
+            "heading": "Understand tacit knowledge and practical expertise",
+            "text": "Tacit knowledge includes experience, skill, intuition and judgement that people may find difficult to describe fully. An experienced practitioner may recognise a pattern, notice an unusual signal or adapt a technique to a specific situation. This knowledge is often developed through repeated work, feedback and reflection rather than by reading alone.\n\nTacit knowledge should not be romanticised. Experience can be outdated, biased or based on an unsafe workaround. Ask experts to explain their reasoning and validate it with current evidence and policy. The aim is to preserve useful insight without turning one person's habits into an unreviewed organisational rule."
+          },
+          {
+            "heading": "Select transfer methods that fit the knowledge",
+            "text": "Use written guidance for stable facts and repeatable steps, demonstrations for visible techniques, mentoring for context and judgement, peer discussion for shared problem-solving and simulation for complex decisions. A single topic may need several methods. A technician may read a maintenance procedure, watch an expert demonstrate an unusual diagnostic check and then practise under supervision.\n\nCapture the conditions, cues and limits that make an expert action appropriate. Ask what the practitioner notices, what evidence they check, which alternatives they rule out and when they stop. Record only the information needed for a legitimate learning purpose and use approved examples."
+          },
+          {
+            "heading": "Validate transfer through practice and feedback",
+            "text": "Test whether another person can apply the knowledge in a representative scenario. Ask them to explain the reasoning, not just repeat the steps. Provide feedback against agreed criteria and identify where further practice or clearer documentation is needed. For high-risk tasks, use formal competency checks and authorised supervision.\n\nReview transferred knowledge when the task, system or policy changes. Update documents and learning resources together so that the written guidance remains aligned with current practice. Effective knowledge transfer is demonstrated by reliable performance and sound judgement, not simply by the number of documents produced."
           }
         ],
-        "estimatedMinutes": 24,
+        "estimatedMinutes": 34,
         "workedExample": "Two colleagues can follow the same approved step list, but only one recognises when a security exception requires escalation. The procedure is explicit; recognition of the unusual pattern has an experiential component.",
         "reflectionPrompt": "Pair a written procedure with coached practice covering an unusual case.",
         "successCriteria": "Show one explicit asset, one tacit judgement and a realistic way to transfer each.",
         "keyTakeaways": [
-          "Distinguish explicit and tacit knowledge and select appropriate methods for sharing each.",
-          "Do not treat every skill as something that can be captured completely in a document or assume personal experience is always accurate.",
-          "Use this exercise with a situation from your team to produce a reviewable, task-focused output."
-        ]
+          "Explicit knowledge is easier to document and retrieve; tacit knowledge often includes experience, skill and context-sensitive judgement.",
+          "Use documentation, demonstration, mentoring and practice according to the knowledge being transferred.",
+          "Validate experience-based guidance and make its conditions and limits clear."
+        ],
+        "prerequisites": "Review the meaning of knowledge. Bring an example of expertise that is partly documented and partly learned through experience."
       },
       {
         "title": "Context and validity",
         "body": "Knowledge can become outdated or fail outside its original context. Establish provenance, scope and conditions of applicability.",
         "exercise": "Compare guidance for two different operating environments.",
-        "question": "What should you verify before reusing guidance?",
+        "question": "A well-written procedure refers to an application version that is no longer in use. What should the reader do?",
         "options": [
-          "Its applicability and currency",
-          "Its file size",
-          "Its font"
+          "Assume the procedure is still valid because it is clearly written.",
+          "Check the current authoritative source and owner, confirm applicability and report the outdated version before using it.",
+          "Change the steps based on personal experience and republish the document."
         ],
-        "correct": 0,
-        "feedback": "Knowledge can become outdated or fail outside its original context. Establish provenance, scope and conditions of applicability.",
+        "correct": 1,
+        "feedback": "Correct. Clarity does not establish currency or authority. Confirm the current process with the accountable owner and follow the approved correction route rather than silently changing controlled guidance.",
         "objective": "Evaluate whether knowledge is trustworthy, current and applicable in a specific situation.",
         "sections": [
           {
@@ -1337,17 +1388,34 @@
           {
             "heading": "Common mistake to avoid",
             "text": "Do not equate an answer's search ranking, confident tone or polished formatting with accuracy or authorisation."
+          },
+          {
+            "heading": "Understand context as a condition of validity",
+            "text": "Knowledge is valid in relation to a particular question, task, audience, time and set of conditions. A procedure may be correct for one system version but not another; a policy may apply only to a defined role or jurisdiction; and a specialist explanation may rely on assumptions that are not true in every case. Before using knowledge, identify the context in which it was created and the conditions under which it remains applicable.\n\nA statement can be factually accurate yet still be unsuitable for the current decision. Ask what the resource covers, what it excludes and what has changed since it was reviewed. This prevents a plausible answer from being applied outside its intended scope."
+          },
+          {
+            "heading": "Check provenance, authority and currency",
+            "text": "Provenance describes where knowledge came from and how it was produced. Check the original source, author or responsible owner, approval status, effective date, version and review history. Distinguish an authoritative policy or controlled procedure from an informal note, copied message or unverified example. Search ranking and polished presentation do not prove that a resource is approved.\n\nWhere sources conflict, identify the owner who can resolve the difference. Do not choose the most convenient or recent-looking version without checking its authority. For high-impact guidance, confirm the current route through the approved governance process and record the source used."
+          },
+          {
+            "heading": "Evaluate reliability and limitations",
+            "text": "Reliability depends on the quality of the evidence, the method used, the expertise of the contributor and the consistency of the result. Consider whether the information has been tested, independently reviewed or corroborated. Look for missing context, outdated assumptions, small samples, ambiguous terms and potential conflicts of interest. State uncertainty rather than presenting a hypothesis as fact.\n\nExperience and consensus can be useful evidence, but neither guarantees correctness. Compare claims with current policy, technical documentation, observed outcomes or other authoritative sources. If the evidence is insufficient, gather more information or seek a qualified review before making a consequential decision."
+          },
+          {
+            "heading": "Apply knowledge safely and escalate uncertainty",
+            "text": "Before acting, confirm that the resource applies to the user, task, system and current conditions. Check prerequisites, permissions, required evidence and exception criteria. If the situation falls outside the stated scope, stop and use the approved escalation route. Do not modify a controlled procedure, bypass a control or rely on an informal workaround simply because the normal route is inconvenient.\n\nReport outdated or conflicting content to its owner with the relevant context and evidence. If the issue creates immediate risk, follow the urgent correction or withdrawal process. Keep a record of what was verified and which decision remains open. Trustworthy knowledge is not knowledge that claims certainty; it is knowledge whose source, scope and limits can be understood and reviewed."
           }
         ],
-        "estimatedMinutes": 24,
+        "estimatedMinutes": 34,
         "workedExample": "your company finds a correct access guide from last year, but it refers to an application version that has since changed. The title alone does not establish current validity.",
         "reflectionPrompt": "Check audience, version, effective date, owner, evidence and escalation route.",
         "successCriteria": "A sound validity check must record both the source and the context in which it applies.",
         "keyTakeaways": [
-          "Evaluate whether knowledge is trustworthy, current and applicable in a specific situation.",
-          "Do not equate an answer's search ranking, confident tone or polished formatting with accuracy or authorisation.",
-          "Use this exercise with a situation from your team to produce a reviewable, task-focused output."
-        ]
+          "Knowledge must be assessed for source, authority, currency, scope and applicability.",
+          "A correct answer in one context may be unsafe or misleading in another.",
+          "Validate uncertain or high-impact guidance with the accountable owner before acting."
+        ],
+        "prerequisites": "Review explicit and tacit knowledge. Bring an example of guidance that may be outdated, incomplete or valid only under certain conditions."
       },
       {
         "title": "Individual and collective knowledge",
