@@ -348,7 +348,7 @@ function render(){
    lessonHead.append(node);
   }else if(node.tagName==="H3"){
    activeSection=document.createElement("section");activeSection.className="academy-reading-section";
-   const heading=node.textContent.replace(/^\\d+[.)]\\s*/,"").trim();node.textContent=heading;
+   const heading=node.textContent.replace(/^\d+[.)]\s*/,"").trim();node.textContent=heading;
    const key=heading.toLowerCase();
    if(key==="learning objective"||key==="learning objectives")activeSection.classList.add("academy-reading-objective");
    if(key==="key takeaways")activeSection.classList.add("academy-reading-takeaways");
