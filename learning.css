@@ -503,3 +503,16 @@
   font:inherit;
   font-weight:750;
 }
+
+/* Number headings in the heading text itself; never show a bullet or decorative marker beside them. */
+#classroom #lesson .academy-reading-section[data-section]>h3{
+ display:block!important;
+ list-style:none!important;
+}
+#classroom #lesson .academy-reading-section[data-section]>h3::before{
+ content:none!important;
+ display:none!important;
+}
+#classroom #lesson .academy-reading-section[data-section]>h3::marker{
+ content:none!important;
+}
