@@ -11,7 +11,7 @@ let courses=[],kmVideoPlans=[];
 try{
  const [a,b]=await Promise.all([
  fetch("knowledge/learning-index.json?v=support-km-discipline1",{cache:"no-store"}),
- fetch("knowledge/learning-public.json?v=support-km-discipline1",{cache:"no-store"})
+ fetch("knowledge/learning-public.json?v=lesson1-chapter1",{cache:"no-store"})
  ]);
  if(!a.ok||!b.ok)throw Error("Course catalogue unavailable");
  const index=await a.json(),free=await b.json();
@@ -240,6 +240,11 @@ const lessonFigures={
   labels:["Discover","Strategise","Architect","Develop","Activate","Govern","Optimise"],
   caption:"A continuous improvement cycle: feedback and governance can send a team back to earlier stages."
  },
+ "support-knowledge:Where support knowledge breaks down":{
+  title:"Six places where support knowledge can break down",kind:"cards",
+  labels:["Availability","Findability","Clarity","Trust & currency","Applicability","Process fit"],
+  caption:"Use these lenses to investigate a real support task. More than one failure point may be present."
+ },
  "km:Knowledge ownership":{
   title:"Shared responsibilities, clear accountability",kind:"cards",
   labels:["Accountable owner","Subject expert","Content writer","Reviewer"],
@@ -394,17 +399,38 @@ function render(){
   lesson.append(mat)
  }
  if(current.transcript){const d=document.createElement("details");d.append(el("summary","Video transcript"),el("p",current.transcript));lesson.append(d)}
- if(current.question&&Array.isArray(current.options)){
-  quiz.append(el("h3","Knowledge check"),el("p",current.question));
-  for(let n=0;n<current.options.length;n++)quiz.append(button(current.options[n],async()=>{
-   if(n!==current.correct){feedback.textContent="Review the lesson and try again.";return}
-   if(c.preview){passed[c.id+"-"+li]=true;save();render();feedback.textContent="Correct. "+(current.feedback||"Well done.");return}
-   if(!client||!authUser||memberStatus!=="approved"){feedback.textContent="Your member session needs to be verified before saving progress.";return}
-   const chosen=c.lessons.indexOf(current),userId=authUser.id;if(chosen<0)return;const result=await client.from("academy_learner_progress").insert({user_id:authUser.id,course_id:c.id,lesson_index:chosen});
-   if(result.error&&result.error.code!=="23505"){feedback.textContent="Correct, but your progress could not be saved. Please try again.";return}
+ const quizQuestions=Array.isArray(current.quizQuestions)?current.quizQuestions:(current.question&&Array.isArray(current.options)?[{question:current.question,options:current.options,correct:current.correct,feedback:current.feedback}]:[]);
+ if(quizQuestions.length){
+  quiz.append(el("h3","Knowledge check"),el("p",quizQuestions.length>1?"Answer all "+quizQuestions.length+" questions correctly to complete this lesson.":"Choose the best answer."));
+  let correctCount=0,saving=false;
+  for(let qi=0;qi<quizQuestions.length;qi++){
+   const q=quizQuestions[qi],block=document.createElement("section");block.className="academy-quiz-question";
+   block.append(el("p",(qi+1)+". "+q.question));
+   const state=el("p","");state.className="academy-quiz-feedback";block.append(state);
+   const options=document.createElement("div");options.className="academy-quiz-options";
+   const optionButtons=[];
+   for(let oi=0;oi<q.options.length;oi++){
+    const b=button(q.options[oi],()=>{
+     if(b.dataset.answered==="true"||saving)return;
+     if(oi!==q.correct){state.textContent="Not quite. Revisit the relevant section and try again.";state.classList.add("is-retry");return}
+     b.dataset.answered="true";correctCount++;state.textContent=q.feedback||"Correct.";state.classList.remove("is-retry");state.classList.add("is-correct");
+     for(const other of optionButtons)other.disabled=true;
+     if(correctCount===quizQuestions.length)completeLesson();
+    });
+    optionButtons.push(b);options.append(b);
+   }
+   block.append(options);quiz.append(block);
+  }
+  async function completeLesson(){
+   if(saving)return;saving=true;
+   if(c.preview){passed[c.id+"-"+li]=true;save();render();feedback.textContent="All questions correct. "+(current.feedback||"Lesson completed.");return}
+   if(!client||!authUser||memberStatus!=="approved"){feedback.textContent="All questions correct, but your member session needs to be verified before saving progress.";saving=false;return}
+   const chosen=c.lessons.indexOf(current),userId=authUser.id;if(chosen<0){saving=false;return}
+   const result=await client.from("academy_learner_progress").insert({user_id:userId,course_id:c.id,lesson_index:chosen});
+   if(result.error&&result.error.code!=="23505"){feedback.textContent="All questions correct, but your progress could not be saved. Please try again.";saving=false;return}
    if(authUser?.id!==userId||memberStatus!=="approved")return;
-   memberPassed.add(memberKey(c.id,chosen));render();if(courses[ci]!==c||c.lessons[li]!==current)return;feedback.textContent="Correct. Your account progress has been saved. "+(current.feedback||"");
-  }))
+   memberPassed.add(memberKey(c.id,chosen));render();if(courses[ci]!==c||c.lessons[li]!==current)return;feedback.textContent="All questions correct. Your account progress has been saved. "+(current.feedback||"");
+  }
  }else if(!c.preview){quiz.append(button(isPassed(ci,li)?"Studied ✓":"Mark lesson as studied",async()=>{
   const chosen=c.lessons.indexOf(current),userId=authUser?.id;
   if(!userId||memberStatus!=="approved"||chosen<0||memberPassed.has(memberKey(c.id,chosen)))return;
@@ -412,8 +438,7 @@ function render(){
   if(result.error&&result.error.code!=="23505"){feedback.textContent="Could not save your progress.";return}
   if(authUser?.id!==userId||memberStatus!=="approved")return;
   memberPassed.add(memberKey(c.id,chosen));render()
- }))}
- feedback.textContent=isPassed(ci,li)?"Lesson studied.":"";
+ }))} feedback.textContent=isPassed(ci,li)?"Lesson studied.":"";
 }
 function resume(){let c=courses.findIndex(x=>x.preview&&x.lessons.some((_,i)=>passed[x.id+"-"+i]!==true));if(c<0)c=courses.findIndex(x=>x.preview);const l=courses[c].lessons.findIndex((_,i)=>passed[courses[c].id+"-"+i]!==true);open(c,Math.max(0,l))}
 for(const d of [...new Set(courses.map(c=>c.discipline))].sort()){const o=el("option",displayDiscipline(d));o.value=d;$("discipline").append(o)}
