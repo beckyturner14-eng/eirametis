@@ -460,3 +460,13 @@
 #course-list .academy-catalogue-card>button{margin-top:auto}
 #course-list .academy-catalogue-card>.academy-course-pathway-link{overflow-wrap:anywhere}
 @media(prefers-reduced-motion:reduce){#course-list .academy-catalogue-card{transition:none}#course-list .academy-catalogue-card:hover{transform:none}}
+
+/* Lesson 1 · readable multi-question knowledge check */
+#quiz .academy-quiz-question{max-width:760px;margin:18px 0;padding:17px 18px;border:1px solid #e0def0;border-radius:12px;background:#fff}
+#quiz .academy-quiz-question>p:first-child{margin:0 0 12px;color:#292645;font-weight:700;line-height:1.6}
+#quiz .academy-quiz-options{display:grid;gap:8px}
+#quiz .academy-quiz-options button{width:100%;text-align:left;white-space:normal;line-height:1.5}
+#quiz .academy-quiz-feedback{margin:9px 0 0;color:#5140a0;font-size:.88rem;line-height:1.5}
+#quiz .academy-quiz-feedback.is-retry{color:#8a4c34}
+#quiz .academy-quiz-feedback.is-correct{color:#28735c}
+@media(max-width:600px){#quiz .academy-quiz-question{padding:14px}}
