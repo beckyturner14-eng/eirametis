@@ -1526,5 +1526,16 @@
     "courseOrder": 14,
     "contentStatus": "written_v1",
     "reviewStatus": "editorial_review_pending"
+  },
+  {
+    "id": "support-knowledge",
+    "title": "Knowledge Management for Support Teams",
+    "description": "Help your support agents find trusted answers, turn resolved cases into reusable guidance, handle exceptions and improve service through feedback.",
+    "discipline": "Knowledge management",
+    "level": "Intermediate",
+    "related": "knowledge-hub.html",
+    "lessonCount": 6,
+    "preview": true,
+    "courseOrder": 16
   }
 ]
