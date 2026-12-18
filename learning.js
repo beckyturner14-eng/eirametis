@@ -154,6 +154,28 @@ function picker(){
  }
  select.value=current?.id||free[0]?.id||"";
 }
+// Six accessible, consistent illustrated placeholders for the entire course catalogue.
+// A future course-specific thumbnail URL may override the illustration without changing the card.
+function courseThumbnail(c){
+ const topic=(c.discipline||"").toLowerCase();
+ if(topic.includes("artificial intelligence")||topic.includes("ai "))return "ai";
+ if(topic.includes("information architecture")||topic.includes("content creation"))return "architecture";
+ if(topic.includes("human capability")||topic.includes("key user")||topic.includes("learning"))return "people";
+ if(topic.includes("governance")||topic.includes("future-proofing"))return "governance";
+ if(topic.includes("project")||topic.includes("development")||topic.includes("technology"))return "delivery";
+ return "knowledge";
+}
+function courseThumbnailNode(c){
+ const visual=el("div");visual.className="academy-card-visual";
+ const kind=courseThumbnail(c),placeholder="assets/course-thumbnails/"+kind+".svg";
+ const img=document.createElement("img");img.className="academy-card-image";
+ img.src=typeof c.thumbnail==="string"&&c.thumbnail.trim()?c.thumbnail:placeholder;
+ img.alt="";img.loading="lazy";img.decoding="async";img.width=640;img.height=360;
+ img.addEventListener("error",()=>{if(!img.src.endsWith(placeholder))img.src=placeholder});
+ const badge=el("span",c.preview?"FREE COURSE":"MEMBER COURSE");badge.className="academy-card-access-badge";
+ visual.append(img,badge);
+ return visual;
+}
 function catalogue(){
  const filters=courseFilters(),d=filters.discipline,items=[];
  courses.forEach((c,i)=>{
@@ -163,7 +185,11 @@ function catalogue(){
   link.className="academy-course-title-link";
   link.addEventListener("click",e=>{if(e.button===0&&!e.metaKey&&!e.ctrlKey&&!e.shiftKey&&!e.altKey){e.preventDefault();open(i,0)}});
   heading.append(link);
-  card.append(el("small","Course "+String(c.courseOrder||i+1).padStart(2,"0")+" · "+displayDiscipline(c.discipline)+" · "+c.level),heading,el("p",c.description));
+  card.classList.add("academy-catalogue-card");
+  card.append(courseThumbnailNode(c));
+  const content=el("div");content.className="academy-card-content";
+  content.append(el("small","Course "+String(c.courseOrder||i+1).padStart(2,"0")+" · "+displayDiscipline(c.discipline)+" · "+c.level),heading,el("p",c.description));
+  card.append(content);
   const available=!c.preview&&c.contentStatus==="written_v1";
   card.append(el("p",c.preview?count(i)+"/"+c.lessons.length+" lessons passed":c.lessonCount+" lessons · "+(available?(memberStatus==="approved"?"Available to study":"Approved members"):"Member syllabus · Lessons in development")));
   const bar=document.createElement("progress");bar.max=c.lessonCount||1;bar.value=c.preview||memberStatus==="approved"?count(i):0;bar.hidden=!c.preview&&!(available&&memberStatus==="approved");bar.setAttribute("aria-label",c.title+" study progress");card.append(bar);
