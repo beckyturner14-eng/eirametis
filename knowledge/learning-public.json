@@ -1240,40 +1240,91 @@
     "lessons": [
       {
         "title": "Where support knowledge breaks down",
-        "body": "An agent can have dozens of articles available and still be unable to resolve a customer's question. Begin with the task and the moment of need, not with a request for more documentation.",
+        "body": "A support team can have a large knowledge base and still struggle to answer a straightforward question. The problem is not always a lack of content. An answer may be difficult to find, unclear, out of date, written for the wrong audience or disconnected from the process an agent is expected to follow.\n\nThis lesson treats knowledge as part of service delivery. You will follow a support request from the moment someone needs help through to the action taken, then identify where knowledge helps or hinders the work. The aim is to diagnose the problem before deciding whether to write, rewrite, reorganise or remove content.",
         "objective": "Identify the moments when your support agents cannot find, trust or apply knowledge, and distinguish knowledge gaps from process problems.",
-        "estimatedMinutes": 25,
+        "estimatedMinutes": 40,
         "sections": [
           {
-            "heading": "Spot the moment of need",
-            "text": "Follow one recurring request from first contact to resolution. Note the words the requester uses, what the agent searches for, which systems they consult and where they pause or escalate. A delayed answer may be caused by conflicting guidance, unclear permissions, poor search or a broken process."
+            "heading": "1. Knowledge is part of the service, not just a library",
+            "text": "A knowledge base is only useful when it helps someone complete a task correctly. For a support agent, that may mean recognising a request, finding the approved guidance, understanding whether it applies, taking an authorised action and explaining the outcome clearly. The article is one part of that service journey; it is not the outcome itself.\n\nA page can be accurate and still fail in practice. It may use terminology agents do not search for, hide an important warning near the bottom, assume permissions the reader does not have or describe a process that has since changed. Conversely, an agent may find a perfectly clear article but still be unable to complete the task because the system is unavailable or the required approval has not been granted.\n\nThis distinction matters. If every service problem is treated as a documentation problem, teams produce more content without fixing the reason work gets stuck. If every problem is treated as an agent performance issue, people may be blamed for guidance or processes that make success difficult. Good knowledge management examines the relationship between people, information, tools and the work they are trying to do."
           },
           {
-            "heading": "Look for evidence before changing content",
-            "text": "Review a small, anonymised set of tickets, search queries and escalation reasons. Ask agents which answers are hard to trust and which exceptions require expert judgement. Avoid using personal details or customer records in your practice notes."
+            "heading": "2. Start with the request and follow the work",
+            "text": "Choose one recurring support request and follow it from beginning to end. Start with the words the requester actually uses, not the title of the article your team thinks they should read. Identify the task they need completed and what a successful, safe outcome looks like.\n\nThen trace the agent's journey. What information do they collect? Which search terms do they try? Where do they look first? Do they open several articles, ask a colleague, switch systems or contact another team? Which decision must they make before acting? What confirms that the request has been resolved? Where do they pause, repeat work or escalate?\n\nLook at both the normal route and the exceptions. A guide may work well for a standard request but fail when a customer cannot complete identity verification, a record does not match or an approval is missing. Those exceptions are not inconvenient footnotes: they are part of the real service process and need a clear, authorised route.\n\nA simple journey map can be written as: request received → task understood → guidance searched → guidance interpreted → action or escalation → outcome confirmed → feedback captured. At each point, ask what the agent needs to know and what could prevent them from moving safely to the next step."
           },
           {
-            "heading": "Choose a focused improvement",
-            "text": "Pick one high-frequency, moderate-risk request. Define the expected outcome, the approved source of truth, who owns the guidance and how you will tell if agents can complete the task safely. Do not equate the number of published articles with improved service."
+            "heading": "3. Diagnose the six common knowledge failure points",
+            "text": "Use these six lenses to describe what is actually going wrong. More than one may apply to the same request.\n\nAvailability — The required guidance does not exist, is inaccessible to the people who need it or is stored in a location they cannot reach during the task.\n\nFindability — The content exists, but agents cannot retrieve it using familiar words, product names, error messages, categories or search filters. Search results may be noisy or several near-duplicate articles may compete.\n\nClarity — The article is difficult to scan or interpret. It may omit prerequisites, mix several tasks together, use unexplained terminology or fail to show what a successful result looks like.\n\nTrust and currency — Agents cannot tell whether the guidance is approved, current or relevant. Ownership is unclear, review dates are missing or different sources contradict one another.\n\nApplicability and judgement — The guidance does not make clear when it applies, what evidence is required, which exceptions matter or when an agent must stop and seek approval. The content may describe a happy path but not the decisions around it.\n\nProcess and technology fit — The article is usable, but the underlying process, permissions, system access or hand-off prevents the agent from completing the task. This is not fixed by rewriting the article alone.\n\nThe six lenses are a diagnostic aid, not a scorecard to complete mechanically. Gather evidence for the failure you suspect. For example, a failed search suggests a findability issue; an agent opening the correct article but taking the wrong branch may point to clarity or applicability; repeated escalation because approval is unavailable may be a process or capacity issue."
+          },
+          {
+            "heading": "4. Separate a knowledge gap from a process gap",
+            "text": "A knowledge gap exists when the information, explanation or decision support needed to do the work is missing, hard to find, unclear or unreliable. A process gap exists when the work itself is not sufficiently defined, authorised, resourced or supported by the systems and responsibilities around it. The two often overlap, but they require different owners and interventions.\n\nAsk: If the agent had the correct, current instruction in front of them, could they complete the task safely with the access and authority available to them? If the answer is yes, investigate the content, search and learning experience. If the answer is no, identify the missing approval, system capability, role clarity, capacity or process decision. If the answer is uncertain, observe the work and ask the process owner to clarify the authorised route.\n\nFor example, an article may explain how to request access but not who approves it. Adding clearer wording can help, but it cannot decide the approval policy. The process owner must confirm the decision rights; the knowledge owner can then document the approved steps and escalation route. Keep those responsibilities visible rather than asking a writer or agent to invent a workaround."
+          },
+          {
+            "heading": "5. Use evidence from real work",
+            "text": "A useful diagnosis combines more than one source. Review a small, representative sample of anonymised support cases, common search phrases, zero-result searches, repeat contacts, escalations and agent feedback. Where possible, observe an agent carrying out the task or ask them to talk through how they locate and interpret the guidance.\n\nRecord what happened, not just what someone thinks happened. Distinguish an observed fact from a possible explanation. For example: “Four of the ten sampled cases required an escalation after the agent opened the access article” is an observation. “The article is too complicated” is a hypothesis that needs checking. The next step may be to compare the cases, inspect the decision point and ask the process owner to verify the current requirements.\n\nUse a small sample to identify a pattern, not to claim that it represents every team or customer. Include standard cases and relevant exceptions. Do not copy customer names, account identifiers, credentials, personal data or confidential ticket details into course exercises or uncontrolled documents. Follow your company's data-handling rules and use approved, anonymised reporting where available."
+          },
+          {
+            "heading": "6. Choose an improvement that can be tested",
+            "text": "Once you understand the failure point, define one specific improvement. It might be adding a missing approved instruction, changing a title to match agent search language, separating two tasks that have been combined, making an exception route visible or asking a process owner to resolve an unclear approval step.\n\nPrioritise using three questions: How often does the problem occur? How much does it affect the requester and the support team? What is the risk if the guidance is misunderstood or the wrong action is taken? A frequent, low-risk wording issue may be suitable for a small content improvement. A less frequent issue involving access, privacy, payments or security may need careful owner review even if the volume is low.\n\nAgree who owns the change, who must validate it, what evidence will show whether it helped and when the team will review the result. Test with a small group using representative scenarios before wider release. Preserve escalation routes and approval controls. Do not change live instructions or bypass safeguards simply to improve a speed metric."
+          },
+          {
+            "heading": "7. Common mistakes when diagnosing knowledge problems",
+            "text": "Publishing more articles before understanding the task. More content can increase noise and make the right answer harder to find.\n\nTreating every escalation as an agent knowledge failure. Escalation may be the correct and safest outcome when evidence, authority or system access is missing.\n\nUsing article views as proof of success. A view does not show that the agent found the right guidance, understood it or resolved the request correctly.\n\nRelying on one person's opinion. Combine agent feedback with examples from actual work, search behaviour and process-owner validation.\n\nRemoving warnings or exception steps to make an article shorter. Concision must not hide decision points, risks or approval boundaries.\n\nChanging a process through an article edit. Content should describe an approved process, not quietly create a new one."
           }
         ],
-        "workedExample": "Your agents regularly escalate account-access requests even though a guide exists. Listen to the search phrases they use, check whether the article distinguishes routine requests from identity-verification exceptions, and ask the process owner to validate the current route.",
-        "exercise": "Select a recurring support request from your company. Create a one-page problem statement covering the user task, current information sources, a specific failure point, evidence you can obtain without confidential data and the person who owns the process.",
-        "successCriteria": "Name the actual task, separate at least two possible causes, identify an accountable owner and propose one measurable outcome.",
-        "reflectionPrompt": "How does this work today in your company, and which change could your team safely test first?",
+        "workedExample": "Your agents regularly escalate account-access requests even though an access guide exists. At first this looks like a training issue. When you follow several anonymised cases, you find three different causes: some agents search for “locked account” while the article is titled “identity access recovery” (findability); the article does not clearly separate standard requests from failed identity checks (applicability); and some requests wait because the approval owner is unclear (process ownership). The right response is not simply to publish another article. Improve the search language, ask the process owner to confirm the exception route, then update and test the instruction with agents.",
+        "exercise": "Complete the Knowledge Breakdown Audit in the practice workbook. Choose one recurring request from your company, map the agent's journey, identify the strongest evidence of a failure point, distinguish a knowledge issue from a process issue, and recommend one safe improvement with an owner and a measure of success. Use anonymised information only.",
+        "successCriteria": "Your audit identifies a real support task and a clear intended outcome; maps where the work slows or fails; uses at least one piece of evidence rather than assumption; distinguishes a content or findability issue from a process or system issue; names the process and knowledge owners; and proposes a proportionate, safe test with a measure and review date.",
+        "reflectionPrompt": "Think of a support request your team handles repeatedly. Where do agents lose time or confidence? Which part of the journey is affected, what evidence supports that view and what would you need to verify before changing the guidance?",
         "keyTakeaways": [
-          "Apply the method to a real task in your own team.",
-          "Validate guidance with the responsible owner before changing a live process.",
-          "Measure task outcomes and preserve safe escalation boundaries."
+          "Start with the support task and the outcome, not with a request to publish more articles.",
+          "Diagnose availability, findability, clarity, trust, applicability and process fit separately.",
+          "An escalation can be the correct outcome; do not treat every escalation as a knowledge failure.",
+          "Use evidence from anonymised cases, searches and agent observation, then validate process decisions with the accountable owner.",
+          "Test one improvement and measure whether the work becomes more accurate, consistent and safe."
         ],
-        "question": "Which is the best first step when agents say the knowledge base is unhelpful?",
-        "options": [
-          "Publish more articles immediately",
-          "Observe a real support task and identify where the answer fails",
-          "Remove escalation routes to speed up resolution"
+        "feedback": "You have completed the knowledge check. Use the audit to turn the diagnosis into one safe, testable improvement.",
+        "workbookPrompts": [
+          "1. Define the request. What does the requester need to achieve, and what does a successful, safe outcome look like?",
+          "2. Map the agent journey. Where does the agent search, interpret guidance, act, confirm the result or escalate?",
+          "3. Identify the failure point. Is the strongest evidence about availability, findability, clarity, trust and currency, applicability, or process and technology fit?",
+          "4. Separate fact from hypothesis. What did you observe in cases, search data or agent feedback? What still needs to be checked?",
+          "5. Identify ownership and risk. Who owns the process, who validates the content, and what could go wrong if the guidance is misunderstood?",
+          "6. Recommend a small test. What will change, who will approve it, which agents or scenarios will test it, and how will you measure whether it helped?"
         ],
-        "correct": 1,
-        "feedback": "Good. Focus on reliable answers, clear responsibility and safe decisions."
+        "quizQuestions": [
+          {
+            "question": "Agents cannot find an existing access guide because they search using the phrase “locked account”, while the article uses an internal technical title. What is the most direct issue to investigate first?",
+            "options": [
+              "Findability and the language used in search",
+              "A lack of agent motivation",
+              "The need to create a second article"
+            ],
+            "correct": 0,
+            "feedback": "Correct. The guidance exists, so begin by checking retrieval language, titles and search behaviour."
+          },
+          {
+            "question": "An agent finds the correct article, but cannot complete the request because the required approval owner is not available or identified. What does this most strongly suggest?",
+            "options": [
+              "The article needs a more attractive layout",
+              "A process ownership or authorisation gap",
+              "The agent should bypass the approval"
+            ],
+            "correct": 1,
+            "feedback": "Correct. Clearer content may explain the route, but the company must establish who has authority to approve the action."
+          },
+          {
+            "question": "Which evidence would give the strongest basis for improving a recurring support task?",
+            "options": [
+              "A general feeling that the knowledge base is poor",
+              "The total number of articles published this month",
+              "A review of anonymised cases, search terms and an observed agent task"
+            ],
+            "correct": 2,
+            "feedback": "Correct. Combining evidence sources helps distinguish the actual failure point from assumptions."
+          }
+        ]
       },
       {
         "title": "Turn resolved tickets into trusted knowledge",
