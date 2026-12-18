@@ -563,6 +563,22 @@
           {
             "heading": "Continuous improvement",
             "text": "Review examples of failed searches, stale content, task success and feedback to prioritise the next cycle of changes."
+          },
+          {
+            "heading": "Define the service and its operating promise",
+            "text": "A knowledge operating model explains how knowledge work is delivered and maintained as part of normal operations. It defines the users served, the service scope, the outcomes expected and the activities required to keep knowledge useful. A pilot may prove that a new article or search improvement helps, but the operating model determines who will maintain it, support users and respond when the process changes.\n\nDescribe the service in terms of user needs and business outcomes. Identify the content or expertise included, the channels through which users access it, the service boundaries and any dependencies on process owners, technical teams or external suppliers. Make clear what the service does not own, such as approval of a business rule that belongs to another function."
+          },
+          {
+            "heading": "Assign roles, capacity and decision rights",
+            "text": "Define the roles needed to operate the service: sponsor, service owner, process owner, content owner, author, subject-matter reviewer, approver, publisher, platform administrator and user representatives. A small organisation may combine several roles, but responsibilities and decision rights should remain clear. Provide a deputy or backup for critical responsibilities.\n\nEstimate the capacity required for intake, prioritisation, authoring, review, publication, analytics, user support and maintenance. If this work is treated as spare-time activity, review dates will slip and users will lose trust. Agree how conflicts are escalated and who can approve additional capacity or changes to scope."
+          },
+          {
+            "heading": "Establish routines, workflows and service controls",
+            "text": "Create recurring routines for content requests, triage, prioritisation, review, approval, publication, feedback, archiving and reporting. Define how urgent corrections are handled and how the service responds to incidents or conflicting guidance. Use service levels that reflect risk and available capacity rather than promising unrealistic turnaround times.\n\nMake workflows visible to contributors and users. Provide templates and acceptance criteria so that requests arrive with enough context. Keep an audit trail of significant approvals and changes. Ensure access, retention and confidentiality controls are part of normal operations, not handled informally after content is published."
+          },
+          {
+            "heading": "Measure performance and sustain improvement",
+            "text": "Track whether the service helps users complete work, find trusted guidance and avoid unnecessary rework. Pair activity measures with quality, risk and user-experience indicators. Review trends with the accountable owners and agree actions. Monitor overdue reviews, unresolved feedback, failed searches and recurring questions to identify weaknesses.\n\nPlan for handover and continuity when people, systems or suppliers change. Review the operating model after major releases, restructures or incidents. Retire routines and measures that no longer serve a purpose. A sustainable model is not static: it provides clear ownership and control while allowing the service to adapt as business needs evolve."
           }
         ],
         "exercise": "Design a lightweight monthly KM operating review agenda for your company, including participants, inputs, decisions and action owners.",
@@ -574,15 +590,16 @@
         ],
         "correct": 1,
         "feedback": "Sustained KM requires accountable routines embedded in everyday operations.",
-        "estimatedMinutes": 24,
+        "estimatedMinutes": 36,
         "workedExample": "A team delivers a successful KM pilot, then the content owner moves roles. Without defined handover and operating cadence, the service begins to drift.",
         "reflectionPrompt": "Prepare a monthly operating review with decisions and owners.",
         "successCriteria": "Include resource continuity, content changes, support feedback and a measurable improvement backlog.",
         "keyTakeaways": [
-          "Connect roles, routines, resources and improvement measures into an ongoing KM service.",
-          "Check the evidence and applicability before putting guidance into practice.",
-          "Use this exercise with a situation from your team to produce a reviewable, task-focused output."
-        ]
+          "A sustainable operating model assigns roles, routines, resources and decision rights for ongoing knowledge work.",
+          "Maintenance, support and succession must be planned before a pilot is scaled.",
+          "Review service performance and adapt the model as users, processes and systems change."
+        ],
+        "prerequisites": "Review the lifecycle, ownership and governance lessons. Bring an example of a knowledge service that must continue after a project or pilot ends."
       }
     ]
   },
@@ -631,17 +648,34 @@
           {
             "heading": "Common mistake to avoid",
             "text": "Do not treat KM as software procurement or a project to capture every document."
+          },
+          {
+            "heading": "Define knowledge management in practical terms",
+            "text": "Knowledge management is the coordinated practice of enabling people to create, find, share, apply and improve knowledge in support of organisational objectives. It is not simply document storage or a technology implementation. It brings together people, processes, content, relationships and systems so that useful knowledge can be applied when work requires it.\n\nThe central question is practical: what do people need to know to complete a task or make a sound decision, and what prevents them from doing so today? This question keeps KM connected to business performance rather than turning it into an abstract repository project."
+          },
+          {
+            "heading": "Recognise the organisational problem KM can solve",
+            "text": "Organisations may repeat work because useful lessons are not shared, rely on a small number of experts, make inconsistent decisions because guidance is unclear or lose time searching across disconnected systems. KM helps address these problems by improving access to trusted knowledge, clarifying ownership, supporting learning and making experience reusable.\n\nNot every performance problem is a knowledge problem. A broken system, unclear authority, insufficient staffing or a flawed process may require a different intervention. Diagnose the task and its constraints before deciding whether content, training, workflow or technology is appropriate."
+          },
+          {
+            "heading": "Connect KM activities to a managed capability",
+            "text": "KM includes discovery of user needs, prioritisation, content architecture, development, validation, activation, governance and optimisation. It also includes knowledge-sharing practices such as mentoring, communities of practice, lessons learned and structured handovers. These activities should reinforce one another and be supported by clear decision rights.\n\nA knowledge resource needs an owner and review trigger. A sharing activity needs a purpose and a way to turn useful learning into approved practice. A technology platform needs reliable content and support. Treating KM as a connected capability prevents one activity—such as publishing—from being mistaken for the whole discipline."
+          },
+          {
+            "heading": "Evaluate value through work outcomes",
+            "text": "Measure whether people can find and apply the right knowledge, complete tasks accurately, reduce avoidable rework and make more consistent decisions. Establish a baseline and combine quantitative measures with observation and feedback. Page views, article counts and training attendance are activity indicators; they do not prove that the work improved.\n\nChoose a bounded improvement and test it with representative users. Assign an owner, define the expected outcome and review the result. If the intervention does not help, revisit the diagnosis rather than adding more content automatically. KM creates value when it improves how people work and when the organisation can maintain that improvement."
           }
         ],
-        "estimatedMinutes": 24,
+        "estimatedMinutes": 32,
         "workedExample": "A new help centre has hundreds of articles but still produces repeated calls. your company reframes success from the number of pages published to the number of tasks completed safely.",
         "reflectionPrompt": "State a task-level business problem rather than a technology purchase request.",
         "successCriteria": "Identify a specific user, task, barrier, owner and observable outcome.",
         "keyTakeaways": [
-          "Define KM in relation to a practical workplace problem.",
-          "Do not treat KM as software procurement or a project to capture every document.",
-          "Use this exercise with a situation from your team to produce a reviewable, task-focused output."
-        ]
+          "Knowledge management improves organisational capability by connecting people, processes and trusted information.",
+          "Begin with a task or business outcome rather than a platform or document-count target.",
+          "A useful KM approach includes ownership, application, feedback and continuous improvement."
+        ],
+        "prerequisites": "No prior specialist knowledge is required. Bring a recurring work problem where people need to create, find, share or apply knowledge."
       },
       {
         "title": "People, process and technology",
@@ -680,17 +714,34 @@
           {
             "heading": "Common mistake to avoid",
             "text": "More advanced technology does not compensate for inaccurate guidance."
+          },
+          {
+            "heading": "Understand the contribution of people",
+            "text": "People create knowledge through experience, investigation, collaboration and reflection. They interpret information, exercise judgement, recognise exceptions and decide when to ask for help. They also contribute to the quality of organisational knowledge by reporting errors, sharing lessons and validating guidance. A system can store a procedure, but people are needed to determine whether it is accurate and applicable.\n\nSupport the people involved with clear roles, suitable skills, time to contribute and a culture where questions and corrections are welcomed. Avoid making knowledge sharing dependent on unpaid effort or a small group of enthusiastic experts. Recognise that expertise has boundaries and that some decisions require formal authority."
+          },
+          {
+            "heading": "Design processes that make knowledge dependable",
+            "text": "Processes define how knowledge is created, reviewed, approved, published, used and improved. They establish ownership, quality checks, exception handling and feedback routes. Without process, a repository may fill with duplicated or outdated material and users may not know which version is authoritative.\n\nMap the workflow from a user's need to the approved action. Identify who validates the content, who approves the underlying rule, how urgent corrections are handled and when resources are reviewed. Keep the process proportionate to risk: a critical security procedure needs stronger controls than a low-risk general FAQ, but both need a clear owner."
+          },
+          {
+            "heading": "Use technology to support the work",
+            "text": "Technology can improve search, navigation, collaboration, version control, access management, analytics and reuse. It can reduce the effort required to locate information and help keep content connected to the systems where work occurs. The right technology depends on user tasks, information sensitivity, integration needs, accessibility, scale and maintenance capacity.\n\nDo not begin with a feature list or assume a new platform will resolve unclear responsibilities. Define requirements from observed work and test them with representative users. Check how the technology handles permissions, version status, content lifecycle, search language, data protection and integration. Technology should support the approved process, not create an alternative route around it."
+          },
+          {
+            "heading": "Align the three elements and measure the result",
+            "text": "People, processes and technology should reinforce one another. A new search tool needs trusted content and people who maintain metadata. A new approval process needs clear roles and system support. A mentoring programme needs time, agreed objectives and a way to capture validated learning. If one element changes, review the effects on the others.\n\nMeasure the outcome at task level. Can users find the correct answer, complete the work safely and provide feedback? Are owners able to maintain the service? Are access and approval controls respected? Use evidence to adjust training, workflow or technology rather than assuming that a change in one area will solve the whole problem."
           }
         ],
-        "estimatedMinutes": 24,
+        "estimatedMinutes": 34,
         "workedExample": "A good search interface links to an access article. The service owner must still approve its content and the team must build review into the release process.",
         "reflectionPrompt": "Draw three connected interventions: people, process and technology.",
         "successCriteria": "Explain how all three depend on each other and who has accountability.",
         "keyTakeaways": [
-          "Connect people, processes and technology to a shared goal.",
-          "More advanced technology does not compensate for inaccurate guidance.",
-          "Use this exercise with a situation from your team to produce a reviewable, task-focused output."
-        ]
+          "People create and apply knowledge, processes make it reliable, and technology helps it become accessible and reusable.",
+          "The three elements must be designed together around a user task and governed outcome.",
+          "Technology cannot compensate for unclear ownership, weak processes or inaccurate content."
+        ],
+        "prerequisites": "Review the purpose of knowledge management. Bring an example of a knowledge problem that involves people, a process and a supporting system."
       },
       {
         "title": "Knowledge flow",
@@ -729,17 +780,34 @@
           {
             "heading": "Common mistake to avoid",
             "text": "Do not remove necessary validation steps merely to increase publishing speed."
+          },
+          {
+            "heading": "Trace the journey from need to application",
+            "text": "Knowledge flow describes how knowledge moves through an organisation and becomes available for use. A typical journey begins when someone encounters a task or question, searches for information or expertise, interprets what they find, makes a decision, acts and feeds the result back into the organisation. The flow may involve people, repositories, systems, meetings and formal approval routes.\n\nMap the journey from the user's perspective. Record the words they use, where they search, what resources they open, who they contact, what decision is made and how the outcome is recorded. Include the route for exceptions and the way useful learning is validated and shared."
+          },
+          {
+            "heading": "Identify bottlenecks and points of knowledge loss",
+            "text": "Knowledge can become stuck when an expert is unavailable, an approval owner is unclear, search terms do not match user language or a case is resolved without a reusable decision record. Hand-offs may lose context when the receiving team gets only a ticket number or a vague description. Duplicated systems can also create conflicting versions.\n\nObserve real work and ask people where they pause, repeat explanations or rely on informal contacts. Compare the documented process with actual practice. Distinguish a necessary control from an avoidable bottleneck: an approval step may be essential, while the lack of a named approver may be the real problem."
+          },
+          {
+            "heading": "Design hand-offs and feedback that preserve context",
+            "text": "A useful hand-off includes the task, relevant facts, actions already taken, decision needed, risk and next owner. The receiving person should understand what has happened and what remains unresolved. Use approved systems and share only information that the recipient is authorised to access. Avoid transferring credentials or unnecessary personal data.\n\nWhen a case reveals reusable learning, identify who validates it and how it enters the approved knowledge lifecycle. A private chat or resolved ticket is not automatically an authoritative article. Capture the context, conditions and limits, then ask the process or subject-matter owner to review it before wider use."
+          },
+          {
+            "heading": "Evaluate and improve the whole flow",
+            "text": "Measure whether the flow helps people find trusted knowledge, complete tasks, reduce repeated work and escalate exceptions appropriately. Look at search success, repeat contacts, hand-off delays, unresolved cases and user feedback. Use a representative task walkthrough to see whether the map matches reality.\n\nChoose a targeted improvement such as clearer routing, a revised article title, a decision record, an updated procedure or a better feedback route. Assign an owner and test the change with normal and exception cases. Revisit the map when roles, systems or processes change so it remains a useful representation of how knowledge moves."
           }
         ],
-        "estimatedMinutes": 24,
+        "estimatedMinutes": 34,
         "workedExample": "An incident is resolved in a private chat, but the next shift cannot find the explanation. The knowledge flow breaks between problem-solving and reusable guidance.",
         "reflectionPrompt": "Map the lifecycle of the answer across roles and systems.",
         "successCriteria": "Include creation, verification, publishing, retrieval, feedback and escalation points.",
         "keyTakeaways": [
-          "Trace the journey from knowledge creation to feedback.",
-          "Do not remove necessary validation steps merely to increase publishing speed.",
-          "Use this exercise with a situation from your team to produce a reviewable, task-focused output."
-        ]
+          "Knowledge flow connects creation, validation, discovery, application and feedback.",
+          "Bottlenecks often occur at hand-offs, informal decisions and missing feedback routes.",
+          "Improve the flow by clarifying ownership and validating reusable learning."
+        ],
+        "prerequisites": "Review people, process and technology. Bring an example of how a question or lesson moves between colleagues, systems and approved guidance."
       },
       {
         "title": "Value and measurement",
