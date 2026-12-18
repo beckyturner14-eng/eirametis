@@ -337,33 +337,46 @@ function render(){
 }
  if(Array.isArray(current.sections))for(const s of current.sections)if((s.text||s.bullets?.length||s.steps?.length)&&s.text!==current.body&&!/^learning objectives?$/i.test(s.heading||"")){
   parts.push(el("h3",s.heading||"Topic"));
-  const useMainBullets=c.id==="support-knowledge";
-  let mainList=null;
-  const addMainBullet=(content,emphasis="")=>{
-   if(!mainList){mainList=document.createElement("ul");mainList.className="academy-section-bullets";}
-   const li=document.createElement("li");
-   if(emphasis)li.append(el("strong",emphasis),document.createTextNode(" — "+content));
-   else li.textContent=content;
-   mainList.append(li);
+  // Keep explanatory prose as paragraphs; only render actual list items as lists.
+  const appendTextBlocks=(value)=>{
+   for(const block of String(value).split(/\n\s*\n/).map(x=>x.trim()).filter(Boolean)){
+    let paragraphLines=[],listItems=[],listType=null;
+    const flushParagraph=()=>{if(paragraphLines.length){parts.push(el("p",paragraphLines.join(" ")));paragraphLines=[]}};
+    const flushList=()=>{if(listItems.length){const list=document.createElement(listType==="ordered"?"ol":"ul");list.className=listType==="ordered"?"academy-section-steps":"academy-section-bullets";for(const item of listItems)list.append(el("li",item));parts.push(list);listItems=[];listType=null}};
+    for(const rawLine of block.split(/\r?\n/)){
+     const line=rawLine.trim();
+     if(!line){flushParagraph();flushList();continue}
+     const bullet=line.match(/^[-*•▪◦]\s+(.+)$/);
+     const numbered=line.match(/^\d+[.)]\s+(.+)$/);
+     const nextType=bullet?"unordered":numbered?"ordered":null;
+     if(nextType){
+      flushParagraph();
+      if(listType&&listType!==nextType)flushList();
+      listType=nextType;listItems.push((bullet||numbered)[1].trim());
+     }else{
+      flushList();paragraphLines.push(line);
+     }
+    }
+    flushParagraph();flushList();
+   }
   };
-  if(s.text)for(const paragraph of s.text.split(/\n{2,}/).map(x=>x.trim()).filter(Boolean)){
-   if(useMainBullets)addMainBullet(paragraph);else parts.push(el("p",paragraph));
-  }
-  if(Array.isArray(s.bullets)&&s.bullets.length)for(const item of s.bullets){
-   if(useMainBullets){
-    if(typeof item==="string")addMainBullet(item);
-    else addMainBullet(item.text||"",item.label||"");
-   }else{
-    if(!mainList){mainList=document.createElement("ul");mainList.className="academy-section-bullets";}
+  if(s.text)appendTextBlocks(s.text);
+  if(Array.isArray(s.bullets)&&s.bullets.length){
+   const list=document.createElement("ul");list.className="academy-section-bullets";
+   for(const item of s.bullets){
     const li=document.createElement("li");
     if(typeof item==="string")li.textContent=item;
     else li.append(el("strong",item.label||""),document.createTextNode(item.label?" — "+(item.text||""):(item.text||"")));
-    mainList.append(li);
+    list.append(li);
    }
+   parts.push(list);
   }
-  if(mainList)parts.push(mainList);
-  if(Array.isArray(s.steps)&&s.steps.length){const list=document.createElement("ol");list.className="academy-section-steps";for(const item of s.steps)list.append(el("li",item));parts.push(list)}
-  if(s.closing){if(useMainBullets)addMainBullet(s.closing);else parts.push(el("p",s.closing))}
+  if(Array.isArray(s.steps)&&s.steps.length){
+   const list=document.createElement("ol");list.className="academy-section-steps";
+   for(const item of s.steps)list.append(el("li",item));
+   parts.push(list);
+  }
+  if(s.closing)appendTextBlocks(s.closing);
  }
  if(current.workedExample)parts.push(el("h3","Put it into practice"),el("p",current.workedExample));
  if(current.reflectionPrompt)parts.push(el("h3","Reflect and apply"),el("p",current.reflectionPrompt));
