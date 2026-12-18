@@ -482,3 +482,24 @@
 #classroom #lesson .academy-reading-section>.academy-section-bullets strong{color:#282747}
 #classroom #lesson .academy-textbook-figure{margin:24px 0 28px}
 @media(max-width:600px){#classroom #lesson .academy-reading-section>.academy-section-bullets,#classroom #lesson .academy-reading-section>.academy-section-steps{font-size:.98rem;padding-left:1.2rem}}
+
+/* Main teaching copy in the Support Teams pathway is presented as concise textbook bullets. */
+#classroom #lesson .academy-reading-section>.academy-section-bullets{
+  display:grid;gap:8px;
+  max-width:68ch;
+  margin:10px 0 18px;
+  padding-left:1.45rem;
+  color:#41445c;
+  font:normal 1rem/1.72 Georgia,"Times New Roman",serif;
+}
+#classroom #lesson .academy-reading-section>.academy-section-bullets li{
+  padding-left:5px;
+  margin:0;
+}
+#classroom #lesson .academy-reading-section>.academy-section-bullets li::marker{color:#7967c1}
+#classroom #lesson .academy-reading-section[data-section]>h3::before{
+  content:attr(data-section) ".";
+  color:#7865e8;
+  font:inherit;
+  font-weight:750;
+}
