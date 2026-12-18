@@ -44,17 +44,34 @@
           {
             "heading": "Common mistake to avoid",
             "text": "Do not assume more articles means better KM. Quality and use matter more than volume."
+          },
+          {
+            "heading": "Connect capability to a defined task",
+            "text": "Treat knowledge as a capability that enables a person or team to perform work reliably. Start with a task, decision or service outcome rather than a repository or technology request. Identify the user, the moment of need, the information or expertise required, the decision to be made and the consequences of an incorrect answer. This makes the value of knowledge visible in the work itself.\n\nA useful capability combines access to trusted information with the ability to interpret and apply it. A colleague may find a procedure but still need to understand its prerequisites, recognise an exception and know when to seek approval. The organisation must therefore consider guidance, skills, roles, systems and decision rights together."
+          },
+          {
+            "heading": "Understand the elements that make capability reliable",
+            "text": "Reliable knowledge capability depends on several connected conditions. Content must be accurate, current and relevant; users must be able to find it using familiar language; ownership and approval must be clear; processes must make the right action possible; and people must have the skills and authority to apply the guidance. If one element fails, the whole task can fail even when the document exists.\n\nFor example, an access procedure may be technically correct but unavailable to frontline staff, written in unfamiliar terminology or missing an escalation route. Improving only the article's appearance will not solve an access or authority problem. Diagnose the whole task journey before choosing an intervention."
+          },
+          {
+            "heading": "Distinguish knowledge outputs from business outcomes",
+            "text": "Publishing articles, running training sessions and configuring a search platform are outputs or activities. The outcomes are what people can do as a result: complete a task accurately, make a better decision, reduce avoidable rework, respond consistently or preserve critical expertise. Both types of measure are useful, but they answer different questions.\n\nDefine a baseline before changing the service. Select indicators such as task success, error rate, time to find approved guidance, repeated contacts or confidence supported by observed performance. Combine metrics with user feedback and task observation. Avoid claiming value from page counts or views alone, because high usage may indicate demand, confusion or repeated failed searches."
+          },
+          {
+            "heading": "Design a capability improvement as a managed service",
+            "text": "A capability improvement needs an accountable process owner, content owner, contributors, review routine and feedback route. Decide who validates guidance, who can approve a change, how exceptions are handled and how users report a problem. Provide the time and resources required to maintain the result after the initial project ends.\n\nTest the improvement with representative users and realistic scenarios. Confirm that people can find the right information, apply it correctly and recognise when the guidance does not apply. Review results with the accountable owner and revise the approach when evidence changes. Knowledge becomes a sustainable capability when improvement and stewardship are part of normal work."
           }
         ],
-        "estimatedMinutes": 24,
+        "estimatedMinutes": 32,
         "workedExample": "your company believes a new knowledge portal will solve onboarding delays. A task study finds the real issue is conflicting versions of the access procedure.",
         "reflectionPrompt": "Reframe a technology request as a capability and task-success objective.",
         "successCriteria": "Describe the user task, trusted asset, owner and success measure.",
         "keyTakeaways": [
-          "Explain knowledge as a capability, rather than a collection of files.",
-          "Do not assume more articles means better KM. Quality and use matter more than volume.",
-          "Use this exercise with a situation from your team to produce a reviewable, task-focused output."
-        ]
+          "Knowledge creates value when people can find, trust and apply it to a real task.",
+          "A repository is only one part of capability; ownership, process, expertise and feedback matter too.",
+          "Measure whether people complete work more reliably, not simply how much content is published."
+        ],
+        "prerequisites": "No prior specialist knowledge is required. Bring an example of a task where colleagues need reliable information to make a decision or complete work."
       },
       {
         "title": "Knowledge lifecycle",
@@ -93,17 +110,34 @@
           {
             "heading": "Common mistake to avoid",
             "text": "The lifecycle is a decision aid, not a rigid waterfall or a substitute for user research."
+          },
+          {
+            "heading": "Understand the lifecycle as a connected operating cycle",
+            "text": "The knowledge lifecycle describes how an organisation identifies a need, decides what matters, designs a structure, creates or improves knowledge, makes it available, governs its use and learns from outcomes. The stages are often described as Discover, Strategise, Architect, Develop, Activate, Govern and Optimise. They provide a useful way to organise work, but they are not a rigid sequence that every item must follow in exactly the same way.\n\nA new policy, failed search, user complaint or system release may send a team back to discovery or design. Governance and optimisation operate throughout the lifecycle, not only at the end. The model helps teams see what has to happen for knowledge to remain useful over time."
+          },
+          {
+            "heading": "Clarify the decisions made at each stage",
+            "text": "Discovery establishes the user task, knowledge need, current barriers and evidence. Strategy sets priorities, scope, outcomes and resources. Architecture defines content types, terminology, metadata, relationships and ownership. Development creates or revises guidance and validates its accuracy. Activation makes the resource findable and supports adoption. Governance controls authority, access, quality, review and retirement. Optimisation uses evidence to improve the service.\n\nEach stage should produce a decision or artefact that helps the next stage. For example, discovery may produce a task map and evidence summary; strategy may produce a prioritised backlog; architecture may define a template and taxonomy; and development may produce a tested draft. This makes the lifecycle actionable rather than a list of labels."
+          },
+          {
+            "heading": "Use feedback to revisit earlier decisions",
+            "text": "The lifecycle is iterative because the conditions that made guidance useful can change. A policy amendment may require a new discovery question, an updated content structure and a revised approval route. Search analytics may show that users describe a task differently from the author, prompting a metadata or title change. A failed task test may reveal that the original problem was misunderstood.\n\nRecord why a stage is being revisited and what evidence triggered the review. Do not restart the entire lifecycle for every small correction, but do reassess scope and risk when the change affects the underlying process, authority or user outcome. A visible feedback loop helps prevent content from becoming detached from the work it supports."
+          },
+          {
+            "heading": "Apply proportionate governance throughout the lifecycle",
+            "text": "Governance should be designed into the lifecycle. Identify the process owner, content owner, subject-matter reviewer, approver and publisher. Set review triggers according to risk and change frequency. Control access to restricted knowledge and ensure that obsolete versions are removed from normal use. Make the current status visible to readers.\n\nBefore scaling an initiative, check that the organisation can maintain the content, support users and measure outcomes. A pilot that produces useful material but has no ongoing owner is not a sustainable lifecycle. Treat maintenance, user feedback and retirement as planned work rather than optional tasks after launch."
           }
         ],
-        "estimatedMinutes": 24,
+        "estimatedMinutes": 34,
         "workedExample": "A draft onboarding guide moves from discovery through architecture, development, activation, governance and improvement, with feedback triggering earlier stages again.",
         "reflectionPrompt": "Map a knowledge asset through the organisation's seven-stage lifecycle.",
         "successCriteria": "Show how user feedback can restart discovery, content review or redesign.",
         "keyTakeaways": [
-          "Describe the seven stages and their continuous nature.",
-          "The lifecycle is a decision aid, not a rigid waterfall or a substitute for user research.",
-          "Use this exercise with a situation from your team to produce a reviewable, task-focused output."
-        ]
+          "The knowledge lifecycle links discovery, strategy, architecture, development, activation, governance and optimisation.",
+          "Lifecycle stages are connected and may be revisited when evidence, policy or user needs change.",
+          "Ownership and feedback must continue after publication."
+        ],
+        "prerequisites": "Review the lesson on knowledge as capability. Bring an example of guidance or expertise that needs to be created, approved, used and maintained."
       },
       {
         "title": "Knowledge ownership",
@@ -142,17 +176,34 @@
           {
             "heading": "Common mistake to avoid",
             "text": "Ownership must be meaningful: a name without time, authority or review routines is insufficient."
+          },
+          {
+            "heading": "Understand what meaningful ownership requires",
+            "text": "Knowledge ownership is the accountability for keeping a resource or knowledge service accurate, appropriate and useful for its intended purpose. A name in a document footer is not enough. The owner needs a defined responsibility, sufficient time, access to the relevant experts, authority to coordinate review and a route to resolve disagreements. Without these conditions, ownership becomes a label rather than a working control.\n\nOwnership may be shared across roles, but the decision rights should remain clear. A business process owner may be accountable for the rule; a content owner may manage structure and review; a subject-matter expert may validate technical details; and a publisher may manage release. Distinguish these responsibilities so that no one assumes another person has approved the content."
+          },
+          {
+            "heading": "Separate contribution, validation and approval",
+            "text": "Authors can draft and improve content, but they should not automatically approve the policy or process they describe. Subject-matter experts validate technical or specialist accuracy. Process owners confirm that the described workflow and decision rules are authorised. Risk, legal, privacy or security functions may need to review content in their areas. Publishers ensure the approved version is released through the correct channel.\n\nUse a responsibility matrix or workflow to show who creates, reviews, approves, publishes and retires a resource. Identify the escalation route when reviewers disagree or an owner is unavailable. The right structure depends on the risk and complexity of the material; a low-risk FAQ does not need the same approval chain as privileged-access guidance."
+          },
+          {
+            "heading": "Make review and maintenance part of normal work",
+            "text": "Set a review date and event-based triggers. Relevant events may include a policy change, product release, system migration, audit finding, incident, organisational restructure or recurring user feedback. Review should confirm that the content remains accurate, accessible, relevant and usable. A date that has not passed does not guarantee validity if the underlying process has changed.\n\nGive owners a practical way to see what is due, what is blocked and which resources are high risk. Provide deputies or succession arrangements for critical content. When an owner changes role, transfer context and open issues rather than simply changing the name in metadata. Maintenance needs capacity and management support."
+          },
+          {
+            "heading": "Resolve conflicts and retire obsolete guidance",
+            "text": "When two resources disagree, users need a clear route to identify the authoritative source and obtain a decision. The owner should check the underlying policy or process, determine which version is valid and coordinate corrections. If a conflict creates immediate risk, follow the approved withdrawal or urgent correction process rather than leaving both versions available.\n\nRetirement is part of ownership. Remove obsolete resources from search and navigation, preserve records where retention rules require it and redirect users to the current source. Monitor repeated feedback and failed searches to identify ownership gaps. Effective ownership makes it possible to trust, maintain and improve knowledge over time."
           }
         ],
-        "estimatedMinutes": 24,
+        "estimatedMinutes": 32,
         "workedExample": "A support team can author account recovery guidance, but IT security approves the security-sensitive steps and the service manager controls publishing.",
         "reflectionPrompt": "Draft accountable, responsible and consulted roles for the knowledge article.",
         "successCriteria": "Make approval and review authority explicit without assigning conflicting rights.",
         "keyTakeaways": [
-          "Identify owners, contributors and reviewers for guidance.",
-          "Ownership must be meaningful: a name without time, authority or review routines is insufficient.",
-          "Use this exercise with a situation from your team to produce a reviewable, task-focused output."
-        ]
+          "Ownership includes authority, time, accountability and a defined review routine.",
+          "Separate authorship, subject-matter validation, approval, publication and maintenance responsibilities.",
+          "A named owner must be able to resolve conflicts and respond when guidance becomes unsafe or outdated."
+        ],
+        "prerequisites": "Review the knowledge lifecycle. Bring an example of guidance that is used by more than one team or that contains a policy-sensitive decision."
       },
       {
         "title": "Strategy and discovery",
@@ -191,17 +242,34 @@
           {
             "heading": "Common mistake to avoid",
             "text": "Avoid choosing a platform or promising organisation-wide content migration before the underlying need is understood."
+          },
+          {
+            "heading": "Translate business priorities into knowledge outcomes",
+            "text": "A knowledge strategy explains how knowledge will support organisational goals and which capabilities need investment. Begin with the business context: service priorities, operational risks, customer needs, transformation plans and the decisions people must make. Identify where knowledge contributes to the outcome and where other interventions may be required.\n\nExpress objectives in task and outcome terms. “Improve knowledge management” is too broad to guide investment. “Help new advisers resolve eligible access requests accurately while recognising exceptions” identifies a user, a task and a result that can be observed. Connect the objective to an accountable sponsor and the teams responsible for delivery and maintenance."
+          },
+          {
+            "heading": "Use discovery to understand the current state",
+            "text": "Investigate how work is performed before choosing a solution. Interview users, observe representative tasks, review anonymised support cases, examine search terms and inspect existing guidance. Ask where people pause, repeat work, rely on informal contacts or make decisions without enough evidence. Compare the documented process with actual practice and validate discrepancies with the process owner.\n\nSeparate a knowledge gap from a process, access, technology or authority problem. More articles will not solve an unclear approval route; training will not repair a broken system; a new platform will not create ownership by itself. Record observed facts, possible causes and unanswered questions so the strategy responds to the real need."
+          },
+          {
+            "heading": "Prioritise initiatives with explicit criteria",
+            "text": "Create a set of improvement opportunities and compare them using criteria such as user impact, frequency, risk reduction, strategic alignment, feasibility, cost, dependencies and confidence in the evidence. Make the criteria visible and avoid double-counting benefits. A high-risk onboarding process may deserve priority over a repository redesign even if the redesign is more visible.\n\nTreat scoring as support for discussion, not as an automatic answer. Record assumptions, decision owners and reasons for any exception to the ranking. If the evidence is weak, prioritise a small discovery activity or controlled pilot rather than committing to a broad transformation. Consider whether the organisation can maintain the proposed result after launch."
+          },
+          {
+            "heading": "Build a roadmap that can adapt",
+            "text": "A strategy becomes actionable through a roadmap with outcomes, initiatives, owners, dependencies, capacity, measures and review points. Sequence work so that foundational decisions—such as process ownership, content standards and access rules—are addressed before large-scale migration or technology deployment. Include communication, training and operational handover in delivery planning.\n\nReview the roadmap when evidence, risk, policy or organisational priorities change. Track outcome measures as well as delivery activity. If a pilot fails to improve task performance, revisit the diagnosis rather than scaling the intervention by default. A good strategy gives direction while preserving the ability to learn and adapt."
           }
         ],
-        "estimatedMinutes": 24,
+        "estimatedMinutes": 35,
         "workedExample": "your company has multiple knowledge problems. Interviews and support data show onboarding access guidance affects many users and offers a bounded first improvement.",
         "reflectionPrompt": "Write a short discovery and prioritisation brief.",
         "successCriteria": "Use at least two evidence sources, one user task and an outcome baseline.",
         "keyTakeaways": [
-          "Plan a KM initiative using evidence and business priorities.",
-          "Avoid choosing a platform or promising organisation-wide content migration before the underlying need is understood.",
-          "Use this exercise with a situation from your team to produce a reviewable, task-focused output."
-        ]
+          "Strategy translates business outcomes and evidence into a focused knowledge agenda.",
+          "Discovery distinguishes knowledge gaps from process, access, technology and ownership problems.",
+          "Prioritise by user impact, risk, feasibility and evidence before committing to a solution."
+        ],
+        "prerequisites": "Review knowledge as capability and the lifecycle. Bring a business problem or improvement request that may need discovery and prioritisation."
       },
       {
         "title": "Architecture and development",
