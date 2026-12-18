@@ -10,8 +10,8 @@ const button=(text,handler)=>{const b=el("button",text);b.type="button";b.addEve
 let courses=[],kmVideoPlans=[];
 try{
  const [a,b]=await Promise.all([
- fetch("knowledge/learning-index.json?v=support-discipline1",{cache:"no-store"}),
- fetch("knowledge/learning-public.json?v=support-discipline1",{cache:"no-store"})
+ fetch("knowledge/learning-index.json?v=support-km-discipline1",{cache:"no-store"}),
+ fetch("knowledge/learning-public.json?v=support-km-discipline1",{cache:"no-store"})
  ]);
  if(!a.ok||!b.ok)throw Error("Course catalogue unavailable");
  const index=await a.json(),free=await b.json();
