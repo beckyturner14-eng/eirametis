@@ -470,3 +470,15 @@
 #quiz .academy-quiz-feedback.is-retry{color:#8a4c34}
 #quiz .academy-quiz-feedback.is-correct{color:#28735c}
 @media(max-width:600px){#quiz .academy-quiz-question{padding:14px}}
+
+/* Structured lists and readable paragraph rhythm in Academy textbook chapters */
+#classroom #lesson .academy-reading-section>p{max-width:68ch;margin:0 0 13px;line-height:1.78}
+#classroom #lesson .academy-reading-section>.academy-section-bullets,
+#classroom #lesson .academy-reading-section>.academy-section-steps{max-width:68ch;margin:8px 0 17px;padding-left:1.45rem;color:#41445c;font:normal 1rem/1.72 Georgia,"Times New Roman",serif}
+#classroom #lesson .academy-reading-section>.academy-section-bullets li,
+#classroom #lesson .academy-reading-section>.academy-section-steps li{padding-left:5px;margin:7px 0}
+#classroom #lesson .academy-reading-section>.academy-section-bullets li::marker{color:#7967c1}
+#classroom #lesson .academy-reading-section>.academy-section-steps li::marker{color:#7967c1;font-weight:700}
+#classroom #lesson .academy-reading-section>.academy-section-bullets strong{color:#282747}
+#classroom #lesson .academy-textbook-figure{margin:24px 0 28px}
+@media(max-width:600px){#classroom #lesson .academy-reading-section>.academy-section-bullets,#classroom #lesson .academy-reading-section>.academy-section-steps{font-size:.98rem;padding-left:1.2rem}}
