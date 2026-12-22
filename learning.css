@@ -728,3 +728,6 @@
 
 /* Reporting discipline colour */
 #course-list .academy-catalogue-card[data-course-group="reporting"]{--course-accent:#237b99;--course-tint:#e9f6fc;--course-ink:#195a78;--course-border:#c4e3ef}
+
+/* SEO discipline colour — distinct from Knowledge Reports */
+#course-list .academy-catalogue-card[data-course-group="seo"]{--course-accent:#337453;--course-tint:#ecf8f0;--course-ink:#205b3b;--course-border:#cbe7d4}
