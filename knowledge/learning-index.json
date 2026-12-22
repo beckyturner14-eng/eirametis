@@ -121,7 +121,7 @@
     "courseOrder": 1,
     "contentStatus": "written_v1",
     "reviewStatus": "editorial_review_pending",
-    "catalogueNumber": 124
+    "catalogueNumber": 130
   },
   {
     "id": "rag",
@@ -271,7 +271,7 @@
     "courseOrder": 1,
     "contentStatus": "written_v1",
     "reviewStatus": "editorial_review_pending",
-    "catalogueNumber": 144
+    "catalogueNumber": 150
   },
   {
     "id": "pm-planning",
@@ -285,7 +285,7 @@
     "courseOrder": 3,
     "contentStatus": "written_v1",
     "reviewStatus": "editorial_review_pending",
-    "catalogueNumber": 146
+    "catalogueNumber": 152
   },
   {
     "id": "pm-agile",
@@ -299,7 +299,7 @@
     "courseOrder": 4,
     "contentStatus": "written_v1",
     "reviewStatus": "editorial_review_pending",
-    "catalogueNumber": 147
+    "catalogueNumber": 153
   },
   {
     "id": "pm-stakeholders",
@@ -313,7 +313,7 @@
     "courseOrder": 5,
     "contentStatus": "written_v1",
     "reviewStatus": "editorial_review_pending",
-    "catalogueNumber": 148
+    "catalogueNumber": 154
   },
   {
     "id": "key-role",
@@ -1321,7 +1321,7 @@
     "courseOrder": 2,
     "contentStatus": "written_v1",
     "reviewStatus": "editorial_review_pending",
-    "catalogueNumber": 125
+    "catalogueNumber": 131
   },
   {
     "id": "kt-searchops",
@@ -1335,7 +1335,7 @@
     "courseOrder": 5,
     "contentStatus": "written_v1",
     "reviewStatus": "editorial_review_pending",
-    "catalogueNumber": 128
+    "catalogueNumber": 134
   },
   {
     "id": "kt-retrieval",
@@ -1349,7 +1349,7 @@
     "courseOrder": 6,
     "contentStatus": "written_v1",
     "reviewStatus": "editorial_review_pending",
-    "catalogueNumber": 129
+    "catalogueNumber": 135
   },
   {
     "id": "kt-analytics",
@@ -1363,7 +1363,7 @@
     "courseOrder": 3,
     "contentStatus": "written_v1",
     "reviewStatus": "editorial_review_pending",
-    "catalogueNumber": 126
+    "catalogueNumber": 132
   },
   {
     "id": "kt-migration",
@@ -1377,7 +1377,7 @@
     "courseOrder": 7,
     "contentStatus": "written_v1",
     "reviewStatus": "editorial_review_pending",
-    "catalogueNumber": 130
+    "catalogueNumber": 136
   },
   {
     "id": "kt-service",
@@ -1391,7 +1391,7 @@
     "courseOrder": 4,
     "contentStatus": "written_v1",
     "reviewStatus": "editorial_review_pending",
-    "catalogueNumber": 127
+    "catalogueNumber": 133
   },
   {
     "id": "dev-foundations",
@@ -1489,7 +1489,7 @@
     "courseOrder": 2,
     "contentStatus": "written_v1",
     "reviewStatus": "editorial_review_pending",
-    "catalogueNumber": 145
+    "catalogueNumber": 151
   },
   {
     "id": "pm-risk",
@@ -1503,7 +1503,7 @@
     "courseOrder": 6,
     "contentStatus": "written_v1",
     "reviewStatus": "editorial_review_pending",
-    "catalogueNumber": 149
+    "catalogueNumber": 155
   },
   {
     "id": "pm-delivery",
@@ -1517,7 +1517,7 @@
     "courseOrder": 8,
     "contentStatus": "written_v1",
     "reviewStatus": "editorial_review_pending",
-    "catalogueNumber": 151
+    "catalogueNumber": 157
   },
   {
     "id": "pm-close",
@@ -1531,7 +1531,7 @@
     "courseOrder": 7,
     "contentStatus": "written_v1",
     "reviewStatus": "editorial_review_pending",
-    "catalogueNumber": 150
+    "catalogueNumber": 156
   },
   {
     "id": "pm-transformation",
@@ -1545,7 +1545,7 @@
     "courseOrder": 9,
     "contentStatus": "written_v1",
     "reviewStatus": "editorial_review_pending",
-    "catalogueNumber": 152
+    "catalogueNumber": 158
   },
   {
     "id": "future-scenarios",
@@ -1667,7 +1667,7 @@
     "courseOrder": 5,
     "contentStatus": "written_v1",
     "reviewStatus": "editorial_review_pending",
-    "catalogueNumber": 163
+    "catalogueNumber": 169
   },
   {
     "id": "change-readiness",
@@ -1695,7 +1695,7 @@
     "courseOrder": 4,
     "contentStatus": "written_v1",
     "reviewStatus": "editorial_review_pending",
-    "catalogueNumber": 134
+    "catalogueNumber": 140
   },
   {
     "id": "service-performance",
@@ -1709,7 +1709,7 @@
     "courseOrder": 4,
     "contentStatus": "written_v1",
     "reviewStatus": "editorial_review_pending",
-    "catalogueNumber": 162
+    "catalogueNumber": 168
   },
   {
     "id": "service-governance-suppliers",
@@ -1723,7 +1723,7 @@
     "courseOrder": 12,
     "contentStatus": "written_v1",
     "reviewStatus": "editorial_review_pending",
-    "catalogueNumber": 170
+    "catalogueNumber": 176
   },
   {
     "id": "change-basics",
@@ -1892,7 +1892,7 @@
     "courseOrder": 1,
     "contentStatus": "written_v1",
     "reviewStatus": "editorial_review_pending",
-    "catalogueNumber": 131
+    "catalogueNumber": 137
   },
   {
     "id": "ld-adult-learning",
@@ -1906,7 +1906,7 @@
     "courseOrder": 2,
     "contentStatus": "written_v1",
     "reviewStatus": "editorial_review_pending",
-    "catalogueNumber": 132
+    "catalogueNumber": 138
   },
   {
     "id": "ld-needs",
@@ -1920,7 +1920,7 @@
     "courseOrder": 3,
     "contentStatus": "written_v1",
     "reviewStatus": "editorial_review_pending",
-    "catalogueNumber": 133
+    "catalogueNumber": 139
   },
   {
     "id": "ld-design",
@@ -1934,7 +1934,7 @@
     "courseOrder": 5,
     "contentStatus": "written_v1",
     "reviewStatus": "editorial_review_pending",
-    "catalogueNumber": 135
+    "catalogueNumber": 141
   },
   {
     "id": "ld-objectives",
@@ -1948,7 +1948,7 @@
     "courseOrder": 6,
     "contentStatus": "written_v1",
     "reviewStatus": "editorial_review_pending",
-    "catalogueNumber": 136
+    "catalogueNumber": 142
   },
   {
     "id": "ld-materials",
@@ -1962,7 +1962,7 @@
     "courseOrder": 7,
     "contentStatus": "written_v1",
     "reviewStatus": "editorial_review_pending",
-    "catalogueNumber": 137
+    "catalogueNumber": 143
   },
   {
     "id": "ld-facilitation",
@@ -1976,7 +1976,7 @@
     "courseOrder": 8,
     "contentStatus": "written_v1",
     "reviewStatus": "editorial_review_pending",
-    "catalogueNumber": 138
+    "catalogueNumber": 144
   },
   {
     "id": "ld-digital",
@@ -1990,7 +1990,7 @@
     "courseOrder": 9,
     "contentStatus": "written_v1",
     "reviewStatus": "editorial_review_pending",
-    "catalogueNumber": 139
+    "catalogueNumber": 145
   },
   {
     "id": "ld-accessibility",
@@ -2004,7 +2004,7 @@
     "courseOrder": 10,
     "contentStatus": "written_v1",
     "reviewStatus": "editorial_review_pending",
-    "catalogueNumber": 140
+    "catalogueNumber": 146
   },
   {
     "id": "ld-evaluation",
@@ -2018,7 +2018,7 @@
     "courseOrder": 11,
     "contentStatus": "written_v1",
     "reviewStatus": "editorial_review_pending",
-    "catalogueNumber": 141
+    "catalogueNumber": 147
   },
   {
     "id": "ld-operations",
@@ -2032,7 +2032,7 @@
     "courseOrder": 12,
     "contentStatus": "written_v1",
     "reviewStatus": "editorial_review_pending",
-    "catalogueNumber": 142
+    "catalogueNumber": 148
   },
   {
     "id": "ld-performance-support",
@@ -2046,7 +2046,7 @@
     "courseOrder": 13,
     "contentStatus": "written_v1",
     "reviewStatus": "editorial_review_pending",
-    "catalogueNumber": 143
+    "catalogueNumber": 149
   },
   {
     "id": "kg-foundations",
@@ -2172,7 +2172,7 @@
     "courseOrder": 1,
     "contentStatus": "written_v1",
     "reviewStatus": "editorial_review_pending",
-    "catalogueNumber": 159
+    "catalogueNumber": 165
   },
   {
     "id": "sm-service-catalog",
@@ -2186,7 +2186,7 @@
     "courseOrder": 2,
     "contentStatus": "written_v1",
     "reviewStatus": "editorial_review_pending",
-    "catalogueNumber": 160
+    "catalogueNumber": 166
   },
   {
     "id": "sm-service-desk",
@@ -2200,7 +2200,7 @@
     "courseOrder": 3,
     "contentStatus": "written_v1",
     "reviewStatus": "editorial_review_pending",
-    "catalogueNumber": 161
+    "catalogueNumber": 167
   },
   {
     "id": "sm-incident",
@@ -2214,7 +2214,7 @@
     "courseOrder": 6,
     "contentStatus": "written_v1",
     "reviewStatus": "editorial_review_pending",
-    "catalogueNumber": 164
+    "catalogueNumber": 170
   },
   {
     "id": "sm-request",
@@ -2228,7 +2228,7 @@
     "courseOrder": 7,
     "contentStatus": "written_v1",
     "reviewStatus": "editorial_review_pending",
-    "catalogueNumber": 165
+    "catalogueNumber": 171
   },
   {
     "id": "sm-problem",
@@ -2242,7 +2242,7 @@
     "courseOrder": 8,
     "contentStatus": "written_v1",
     "reviewStatus": "editorial_review_pending",
-    "catalogueNumber": 166
+    "catalogueNumber": 172
   },
   {
     "id": "sm-service-change",
@@ -2256,7 +2256,7 @@
     "courseOrder": 9,
     "contentStatus": "written_v1",
     "reviewStatus": "editorial_review_pending",
-    "catalogueNumber": 167
+    "catalogueNumber": 173
   },
   {
     "id": "sm-service-design",
@@ -2270,7 +2270,7 @@
     "courseOrder": 10,
     "contentStatus": "written_v1",
     "reviewStatus": "editorial_review_pending",
-    "catalogueNumber": 168
+    "catalogueNumber": 174
   },
   {
     "id": "sm-assets-config",
@@ -2284,7 +2284,7 @@
     "courseOrder": 11,
     "contentStatus": "written_v1",
     "reviewStatus": "editorial_review_pending",
-    "catalogueNumber": 169
+    "catalogueNumber": 175
   },
   {
     "id": "sm-continuity",
@@ -2298,7 +2298,7 @@
     "courseOrder": 13,
     "contentStatus": "written_v1",
     "reviewStatus": "editorial_review_pending",
-    "catalogueNumber": 171
+    "catalogueNumber": 177
   },
   {
     "id": "sm-improvement",
@@ -2312,7 +2312,7 @@
     "courseOrder": 14,
     "contentStatus": "written_v1",
     "reviewStatus": "editorial_review_pending",
-    "catalogueNumber": 172
+    "catalogueNumber": 178
   },
   {
     "id": "sm-automation",
@@ -2326,7 +2326,7 @@
     "courseOrder": 15,
     "contentStatus": "written_v1",
     "reviewStatus": "editorial_review_pending",
-    "catalogueNumber": 173
+    "catalogueNumber": 179
   },
   {
     "id": "report-foundations",
@@ -2340,7 +2340,7 @@
     "courseOrder": 1,
     "contentStatus": "written_v1",
     "reviewStatus": "editorial_review_pending",
-    "catalogueNumber": 153
+    "catalogueNumber": 124
   },
   {
     "id": "report-data-quality",
@@ -2354,7 +2354,7 @@
     "courseOrder": 2,
     "contentStatus": "written_v1",
     "reviewStatus": "editorial_review_pending",
-    "catalogueNumber": 154
+    "catalogueNumber": 125
   },
   {
     "id": "report-kpi",
@@ -2368,7 +2368,7 @@
     "courseOrder": 3,
     "contentStatus": "written_v1",
     "reviewStatus": "editorial_review_pending",
-    "catalogueNumber": 155
+    "catalogueNumber": 126
   },
   {
     "id": "report-dashboard",
@@ -2382,7 +2382,7 @@
     "courseOrder": 4,
     "contentStatus": "written_v1",
     "reviewStatus": "editorial_review_pending",
-    "catalogueNumber": 156
+    "catalogueNumber": 127
   },
   {
     "id": "report-operations",
@@ -2396,7 +2396,7 @@
     "courseOrder": 5,
     "contentStatus": "written_v1",
     "reviewStatus": "editorial_review_pending",
-    "catalogueNumber": 157
+    "catalogueNumber": 128
   },
   {
     "id": "report-insight",
@@ -2410,6 +2410,90 @@
     "courseOrder": 6,
     "contentStatus": "written_v1",
     "reviewStatus": "editorial_review_pending",
-    "catalogueNumber": 158
+    "catalogueNumber": 129
+  },
+  {
+    "id": "seo-foundations",
+    "title": "SEO Fundamentals and Search Visibility",
+    "description": "Learn how organic search works and how useful, trustworthy content becomes discoverable.",
+    "discipline": "SEO",
+    "level": "Foundation",
+    "related": "knowledge-hub.html",
+    "lessonCount": 8,
+    "preview": false,
+    "courseOrder": 1,
+    "contentStatus": "written_v1",
+    "reviewStatus": "editorial_review_pending",
+    "catalogueNumber": 159
+  },
+  {
+    "id": "seo-research",
+    "title": "Keyword Research, Intent and SEO Content Planning",
+    "description": "Plan useful, non-duplicative content from genuine user queries and search needs.",
+    "discipline": "SEO",
+    "level": "Foundation",
+    "related": "knowledge-hub.html",
+    "lessonCount": 8,
+    "preview": false,
+    "courseOrder": 2,
+    "contentStatus": "written_v1",
+    "reviewStatus": "editorial_review_pending",
+    "catalogueNumber": 160
+  },
+  {
+    "id": "seo-on-page",
+    "title": "On-Page SEO and Search-Friendly Writing",
+    "description": "Improve titles, headings, information structure and page usefulness without sacrificing quality.",
+    "discipline": "SEO",
+    "level": "Intermediate",
+    "related": "knowledge-hub.html",
+    "lessonCount": 8,
+    "preview": false,
+    "courseOrder": 3,
+    "contentStatus": "written_v1",
+    "reviewStatus": "editorial_review_pending",
+    "catalogueNumber": 161
+  },
+  {
+    "id": "seo-technical",
+    "title": "Technical SEO, Crawling and Indexing",
+    "description": "Investigate crawl and index issues, canonical URLs, sitemaps and user-facing technical barriers.",
+    "discipline": "SEO",
+    "level": "Intermediate",
+    "related": "knowledge-hub.html",
+    "lessonCount": 8,
+    "preview": false,
+    "courseOrder": 4,
+    "contentStatus": "written_v1",
+    "reviewStatus": "editorial_review_pending",
+    "catalogueNumber": 162
+  },
+  {
+    "id": "seo-measurement",
+    "title": "SEO Analytics, Search Console and Performance Reporting",
+    "description": "Measure search visibility and outcomes while respecting reporting limitations and uncertainty.",
+    "discipline": "SEO",
+    "level": "Intermediate",
+    "related": "knowledge-hub.html",
+    "lessonCount": 8,
+    "preview": false,
+    "courseOrder": 5,
+    "contentStatus": "written_v1",
+    "reviewStatus": "editorial_review_pending",
+    "catalogueNumber": 163
+  },
+  {
+    "id": "seo-governance",
+    "title": "SEO Audits, Governance and Sustainable Search Strategy",
+    "description": "Build a sustainable, user-centred search programme with clear ownership, quality controls and prioritised improvement.",
+    "discipline": "SEO",
+    "level": "Advanced",
+    "related": "knowledge-hub.html",
+    "lessonCount": 8,
+    "preview": false,
+    "courseOrder": 6,
+    "contentStatus": "written_v1",
+    "reviewStatus": "editorial_review_pending",
+    "catalogueNumber": 164
   }
 ]
