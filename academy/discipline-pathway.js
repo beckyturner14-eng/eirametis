@@ -5,7 +5,7 @@ const slug=document.documentElement.dataset.discipline;
 const names={
 "knowledge-management":["Knowledge Management","Understand knowledge, build trusted KM practices and develop responsible knowledge services.","Knowledge management"],
 "key-user-training":["Key User Training","From business process expertise to effective system testing, user enablement, go-live support and continuous improvement.","Key user training"],
-"content-creation":["Content Creation","Design, write, structure, publish and improve content people can find, trust and use.","Content creation"],
+"content-creation":["Technical Content","Design, write, structure, publish and improve technical content people can find, trust and use.","Technical Content"],
 "artificial-intelligence":["Artificial Intelligence",null,"Artificial intelligence"],
 "human-capability":["Human Capability",null,"Human capability"],
 "information-architecture":["Information Architecture",null,"Information architecture"],
