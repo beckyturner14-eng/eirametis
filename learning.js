@@ -56,7 +56,7 @@ const nextLesson=i=>Math.max(0,Array.from({length:totalFor(i)},(_,n)=>n).find(n=
 const freeTotal=()=>courses.filter(c=>c.preview).reduce((n,c)=>n+c.lessons.length,0);
 const displayDiscipline=s=>s.replace(/\b[a-z]/g,ch=>ch.toUpperCase());
 const disciplineColours={
-"Knowledge management":"knowledge","Knowledge governance":"governance","Service management":"service","Change management":"change","Learning and development":"learning","Technical Content":"content","Artificial intelligence":"ai","Human capability":"people","Key user training":"training","Information architecture":"architecture","Knowledge technology":"technology","Knowledge Reports":"reporting","SEO":"seo","Project management":"project","Future-proofing":"future","Development & integration":"development","Support teams":"service"};
+"Knowledge management":"knowledge","Knowledge governance":"governance","Service management":"service","Change management":"change","Learning and development":"learning","Technical Content":"content","Artificial intelligence":"ai","Human capability":"people","Key user training":"training","Information architecture":"architecture","Knowledge technology":"technology","Knowledge Reports":"reporting","Search Engine Optimization":"seo","Project management":"project","Future-proofing":"future","Development & integration":"development","Support teams":"service"};
 const courseColour=c=>disciplineColours[c.discipline]||"other";
 function save(){
  saveMemberPosition();
@@ -163,7 +163,7 @@ function courseThumbnail(c){
  if(topic.includes("information architecture")||topic.includes("technical content"))return "architecture";
  if(topic.includes("human capability")||topic.includes("key user")||topic.includes("learning")||topic.includes("support team"))return "people";
  if(topic.includes("reporting"))return "delivery";
- if(topic==="seo")return "architecture";
+ if(topic.includes("search engine optimization"))return "architecture";
  if(topic.includes("governance")||topic.includes("future-proofing"))return "governance";
  if(topic.includes("project")||topic.includes("development")||topic.includes("technology"))return "delivery";
  return "knowledge";
