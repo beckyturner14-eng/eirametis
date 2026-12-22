@@ -1548,5 +1548,83 @@
     "lessonCount": 8,
     "preview": true,
     "courseOrder": 1
+  },
+  {
+    "id": "service-transition",
+    "title": "Service Transition Management",
+    "description": "Plan and govern service transitions, readiness gates, cutover, hypercare and BAU acceptance.",
+    "discipline": "Service management",
+    "level": "Intermediate",
+    "related": "hub-framework-lifecycle.html",
+    "lessonCount": 10,
+    "preview": false,
+    "courseOrder": 19,
+    "contentStatus": "written_v1",
+    "reviewStatus": "editorial_review_pending"
+  },
+  {
+    "id": "change-readiness",
+    "title": "Change Management and Organisational Readiness",
+    "description": "Assess impacts and readiness, engage stakeholders and sponsors, and sustain adoption.",
+    "discipline": "Change management",
+    "level": "Intermediate",
+    "related": "knowledge-hub.html",
+    "lessonCount": 10,
+    "preview": false,
+    "courseOrder": 19,
+    "contentStatus": "written_v1",
+    "reviewStatus": "editorial_review_pending"
+  },
+  {
+    "id": "knowledge-transfer",
+    "title": "Knowledge Transfer and Training Management",
+    "description": "Develop knowledge-transfer plans, competency matrices, shadowing, reverse shadowing, training validation and handover.",
+    "discipline": "Learning and development",
+    "level": "Intermediate",
+    "related": "knowledge-hub.html",
+    "lessonCount": 10,
+    "preview": false,
+    "courseOrder": 19,
+    "contentStatus": "written_v1",
+    "reviewStatus": "editorial_review_pending"
+  },
+  {
+    "id": "service-performance",
+    "title": "Service Delivery and Performance Management",
+    "description": "Manage SLA, OLA and KPI frameworks, escalations, reporting, service reviews and continual improvement.",
+    "discipline": "Service management",
+    "level": "Intermediate",
+    "related": "knowledge-hub.html",
+    "lessonCount": 10,
+    "preview": false,
+    "courseOrder": 19,
+    "contentStatus": "written_v1",
+    "reviewStatus": "editorial_review_pending"
+  },
+  {
+    "id": "service-governance-suppliers",
+    "title": "Service Governance and Supplier Management",
+    "description": "Apply governance, RACI, contract oversight, supplier performance, operational risk and service continuity.",
+    "discipline": "Service management",
+    "level": "Advanced",
+    "related": "knowledge-hub.html",
+    "lessonCount": 10,
+    "preview": false,
+    "courseOrder": 19,
+    "contentStatus": "written_v1",
+    "reviewStatus": "editorial_review_pending"
+  },
+  {
+    "id": "service-leadership",
+    "title": "Leadership in Service Operations",
+    "description": "Lead operational teams, influence stakeholders, handle escalations and balance BAU with change.",
+    "discipline": "Leadership",
+    "level": "Intermediate",
+    "related": "knowledge-hub.html",
+    "lessonCount": 10,
+    "preview": false,
+    "courseOrder": 19,
+    "contentStatus": "written_v1",
+    "reviewStatus": "editorial_review_pending"
   }
 ]
