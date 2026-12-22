@@ -51,7 +51,7 @@
     "courseOrder": 5,
     "contentStatus": "written_v1",
     "reviewStatus": "editorial_review_pending",
-    "catalogueNumber": 165
+    "catalogueNumber": 171
   },
   {
     "id": "sop",
@@ -65,7 +65,7 @@
     "courseOrder": 8,
     "contentStatus": "written_v1",
     "reviewStatus": "editorial_review_pending",
-    "catalogueNumber": 168
+    "catalogueNumber": 174
   },
   {
     "id": "architecture",
@@ -383,7 +383,7 @@
     "courseOrder": 2,
     "contentStatus": "written_v1",
     "reviewStatus": "editorial_review_pending",
-    "catalogueNumber": 162
+    "catalogueNumber": 168
   },
   {
     "id": "content-audience",
@@ -397,7 +397,7 @@
     "courseOrder": 3,
     "contentStatus": "written_v1",
     "reviewStatus": "editorial_review_pending",
-    "catalogueNumber": 163
+    "catalogueNumber": 169
   },
   {
     "id": "content-micro",
@@ -411,7 +411,7 @@
     "courseOrder": 6,
     "contentStatus": "written_v1",
     "reviewStatus": "editorial_review_pending",
-    "catalogueNumber": 166
+    "catalogueNumber": 172
   },
   {
     "id": "content-plain",
@@ -425,7 +425,7 @@
     "courseOrder": 4,
     "contentStatus": "written_v1",
     "reviewStatus": "editorial_review_pending",
-    "catalogueNumber": 164
+    "catalogueNumber": 170
   },
   {
     "id": "content-technical",
@@ -439,7 +439,7 @@
     "courseOrder": 7,
     "contentStatus": "written_v1",
     "reviewStatus": "editorial_review_pending",
-    "catalogueNumber": 167
+    "catalogueNumber": 173
   },
   {
     "id": "future-foundations",
@@ -831,7 +831,7 @@
     "courseOrder": 9,
     "contentStatus": "written_v1",
     "reviewStatus": "editorial_review_pending",
-    "catalogueNumber": 169
+    "catalogueNumber": 175
   },
   {
     "id": "content-strategy",
@@ -845,7 +845,7 @@
     "courseOrder": 10,
     "contentStatus": "written_v1",
     "reviewStatus": "editorial_review_pending",
-    "catalogueNumber": 170
+    "catalogueNumber": 176
   },
   {
     "id": "content-architecture",
@@ -859,7 +859,7 @@
     "courseOrder": 11,
     "contentStatus": "written_v1",
     "reviewStatus": "editorial_review_pending",
-    "catalogueNumber": 171
+    "catalogueNumber": 177
   },
   {
     "id": "content-structured",
@@ -873,7 +873,7 @@
     "courseOrder": 16,
     "contentStatus": "written_v1",
     "reviewStatus": "editorial_review_pending",
-    "catalogueNumber": 176
+    "catalogueNumber": 182
   },
   {
     "id": "content-ux",
@@ -887,7 +887,7 @@
     "courseOrder": 12,
     "contentStatus": "written_v1",
     "reviewStatus": "editorial_review_pending",
-    "catalogueNumber": 172
+    "catalogueNumber": 178
   },
   {
     "id": "content-accessibility",
@@ -901,7 +901,7 @@
     "courseOrder": 13,
     "contentStatus": "written_v1",
     "reviewStatus": "editorial_review_pending",
-    "catalogueNumber": 173
+    "catalogueNumber": 179
   },
   {
     "id": "content-visual",
@@ -915,7 +915,7 @@
     "courseOrder": 14,
     "contentStatus": "written_v1",
     "reviewStatus": "editorial_review_pending",
-    "catalogueNumber": 174
+    "catalogueNumber": 180
   },
   {
     "id": "content-localization",
@@ -929,7 +929,7 @@
     "courseOrder": 17,
     "contentStatus": "written_v1",
     "reviewStatus": "editorial_review_pending",
-    "catalogueNumber": 177
+    "catalogueNumber": 183
   },
   {
     "id": "content-ai",
@@ -943,7 +943,7 @@
     "courseOrder": 18,
     "contentStatus": "written_v1",
     "reviewStatus": "editorial_review_pending",
-    "catalogueNumber": 178
+    "catalogueNumber": 184
   },
   {
     "id": "content-publishing",
@@ -957,7 +957,7 @@
     "courseOrder": 15,
     "contentStatus": "written_v1",
     "reviewStatus": "editorial_review_pending",
-    "catalogueNumber": 175
+    "catalogueNumber": 181
   },
   {
     "id": "content-metrics",
@@ -971,7 +971,7 @@
     "courseOrder": 19,
     "contentStatus": "written_v1",
     "reviewStatus": "editorial_review_pending",
-    "catalogueNumber": 179
+    "catalogueNumber": 185
   },
   {
     "id": "ai-literacy",
@@ -1653,7 +1653,7 @@
     "lessonCount": 8,
     "preview": true,
     "courseOrder": 1,
-    "catalogueNumber": 161
+    "catalogueNumber": 167
   },
   {
     "id": "service-transition",
@@ -1667,7 +1667,7 @@
     "courseOrder": 5,
     "contentStatus": "written_v1",
     "reviewStatus": "editorial_review_pending",
-    "catalogueNumber": 150
+    "catalogueNumber": 156
   },
   {
     "id": "change-readiness",
@@ -1709,7 +1709,7 @@
     "courseOrder": 4,
     "contentStatus": "written_v1",
     "reviewStatus": "editorial_review_pending",
-    "catalogueNumber": 149
+    "catalogueNumber": 155
   },
   {
     "id": "service-governance-suppliers",
@@ -1723,7 +1723,7 @@
     "courseOrder": 12,
     "contentStatus": "written_v1",
     "reviewStatus": "editorial_review_pending",
-    "catalogueNumber": 157
+    "catalogueNumber": 163
   },
   {
     "id": "change-basics",
@@ -2172,7 +2172,7 @@
     "courseOrder": 1,
     "contentStatus": "written_v1",
     "reviewStatus": "editorial_review_pending",
-    "catalogueNumber": 146
+    "catalogueNumber": 152
   },
   {
     "id": "sm-service-catalog",
@@ -2186,7 +2186,7 @@
     "courseOrder": 2,
     "contentStatus": "written_v1",
     "reviewStatus": "editorial_review_pending",
-    "catalogueNumber": 147
+    "catalogueNumber": 153
   },
   {
     "id": "sm-service-desk",
@@ -2200,7 +2200,7 @@
     "courseOrder": 3,
     "contentStatus": "written_v1",
     "reviewStatus": "editorial_review_pending",
-    "catalogueNumber": 148
+    "catalogueNumber": 154
   },
   {
     "id": "sm-incident",
@@ -2214,7 +2214,7 @@
     "courseOrder": 6,
     "contentStatus": "written_v1",
     "reviewStatus": "editorial_review_pending",
-    "catalogueNumber": 151
+    "catalogueNumber": 157
   },
   {
     "id": "sm-request",
@@ -2228,7 +2228,7 @@
     "courseOrder": 7,
     "contentStatus": "written_v1",
     "reviewStatus": "editorial_review_pending",
-    "catalogueNumber": 152
+    "catalogueNumber": 158
   },
   {
     "id": "sm-problem",
@@ -2242,7 +2242,7 @@
     "courseOrder": 8,
     "contentStatus": "written_v1",
     "reviewStatus": "editorial_review_pending",
-    "catalogueNumber": 153
+    "catalogueNumber": 159
   },
   {
     "id": "sm-service-change",
@@ -2256,7 +2256,7 @@
     "courseOrder": 9,
     "contentStatus": "written_v1",
     "reviewStatus": "editorial_review_pending",
-    "catalogueNumber": 154
+    "catalogueNumber": 160
   },
   {
     "id": "sm-service-design",
@@ -2270,7 +2270,7 @@
     "courseOrder": 10,
     "contentStatus": "written_v1",
     "reviewStatus": "editorial_review_pending",
-    "catalogueNumber": 155
+    "catalogueNumber": 161
   },
   {
     "id": "sm-assets-config",
@@ -2284,7 +2284,7 @@
     "courseOrder": 11,
     "contentStatus": "written_v1",
     "reviewStatus": "editorial_review_pending",
-    "catalogueNumber": 156
+    "catalogueNumber": 162
   },
   {
     "id": "sm-continuity",
@@ -2298,7 +2298,7 @@
     "courseOrder": 13,
     "contentStatus": "written_v1",
     "reviewStatus": "editorial_review_pending",
-    "catalogueNumber": 158
+    "catalogueNumber": 164
   },
   {
     "id": "sm-improvement",
@@ -2312,7 +2312,7 @@
     "courseOrder": 14,
     "contentStatus": "written_v1",
     "reviewStatus": "editorial_review_pending",
-    "catalogueNumber": 159
+    "catalogueNumber": 165
   },
   {
     "id": "sm-automation",
@@ -2326,7 +2326,7 @@
     "courseOrder": 15,
     "contentStatus": "written_v1",
     "reviewStatus": "editorial_review_pending",
-    "catalogueNumber": 160
+    "catalogueNumber": 166
   },
   {
     "id": "report-foundations",
@@ -2491,9 +2491,93 @@
     "related": "knowledge-hub.html",
     "lessonCount": 8,
     "preview": false,
-    "courseOrder": 6,
+    "courseOrder": 9,
     "contentStatus": "written_v1",
     "reviewStatus": "editorial_review_pending",
-    "catalogueNumber": 145
+    "catalogueNumber": 148
+  },
+  {
+    "id": "seo-local",
+    "title": "Local SEO and Business Discoverability",
+    "level": "Intermediate",
+    "description": "Improve local search visibility through accurate business information, useful location pages and ethical reputation practices.",
+    "discipline": "Search Engine Optimization",
+    "related": "knowledge-hub.html",
+    "lessonCount": 6,
+    "preview": false,
+    "courseOrder": 6,
+    "catalogueNumber": 145,
+    "contentStatus": "written_v1",
+    "reviewStatus": "editorial_review_pending"
+  },
+  {
+    "id": "seo-structured",
+    "title": "Structured Data and Search Appearance",
+    "level": "Intermediate",
+    "description": "Implement and validate structured data, JSON-LD and search appearance eligibility.",
+    "discipline": "Search Engine Optimization",
+    "related": "knowledge-hub.html",
+    "lessonCount": 6,
+    "preview": false,
+    "courseOrder": 7,
+    "catalogueNumber": 146,
+    "contentStatus": "written_v1",
+    "reviewStatus": "editorial_review_pending"
+  },
+  {
+    "id": "seo-links",
+    "title": "Link Earning, Digital PR and Authority",
+    "level": "Intermediate",
+    "description": "Develop useful resources, ethical outreach and responsible backlink analysis.",
+    "discipline": "Search Engine Optimization",
+    "related": "knowledge-hub.html",
+    "lessonCount": 6,
+    "preview": false,
+    "courseOrder": 8,
+    "catalogueNumber": 147,
+    "contentStatus": "written_v1",
+    "reviewStatus": "editorial_review_pending"
+  },
+  {
+    "id": "seo-international",
+    "title": "International and Multilingual SEO",
+    "level": "Advanced",
+    "description": "Design multilingual URL structures, localisation and hreflang controls.",
+    "discipline": "Search Engine Optimization",
+    "related": "knowledge-hub.html",
+    "lessonCount": 6,
+    "preview": false,
+    "courseOrder": 10,
+    "catalogueNumber": 149,
+    "contentStatus": "written_v1",
+    "reviewStatus": "editorial_review_pending"
+  },
+  {
+    "id": "seo-migrations",
+    "title": "Website Migrations and SEO Recovery",
+    "level": "Advanced",
+    "description": "Plan migrations, redirect mapping, launch checks and recovery diagnosis.",
+    "discipline": "Search Engine Optimization",
+    "related": "knowledge-hub.html",
+    "lessonCount": 6,
+    "preview": false,
+    "courseOrder": 11,
+    "catalogueNumber": 150,
+    "contentStatus": "written_v1",
+    "reviewStatus": "editorial_review_pending"
+  },
+  {
+    "id": "seo-ai-discovery",
+    "title": "AI Search, Answer Engines and Knowledge Discoverability",
+    "level": "Advanced",
+    "description": "Develop reliable, accessible knowledge for AI-mediated discovery and measure observable outcomes.",
+    "discipline": "Search Engine Optimization",
+    "related": "knowledge-hub.html",
+    "lessonCount": 6,
+    "preview": false,
+    "courseOrder": 12,
+    "catalogueNumber": 151,
+    "contentStatus": "written_v1",
+    "reviewStatus": "editorial_review_pending"
   }
 ]
