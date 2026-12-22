@@ -2279,5 +2279,431 @@
         "prerequisites": "Review the support knowledge lessons on task diagnosis, findability, exception handling and feedback. Bring one improvement idea and a measure that could show whether it helps."
       }
     ]
+  },
+  {
+    "id": "content-writing-fundamentals",
+    "title": "Content Writing Fundamentals: Writing for Systems and Knowledge Bases",
+    "description": "Learn to write clear, searchable, accessible system instructions and knowledge articles, including when to use text, screenshots, diagrams and search metadata.",
+    "discipline": "Content creation",
+    "level": "Foundation",
+    "related": "learning-hub.html",
+    "lessons": [
+      {
+        "title": "Start with the reader and the task",
+        "body": "Useful content starts with the work someone needs to complete, not with a document template or what the writer wants to say. Define the user, the question, the point in the process where they need help and the outcome that confirms success. A novice completing a process for the first time may need context that an experienced adviser can safely skip.\n\nFor this course, you will learn to produce short, dependable knowledge articles and procedures for business applications, internal help centres and support teams. Use fictional or approved anonymised examples whenever you practise.",
+        "objective": "Identify the reader, task, moment of need, intended outcome and authority before drafting guidance.",
+        "sections": [
+          {
+            "heading": "Identify the actual reader",
+            "text": "Write down the person's role and familiarity with the task. Avoid vague audiences such as “all employees”. A manager approving an access request and a service agent helping with a rejected request have different information needs. Ask what the reader already knows, what they must decide and which terms they use when searching."
+          },
+          {
+            "heading": "Define the task and moment of need",
+            "text": "A task statement should use a verb and an observable result: “Submit an access request and confirm that it was recorded.” Describe where the user starts and what might prevent completion. Is the article read during a live call, from a mobile device, during onboarding or while investigating an exception? That context determines length and format."
+          },
+          {
+            "heading": "Check the authoritative source",
+            "text": "Before drafting, locate the current approved process or policy, relevant interface version and accountable owner. Do not invent a system step, approval threshold or workaround. Mark unclear points for verification. A document can be clear and still harmful if the business rule is wrong or outdated."
+          },
+          {
+            "heading": "Turn needs into acceptance criteria",
+            "text": "Define what a representative reader must be able to do after reading: find the article by their words, recognise that it applies, complete the steps, verify the result and know when to stop. If someone must ask the original author for missing context, the content is not yet ready."
+          },
+          {
+            "heading": "Example: an access request",
+            "text": "Poor brief: “Write something about access management.” Better brief: “Help a new employee request standard application access using approved steps, without bypassing manager approval.” The second brief identifies the reader, action, scope and control; it can be tested by asking a new employee to follow it."
+          },
+          {
+            "heading": "Avoid solution-first writing",
+            "text": "Do not begin with “add more screenshots”, “create an FAQ” or “publish a video” before understanding the problem. The issue might be a confusing approval route, inconsistent labels or restricted access rather than missing content. Investigate the task first, then choose the information format."
+          },
+          {
+            "heading": "Review before publishing",
+            "text": "Have the process owner confirm scope and correctness. Ask someone resembling the intended reader to describe what they would do next. Record what they misunderstood or could not find. Revise the brief and article before publishing to the approved channel."
+          }
+        ],
+        "estimatedMinutes": 30,
+        "prerequisites": "No prior technical-writing experience is required.",
+        "workedExample": "Noventra's onboarding team receives repeated questions about first-day application access. The writer watches a new starter attempt the task, confirms the current approval rule with the process owner and writes a brief for a focused request article rather than starting with a collection of screenshots.",
+        "reflectionPrompt": "Think of a business-system article you have used. How would the principles in “Start with the reader and the task” change it?",
+        "keyTakeaways": [
+          "Begin with a reader, task and observable outcome.",
+          "Verify the authoritative process before writing instructions.",
+          "Test with representative users rather than guessing what they need."
+        ],
+        "question": "Which content brief is most useful for a new employee?",
+        "options": [
+          "Produce a long document about all application features.",
+          "Explain how to submit a standard access request, check it was recorded and use the approved exception route.",
+          "Create screenshots before confirming the process."
+        ],
+        "correct": 1,
+        "feedback": "Correct. It defines a specific audience, task, expected outcome and safe handling of exceptions."
+      },
+      {
+        "title": "Plain language and clear structure",
+        "body": "Plain language helps someone find, understand and act on an answer the first time they need it. It is not about removing necessary technical meaning. It is about using words and structure that make the meaning clear for the intended reader.\n\nReaders of system instructions scan headings and steps while managing another task. The first screenful of an article should therefore explain what it helps them do, whether it applies and where to begin.",
+        "objective": "Write clear, concise guidance using familiar words, active voice and scannable information hierarchy.",
+        "sections": [
+          {
+            "heading": "Use familiar words and active sentences",
+            "text": "Prefer “use” to “utilise”, “before” to “prior to” and “ask your manager to approve” to “approval is to be obtained”. Keep the actor visible. Avoid long openings about organisational strategy when a user needs the next action. Use a technical term when it is the system's actual label or a policy term that cannot safely be simplified."
+          },
+          {
+            "heading": "Start with the answer",
+            "text": "A task-oriented article opens with its purpose and prerequisite, then moves promptly into action. For example: “Use this guide to submit a standard access request. You need your manager's approval.” Put background or policy rationale below the steps, or link it when it is not required for completion."
+          },
+          {
+            "heading": "Create a predictable heading hierarchy",
+            "text": "Use one descriptive page title and headings that name the topics beneath them. “Before you begin”, “Submit the request”, “Confirm it succeeded” and “If the request is rejected” work better than “Overview”, “Information” and “Other”. Keep heading levels logical so people using screen readers can navigate the article."
+          },
+          {
+            "heading": "Choose lists for the job",
+            "text": "Use numbered lists when order matters, bullets for independent choices and tables for genuine comparisons. Do not bury six separate actions in one paragraph. Avoid deeply nested lists that require readers to remember which condition they are in. Keep critical warnings next to the step they affect."
+          },
+          {
+            "heading": "Rewrite a vague instruction",
+            "text": "Before: “Following the appropriate validation activities, the requisite information should be submitted to the relevant platform.” After: “Check the employee ID and requested role. Open **Access requests**, enter both fields and select **Submit**.” The revised version names the checks, destination and action."
+          },
+          {
+            "heading": "Be concise without omitting safeguards",
+            "text": "Short is not always simple. A two-line shortcut that omits an identity check is not better than a slightly longer, safe procedure. Retain required conditions, permissions, exceptions and expected results. Cut filler and repeated background instead of removing information that affects a decision."
+          },
+          {
+            "heading": "Test for comprehension",
+            "text": "Ask a representative reader to explain what the page is for and what they would do. Watch where they hesitate or interpret a word differently. Check mobile layout, zoom, reading order and links. Review every shortened sentence against the current approved process so meaning is preserved."
+          }
+        ],
+        "estimatedMinutes": 32,
+        "prerequisites": "Complete Lesson 1 or review its main concepts before continuing.",
+        "workedExample": "A technical writer changes an internal article's title from “User Entitlement Provisioning Protocol” to “Request application access”, then rewrites the introduction and steps without changing the approved access controls.",
+        "reflectionPrompt": "Think of a business-system article you have used. How would the principles in “Plain language and clear structure” change it?",
+        "keyTakeaways": [
+          "Use familiar language while retaining required technical precision.",
+          "Organise content around questions and actions, not vague headings.",
+          "Remove filler rather than removing safeguards."
+        ],
+        "question": "Which sentence best uses plain language?",
+        "options": [
+          "Prior to utilisation, authorisation verification shall be effectuated.",
+          "Before you use the system, check that you have permission.",
+          "Use of the application presupposes the requisite access governance framework."
+        ],
+        "correct": 1,
+        "feedback": "Correct. It names the action clearly while retaining the necessary permission check."
+      },
+      {
+        "title": "Write step-by-step system instructions",
+        "body": "A usable instruction describes what to do and how to recognise the result. A procedure should not require the reader to interpret phrases such as “process accordingly” or “perform the usual checks”. It should use the current names of menus, buttons and fields while keeping the approved business controls visible.\n\nThe reader should be able to complete a typical case and recognise the point at which the article no longer applies.",
+        "objective": "Write an actionable procedure with prerequisites, exact interface terms, conditions, verification and escalation.",
+        "sections": [
+          {
+            "heading": "State prerequisites before step one",
+            "text": "Identify the system, intended role, access level, documents or information needed, applicable version and any approval or safety requirement. If the task should not be carried out without authority, say so plainly. Do not ask the reader to obtain passwords or another person's credentials."
+          },
+          {
+            "heading": "Write one observable action per step",
+            "text": "Start with a verb and the real control label: “Open **Requests**”, “Select **New request**” and “Choose **Standard access**”. Separate actions that can fail independently. If the control is visible only to a particular role, explain that before the step. Avoid referring only to position or colour, such as “click the blue button on the right”."
+          },
+          {
+            "heading": "Use the exact interface language",
+            "text": "Users scan for the labels they see in the system. Keep spelling, punctuation and case consistent with the live interface when necessary. When a system label is confusing, quote the label and explain it: “Select **Submit for review** (this sends the request to your manager; it does not grant access).” Verify labels after releases."
+          },
+          {
+            "heading": "Add decisions where they happen",
+            "text": "Write a simple branch after the relevant action: “If you see **Access denied**, stop and contact the access team. Do not use another person's account.” A decision condition belongs in real text next to the step. Specify who may approve exceptions; an example or screenshot does not grant permission."
+          },
+          {
+            "heading": "Describe a verifiable result",
+            "text": "End with an outcome that a reader can check: “The system displays a request reference and status **Pending approval**.” Explain what to do if it does not. This makes the instruction testable and helps support agents distinguish completion from a partially submitted form."
+          },
+          {
+            "heading": "Keep the article from becoming a screen transcript",
+            "text": "Do not describe every visible button or field if it does not affect the task. Group stable, related fields where that makes the sequence clearer. Link to an approved reference for complex definitions rather than duplicating a policy. Keep screenshots targeted to difficult visual orientation rather than relying on them for all steps."
+          },
+          {
+            "heading": "Walk through normal and exceptional cases",
+            "text": "Ask a new user to complete the routine task, then use an approved synthetic scenario with a rejected or blocked request. Check that the steps, decision points and escalation route work without coaching. Record the observed mistakes and obtain process-owner approval for material changes."
+          }
+        ],
+        "estimatedMinutes": 35,
+        "prerequisites": "Complete Lesson 2 or review its main concepts before continuing.",
+        "workedExample": "A Noventra adviser writes a request guide using **New request**, **Submit for review** and **Pending approval**, then asks a new colleague to complete an approved sample case and report the confirmation reference.",
+        "reflectionPrompt": "Think of a business-system article you have used. How would the principles in “Write step-by-step system instructions” change it?",
+        "keyTakeaways": [
+          "Put prerequisites and permissions before the first step.",
+          "Name real controls and use one observable action at a time.",
+          "State expected results, exceptions and escalation routes."
+        ],
+        "question": "Which instruction most clearly enables verification?",
+        "options": [
+          "Complete the procedure as normal.",
+          "Select Save and confirm the request status changes to Draft.",
+          "Ensure all relevant actions have been appropriately actioned."
+        ],
+        "correct": 1,
+        "feedback": "Correct. The step names an action and the result the user should observe."
+      },
+      {
+        "title": "Plain text versus screenshots",
+        "body": "For business system instructions, use real, selectable text as the primary source. The words of the procedure should be available even when images are blocked, cannot load, cannot be read by a person or are not indexed by the organisation's search service.\n\nA screenshot is valuable when visual layout is itself part of the task. The right question is not “How many screenshots can we add?” but “Which visual would solve a genuine orientation problem that text alone does not solve?”",
+        "objective": "Choose text and visuals based on searchability, accessibility, comprehension, security and maintenance.",
+        "sections": [
+          {
+            "heading": "What real text makes possible",
+            "text": "Ordinary HTML or document text can usually be selected, copied, resized, translated, read aloud, indexed, searched and updated separately from the interface image. It supports precise search snippets and can adapt to narrow mobile screens. If the label or warning appears only inside a screenshot, those benefits may be lost."
+          },
+          {
+            "heading": "What a screenshot is good for",
+            "text": "Show a cropped screenshot when a reader must recognise an unfamiliar layout, identify a control among similar items or compare two distinct visual states. Place it beside a complete written instruction such as “Open **Settings**. Under **Account**, select **Security**.” The screenshot should point to the location, not be the only place the step exists."
+          },
+          {
+            "heading": "Why screenshot-only guides fail",
+            "text": "An image can become obsolete when buttons move, themes change, labels are translated or the application releases a new version. Text inside a picture cannot reliably reflow or be copied. Search platforms vary: some apply OCR to images; others index only the image's filename or metadata. Even where OCR exists, it can misread small text and lose the order of steps."
+          },
+          {
+            "heading": "Use diagrams for relationships, not hidden instructions",
+            "text": "A process diagram may explain branches or system relationships better than paragraphs. Include a text equivalent of the decisions and outcomes. Do not put an approval condition, emergency instruction or security warning solely inside a picture. Alt text should explain the visual's purpose, while long decision flows need a structured written counterpart."
+          },
+          {
+            "heading": "Capture and annotate safely",
+            "text": "Use approved demonstration data, crop irrelevant windows and remove names, email addresses, record numbers, tokens and sensitive customer information. Make callouts specific and legible, with enough context to identify the control. Do not rely on colour alone. Label the relevant system version and check the image at mobile size and high zoom."
+          },
+          {
+            "heading": "Build a screenshot maintenance rule",
+            "text": "Record who owns the image, the interface version, when it was verified and which releases or changes trigger review. When a screen changes, update the written steps and verify all attached images. Remove duplicate screenshots and retire old versions. A useful screenshot must earn the ongoing cost of maintaining it."
+          },
+          {
+            "heading": "Compare two article designs",
+            "text": "Article A uses five full-screen captures with arrows but has almost no text. Article B has numbered textual steps, an expected result, an exception route and one cropped image for a hard-to-find tab. In a search, translation or screen-reader scenario, Article B is normally more reliable; test the actual platform and users to validate the choice."
+          }
+        ],
+        "estimatedMinutes": 38,
+        "prerequisites": "Complete Lesson 3 or review its main concepts before continuing.",
+        "workedExample": "Noventra's old guide is a collage of screenshots that no longer match the system. The content writer replaces it with exact written steps, keeps one cropped annotated image for a hard-to-find menu and records a review trigger for future interface changes.",
+        "reflectionPrompt": "Think of a business-system article you have used. How would the principles in “Plain text versus screenshots” change it?",
+        "keyTakeaways": [
+          "Keep critical instructions, labels, warnings and conditions in real text.",
+          "Use screenshots when they add genuine visual orientation.",
+          "Treat screenshots as versioned content that needs accessibility and privacy review."
+        ],
+        "question": "A business procedure must remain searchable and accessible. Which format is strongest?",
+        "options": [
+          "Full-screen captures containing the only instructions.",
+          "Selectable written steps, with cropped screenshots where the interface needs visual explanation.",
+          "A single image of the entire guide, relying on OCR in every system."
+        ],
+        "correct": 1,
+        "feedback": "Correct. Text-first guidance better supports retrieval, accessibility and maintenance. Screenshots are supplemental, not the sole authoritative instructions."
+      },
+      {
+        "title": "Make content findable in systems and search",
+        "body": "A correct answer is not useful if people cannot locate it. Searchability starts with the words readers use when describing their task, not just with the name of the department or the writer's preferred jargon.\n\nEnterprise search may process text, metadata, source permissions and some extracted files. Each platform has different indexing behaviour, so the content team must test how its own system handles articles, attachments, images and updates.",
+        "objective": "Design titles, content structure and metadata that support enterprise search and realistic user queries.",
+        "sections": [
+          {
+            "heading": "Title the task, not the document",
+            "text": "Prefer “Reset a locked employee account” to “Identity operations—procedure 004”. Keep a stable document identifier as metadata if governance requires it, but let the user-facing title describe the task. Use the same concept in the introduction and headings so readers and search services can recognise relevance."
+          },
+          {
+            "heading": "Write a useful opening answer",
+            "text": "Put a concise description, applicable role and immediate next step near the top. Search-result snippets may draw from the opening text. Avoid boilerplate such as “This document aims to provide an overview of the following important considerations” when a reader needs the route to a real action."
+          },
+          {
+            "heading": "Include synonyms without keyword stuffing",
+            "text": "Record the words used in support cases, task observation and search queries. Someone may search for “account locked”, “cannot sign in” or an approved error phrase. Use meaningful synonyms in metadata or natural wording, but do not insert long blocks of repeated keywords that harm readability."
+          },
+          {
+            "heading": "Understand text and image indexing",
+            "text": "Many search tools index HTML and extractable document text directly, while image-only text may require OCR or another ingestion step that might not exist or work consistently. Keep essential text in the source article, not solely in a screenshot. File names, alt text and captions can help explain images but are not substitutes for complete instructions."
+          },
+          {
+            "heading": "Respect source permissions and authority",
+            "text": "A highly relevant result is not appropriate if it exposes restricted material to an unauthorised user. Check the publication location, access model, owner and approval status before adding an article to an enterprise index. Do not copy a privileged runbook into a public help page just to make it easier to find."
+          },
+          {
+            "heading": "Test representative search tasks",
+            "text": "Ask people who use the system to find approved answers with their own queries. Record zero-result searches, misleading titles, outdated duplicate pages, wrong permissions and failed task completion. Compare whether users reached and applied the correct answer, rather than measuring only click-through rates."
+          },
+          {
+            "heading": "Improve continuously",
+            "text": "Review search feedback and support queries with the content owner. Correct unclear titles, add validated synonyms, retire stale copies and update metadata when the process changes. Re-test indexing after connector, OCR or AI retrieval changes; do not assume that a document being uploaded means its contents can be retrieved accurately."
+          }
+        ],
+        "estimatedMinutes": 34,
+        "prerequisites": "Complete Lesson 4 or review its main concepts before continuing.",
+        "workedExample": "A support team searches for “request rejected” but finds only a technical document code. The writer rewrites the title, adds the phrase users actually search for, checks the current approval and validates the result with a test query from a new adviser.",
+        "reflectionPrompt": "Think of a business-system article you have used. How would the principles in “Make content findable in systems and search” change it?",
+        "keyTakeaways": [
+          "Use task-based titles, descriptive headings and natural synonyms.",
+          "Critical instructions should be stored as searchable source text.",
+          "Test search relevance and access permissions with real user queries."
+        ],
+        "question": "A system guide is stored as screenshots only. What must be checked before promising that it is searchable?",
+        "options": [
+          "Whether the search platform extracts image text reliably and whether real textual instructions can be provided.",
+          "Whether the image resolution is larger than every other file.",
+          "Whether the screenshots have attractive colours."
+        ],
+        "correct": 0,
+        "feedback": "Correct. Image text retrieval depends on the platform and OCR or other extraction; governed source text is more dependable for critical instructions."
+      },
+      {
+        "title": "Accessibility and inclusive content design",
+        "body": "Accessibility is part of content quality. Readers may navigate with a keyboard or screen reader, enlarge text, use a mobile device, need a translation or have limited familiarity with the system. Their task and safety requirements remain the same.\n\nBuild the accessible version as the primary version: real text, meaningful structure, clear links and complete alternatives to information conveyed visually.",
+        "objective": "Produce system guidance that remains usable with assistive technology, zoom, mobile devices and different language needs.",
+        "sections": [
+          {
+            "heading": "Use meaningful structure",
+            "text": "Create a logical heading hierarchy and numbered lists for sequences. Avoid formatting that only looks like a heading without being structured as one. Semantic headings let assistive-technology users navigate directly to the task, prerequisites, action steps and exceptions."
+          },
+          {
+            "heading": "Make links meaningful",
+            "text": "Use link labels such as “Read the approved access-request procedure” instead of “click here”. Readers may encounter a link outside the surrounding paragraph. Make the destination and purpose understandable without requiring visual position or surrounding colour."
+          },
+          {
+            "heading": "Do not encode a decision only in colour or location",
+            "text": "“Select the red button on the right” can fail when layouts, themes or vision differ. Use the actual control label, for example “Select **Cancel request**”, and add visual direction only as supporting context. State error messages and important status changes in text."
+          },
+          {
+            "heading": "Write useful alternative text",
+            "text": "For a simple screenshot, describe the control or area the user needs to identify, not every decorative element. For an informative diagram, provide a structured written explanation of relationships and decisions. A long procedure hidden inside an image cannot be repaired with a vague alt label such as “Screenshot of steps”."
+          },
+          {
+            "heading": "Support zoom and mobile screens",
+            "text": "Keep paragraphs focused and avoid giant tables or full-width images containing tiny text. Recheck the page with enlarged text and narrow viewports. The instructions should remain in a sensible reading order even when columns stack or images move."
+          },
+          {
+            "heading": "Respect different experience and language needs",
+            "text": "Define uncommon acronyms and keep terminology consistent. Avoid idioms that translate poorly. Make prerequisites explicit rather than assuming every reader knows the organisation's informal shorthand. Test with newcomers as well as subject-matter specialists."
+          },
+          {
+            "heading": "Check the actual task",
+            "text": "Review keyboard access, screen-reader announcements, image alternatives and ability to locate the correct step. Combine technical checks with a representative user walkthrough. A page may pass a formatting check but still be ambiguous, inaccessible or incomplete for real work."
+          }
+        ],
+        "estimatedMinutes": 32,
+        "prerequisites": "Complete Lesson 5 or review its main concepts before continuing.",
+        "workedExample": "A writer replaces “press the blue button shown below” with “Select **Submit request**” and provides an accessible text description for the accompanying visual. A mobile and keyboard walkthrough confirms that the guide can be followed without the screenshot.",
+        "reflectionPrompt": "Think of a business-system article you have used. How would the principles in “Accessibility and inclusive content design” change it?",
+        "keyTakeaways": [
+          "Real text and semantic structure support more readers.",
+          "Meaningful control labels are safer than colour or position alone.",
+          "Test task completion across devices and accessibility needs."
+        ],
+        "question": "Which instruction is most accessible?",
+        "options": [
+          "Click the green icon to the right.",
+          "Select Submit request, then confirm a reference number appears.",
+          "Follow the highlighted arrow in the screenshot only."
+        ],
+        "correct": 1,
+        "feedback": "Correct. It identifies a named control and verifiable result without requiring vision, colour recognition or an image."
+      },
+      {
+        "title": "Quality, ownership and maintenance",
+        "body": "Publishing an article is the start of its operational life, not the end of the work. Application menus change, policies evolve and user feedback reveals ambiguities. Without ownership and review, a once-correct article can become a confident source of error.\n\nUse a simple lifecycle that records the source, accountable process owner, content steward, review status, system version and conditions that trigger another review.",
+        "objective": "Apply editorial review, approval, version management and change triggers to keep published guidance trustworthy.",
+        "sections": [
+          {
+            "heading": "Separate writing from approval",
+            "text": "The writer can improve structure and clarity but does not automatically have authority to change a business rule or security control. Have a qualified subject-matter reviewer validate technical facts and the process owner confirm the approved steps. Record unresolved questions instead of guessing."
+          },
+          {
+            "heading": "Check editorial quality",
+            "text": "Review title, audience, prerequisites, terms, steps, decision points, expected results, links, screenshots, accessible alternatives and escalation route. Check that all instructions are still valid for the named interface version and that the article does not conflict with authoritative policy."
+          },
+          {
+            "heading": "Test with users before publishing",
+            "text": "Ask a representative reader to complete the intended task using approved sample data, including an important exception where applicable. Watch which step they misunderstand or cannot find. Revise based on evidence; do not simply ask whether they like the article."
+          },
+          {
+            "heading": "Record ownership and lifecycle metadata",
+            "text": "Keep a named owner, status, version, last verification and relevant source. Set review triggers for system releases, policy changes, incidents, repeated feedback or changes to roles and permissions. A date alone is not evidence that the content is still correct."
+          },
+          {
+            "heading": "Manage screenshots as dependencies",
+            "text": "If the interface changes, identify every article and image that shows the affected control. Update the textual instruction and then the image, caption and alt text. Avoid uncontrolled copies of screenshots in different repositories; they can preserve incorrect steps long after the live interface changes."
+          },
+          {
+            "heading": "Retire and redirect obsolete content",
+            "text": "When an article is superseded, remove outdated versions from normal search and navigation and link to the current source, subject to records-retention requirements. Old published guidance can be more dangerous than missing guidance because users may confidently follow it."
+          },
+          {
+            "heading": "Use feedback as quality evidence",
+            "text": "Review search failures, repeated questions, task errors and reports of outdated labels. Assign a responsible owner and record what changed and how the fix was verified. Volume or page views cannot prove that the article helps readers complete a task correctly."
+          }
+        ],
+        "estimatedMinutes": 33,
+        "prerequisites": "Complete Lesson 6 or review its main concepts before continuing.",
+        "workedExample": "After a release moves **Submit for review** to a different menu, the content owner updates the written instruction, retakes the relevant cropped screenshot and checks the article against a user task before republishing.",
+        "reflectionPrompt": "Think of a business-system article you have used. How would the principles in “Quality, ownership and maintenance” change it?",
+        "keyTakeaways": [
+          "Give every operational article clear ownership and approval.",
+          "Review both text and attached visuals after relevant changes.",
+          "Retire stale copies and verify corrections with representative users."
+        ],
+        "question": "What should trigger a review of a system procedure?",
+        "options": [
+          "Only the yearly calendar reminder.",
+          "A relevant interface release, policy change, error report or evidence that users misunderstand the steps.",
+          "Nothing once a procedure is published."
+        ],
+        "correct": 1,
+        "feedback": "Correct. Event-based review is necessary because content can become inaccurate before a scheduled review date."
+      },
+      {
+        "title": "Build and review a complete knowledge article",
+        "body": "The final lesson brings the methods together in one realistic writing assignment. The objective is a complete, validated draft that a reader could use to perform a defined task without relying on informal explanations from its author.\n\nYour article should be helpful in a live workflow, retrievable by user language, accessible without screenshots, and maintained by an accountable owner. Treat uncertain policy and system details as open validation items rather than inventing them.",
+        "objective": "Combine audience analysis, plain language, text-first system steps, purposeful visuals, search metadata and governance into one publishable draft.",
+        "sections": [
+          {
+            "heading": "Choose a bounded user task",
+            "text": "Select a safe, common workplace action such as requesting standard system access in a test environment, finding an approved service form or checking a request status. State the intended role, goal, scope and expected result. Identify the current approved process and who is authorised to validate it."
+          },
+          {
+            "heading": "Create the article outline",
+            "text": "Write a task-based title, a short answer, “Before you begin”, numbered steps, expected result and an exception route. Add the owner's name or role, applicability and review trigger. Keep background explanation separate from the task steps unless it changes a decision."
+          },
+          {
+            "heading": "Write a text-only draft first",
+            "text": "Use exact interface labels, one action per step and verifiable outcomes. If the interface is not available, mark controls for verification instead of pretending they exist. Test whether a reader can follow the page with all images hidden; if not, fix the writing before adding visuals."
+          },
+          {
+            "heading": "Decide whether a visual is justified",
+            "text": "Identify the one point where spatial orientation would materially help. Add a tightly cropped, anonymised screenshot only if it resolves that issue. Include appropriate alternative text, a caption and version metadata. Do not include an image just to fill space."
+          },
+          {
+            "heading": "Prepare search and governance metadata",
+            "text": "Add natural synonyms from user questions, process or product tags, owner, audience, status and source reference. Check access rights. Confirm the page will be indexed as searchable text in the intended system rather than relying on OCR of the screenshot."
+          },
+          {
+            "heading": "Test ordinary and exceptional scenarios",
+            "text": "Ask a user who did not write the article to locate it by their own query, follow the routine steps, verify completion and explain what they would do if they encountered an exception. Capture misunderstandings and revise the content. Obtain the relevant owner approval before publishing."
+          },
+          {
+            "heading": "Evaluate and maintain",
+            "text": "After publication, monitor failed queries, repeated questions, incorrect outcomes and feedback. Confirm who responds to a policy or interface change and how stale versions are retired. Record a review decision supported by evidence, not merely a tick in a checklist."
+          }
+        ],
+        "estimatedMinutes": 40,
+        "prerequisites": "Complete Lesson 7 or review its main concepts before continuing.",
+        "workedExample": "Noventra's support team develops “Check the status of an access request”. A content writer confirms the process, produces text-first steps and adds a single cropped screenshot to locate the status area. A new colleague finds the page using “access request status” and completes a test case. The process owner approves the revised article and sets the next review trigger.",
+        "reflectionPrompt": "Think of a business-system article you have used. How would the principles in “Build and review a complete knowledge article” change it?",
+        "keyTakeaways": [
+          "A useful article connects audience, actions, search and governance.",
+          "Text-first instructions remain complete without an image.",
+          "Publication requires validation and a plan for ongoing maintenance."
+        ],
+        "question": "Which final article is most ready for publication?",
+        "options": [
+          "A screenshot gallery with no written steps or named owner.",
+          "A task-tested article with current approved textual instructions, an exception route, search metadata, accessibility checks and accountable review.",
+          "A detailed article copied from an old ticket without process-owner verification."
+        ],
+        "correct": 1,
+        "feedback": "Correct. A reliable article must be task-tested, accessible, searchable and validated under the relevant approval and maintenance rules."
+      }
+    ]
   }
 ]
