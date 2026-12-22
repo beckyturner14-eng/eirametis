@@ -432,24 +432,28 @@ function render(){
   if(firstChapter)lessonBody.insertBefore(figure,firstChapter);
   else lessonBody.append(figure);
  }
- // Group the narrative into three readable learning parts instead of stacking many identical text panels.
+ // Compact learning steps: one visible part at a time, keeping all lesson content and assessments.
  const narrativeSections=[...lessonBody.querySelectorAll(".academy-reading-section[data-section]")];
  const groupSize=Math.max(2,Math.ceil(narrativeSections.length/3));
- const groupLabels=["Understand the concept","See how it works","Put knowledge to work"];
+ const groupLabels=["Understand","Explore","Apply"];
  const groupIntros=[
-  "Explore the principles and key distinctions.",
-  "Connect the ideas to decisions and real workplace situations.",
-  "Turn your understanding into something you can apply."
+  "Build a clear foundation in the concepts.",
+  "See the ideas in context and explore the decisions.",
+  "Apply what you have learned to workplace situations."
  ];
- for(let start=0,groupIndex=0;start<narrativeSections.length;start+=groupSize,groupIndex++){
-  const members=narrativeSections.slice(start,start+groupSize);
-  if(!members.length)continue;
+ const groups=[];
+ for(let start=0;start<narrativeSections.length;start+=groupSize){
+  const groupIndex=groups.length,members=narrativeSections.slice(start,start+groupSize);
   const group=document.createElement("section");group.className="academy-learning-part";
   group.id="academy-learning-part-"+groupIndex;
+  group.setAttribute("role","tabpanel");
+  group.setAttribute("aria-labelledby","academy-learning-tab-"+groupIndex);
+  group.setAttribute("tabindex","-1");
+  group.hidden=groupIndex!==0;
   const groupHeader=document.createElement("header");groupHeader.className="academy-learning-part-heading";
-  const groupIndexLabel=el("span","PART "+String(groupIndex+1).padStart(2,"0"));groupIndexLabel.className="academy-learning-part-number";
+  const groupIndexLabel=el("span","0"+(groupIndex+1));groupIndexLabel.className="academy-learning-part-number";
   const groupCopy=document.createElement("div");groupCopy.className="academy-learning-part-copy";
-  groupCopy.append(el("h3",groupLabels[Math.min(groupIndex,2)]),el("p",groupIntros[Math.min(groupIndex,2)]));
+  groupCopy.append(el("h3",["Understand the concept","See how it works","Put knowledge to work"][Math.min(groupIndex,2)]),el("p",groupIntros[Math.min(groupIndex,2)]));
   groupHeader.append(groupIndexLabel,groupCopy);group.append(groupHeader);
   const groupContent=document.createElement("div");groupContent.className="academy-learning-part-content";
   lessonBody.insertBefore(group,members[0]);
@@ -462,18 +466,54 @@ function render(){
    groupContent.append(section);
   }
   group.append(groupContent);
+  groups.push(group);
  }
- // Visual orientation is derived from actual lesson sections, not new teaching claims.
- if(narrativeSections.length>=4){
-  const orientation=document.createElement("nav");orientation.className="academy-learning-map";
-  orientation.setAttribute("aria-label","Jump to a learning part");
-  for(let k=0;k<Math.ceil(narrativeSections.length/groupSize);k++){
-   const a=el("a",groupLabels[Math.min(k,2)]);
-   a.href="#academy-learning-part-"+k;
-   orientation.append(a);
-  }
-  const firstPart=lessonBody.querySelector(".academy-learning-part");
-  if(firstPart)lessonBody.insertBefore(orientation,firstPart);
+ if(groups.length>1){
+  const tabs=document.createElement("div");tabs.className="academy-learning-tabs";tabs.setAttribute("role","tablist");tabs.setAttribute("aria-label","Lesson reading steps");
+  const controls=[];
+  const setPart=(index,focusTab=false)=>{
+   const next=Math.max(0,Math.min(index,groups.length-1));
+   for(let k=0;k<groups.length;k++){
+    const active=k===next;
+    groups[k].hidden=!active;
+    controls[k].setAttribute("aria-selected",String(active));
+    controls[k].tabIndex=active?0:-1;
+    controls[k].classList.toggle("is-active",active);
+   }
+   if(focusTab)controls[next].focus();
+  };
+  groups.forEach((group,i)=>{
+   const tab=document.createElement("button");tab.type="button";
+   tab.textContent="";
+   tab.className="academy-learning-tab";tab.id="academy-learning-tab-"+i;
+   tab.setAttribute("role","tab");tab.setAttribute("aria-controls",group.id);
+   tab.append(el("span","0"+(i+1)),el("strong",groupLabels[Math.min(i,2)]));
+   tab.addEventListener("click",()=>setPart(i));
+   tab.addEventListener("keydown",event=>{
+    let next;
+    if(event.key==="ArrowRight")next=(i+1)%groups.length;
+    else if(event.key==="ArrowLeft")next=(i+groups.length-1)%groups.length;
+    else if(event.key==="Home")next=0;
+    else if(event.key==="End")next=groups.length-1;
+    else return;
+    event.preventDefault();setPart(next,true);
+   });
+   tabs.append(tab);controls.push(tab);
+   const actions=document.createElement("div");actions.className="academy-learning-step-actions";
+   if(i>0){const prev=button("← Previous part",()=>setPart(i-1,true));prev.className="academy-learning-back";actions.append(prev)}
+   const nextLabel=i===groups.length-1?"Continue to reflection and knowledge check":"Next: "+groupLabels[Math.min(i+1,2)]+" →";
+   const next=button(nextLabel,()=>{
+    if(i<groups.length-1){setPart(i+1,true);tabs.scrollIntoView({block:"start",behavior:"auto"})}
+    else{
+     const target=lessonBody.querySelector(".academy-reading-activity:not(.academy-learning-part .academy-reading-activity), .academy-reading-takeaways");
+     if(target){target.setAttribute("tabindex","-1");target.focus({preventScroll:true});target.scrollIntoView({block:"start",behavior:"auto"})}
+     else{const quizArea=$("quiz");quizArea.setAttribute("tabindex","-1");quizArea.focus({preventScroll:true});quizArea.scrollIntoView({block:"start",behavior:"auto"})}
+    }
+   });
+   next.className="academy-learning-forward";actions.append(next);group.append(actions);
+  });
+  const firstPart=groups[0];lessonBody.insertBefore(tabs,firstPart);
+  setPart(0);
  }
  lesson.append(lessonHead,lessonBody);
  const frame=document.createElement("div");frame.className="academy-player-frame";const header=document.createElement("div");header.className="academy-player-heading";header.append(el("small","EIRAMETIS ACADEMY · LESSON "+(li+1)+" / "+total),el("h2",current.title));frame.append(header);
