@@ -1667,7 +1667,7 @@
     "courseOrder": 5,
     "contentStatus": "written_v1",
     "reviewStatus": "editorial_review_pending",
-    "catalogueNumber": 157
+    "catalogueNumber": 163
   },
   {
     "id": "change-readiness",
@@ -1709,7 +1709,7 @@
     "courseOrder": 4,
     "contentStatus": "written_v1",
     "reviewStatus": "editorial_review_pending",
-    "catalogueNumber": 156
+    "catalogueNumber": 162
   },
   {
     "id": "service-governance-suppliers",
@@ -1723,7 +1723,7 @@
     "courseOrder": 12,
     "contentStatus": "written_v1",
     "reviewStatus": "editorial_review_pending",
-    "catalogueNumber": 164
+    "catalogueNumber": 170
   },
   {
     "id": "change-basics",
@@ -2172,7 +2172,7 @@
     "courseOrder": 1,
     "contentStatus": "written_v1",
     "reviewStatus": "editorial_review_pending",
-    "catalogueNumber": 153
+    "catalogueNumber": 159
   },
   {
     "id": "sm-service-catalog",
@@ -2186,7 +2186,7 @@
     "courseOrder": 2,
     "contentStatus": "written_v1",
     "reviewStatus": "editorial_review_pending",
-    "catalogueNumber": 154
+    "catalogueNumber": 160
   },
   {
     "id": "sm-service-desk",
@@ -2200,7 +2200,7 @@
     "courseOrder": 3,
     "contentStatus": "written_v1",
     "reviewStatus": "editorial_review_pending",
-    "catalogueNumber": 155
+    "catalogueNumber": 161
   },
   {
     "id": "sm-incident",
@@ -2214,7 +2214,7 @@
     "courseOrder": 6,
     "contentStatus": "written_v1",
     "reviewStatus": "editorial_review_pending",
-    "catalogueNumber": 158
+    "catalogueNumber": 164
   },
   {
     "id": "sm-request",
@@ -2228,7 +2228,7 @@
     "courseOrder": 7,
     "contentStatus": "written_v1",
     "reviewStatus": "editorial_review_pending",
-    "catalogueNumber": 159
+    "catalogueNumber": 165
   },
   {
     "id": "sm-problem",
@@ -2242,7 +2242,7 @@
     "courseOrder": 8,
     "contentStatus": "written_v1",
     "reviewStatus": "editorial_review_pending",
-    "catalogueNumber": 160
+    "catalogueNumber": 166
   },
   {
     "id": "sm-service-change",
@@ -2256,7 +2256,7 @@
     "courseOrder": 9,
     "contentStatus": "written_v1",
     "reviewStatus": "editorial_review_pending",
-    "catalogueNumber": 161
+    "catalogueNumber": 167
   },
   {
     "id": "sm-service-design",
@@ -2270,7 +2270,7 @@
     "courseOrder": 10,
     "contentStatus": "written_v1",
     "reviewStatus": "editorial_review_pending",
-    "catalogueNumber": 162
+    "catalogueNumber": 168
   },
   {
     "id": "sm-assets-config",
@@ -2284,7 +2284,7 @@
     "courseOrder": 11,
     "contentStatus": "written_v1",
     "reviewStatus": "editorial_review_pending",
-    "catalogueNumber": 163
+    "catalogueNumber": 169
   },
   {
     "id": "sm-continuity",
@@ -2298,7 +2298,7 @@
     "courseOrder": 13,
     "contentStatus": "written_v1",
     "reviewStatus": "editorial_review_pending",
-    "catalogueNumber": 165
+    "catalogueNumber": 171
   },
   {
     "id": "sm-improvement",
@@ -2312,7 +2312,7 @@
     "courseOrder": 14,
     "contentStatus": "written_v1",
     "reviewStatus": "editorial_review_pending",
-    "catalogueNumber": 166
+    "catalogueNumber": 172
   },
   {
     "id": "sm-automation",
@@ -2326,6 +2326,90 @@
     "courseOrder": 15,
     "contentStatus": "written_v1",
     "reviewStatus": "editorial_review_pending",
-    "catalogueNumber": 167
+    "catalogueNumber": 173
+  },
+  {
+    "id": "report-foundations",
+    "title": "Reporting Fundamentals and Business Reporting",
+    "description": "Design business reports around decisions, audiences, reliable evidence and clear communication.",
+    "discipline": "Reporting",
+    "level": "Foundation",
+    "related": "knowledge-hub.html",
+    "lessonCount": 8,
+    "preview": false,
+    "courseOrder": 1,
+    "contentStatus": "written_v1",
+    "reviewStatus": "editorial_review_pending",
+    "catalogueNumber": 153
+  },
+  {
+    "id": "report-data-quality",
+    "title": "Reporting Data Quality and Source Validation",
+    "description": "Build trustworthy reporting through source verification, reconciliation and documented definitions.",
+    "discipline": "Reporting",
+    "level": "Foundation",
+    "related": "knowledge-hub.html",
+    "lessonCount": 8,
+    "preview": false,
+    "courseOrder": 2,
+    "contentStatus": "written_v1",
+    "reviewStatus": "editorial_review_pending",
+    "catalogueNumber": 154
+  },
+  {
+    "id": "report-kpi",
+    "title": "KPI Design, Definitions and Performance Measurement",
+    "description": "Define meaningful indicators, targets, thresholds and balanced performance measures.",
+    "discipline": "Reporting",
+    "level": "Intermediate",
+    "related": "knowledge-hub.html",
+    "lessonCount": 8,
+    "preview": false,
+    "courseOrder": 3,
+    "contentStatus": "written_v1",
+    "reviewStatus": "editorial_review_pending",
+    "catalogueNumber": 155
+  },
+  {
+    "id": "report-dashboard",
+    "title": "Dashboard Design and Data Visualisation",
+    "description": "Create accessible visual reports that clarify trends, comparisons, risks and actions.",
+    "discipline": "Reporting",
+    "level": "Intermediate",
+    "related": "knowledge-hub.html",
+    "lessonCount": 8,
+    "preview": false,
+    "courseOrder": 4,
+    "contentStatus": "written_v1",
+    "reviewStatus": "editorial_review_pending",
+    "catalogueNumber": 156
+  },
+  {
+    "id": "report-operations",
+    "title": "Operational Reporting, SLAs and Service Reviews",
+    "description": "Report demand, backlog, commitments, exceptions and operational decisions.",
+    "discipline": "Reporting",
+    "level": "Intermediate",
+    "related": "knowledge-hub.html",
+    "lessonCount": 8,
+    "preview": false,
+    "courseOrder": 5,
+    "contentStatus": "written_v1",
+    "reviewStatus": "editorial_review_pending",
+    "catalogueNumber": 157
+  },
+  {
+    "id": "report-insight",
+    "title": "Management Reporting, Insight and Decision Support",
+    "description": "Explain trends, compare options and provide evidence-based recommendations.",
+    "discipline": "Reporting",
+    "level": "Advanced",
+    "related": "knowledge-hub.html",
+    "lessonCount": 8,
+    "preview": false,
+    "courseOrder": 6,
+    "contentStatus": "written_v1",
+    "reviewStatus": "editorial_review_pending",
+    "catalogueNumber": 158
   }
 ]
