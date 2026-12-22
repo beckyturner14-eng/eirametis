@@ -1537,5 +1537,16 @@
     "lessonCount": 6,
     "preview": true,
     "courseOrder": 16
+  },
+  {
+    "id": "content-writing-fundamentals",
+    "title": "Content Writing Fundamentals: Writing for Systems and Knowledge Bases",
+    "description": "Learn to write clear, searchable, accessible system instructions and knowledge articles, including when to use text, screenshots, diagrams and search metadata.",
+    "discipline": "Content creation",
+    "level": "Foundation",
+    "related": "learning-hub.html",
+    "lessonCount": 8,
+    "preview": true,
+    "courseOrder": 1
   }
 ]
