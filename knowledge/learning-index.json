@@ -1411,19 +1411,6 @@
     "reviewStatus": "editorial_review_pending"
   },
   {
-    "id": "pm-communication",
-    "title": "Project Leadership and Stakeholder Communication",
-    "description": "Support teams, decisions and clear communication through delivery pressures.",
-    "discipline": "Project management",
-    "level": "Intermediate",
-    "related": "hub-article-human.html",
-    "lessonCount": 10,
-    "preview": false,
-    "courseOrder": 8,
-    "contentStatus": "written_v1",
-    "reviewStatus": "editorial_review_pending"
-  },
-  {
     "id": "pm-close",
     "title": "Project Closure, Handover and Benefits Realisation",
     "description": "Transfer project outcomes into sustainable operations and evaluate benefits over time.",
@@ -1615,19 +1602,6 @@
     "reviewStatus": "editorial_review_pending"
   },
   {
-    "id": "service-leadership",
-    "title": "Leadership in Service Operations",
-    "description": "Lead operational teams, influence stakeholders, handle escalations and balance BAU with change.",
-    "discipline": "Leadership",
-    "level": "Intermediate",
-    "related": "knowledge-hub.html",
-    "lessonCount": 10,
-    "preview": false,
-    "courseOrder": 19,
-    "contentStatus": "written_v1",
-    "reviewStatus": "editorial_review_pending"
-  },
-  {
     "id": "change-basics",
     "title": "Change Management Basics",
     "description": "Understand organisational change, key roles, human responses and simple change plans.",
@@ -1767,19 +1741,6 @@
     "lessonCount": 8,
     "preview": false,
     "courseOrder": 30,
-    "contentStatus": "written_v1",
-    "reviewStatus": "editorial_review_pending"
-  },
-  {
-    "id": "change-enterprise-leadership",
-    "title": "Enterprise Change Leadership and Portfolio Management",
-    "description": "Govern multiple changes, balance BAU capacity and lead sustainable transformation across an organisation.",
-    "discipline": "Change management",
-    "level": "Advanced",
-    "related": "knowledge-hub.html",
-    "lessonCount": 8,
-    "preview": false,
-    "courseOrder": 31,
     "contentStatus": "written_v1",
     "reviewStatus": "editorial_review_pending"
   }
