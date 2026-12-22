@@ -725,3 +725,6 @@
 #classroom .academy-final-result{padding:17px;border-radius:11px;background:#f1eefc;color:#342579;font-weight:750;line-height:1.55}
 #classroom .academy-final-result[hidden]{display:none}
 @media(max-width:600px){#classroom #quiz .academy-quiz-question,#classroom .academy-final-question{padding:13px}#classroom .academy-final-heading{padding:19px 16px}#classroom .academy-final-form{padding:0 16px 21px}}
+
+/* Reporting discipline colour */
+#course-list .academy-catalogue-card[data-course-group="reporting"]{--course-accent:#237b99;--course-tint:#e9f6fc;--course-ink:#195a78;--course-border:#c4e3ef}
