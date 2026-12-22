@@ -55,6 +55,9 @@ function matchesCourse(c,{query,discipline,level}){
 const nextLesson=i=>Math.max(0,Array.from({length:totalFor(i)},(_,n)=>n).find(n=>!isPassed(i,n))??0);
 const freeTotal=()=>courses.filter(c=>c.preview).reduce((n,c)=>n+c.lessons.length,0);
 const displayDiscipline=s=>s.replace(/\b[a-z]/g,ch=>ch.toUpperCase());
+const disciplineColours={
+"Knowledge management":"knowledge","Knowledge governance":"governance","Service management":"service","Change management":"change","Learning and development":"learning","Content creation":"content","Artificial intelligence":"ai","Human capability":"people","Key user training":"training","Information architecture":"architecture","Knowledge technology":"technology","Project management":"project","Future-proofing":"future","Development & integration":"development","Support teams":"service"};
+const courseColour=c=>disciplineColours[c.discipline]||"other";
 function save(){
  saveMemberPosition();
  try{localStorage.setItem(localKey,JSON.stringify({passed,ci:courses[ci]?.preview?ci:0,li:courses[ci]?.preview?li:0}))}
@@ -68,12 +71,12 @@ function memberGate(){
  if(authUser){
   $("academy-member-gate").classList.toggle("is-approved",memberStatus==="approved");
   form.hidden=true;toggle.hidden=true;signout.hidden=false;
-  title.textContent=memberStatus==="approved"?"Member access active":memberStatus==="pending"?"Awaiting administrator approval":"Academy membership status";
-  msg.textContent=(authUser.email||"Signed-in learner")+" · "+(memberStatus==="approved"?"Select your member courses or free lessons directly from the classroom below.":memberStatus==="pending"?"Your account is awaiting manual approval. Free courses remain available.":memberStatus==="suspended"?"Your member access is suspended.":"Member course access is not available.");
+  title.textContent=memberStatus==="approved"?"Academy account · Access active":memberStatus==="pending"?"Awaiting administrator approval":"Academy membership status";
+  msg.textContent=(authUser.email||"Signed-in learner")+" · "+(memberStatus==="approved"?"Member courses unlocked. Continue learning or browse the catalogue.":memberStatus==="pending"?"Your account is awaiting manual approval. Free courses remain available.":memberStatus==="suspended"?"Your member access is suspended.":"Member course access is not available.");
  }else{
   $("academy-member-gate").classList.remove("is-approved");
   title.textContent="Sign in to unlock your approved courses";
-  msg.textContent="Four practical Knowledge Management courses are free. Approved members can study released courses here without leaving the catalogue.";
+  msg.textContent="Five introductory courses are free. Sign in to access your approved member courses.";
   toggle.hidden=false;toggle.textContent="Member sign in";signout.hidden=true;
  }
 }
@@ -186,9 +189,13 @@ function catalogue(){
   link.addEventListener("click",e=>{if(e.button===0&&!e.metaKey&&!e.ctrlKey&&!e.shiftKey&&!e.altKey){e.preventDefault();open(i,0)}});
   heading.append(link);
   card.classList.add("academy-catalogue-card");
+   card.dataset.courseGroup=courseColour(c);
   card.append(courseThumbnailNode(c));
   const content=el("div");content.className="academy-card-content";
-  content.append(el("small","Course "+String(c.courseOrder||i+1).padStart(2,"0")+" · "+displayDiscipline(c.discipline)+" · "+c.level),heading,el("p",c.description));
+  const metadata=el("div");metadata.className="academy-card-meta";
+   metadata.append(el("small","Course "+String(c.courseOrder||i+1).padStart(2,"0")+" · "+c.level));
+   const tag=el("span",displayDiscipline(c.discipline));tag.className="academy-discipline-tag";metadata.append(tag);
+   content.append(metadata,heading,el("p",c.description));
   card.append(content);
   const available=!c.preview&&c.contentStatus==="written_v1";
   card.append(el("p",c.preview?count(i)+"/"+c.lessons.length+" lessons passed":c.lessonCount+" lessons · "+(available?(memberStatus==="approved"?"Available to study":"Approved members"):"Member syllabus · Lessons in development")));
