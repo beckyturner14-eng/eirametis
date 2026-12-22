@@ -603,3 +603,49 @@
 #course-list .academy-discipline-tag::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--course-accent);flex:none}
 #course-list .academy-catalogue-card:focus-within{outline:2px solid var(--course-accent);outline-offset:2px}
 @media(max-width:600px){.academy-account-zone{padding:12px 16px 0}.academy-account-zone .academy-member-gate{padding:15px}.academy-account-zone .academy-member-gate.is-approved{padding:12px 14px}.academy-account-zone .academy-member-gate.is-approved .academy-member-gate-actions{width:auto}#course-list .academy-card-meta{align-items:flex-start}}
+
+
+/* Academy learning chapters · purposeful editorial hierarchy (no repeated wall of cards) */
+#classroom #lesson .academy-reading-body{max-width:none;padding:26px clamp(18px,3vw,42px) 46px;display:flow-root}
+#classroom #lesson .academy-reading-body>.academy-reading-objective:first-child{max-width:850px;margin:0 0 24px}
+#classroom #lesson .academy-reading-body>.academy-reading-intro{max-width:850px;padding:0 0 18px;border:0}
+#classroom #lesson .academy-reading-intro>p{font-family:ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;font-size:clamp(1.02rem,1.3vw,1.15rem);line-height:1.75;color:#44415e}
+#classroom #lesson .academy-learning-map{max-width:850px;display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 30px;padding:0;border:0}
+#classroom #lesson .academy-learning-map a{display:inline-flex;align-items:center;padding:9px 13px;border:1px solid #ddd7ef;border-radius:999px;background:#fff;color:#554599;font:650 .78rem/1.35 ui-sans-serif,system-ui,sans-serif;text-decoration:none}
+#classroom #lesson .academy-learning-map a:hover{background:#f4f0ff;border-color:#b8aee6}
+#classroom #lesson .academy-learning-map a:focus-visible{outline:3px solid #49C9E8;outline-offset:3px}
+#classroom #lesson .academy-learning-part{max-width:900px;margin:0 0 31px;border:1px solid #e5e3ef;border-radius:18px;background:#fff;overflow:hidden;box-shadow:0 4px 18px rgba(27,25,67,.045);scroll-margin-top:24px}
+#classroom #lesson .academy-learning-part-heading{display:flex;gap:15px;align-items:center;padding:19px clamp(18px,3vw,30px);border-bottom:1px solid #e9e6f4;background:linear-gradient(100deg,#f6f3ff 0%,#fbfcff 100%)}
+#classroom #lesson .academy-learning-part-number{flex:none;display:grid;place-items:center;min-width:57px;min-height:44px;border-radius:12px;background:#e8e2fa;color:#58469a;font:800 .78rem ui-sans-serif,system-ui,sans-serif;letter-spacing:.06em}
+#classroom #lesson .academy-learning-part-copy h3{margin:0 0 3px!important;font:750 clamp(1.04rem,1.45vw,1.23rem)/1.3 ui-sans-serif,system-ui,sans-serif!important;color:#25203d}
+#classroom #lesson .academy-learning-part-copy p{margin:0!important;font:.81rem/1.5 ui-sans-serif,system-ui,sans-serif;color:#66657a}
+#classroom #lesson .academy-learning-part-content{padding:3px clamp(18px,3vw,32px) 10px}
+#classroom #lesson .academy-learning-part .academy-reading-section[data-section]{box-sizing:border-box;max-width:none;margin:0;padding:24px 0 26px;border:0;border-bottom:1px solid #e9e9f1;border-radius:0;background:transparent;box-shadow:none}
+#classroom #lesson .academy-learning-part .academy-reading-section[data-section]:last-child{border-bottom:0}
+#classroom #lesson .academy-learning-part .academy-reading-section[data-section] h3{font:700 clamp(1.07rem,1.55vw,1.33rem)/1.35 ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;color:#242239;margin:0 0 12px}
+#classroom #lesson .academy-learning-part .academy-reading-section[data-section] h3::before{display:none!important}
+#classroom #lesson .academy-learning-part .academy-reading-section[data-section] p{font-family:ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;font-size:clamp(.94rem,1.15vw,1.035rem);line-height:1.83;color:#3f4358;max-width:74ch}
+#classroom #lesson .academy-learning-part .academy-reading-section[data-feature]{position:relative;margin:19px 0;padding:22px 23px 20px;border:1px solid #dfe6ee;border-left:4px solid #5b9ab2;border-radius:11px;background:#f6fafc}
+#classroom #lesson .academy-learning-part .academy-learning-method{background:#f7f6ff!important;border-color:#ded6f7!important;border-left-color:#7865e8!important}
+#classroom #lesson .academy-learning-part .academy-learning-caution{background:#fffaf0!important;border-color:#eedfb9!important;border-left-color:#bb8a35!important}
+#classroom #lesson .academy-learning-part .academy-reading-section[data-feature]::before{content:attr(data-feature);display:block;margin:0 0 8px;font:800 .67rem/1.2 ui-sans-serif,system-ui,sans-serif;letter-spacing:.11em;color:#3a7187}
+#classroom #lesson .academy-learning-part .academy-learning-method::before{color:#6550b8!important}
+#classroom #lesson .academy-learning-part .academy-learning-caution::before{color:#8f681e!important}
+#classroom #lesson .academy-learning-part .academy-reading-section[data-feature]:last-child{margin-bottom:13px}
+#classroom #lesson .academy-learning-part .academy-section-steps{font-family:ui-sans-serif,system-ui,sans-serif;list-style:decimal;padding-left:1.5rem}
+#classroom #lesson .academy-learning-part .academy-section-steps li{padding-left:6px;margin:11px 0;line-height:1.65}
+#classroom #lesson .academy-reading-body>.academy-reading-activity{max-width:900px;padding:24px 27px;background:#f1f8fa;border:1px solid #d3e8ec;border-left:5px solid #218896;border-radius:14px;margin:0 0 25px}
+#classroom #lesson .academy-reading-body>.academy-reading-takeaways{max-width:900px;margin:20px 0 0;border-radius:14px;border:1px solid #e5e2ef;background:#f9f8fd;padding:24px 28px}
+#classroom #lesson .academy-textbook-figure{max-width:850px}
+#classroom #academy-video:empty{display:none}
+@media(max-width:650px){
+ #classroom #lesson .academy-reading-body{padding:18px 16px 30px}
+ #classroom #lesson .academy-learning-part{margin-bottom:22px;border-radius:13px}
+ #classroom #lesson .academy-learning-part-heading{padding:15px;gap:10px}
+ #classroom #lesson .academy-learning-part-number{min-width:45px;min-height:39px;font-size:.7rem}
+ #classroom #lesson .academy-learning-part-content{padding:2px 15px 7px}
+ #classroom #lesson .academy-learning-part .academy-reading-section[data-section]{padding:19px 0 21px}
+ #classroom #lesson .academy-learning-part .academy-reading-section[data-feature]{margin:12px 0;padding:17px}
+ #classroom #lesson .academy-reading-body>.academy-reading-activity,#classroom #lesson .academy-reading-body>.academy-reading-takeaways{padding:18px}
+}
+@media(prefers-reduced-motion:reduce){#classroom #lesson .academy-learning-map a{scroll-behavior:auto}}
