@@ -56,7 +56,7 @@ const nextLesson=i=>Math.max(0,Array.from({length:totalFor(i)},(_,n)=>n).find(n=
 const freeTotal=()=>courses.filter(c=>c.preview).reduce((n,c)=>n+c.lessons.length,0);
 const displayDiscipline=s=>s.replace(/\b[a-z]/g,ch=>ch.toUpperCase());
 const disciplineColours={
-"Knowledge management":"knowledge","Knowledge governance":"governance","Service management":"service","Change management":"change","Learning and development":"learning","Content creation":"content","Artificial intelligence":"ai","Human capability":"people","Key user training":"training","Information architecture":"architecture","Knowledge technology":"technology","Knowledge Reports":"reporting","SEO":"seo","Project management":"project","Future-proofing":"future","Development & integration":"development","Support teams":"service"};
+"Knowledge management":"knowledge","Knowledge governance":"governance","Service management":"service","Change management":"change","Learning and development":"learning","Technical Content":"content","Artificial intelligence":"ai","Human capability":"people","Key user training":"training","Information architecture":"architecture","Knowledge technology":"technology","Knowledge Reports":"reporting","SEO":"seo","Project management":"project","Future-proofing":"future","Development & integration":"development","Support teams":"service"};
 const courseColour=c=>disciplineColours[c.discipline]||"other";
 function save(){
  saveMemberPosition();
@@ -160,7 +160,7 @@ function picker(){
 function courseThumbnail(c){
  const topic=(c.discipline||"").toLowerCase();
  if(topic.includes("artificial intelligence")||topic.includes("ai "))return "ai";
- if(topic.includes("information architecture")||topic.includes("content creation"))return "architecture";
+ if(topic.includes("information architecture")||topic.includes("technical content"))return "architecture";
  if(topic.includes("human capability")||topic.includes("key user")||topic.includes("learning")||topic.includes("support team"))return "people";
  if(topic.includes("reporting"))return "delivery";
  if(topic==="seo")return "architecture";
@@ -203,7 +203,7 @@ function catalogue(){
   const title=c.preview?(count(i)?"Continue course":"Start learning"):!available?"View course status":memberStatus==="approved"?(count(i)?"Continue course":"Start learning"):memberStatus==="pending"?"Awaiting approval":"Sign in to study";
   card.append(button(title,()=>open(i,available&&memberStatus==="approved"?nextLesson(i):0)));
   if(c.discipline==="Key user training"){const a=el("a","View lesson curriculum ↗");a.className="academy-course-pathway-link";a.href="academy/key-user-training-pathway.html#"+encodeURIComponent(c.id);card.append(a)}
-  if(c.discipline==="Content creation"){const a=el("a","View lesson curriculum ↗");a.className="academy-course-pathway-link";a.href="academy/content-creation-pathway.html#"+encodeURIComponent(c.id);card.append(a)}
+  if(c.discipline==="Technical Content"){const a=el("a","View lesson curriculum ↗");a.className="academy-course-pathway-link";a.href="academy/content-creation-pathway.html#"+encodeURIComponent(c.id);card.append(a)}
   if(c.discipline==="Knowledge management"){const a=el("a","View lesson curriculum ↗");a.className="academy-course-pathway-link";a.href="academy/knowledge-management-pathway.html#"+encodeURIComponent(c.id);card.append(a)}
   const other={"Artificial intelligence":"artificial-intelligence","Human capability":"human-capability","Information architecture":"information-architecture","Governance":"governance","Knowledge technology":"knowledge-technology","Development & integration":"development-integration","Project management":"project-management","Future-proofing":"future-proofing"};
   if(other[c.discipline]){const a=el("a","View lesson curriculum ↗");a.className="academy-course-pathway-link";a.href="academy/"+other[c.discipline]+"-pathway.html#"+encodeURIComponent(c.id);card.append(a)}
@@ -329,7 +329,7 @@ function render(){
  if(!total){
   lesson.append(el("h2",c.title),el("p",c.contentStatus==="written_v1"?"This course is temporarily unavailable. Please refresh to try again.":"The course syllabus is available, but its full member lessons have not been released yet."));
   const a=el("a","View course syllabus ↗");
-  const slugs={"Knowledge management":"knowledge-management","Key user training":"key-user-training","Content creation":"content-creation","Artificial intelligence":"artificial-intelligence","Human capability":"human-capability","Information architecture":"information-architecture","Governance":"governance","Knowledge technology":"knowledge-technology","Development & integration":"development-integration","Project management":"project-management","Future-proofing":"future-proofing"};
+  const slugs={"Knowledge management":"knowledge-management","Key user training":"key-user-training","Technical Content":"content-creation","Artificial intelligence":"artificial-intelligence","Human capability":"human-capability","Information architecture":"information-architecture","Governance":"governance","Knowledge technology":"knowledge-technology","Development & integration":"development-integration","Project management":"project-management","Future-proofing":"future-proofing"};
   a.href="academy/"+(slugs[c.discipline]||"knowledge-management")+"-pathway.html#"+encodeURIComponent(c.id);lesson.append(a);return;
  }
  const current=c.lessons[li],parts=[el("p","CHAPTER "+String(li+1).padStart(2,"0")+" / "+total+" · "+c.title),el("h2",current.title)];
