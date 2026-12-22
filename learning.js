@@ -455,7 +455,7 @@ function render(){
   lessonBody.insertBefore(group,members[0]);
   for(const section of members){
    const heading=section.querySelector("h3");
-   const label=(heading?.textContent||"").replace(/^\\d+[.)]\\s*/,"").toLowerCase();
+   const label=(heading?.textContent||"").replace(/^\d+[.)]\s*/,"").toLowerCase();
    if(/worked example|example|scenario|case study|illustrative/.test(label)){section.classList.add("academy-learning-example");section.dataset.feature="EXAMPLE"}
    else if(/practice|exercise|workbook|application|step.by.step|practical method|build|construct/.test(label)){section.classList.add("academy-learning-method");section.dataset.feature="TRY THIS"}
    else if(/mistakes|pitfalls|risk|safeguard|limitations/.test(label)){section.classList.add("academy-learning-caution");section.dataset.feature="WATCH FOR"}
