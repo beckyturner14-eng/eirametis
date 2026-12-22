@@ -134,28 +134,26 @@ function renderStats(){
  $("percent").textContent=(freeTotal()?Math.round(freeLessons/freeTotal()*100):0)+"%";
 }
 function picker(){
- const select=$("academy-course-select"),current=courses[ci],memberReady=courses.filter(c=>!c.preview&&c.contentStatus==="written_v1").sort((a,b)=>a.discipline.localeCompare(b.discipline)||a.courseOrder-b.courseOrder);
- const free=courses.filter(c=>c.preview).sort((a,b)=>a.courseOrder-b.courseOrder);
+ const select=$("academy-course-select"),current=courses[ci];
+ const available=courses.filter(c=>c.preview||(memberStatus==="approved"&&c.contentStatus==="written_v1"));
+ available.sort((a,b)=>a.catalogueNumber-b.catalogueNumber);
  select.replaceChildren();
- function group(label,items){
-  if(!items.length)return;
-  const node=document.createElement("optgroup");node.label=label;
-  for(const c of items){
-   const o=el("option",String(c.courseOrder||"").padStart(2,"0")+" · "+c.title);
-   o.value=c.id;node.append(o)
+ let currentGroup=null,groupNode=null;
+ for(const c of available){
+  if(c.discipline!==currentGroup){
+   currentGroup=c.discipline;groupNode=document.createElement("optgroup");
+   groupNode.label=displayDiscipline(c.discipline);select.append(groupNode);
   }
-  select.append(node)
+  const access=c.preview?" · Free":"";
+  const option=el("option",String(c.catalogueNumber).padStart(3,"0")+" · "+c.title+access);
+  option.value=c.id;groupNode.append(option);
  }
- if(memberStatus==="approved")group("MEMBER COURSES · READY TO STUDY",memberReady);
- // Keep free courses together in the course selector.
- group("FREE COURSES",free);
- // A catalogue course without published lessons may still be selected from its catalogue card.
  if(current&&!current.preview&&current.contentStatus!=="written_v1"){
   const pending=document.createElement("optgroup");pending.label="COURSE IN DEVELOPMENT";
   const option=el("option",current.title+" · Syllabus only");option.value=current.id;
-  pending.append(option);select.prepend(pending)
+  pending.append(option);select.prepend(pending);
  }
- select.value=current?.id||free[0]?.id||"";
+ select.value=current?.id||available[0]?.id||"";
 }
 // Six accessible, consistent illustrated placeholders for the entire course catalogue.
 // A future course-specific thumbnail URL may override the illustration without changing the card.
@@ -193,7 +191,7 @@ function catalogue(){
   card.append(courseThumbnailNode(c));
   const content=el("div");content.className="academy-card-content";
   const metadata=el("div");metadata.className="academy-card-meta";
-   metadata.append(el("small","Course "+String(c.courseOrder||i+1).padStart(2,"0")+" · "+c.level));
+   metadata.append(el("small","Course "+String(c.catalogueNumber).padStart(3,"0")+" · "+c.level));
    const tag=el("span",displayDiscipline(c.discipline));tag.className="academy-discipline-tag";metadata.append(tag);
    content.append(metadata,heading,el("p",c.description));
   card.append(content);
@@ -207,9 +205,9 @@ function catalogue(){
   if(c.discipline==="Knowledge management"){const a=el("a","View lesson curriculum ↗");a.className="academy-course-pathway-link";a.href="academy/knowledge-management-pathway.html#"+encodeURIComponent(c.id);card.append(a)}
   const other={"Artificial intelligence":"artificial-intelligence","Human capability":"human-capability","Information architecture":"information-architecture","Governance":"governance","Knowledge technology":"knowledge-technology","Development & integration":"development-integration","Project management":"project-management","Future-proofing":"future-proofing"};
   if(other[c.discipline]){const a=el("a","View lesson curriculum ↗");a.className="academy-course-pathway-link";a.href="academy/"+other[c.discipline]+"-pathway.html#"+encodeURIComponent(c.id);card.append(a)}
-  items.push({card,discipline:c.discipline,order:c.courseOrder||999,title:c.title});
+  items.push({card,discipline:c.discipline,order:c.catalogueNumber||999,title:c.title});
  });
- items.sort((a,b)=>d?a.order-b.order||a.title.localeCompare(b.title):a.discipline.localeCompare(b.discipline)||a.order-b.order||a.title.localeCompare(b.title));
+ items.sort((a,b)=>a.order-b.order||a.title.localeCompare(b.title));
  $("course-list").replaceChildren(...items.map(x=>x.card));
  if(!items.length)$("course-list").append(el("p","No courses match your search. Try another keyword or clear the discipline and level filters."));
  $("catalogue-count").textContent=items.length+" of "+courses.length+" courses";
