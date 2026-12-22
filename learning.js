@@ -432,15 +432,57 @@ function render(){
   if(firstChapter)lessonBody.insertBefore(figure,firstChapter);
   else lessonBody.append(figure);
  }
+ // Group the narrative into three readable learning parts instead of stacking many identical text panels.
+ const narrativeSections=[...lessonBody.querySelectorAll(".academy-reading-section[data-section]")];
+ const groupSize=Math.max(2,Math.ceil(narrativeSections.length/3));
+ const groupLabels=["Understand the concept","See how it works","Put knowledge to work"];
+ const groupIntros=[
+  "Explore the principles and key distinctions.",
+  "Connect the ideas to decisions and real workplace situations.",
+  "Turn your understanding into something you can apply."
+ ];
+ for(let start=0,groupIndex=0;start<narrativeSections.length;start+=groupSize,groupIndex++){
+  const members=narrativeSections.slice(start,start+groupSize);
+  if(!members.length)continue;
+  const group=document.createElement("section");group.className="academy-learning-part";
+  group.id="academy-learning-part-"+groupIndex;
+  const groupHeader=document.createElement("header");groupHeader.className="academy-learning-part-heading";
+  const groupIndexLabel=el("span","PART "+String(groupIndex+1).padStart(2,"0"));groupIndexLabel.className="academy-learning-part-number";
+  const groupCopy=document.createElement("div");groupCopy.className="academy-learning-part-copy";
+  groupCopy.append(el("h3",groupLabels[Math.min(groupIndex,2)]),el("p",groupIntros[Math.min(groupIndex,2)]));
+  groupHeader.append(groupIndexLabel,groupCopy);group.append(groupHeader);
+  const groupContent=document.createElement("div");groupContent.className="academy-learning-part-content";
+  lessonBody.insertBefore(group,members[0]);
+  for(const section of members){
+   const heading=section.querySelector("h3");
+   const label=(heading?.textContent||"").replace(/^\\d+[.)]\\s*/,"").toLowerCase();
+   if(/worked example|example|scenario|case study|illustrative/.test(label)){section.classList.add("academy-learning-example");section.dataset.feature="EXAMPLE"}
+   else if(/practice|exercise|workbook|application|step.by.step|practical method|build|construct/.test(label)){section.classList.add("academy-learning-method");section.dataset.feature="TRY THIS"}
+   else if(/mistakes|pitfalls|risk|safeguard|limitations/.test(label)){section.classList.add("academy-learning-caution");section.dataset.feature="WATCH FOR"}
+   groupContent.append(section);
+  }
+  group.append(groupContent);
+ }
+ // Visual orientation is derived from actual lesson sections, not new teaching claims.
+ if(narrativeSections.length>=4){
+  const orientation=document.createElement("nav");orientation.className="academy-learning-map";
+  orientation.setAttribute("aria-label","Jump to a learning part");
+  for(let k=0;k<Math.ceil(narrativeSections.length/groupSize);k++){
+   const a=el("a",groupLabels[Math.min(k,2)]);
+   a.href="#academy-learning-part-"+k;
+   orientation.append(a);
+  }
+  const firstPart=lessonBody.querySelector(".academy-learning-part");
+  if(firstPart)lessonBody.insertBefore(orientation,firstPart);
+ }
  lesson.append(lessonHead,lessonBody);
  const frame=document.createElement("div");frame.className="academy-player-frame";const header=document.createElement("div");header.className="academy-player-heading";header.append(el("small","EIRAMETIS ACADEMY · LESSON "+(li+1)+" / "+total),el("h2",current.title));frame.append(header);
  let embedded=false;
  if(current.videoUrl){try{const u=new URL(current.videoUrl,location.href);if((u.protocol==="https:"||u.origin===location.origin)&&/\.(mp4|webm)$/i.test(u.pathname)){const v=document.createElement("video");v.src=u.href;v.controls=true;v.preload="metadata";v.playsInline=true;v.setAttribute("aria-label",current.title+" video");if(current.captionsUrl){const t=document.createElement("track");t.kind="captions";t.srclang="en";t.label="English";t.src=current.captionsUrl;v.append(t)}frame.append(v);embedded=true}}catch{}}
- if(!embedded){const empty=document.createElement("div");empty.className="academy-player-empty";const icon=el("span","▶");icon.className="academy-play-icon";icon.setAttribute("aria-hidden","true");empty.append(icon,el("strong","Video lesson in production"),el("p","You can study the complete written lesson and knowledge check below."));frame.append(empty)}
- video.append(frame);
- const below=document.createElement("div");below.className="academy-player-meta";below.append(el("span",embedded?"Video lesson · Press play":"Written lesson available · Video not yet published"));
+ if(embedded)video.append(frame);
+ const below=document.createElement("div");below.className="academy-player-meta";if(embedded)below.append(el("span","Video lesson · Press play"));
  if(li===0&&c.preview){const preview={"km":"https://invideo.io/@becky-212522/eirametis-academy-free-course-videos/notebook/seq-6.1","km-practice":"https://invideo.io/@becky-212522/eirametis-academy-free-course-videos/notebook/seq-5.1"}[c.id];if(preview){const a=el("a","View course motion draft ↗");a.href=preview;a.target="_blank";a.rel="noopener noreferrer";a.title="Silent video storyboard, may require sign-in";below.append(a)}}
- video.append(below);
+ if(below.childNodes.length)video.append(below);
  // Video curriculum topic lists are intentionally hidden from individual lessons.
  if(c.preview){
   const mat=document.createElement("section");mat.className="academy-materials";mat.append(el("h3","Practice and study resources"));
