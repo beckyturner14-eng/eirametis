@@ -731,3 +731,31 @@
 
 /* SEO discipline colour — distinct from Knowledge Reports */
 #course-list .academy-catalogue-card[data-course-group="seo"]{--course-accent:#337453;--course-tint:#ecf8f0;--course-ink:#205b3b;--course-border:#cbe7d4}
+
+
+/* Course thumbnails inherit discipline colour; the existing illustrations retain their form. */
+#course-list .academy-catalogue-card .academy-card-visual{
+  isolation:isolate;
+  background:linear-gradient(125deg,
+    color-mix(in srgb,var(--course-accent) 46%,#101322),
+    color-mix(in srgb,var(--course-accent) 82%,#101322));
+}
+#course-list .academy-catalogue-card .academy-card-image{
+  filter:grayscale(1) contrast(1.06);
+  mix-blend-mode:luminosity;
+  opacity:.88;
+}
+#course-list .academy-catalogue-card .academy-card-visual::before{
+  content:"";
+  position:absolute;
+  z-index:1;
+  inset:0;
+  background:linear-gradient(160deg,transparent 30%,color-mix(in srgb,var(--course-accent) 27%,transparent) 100%);
+  pointer-events:none;
+}
+#course-list .academy-catalogue-card .academy-card-visual::after{
+  z-index:2;
+  height:5px;
+  background:var(--course-accent);
+}
+#course-list .academy-catalogue-card .academy-card-access-badge{z-index:3}
