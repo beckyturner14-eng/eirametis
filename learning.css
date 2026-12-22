@@ -569,3 +569,37 @@
  padding-left:5px;
  margin:7px 0;
 }
+
+/* Academy account area and discipline coding · Dec 2026 */
+.academy-account-zone{padding:18px clamp(20px,4vw,56px) 2px;background:#f8f9ff}
+.academy-account-zone .academy-member-gate{max-width:1300px;margin:0 auto 10px;box-shadow:none;border:1px solid #e4e6f0;border-radius:12px;padding:17px 22px;background:#fff}
+.academy-account-zone .academy-member-gate.is-approved{margin:0 auto 10px;border:1px solid #dfe6ef;border-left:4px solid #49C9E8;padding:12px 18px;background:#fafdff}
+.academy-account-zone .academy-member-gate .academy-member-gate-heading{gap:12px 22px}
+.academy-account-zone .academy-member-gate h3{font-size:clamp(16px,1.7vw,20px);margin:0 0 3px}
+.academy-account-zone .academy-member-gate.is-approved h3{font-size:15px;line-height:1.35}
+.academy-account-zone .academy-member-gate.is-approved .academy-member-gate-heading p{font-size:12px;color:#516078}
+.academy-account-zone .academy-member-gate.is-approved .academy-member-gate-actions button{min-height:36px}
+.academy-account-zone .academy-member-gate.is-approved .academy-member-gate-heading>div:first-child{flex-basis:240px}
+.academy-account-zone .academy-member-gate #academy-inline-status:not([hidden]){margin:10px 0 0}
+#course-list .academy-catalogue-card{--course-accent:#6253ab;--course-tint:#f0edff;--course-ink:#44319a;--course-border:#dcd3fa;border-color:#e3e3ed;border-top:0;box-shadow:0 4px 16px #1013220b}
+#course-list .academy-catalogue-card[data-course-group="knowledge"]{--course-accent:#6652b9;--course-tint:#f2effe;--course-ink:#5140a3;--course-border:#ded6fa}
+#course-list .academy-catalogue-card[data-course-group="governance"]{--course-accent:#8542ac;--course-tint:#f9edfc;--course-ink:#70338c;--course-border:#ebcfef}
+#course-list .academy-catalogue-card[data-course-group="service"]{--course-accent:#087e86;--course-tint:#e7f6f7;--course-ink:#075f66;--course-border:#bae6e8}
+#course-list .academy-catalogue-card[data-course-group="change"]{--course-accent:#b16724;--course-tint:#fff4e7;--course-ink:#905015;--course-border:#f4d7b4}
+#course-list .academy-catalogue-card[data-course-group="learning"]{--course-accent:#2367b5;--course-tint:#ebf3ff;--course-ink:#20558e;--course-border:#c9dcf9}
+#course-list .academy-catalogue-card[data-course-group="content"]{--course-accent:#b04380;--course-tint:#ffedf5;--course-ink:#8e3467;--course-border:#f4c8db}
+#course-list .academy-catalogue-card[data-course-group="ai"]{--course-accent:#494aa4;--course-tint:#eeefff;--course-ink:#383b84;--course-border:#d1d2f3}
+#course-list .academy-catalogue-card[data-course-group="people"]{--course-accent:#a84737;--course-tint:#fff0eb;--course-ink:#893929;--course-border:#eecbbd}
+#course-list .academy-catalogue-card[data-course-group="training"]{--course-accent:#267b50;--course-tint:#e9f8ee;--course-ink:#19613a;--course-border:#c2e9cf}
+#course-list .academy-catalogue-card[data-course-group="architecture"]{--course-accent:#306b9c;--course-tint:#eaf4fb;--course-ink:#27557c;--course-border:#c6dfef}
+#course-list .academy-catalogue-card[data-course-group="technology"]{--course-accent:#427483;--course-tint:#eaf5f7;--course-ink:#315e6b;--course-border:#cbe1e6}
+#course-list .academy-catalogue-card[data-course-group="project"]{--course-accent:#83602d;--course-tint:#faf3e6;--course-ink:#6b4c23;--course-border:#e9dbbd}
+#course-list .academy-catalogue-card[data-course-group="future"]{--course-accent:#76603e;--course-tint:#f8f3e8;--course-ink:#625031;--course-border:#e6dac4}
+#course-list .academy-catalogue-card[data-course-group="development"]{--course-accent:#4b658d;--course-tint:#edf1fa;--course-ink:#3b5176;--course-border:#d3ddec}
+#course-list .academy-card-visual::after{content:"";position:absolute;inset:auto 0 0;height:5px;background:var(--course-accent);pointer-events:none}
+#course-list .academy-card-meta{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:7px;margin:0 0 2px}
+#course-list .academy-card-meta small{color:#62677b;font-size:.73rem;font-weight:650;letter-spacing:.01em}
+#course-list .academy-discipline-tag{display:inline-flex;align-items:center;gap:6px;max-width:100%;padding:5px 9px;border:1px solid var(--course-border);border-radius:8px;background:var(--course-tint);color:var(--course-ink);font-size:.70rem;font-weight:750;line-height:1.25}
+#course-list .academy-discipline-tag::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--course-accent);flex:none}
+#course-list .academy-catalogue-card:focus-within{outline:2px solid var(--course-accent);outline-offset:2px}
+@media(max-width:600px){.academy-account-zone{padding:12px 16px 0}.academy-account-zone .academy-member-gate{padding:15px}.academy-account-zone .academy-member-gate.is-approved{padding:12px 14px}.academy-account-zone .academy-member-gate.is-approved .academy-member-gate-actions{width:auto}#course-list .academy-card-meta{align-items:flex-start}}
