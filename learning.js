@@ -320,6 +320,7 @@ function render(){
  $("reset-learning").hidden=!c.preview;
  const video=$("academy-video"),lesson=$("lesson"),quiz=$("quiz"),feedback=$("feedback");
  video.replaceChildren();lesson.replaceChildren();quiz.replaceChildren();feedback.textContent="";
+ $("academy-course-final")?.remove();
  $("previous").disabled=li===0||total===0;$("next").disabled=total===0||li===total-1;
  $("course-completion").textContent=total&&completed===total?"All written lessons studied — this is not a verified qualification.":"";
  $("related").href=c.related||"knowledge-hub.html";
@@ -534,47 +535,136 @@ function render(){
   lesson.append(mat)
  }
  if(current.transcript){const d=document.createElement("details");d.append(el("summary","Video transcript"),el("p",current.transcript));lesson.append(d)}
+
  const quizQuestions=Array.isArray(current.quizQuestions)?current.quizQuestions:(current.question&&Array.isArray(current.options)?[{question:current.question,options:current.options,correct:current.correct,feedback:current.feedback}]:[]);
  if(quizQuestions.length){
-  quiz.append(el("h3","Knowledge check"),el("p",quizQuestions.length>1?"Answer all "+quizQuestions.length+" questions correctly to complete this lesson.":"Choose the best answer."));
-  let correctCount=0,saving=false;
-  for(let qi=0;qi<quizQuestions.length;qi++){
-   const q=quizQuestions[qi],block=document.createElement("section");block.className="academy-quiz-question";
-   block.append(el("p",(qi+1)+". "+q.question));
-   const state=el("p","");state.className="academy-quiz-feedback";block.append(state);
+  const heading=el("h3","Lesson knowledge check"),summary=el("p",quizQuestions.length+" questions · Answer every question correctly to complete this lesson.");
+  summary.className="academy-assessment-description";
+  quiz.append(heading,summary);
+  const assessment=document.createElement("form");assessment.className="academy-assessment-form";
+  const blocks=[];
+  quizQuestions.forEach((q,qi)=>{
+   const block=document.createElement("fieldset");block.className="academy-quiz-question";
+   const legend=el("legend",String(qi+1).padStart(2,"0")+" / "+quizQuestions.length+" · "+q.question);block.append(legend);
    const options=document.createElement("div");options.className="academy-quiz-options";
-   const optionButtons=[];
-   for(let oi=0;oi<q.options.length;oi++){
-    const b=button(q.options[oi],()=>{
-     if(b.dataset.answered==="true"||saving)return;
-     if(oi!==q.correct){state.textContent="Not quite. Revisit the relevant section and try again.";state.classList.add("is-retry");return}
-     b.dataset.answered="true";correctCount++;state.textContent=q.feedback||"Correct.";state.classList.remove("is-retry");state.classList.add("is-correct");
-     for(const other of optionButtons)other.disabled=true;
-     if(correctCount===quizQuestions.length)completeLesson();
-    });
-    optionButtons.push(b);options.append(b);
+   q.options.forEach((answer,oi)=>{
+    const label=document.createElement("label");label.className="academy-quiz-choice";
+    const radio=document.createElement("input");radio.type="radio";radio.name="academy-lesson-q-"+qi;radio.value=String(oi);radio.required=true;
+    label.append(radio,el("span",answer));options.append(label);
+   });
+   const explanation=el("p","");explanation.className="academy-quiz-feedback";explanation.hidden=true;
+   block.append(options,explanation);assessment.append(block);blocks.push({block,explanation,q});
+  });
+  const result=el("p","");result.className="academy-assessment-result";result.setAttribute("role","status");result.hidden=true;
+  const actions=document.createElement("div");actions.className="academy-assessment-actions";
+  const submit=el("button",isPassed(ci,li)?"Review my answers":"Check my answers");submit.type="submit";actions.append(submit);
+  assessment.append(actions,result);quiz.append(assessment);
+  let saving=false;
+  assessment.addEventListener("submit",async event=>{
+   event.preventDefault();if(saving)return;
+   const answers=blocks.map(({block},qi)=>block.querySelector('input[name="academy-lesson-q-'+qi+'"]:checked'));
+   if(answers.some(value=>!value)){result.hidden=false;result.textContent="Choose an answer for each question before submitting.";return}
+   let correctCount=0;
+   blocks.forEach(({block,explanation,q},qi)=>{
+    const selected=Number(answers[qi].value),good=selected===q.correct;
+    if(good)correctCount++;
+    block.classList.toggle("is-correct",good);
+    block.classList.toggle("is-incorrect",!good);
+    explanation.hidden=false;explanation.textContent=(good?"Correct. ":"Review this answer. ")+(q.feedback||"Review the lesson and try again.");
+   });
+   result.hidden=false;result.textContent=correctCount+" of "+quizQuestions.length+" correct"+(correctCount===quizQuestions.length?". Lesson check passed.":". Review the explanations and try again.");
+   if(correctCount!==quizQuestions.length){submit.textContent="Try again";return}
+   if(isPassed(ci,li)){submit.textContent="Check again";return}
+   saving=true;submit.disabled=true;
+   if(c.preview){
+    passed[c.id+"-"+li]=true;save();render();feedback.textContent="Lesson knowledge check passed.";return;
    }
-   block.append(options);quiz.append(block);
-  }
-  async function completeLesson(){
-   if(saving)return;saving=true;
-   if(c.preview){passed[c.id+"-"+li]=true;save();render();feedback.textContent="All questions correct. "+(current.feedback||"Lesson completed.");return}
-   if(!client||!authUser||memberStatus!=="approved"){feedback.textContent="All questions correct, but your member session needs to be verified before saving progress.";saving=false;return}
-   const chosen=c.lessons.indexOf(current),userId=authUser.id;if(chosen<0){saving=false;return}
-   const result=await client.from("academy_learner_progress").insert({user_id:userId,course_id:c.id,lesson_index:chosen});
-   if(result.error&&result.error.code!=="23505"){feedback.textContent="All questions correct, but your progress could not be saved. Please try again.";saving=false;return}
+   if(!client||!authUser||memberStatus!=="approved"){result.textContent="Correct answers, but your member session could not be verified. Sign in again to save progress.";saving=false;submit.disabled=false;return}
+   const chosen=c.lessons.indexOf(current),userId=authUser.id;
+   if(chosen<0){saving=false;submit.disabled=false;return}
+   const saved=await client.from("academy_learner_progress").insert({user_id:userId,course_id:c.id,lesson_index:chosen});
+   if(saved.error&&saved.error.code!=="23505"){result.textContent="Answers are correct, but progress could not be saved. Check your connection and resubmit.";saving=false;submit.disabled=false;return}
    if(authUser?.id!==userId||memberStatus!=="approved")return;
-   memberPassed.add(memberKey(c.id,chosen));render();if(courses[ci]!==c||c.lessons[li]!==current)return;feedback.textContent="All questions correct. Your account progress has been saved. "+(current.feedback||"");
+   memberPassed.add(memberKey(c.id,chosen));render();
+   if(courses[ci]===c&&c.lessons[li]===current)feedback.textContent="Lesson knowledge check passed. Progress saved.";
+  });
+ }else if(!c.preview){
+  quiz.append(button(isPassed(ci,li)?"Studied ✓":"Mark lesson as studied",async()=>{
+   const chosen=c.lessons.indexOf(current),userId=authUser?.id;
+   if(!userId||memberStatus!=="approved"||chosen<0||memberPassed.has(memberKey(c.id,chosen)))return;
+   const result=await client.from("academy_learner_progress").insert({user_id:userId,course_id:c.id,lesson_index:chosen});
+   if(result.error&&result.error.code!=="23505"){feedback.textContent="Could not save your progress.";return}
+   if(authUser?.id!==userId||memberStatus!=="approved")return;
+   memberPassed.add(memberKey(c.id,chosen));render();
+  }));
+ }
+ feedback.textContent=isPassed(ci,li)?"Lesson completed.":"";
+ // A final assessment is a distinct, scored practice test, never a certified qualification.
+ if(li===total-1&&current.courseAssessment){
+  const spec=current.courseAssessment;
+  const panel=document.createElement("section");panel.className="academy-final-assessment";panel.id="academy-course-final";
+  const header=document.createElement("header");header.className="academy-final-heading";
+  header.append(el("small","END OF COURSE · KNOWLEDGE ASSESSMENT"),el("h3",spec.title||"Final course assessment"));
+  header.append(el("p",spec.description||"Apply your learning to the course as a whole."));panel.append(header);
+  const readyForTest=completed===total;
+  if(!readyForTest){
+   const remaining=total-completed;
+   const notice=el("p","Complete "+remaining+" remaining lesson"+(remaining===1?"":"s")+" to unlock this assessment.");notice.className="academy-final-locked";panel.append(notice);
+  }else if(Array.isArray(spec.questions)&&spec.questions.length){
+   const passAt=Math.ceil(spec.questions.length*(Number(spec.passPercent)||80)/100);
+   const meta=el("p",spec.questions.length+" questions · "+passAt+" correct to pass · Retakes allowed · Practice assessment, not an accredited qualification.");
+   meta.className="academy-final-meta";panel.append(meta);
+   const accountKey=authUser?.id||"guest";
+   const resultKey="eirametis-final-result:"+accountKey+":"+c.id+":"+(spec.assessmentVersion||"v1");
+   try{
+    const previous=JSON.parse(localStorage.getItem(resultKey)||"null");
+    if(previous&&Number.isInteger(previous.correct)){
+     const prior=el("p","Last result in this browser: "+previous.correct+"/"+spec.questions.length+" · "+(previous.passed?"Passed":"Not yet passed")+".");
+     prior.className="academy-final-previous";panel.append(prior);
+    }
+   }catch{}
+   const form=document.createElement("form");form.className="academy-final-form";
+   const entries=[];
+   spec.questions.forEach((q,qi)=>{
+    const field=document.createElement("fieldset");field.className="academy-final-question";
+    field.append(el("legend",String(qi+1).padStart(2,"0")+" · "+q.question));
+    const choices=document.createElement("div");choices.className="academy-final-choices";
+    q.options.forEach((answer,oi)=>{
+     const label=document.createElement("label");label.className="academy-final-choice";
+     const input=document.createElement("input");input.type="radio";input.name="academy-final-q-"+qi;input.value=String(oi);input.required=true;
+     label.append(input,el("span",answer));choices.append(label);
+    });
+    const detail=el("p","");detail.className="academy-final-explanation";detail.hidden=true;
+    field.append(choices,detail);form.append(field);entries.push({field,detail,q});
+   });
+   const actions=document.createElement("div");actions.className="academy-final-actions";
+   const submit=el("button","Submit final assessment");submit.type="submit";actions.append(submit);
+   const retry=button("Start a new attempt",()=>{form.reset();entries.forEach(({field,detail})=>{field.classList.remove("is-correct","is-incorrect");detail.hidden=true;detail.textContent=""});outcome.hidden=true;submit.textContent="Submit final assessment";form.querySelector("input")?.focus()});
+   retry.className="academy-final-retry";retry.hidden=true;actions.append(retry);form.append(actions);
+   const outcome=el("p","");outcome.className="academy-final-result";outcome.setAttribute("role","status");outcome.hidden=true;form.append(outcome);
+   form.addEventListener("submit",event=>{
+    event.preventDefault();
+    const selections=entries.map(({field},i)=>field.querySelector('input[name="academy-final-q-'+i+'"]:checked'));
+    if(selections.some(x=>!x)){outcome.hidden=false;outcome.textContent="Please answer all the questions before submitting.";return}
+    const score=entries.reduce((sum,{field,detail,q},i)=>{
+     const correct=Number(selections[i].value)===q.correct;
+     field.classList.toggle("is-correct",correct);field.classList.toggle("is-incorrect",!correct);
+     detail.hidden=false;detail.textContent=(correct?"Correct. ":"Review: ")+(q.feedback||"Review this topic before your next attempt.");
+     return sum+(correct?1:0);
+    },0);
+    const passedTest=score>=passAt;
+    outcome.hidden=false;outcome.textContent="Your score: "+score+"/"+entries.length+" ("+Math.round(score/entries.length*100)+"%). "+(passedTest?"Passed the course practice assessment.":"Not yet passed. Review the explanations and try again.");
+    submit.textContent="Resubmit answers";retry.hidden=false;
+    try{localStorage.setItem(resultKey,JSON.stringify({correct:score,passed:passedTest,date:new Date().toISOString()}))}catch{}
+   });
+   panel.append(form);
+   const note=el("p","Assessment scores are stored only in this browser and are not an independently verified qualification or certificate.");
+   note.className="academy-final-note";panel.append(note);
   }
- }else if(!c.preview){quiz.append(button(isPassed(ci,li)?"Studied ✓":"Mark lesson as studied",async()=>{
-  const chosen=c.lessons.indexOf(current),userId=authUser?.id;
-  if(!userId||memberStatus!=="approved"||chosen<0||memberPassed.has(memberKey(c.id,chosen)))return;
-  const result=await client.from("academy_learner_progress").insert({user_id:userId,course_id:c.id,lesson_index:chosen});
-  if(result.error&&result.error.code!=="23505"){feedback.textContent="Could not save your progress.";return}
-  if(authUser?.id!==userId||memberStatus!=="approved")return;
-  memberPassed.add(memberKey(c.id,chosen));render()
- }))} feedback.textContent=isPassed(ci,li)?"Lesson studied.":"";
+  quiz.after(panel);
+ }
 }
+
 function resume(){let c=courses.findIndex(x=>x.preview&&x.lessons.some((_,i)=>passed[x.id+"-"+i]!==true));if(c<0)c=courses.findIndex(x=>x.preview);const l=courses[c].lessons.findIndex((_,i)=>passed[courses[c].id+"-"+i]!==true);open(c,Math.max(0,l))}
 for(const d of [...new Set(courses.map(c=>c.discipline))].sort()){const o=el("option",displayDiscipline(d));o.value=d;$("discipline").append(o)}
 $("academy-member-toggle").addEventListener("click",showSignIn);
