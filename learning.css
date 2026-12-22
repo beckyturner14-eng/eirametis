@@ -649,3 +649,32 @@
  #classroom #lesson .academy-reading-body>.academy-reading-activity,#classroom #lesson .academy-reading-body>.academy-reading-takeaways{padding:18px}
 }
 @media(prefers-reduced-motion:reduce){#classroom #lesson .academy-learning-map a{scroll-behavior:auto}}
+
+
+/* Eirametis Academy · compact step-by-step lesson reader */
+#classroom #lesson .academy-learning-tabs{box-sizing:border-box;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px;width:min(100%,900px);padding:5px;margin:6px 0 15px;border:1px solid #e3e1ef;border-radius:15px;background:#f3f2f9;scroll-margin-top:25px}
+#classroom #lesson .academy-learning-tab{box-sizing:border-box;display:flex;align-items:center;justify-content:center;gap:8px;min-width:0;min-height:45px;padding:10px 8px;border:1px solid transparent;border-radius:11px;background:transparent;color:#626078;cursor:pointer;font:650 .83rem/1.3 ui-sans-serif,system-ui,sans-serif;transition:background .15s ease,box-shadow .15s ease,color .15s ease}
+#classroom #lesson .academy-learning-tab>span{display:grid;place-items:center;flex:none;width:24px;height:24px;border:1px solid #d5d0e6;border-radius:50%;font-size:.68rem;color:#66607d}
+#classroom #lesson .academy-learning-tab>strong{font-weight:700;overflow-wrap:anywhere}
+#classroom #lesson .academy-learning-tab:hover{background:#e8e4f3;color:#31274c}
+#classroom #lesson .academy-learning-tab[aria-selected="true"]{border-color:#e1dbf2;background:#fff;color:#48328f;box-shadow:0 2px 8px rgba(34,28,77,.09)}
+#classroom #lesson .academy-learning-tab[aria-selected="true"]>span{border-color:#7865e8;background:#7865e8;color:#fff}
+#classroom #lesson .academy-learning-tab:focus-visible{outline:3px solid #49C9E8;outline-offset:2px}
+#classroom #lesson .academy-learning-part{margin:0 0 22px;box-shadow:0 7px 25px rgba(34,28,77,.055);scroll-margin-top:18px}
+#classroom #lesson .academy-learning-part[hidden]{display:none!important}
+#classroom #lesson .academy-learning-part-heading{padding:18px clamp(18px,3vw,30px);background:linear-gradient(108deg,#f9f7ff,#fbfdff)}
+#classroom #lesson .academy-learning-part-number{min-width:41px;min-height:41px;border-radius:12px}
+#classroom #lesson .academy-learning-step-actions{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:13px clamp(16px,3vw,30px) 18px;border-top:1px solid #ece9f4;background:#fcfbff}
+#classroom #lesson .academy-learning-step-actions button{width:auto;min-height:42px;padding:10px 14px;border:1px solid #d7d0eb;border-radius:9px;font:700 .82rem/1.4 ui-sans-serif,system-ui,sans-serif;cursor:pointer}
+#classroom #lesson .academy-learning-step-actions .academy-learning-back{background:#fff;color:#5140b0}
+#classroom #lesson .academy-learning-step-actions .academy-learning-forward{margin-left:auto;background:#5140b0;color:#fff;border-color:#5140b0}
+#classroom #lesson .academy-learning-step-actions button:focus-visible{outline:3px solid #49C9E8;outline-offset:2px}
+#classroom #lesson .academy-reading-body>.academy-reading-activity{scroll-margin-top:24px}
+@media(max-width:600px){
+ #classroom #lesson .academy-learning-tabs{gap:3px;padding:4px;border-radius:12px}
+ #classroom #lesson .academy-learning-tab{gap:4px;min-height:43px;padding:8px 4px;font-size:.73rem}
+ #classroom #lesson .academy-learning-tab>span{width:20px;height:20px;font-size:.6rem}
+ #classroom #lesson .academy-learning-step-actions{padding:11px 13px 15px;flex-wrap:wrap}
+ #classroom #lesson .academy-learning-step-actions button{font-size:.76rem}
+}
+@media(prefers-reduced-motion:reduce){#classroom #lesson .academy-learning-tab{transition:none}}
