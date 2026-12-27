@@ -310,6 +310,38 @@ async function open(i,l=0){
  ci=i;li=Math.min(Math.max(0,l),Math.max(0,c.lessons.length-1));
  $("classroom").hidden=false;save();render();$("classroom").scrollIntoView({block:"start"});
 }
+function renderCourseResources(c){
+ const panel=$("academy-course-resources");
+ if(!panel)return;
+ panel.replaceChildren();
+ const guideUrls={
+  "km":"academy/guides/knowledge-management-foundations.html",
+  "km-practice":"academy/guides/what-is-knowledge-management.html",
+  "knowledge-basics":"academy/guides/what-is-knowledge.html"
+ };
+ const links=[];
+ // These shared resource pages currently contain content for the named courses only.
+ if(["knowledge-basics","km-practice","km","support-knowledge"].includes(c.id)){
+  links.push(["Workbook and exercises","academy/km-practice-workbooks.html?course="+encodeURIComponent(c.id)]);
+ }
+ if(["knowledge-basics","km-practice","km"].includes(c.id)){
+  links.push(["Course practice assessment","academy/km-practice-assessments.html?course="+encodeURIComponent(c.id)]);
+ }
+ if(guideUrls[c.id])links.push(["Printable course study guide",guideUrls[c.id]]);
+ if(c.id==="support-knowledge")links.push(["Knowledge Hub practice articles","knowledge-hub.html"]);
+ if(!links.length){panel.hidden=true;return}
+ const heading=el("h3","Course resources");heading.id="academy-course-resources-title";
+ panel.setAttribute("aria-labelledby",heading.id);
+ const description=el("p","Resources for the complete course, not separate lesson pages.");
+ const list=document.createElement("ul");list.className="academy-course-resources-list";
+ for(const [label,href] of links){
+  const item=document.createElement("li"),a=el("a",label+" ↗");
+  a.href=href;a.className="academy-course-resource-link";
+  if(href.startsWith("academy/guides/")){a.target="_blank";a.rel="noopener noreferrer"}
+  item.append(a);list.append(item);
+ }
+ panel.append(heading,description,list);panel.hidden=false;
+}
 function render(){
  const c=courses[ci];if(!c)return;
  renderStats();catalogue();picker();
@@ -317,6 +349,7 @@ function render(){
  $("course-progress-percent").textContent=pct+"%";
  $("course-progress-bar").max=total||1;$("course-progress-bar").value=completed;
  $("course-progress-count").textContent=completed+" of "+total+" lessons completed";
+ renderCourseResources(c);
  const nav=$("lesson-nav");
  nav.replaceChildren(...c.lessons.map((x,i)=>{const b=button((isPassed(ci,i)?"✓ ":"")+(i+1)+". "+x.title,()=>{li=i;save();render()});b.setAttribute("aria-pressed",String(li===i));return b}));
  $("reset-learning").hidden=!c.preview;
@@ -527,15 +560,7 @@ function render(){
  if(li===0&&c.preview){const preview={"km":"https://invideo.io/@becky-212522/eirametis-academy-free-course-videos/notebook/seq-6.1","km-practice":"https://invideo.io/@becky-212522/eirametis-academy-free-course-videos/notebook/seq-5.1"}[c.id];if(preview){const a=el("a","View course motion draft ↗");a.href=preview;a.target="_blank";a.rel="noopener noreferrer";a.title="Silent video storyboard, may require sign-in";below.append(a)}}
  if(below.childNodes.length)video.append(below);
  // Video curriculum topic lists are intentionally hidden from individual lessons.
- if(c.preview){
-  const mat=document.createElement("section");mat.className="academy-materials";mat.append(el("h3","Practice and study resources"));
-  for(const [text,href] of [["Open workbook and exercise sheet ↗","academy/km-practice-workbooks.html?course="+encodeURIComponent(c.id)],["Take course practice assessment ↗","academy/km-practice-assessments.html?course="+encodeURIComponent(c.id)],["Study guide · Print or save as PDF ↗",({"km":"academy/guides/knowledge-management-foundations.html","km-practice":"academy/guides/what-is-knowledge-management.html","knowledge-basics":"academy/guides/what-is-knowledge.html"})[c.id]]]){const a=el("a",text);a.className="academy-resource";a.href=href;if(text.startsWith("Study guide")){a.target="_blank";a.rel="noopener noreferrer"}mat.append(a)}
-  if(c.id==="support-knowledge"){
-   const demo=el("a","Practise with Knowledge Hub demo articles ↗");
-   demo.className="academy-resource";demo.href="knowledge-hub.html";mat.append(demo);
-  }
-  lesson.append(mat)
- }
+ // Course-wide workbook, assessment and study guide links are shown once in the course sidebar.
  if(current.transcript){const d=document.createElement("details");d.append(el("summary","Video transcript"),el("p",current.transcript));lesson.append(d)}
 
  const quizQuestions=Array.isArray(current.quizQuestions)?current.quizQuestions:(current.question&&Array.isArray(current.options)?[{question:current.question,options:current.options,correct:current.correct,feedback:current.feedback}]:[]);
