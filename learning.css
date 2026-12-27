@@ -759,3 +759,47 @@
   background:var(--course-accent);
 }
 #course-list .academy-catalogue-card .academy-card-access-badge{z-index:3}
+
+/* One compact resource library per course; lesson pages remain focused on teaching. */
+#classroom #academy-course-resources[hidden]{display:none!important}
+#classroom .academy-course-resources{
+ margin:0 0 20px;
+ padding:15px 16px;
+ border:1px solid #dcd7ed;
+ border-left:3px solid #7865e8;
+ border-radius:11px;
+ background:#fbfaff;
+}
+#classroom .academy-course-resources h3{
+ margin:0 0 5px;
+ color:#241d4d;
+ font-size:15px;
+ line-height:1.35;
+}
+#classroom .academy-course-resources>p{
+ margin:0 0 11px;
+ color:#596078;
+ font-size:12px;
+ line-height:1.5;
+}
+#classroom .academy-course-resources-list{
+ display:grid;
+ gap:7px;
+ margin:0;
+ padding:0;
+ list-style:none;
+}
+#classroom .academy-course-resource-link{
+ display:block;
+ padding:10px 11px;
+ border-radius:8px;
+ border:1px solid #e6e2f5;
+ background:#fff;
+ color:#453493;
+ font-size:12px;
+ font-weight:700;
+ line-height:1.35;
+ text-decoration:none;
+}
+#classroom .academy-course-resource-link:hover{border-color:#a9a0e7;background:#f6f3ff;text-decoration:underline;text-underline-offset:3px}
+#classroom .academy-course-resource-link:focus-visible{outline:3px solid #49c9e8;outline-offset:2px}
