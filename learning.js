@@ -375,7 +375,9 @@ function render(){
  const bodyParts=String(current.body).split(/\n\s*\n/).map(x=>x.trim()).filter(Boolean);
  for(const paragraph of bodyParts){const p=el("p",paragraph);p.className="academy-chapter-opening";parts.push(p)}
 }
- if(Array.isArray(current.sections))for(const s of current.sections)if((s.text||s.bullets?.length||s.steps?.length)&&s.text!==current.body&&!/^learning objectives?$/i.test(s.heading||"")&&!/^(put it into practice|practical exercise|check your work)$/i.test(String(s.heading||"").trim())){
+ const activityPattern=/^(put it into practice|practical exercise|check your work|apply the idea|practical workbook|self-check and reflection|reflect and apply)$/i;
+ const activitySections=Array.isArray(current.sections)?current.sections.filter(s=>activityPattern.test(String(s.heading||"").trim())&&(s.text||s.bullets?.length||s.steps?.length)):[];
+ if(Array.isArray(current.sections))for(const s of current.sections)if((s.text||s.bullets?.length||s.steps?.length)&&s.text!==current.body&&!/^learning objectives?$/i.test(s.heading||"")&&!activityPattern.test(String(s.heading||"").trim())){
   parts.push(el("h3",s.heading||"Topic"));
   // Keep explanatory prose as paragraphs; only render actual list items as lists.
   const appendTextBlocks=(value)=>{
@@ -418,7 +420,7 @@ function render(){
   }
   if(s.closing)appendTextBlocks(s.closing);
  }
- if(current.reflectionPrompt)parts.push(el("h3","Reflect and apply"),el("p",current.reflectionPrompt));
+ // Reflection appears within the shared course activity below.
  const takeaways=current.keyTakeaways||current.takeaways;
  if(Array.isArray(takeaways)&&takeaways.length){const ul=document.createElement("ul");ul.className="academy-takeaways";for(const t of takeaways)ul.append(el("li",t));parts.push(el("h3","Key takeaways"),ul)}
  // Preserve the original lesson wording while giving each topic a readable section.
@@ -460,6 +462,37 @@ function render(){
    objectiveBox.append(list);
   }else objectiveBox.append(el("p",objectiveText));
   lessonBody.prepend(objectiveBox);
+ }
+ // Compact application: practice and reflection together, with the original content preserved.
+ const practiceParts=activitySections.filter(s=>!/^(self-check and reflection|check your work|reflect and apply)$/i.test(String(s.heading||"").trim()));
+ const checkParts=activitySections.filter(s=>/^(self-check and reflection|check your work|reflect and apply)$/i.test(String(s.heading||"").trim()));
+ const makeApplyDetail=(label,sections,extra)=>{
+  if(!sections.length&&!extra)return null;
+  const details=document.createElement("details");details.className="academy-apply-detail";
+  details.append(el("summary",label));
+  const body=document.createElement("div");body.className="academy-apply-detail-body";
+  for(const s of sections){
+   if(s.text)for(const text of String(s.text).split(/\n\s*\n/).map(x=>x.trim()).filter(Boolean))body.append(el("p",text));
+   if(Array.isArray(s.bullets)&&s.bullets.length){const list=document.createElement("ul");for(const item of s.bullets)list.append(el("li",typeof item==="string"?item:(item.label?item.label+" — ":"")+(item.text||"")));body.append(list)}
+   if(Array.isArray(s.steps)&&s.steps.length){const list=document.createElement("ol");for(const step of s.steps)list.append(el("li",step));body.append(list)}
+   if(s.closing)body.append(el("p",s.closing));
+  }
+  if(extra&&!sections.some(s=>String(s.text||"").includes(extra)))body.append(el("p",extra));
+  details.append(body);return details;
+ };
+ const practice=makeApplyDetail("01 · Practice",practiceParts,practiceParts.length?"":String(current.exercise||"").trim());
+ const reflect=makeApplyDetail("02 · Reflect and check",checkParts,String(current.reflectionPrompt||"").trim());
+ if(practice||reflect){
+  const area=document.createElement("section");area.className="academy-apply-panel";area.setAttribute("aria-label","Apply your learning");
+  const heading=document.createElement("div");heading.className="academy-apply-panel-heading";
+  heading.append(el("span","YOUR TURN"),el("h3","Apply your learning"),el("p","Practice the idea and check your understanding. Expand only what you need."));
+  area.append(heading);
+  const disclosures=document.createElement("div");disclosures.className="academy-apply-items";
+  if(practice)disclosures.append(practice);
+  if(reflect)disclosures.append(reflect);
+  area.append(disclosures);
+  const takeaways=lessonBody.querySelector(".academy-reading-takeaways");
+  if(takeaways)lessonBody.insertBefore(area,takeaways);else lessonBody.append(area);
  }
  // Place teaching figures after the introduction and objectives, before the main teaching sections.
  const figure=makeTextbookFigure(c.id,current.title);
