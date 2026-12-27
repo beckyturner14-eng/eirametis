@@ -481,7 +481,7 @@ function render(){
   details.append(body);return details;
  };
  const practice=makeApplyDetail("01 · Practice",practiceParts,practiceParts.length?"":String(current.exercise||"").trim());
- const reflect=makeApplyDetail("02 · Reflect and check",checkParts,String(current.reflectionPrompt||"").trim());
+ const reflect=makeApplyDetail("02 · Reflect and check",checkParts,checkParts.length?"":String(current.reflectionPrompt||"").trim());
  if(practice||reflect){
   const area=document.createElement("section");area.className="academy-apply-panel";area.setAttribute("aria-label","Apply your learning");
   const heading=document.createElement("div");heading.className="academy-apply-panel-heading";
