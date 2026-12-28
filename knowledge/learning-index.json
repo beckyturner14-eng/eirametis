@@ -222,11 +222,11 @@
   {
     "id": "data-information",
     "title": "Data, Information, Knowledge and Wisdom",
-    "description": "Data · Information · Knowledge · Wisdom and judgement",
+    "description": "Compare data, information, knowledge and wisdom; follow how observations become understanding, support judgement and create feedback loops.",
     "discipline": "Knowledge management",
     "level": "Foundation",
     "related": "hub-framework-lifecycle.html",
-    "lessonCount": 4,
+    "lessonCount": 10,
     "preview": false,
     "courseOrder": 4,
     "contentStatus": "written_v1",
