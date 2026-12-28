@@ -90,21 +90,20 @@ const courseColour=c=>disciplineColours[c.discipline]||"other";
    add("Understanding","Understanding is the ability to grasp the meaning of information and explain what it means.");
    add("Judgement","Judgement is the ability to evaluate what is known and decide how to respond.");
   }
-  const text=(title+" "+objective+" "+paragraphs.join(" ")+" "+sections.map(s=>s.text||"").join(" ")).toLowerCase();
+  // Select glossary vocabulary from the lesson subject, not incidental terms in long examples.
+  const text=(title+" "+objective).toLowerCase();
   const glossary=[...Object.values(academyGlossary).flat()];
   const ranked=[];
-  const prior=course.lessons.slice(0,Math.max(0,course.lessons.indexOf(lesson)));
   for(const [term,definition] of glossary){
    if(!/^[A-Za-z][A-Za-z-]*$/.test(term))continue;
    const key=term.toLowerCase();
    const rx=new RegExp("(^|[^a-z0-9])"+key.replace(/[^\w]/g,"\$&")+"(?=$|[^a-z0-9])","i");
    if(!rx.test(text))continue;
-   if(prior.some(previous=>rx.test((String(previous.title||"")+" "+String(previous.objective||"")+" "+String(previous.body||"")).toLowerCase())))continue;
    const score=(title.toLowerCase().includes(key)?30:0)+(objective.toLowerCase().includes(key)?12:0);
    ranked.push({term,definition,score});
   }
   ranked.sort((a,b)=>b.score-a.score||a.term.length-b.term.length);
-  for(const item of ranked){if(terms.length>=3)break;add(item.term,item.definition)}
+  if(!terms.length)for(const item of ranked){if(terms.length>=2)break;add(item.term,item.definition)}
   // Where no vocabulary entry exists, choose a short, relevant single-word concept.
   if(!terms.length){
    const words=title.match(/[A-Za-z][A-Za-z-]{3,}/g)||[];
