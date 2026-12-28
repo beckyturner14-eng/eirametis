@@ -198,13 +198,20 @@ async function refreshAuth(){
  if(!$("classroom").hidden&&courses[ci]?.preview)render();
 }
 function renderStats(){
- const freeCourses=courses.filter(c=>c.preview);
- const completed=freeCourses.filter(c=>courseComplete(courses.indexOf(c))).length;
- const freeLessons=freeCourses.reduce((s,c)=>s+c.lessons.reduce((n,_,i)=>n+(passed[c.id+"-"+i]===true?1:0),0),0);
-  const completedFinals=freeCourses.filter(c=>finalPassed(c)).length;
- $("course-count").textContent=completed+"/"+freeCourses.length+" free";
- $("lesson-count").textContent=freeLessons+"/"+freeTotal();
- $("percent").textContent=(freeTotal()?Math.round((freeLessons+completedFinals)/(freeTotal()+freeCourses.length)*100):0)+"%";
+ // The header measures progress across the entire Academy catalogue.
+ // Member records are counted when the signed-in learner's data is available.
+ const totals=courses.reduce((acc,c,i)=>{
+  const lessons=totalFor(i);
+  acc.lessonsTotal+=lessons;
+  acc.lessonsPassed+=count(i);
+  if(finalPassed(c))acc.finalsPassed++;
+  if(courseComplete(i))acc.coursesCompleted++;
+  return acc;
+ },{lessonsTotal:0,lessonsPassed:0,finalsPassed:0,coursesCompleted:0});
+ const checkpoints=totals.lessonsTotal+courses.length;
+ $("course-count").textContent=totals.coursesCompleted+"/"+courses.length;
+ $("lesson-count").textContent=totals.lessonsPassed+"/"+totals.lessonsTotal;
+ $("percent").textContent=checkpoints?Math.round((totals.lessonsPassed+totals.finalsPassed)/checkpoints*100)+"%":"0%";
 }
 function picker(){
  const select=$("academy-course-select"),current=courses[ci];
