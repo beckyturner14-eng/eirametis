@@ -11,7 +11,7 @@ let courses=[],kmVideoPlans=[];
 try{
  const [a,b]=await Promise.all([
  fetch("knowledge/learning-index.json?v=lesson1-chapter1",{cache:"no-store"}),
- fetch("knowledge/learning-public.json?v=focused-meaning-and-terms-20261228",{cache:"no-store"})
+ fetch("knowledge/learning-public.json?v=all-free-lessons-focused-20261228",{cache:"no-store"})
  ]);
  if(!a.ok||!b.ok)throw Error("Course catalogue unavailable");
  const index=await a.json(),free=await b.json();
@@ -73,7 +73,8 @@ const courseColour=c=>disciplineColours[c.discipline]||"other";
    const clean=String(value||"").replace(/\s+/g," ").trim();
    return clean.match(/^.{20,320}?[.!?](?=\s|$)/)?.[0]||clean.slice(0,280);
   };
-  const introductoryText=firstSentence(paragraphs.find(x=>x.length>35)||sections.find(x=>x.text)?.text||objective);
+  const templatedIntro=v=>/is studied here as part of|is taught here within|not as an isolated definition|the important question is what a person must decide or do differently/i.test(String(v||""));
+  const introductoryText=firstSentence(paragraphs.find(x=>x.length>35&&!templatedIntro(x))||sections.find(x=>x.text&&!templatedIntro(x.text))?.text||objective);
   const terms=[];
   const add=(term,definition)=>{
    const name=String(term||"").trim();
@@ -612,8 +613,11 @@ function render(){
  // Introduce context within section 2, rather than beneath the terminology.
  // Preserve authored body paragraphs without duplicating text already in the first teaching section.
  const bodyParts=String(current.body||"").split(/\n\s*\n/).map(x=>x.trim()).filter(Boolean);
+ // Avoid showing duplicated broad template sections in member lessons.
+ const repeatedMemberSection=s=>!c.preview&&(current.sections||[]).length>=7&&/^(why the concept matters|why it matters in practice|apply this at your company)$/i.test(String(s.heading||"").trim());
  const teachingSections=Array.isArray(current.sections)?current.sections.filter(s=>
   (s.text||s.bullets?.length||s.steps?.length)&&s.text!==current.body
+  &&!repeatedMemberSection(s)
   &&!/^learning objectives?$/i.test(s.heading||"")
   &&!(/^(put it into practice|practical exercise|check your work|apply the idea|practical workbook|self-check and reflection|reflect and apply)$/i.test(String(s.heading||"").trim()))
  ):[];
@@ -625,7 +629,7 @@ function render(){
    candidates.push(primer.intro);
   }
   for(const body of bodyParts){
-   if(body.toLowerCase()===heading)continue;
+   if(body.toLowerCase()===heading||/is studied here as part of|is taught here within|not as an isolated definition|the important question is what a person must decide or do differently/i.test(body))continue;
    // Do not show the same sentence twice when an intro already extracts it.
    let extra=body.startsWith(primer.intro)?body.slice(primer.intro.length).trim():body;
    if(!extra||existing.includes(extra.replace(/\s+/g," ").trim().toLowerCase()))continue;
@@ -645,7 +649,7 @@ function render(){
 
  const activityPattern=/^(put it into practice|practical exercise|check your work|apply the idea|practical workbook|self-check and reflection|reflect and apply)$/i;
  const activitySections=Array.isArray(current.sections)?current.sections.filter(s=>activityPattern.test(String(s.heading||"").trim())&&(s.text||s.bullets?.length||s.steps?.length)):[];
- if(Array.isArray(current.sections))for(const s of current.sections)if((s.text||s.bullets?.length||s.steps?.length)&&s.text!==current.body&&!/^learning objectives?$/i.test(s.heading||"")&&!activityPattern.test(String(s.heading||"").trim())){
+ if(Array.isArray(current.sections))for(const s of current.sections)if((s.text||s.bullets?.length||s.steps?.length)&&s.text!==current.body&&!repeatedMemberSection(s)&&!/^learning objectives?$/i.test(s.heading||"")&&!activityPattern.test(String(s.heading||"").trim())){
   parts.push(el("h3",s.heading||"Topic"));
   if(s===teachingSections[0])appendLessonContext(s);
   // Preserve inline emphasis in authored learning material without injecting HTML.
