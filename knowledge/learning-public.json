@@ -1459,82 +1459,60 @@
     "lessons": [
       {
         "title": "Meaning of knowledge",
-        "body": "A company may have extensive documentation yet still struggle to make sound decisions. This lesson examines how experience, evidence and context shape what people actually do at work.",
-        "exercise": "Complete the six-part knowledge mapping workbook: activity, information, understanding, judgement, risks and improvements. Include an authorised escalation route and a way to demonstrate competency.",
-        "question": "An adviser sees several failed sign-ins after a software release and concludes that passwords must be reset. What demonstrates applied knowledge rather than an assumption?",
+        "body": "What does it mean to know something? Knowledge is understanding gained through learning or experience. It allows a person to interpret what they encounter, explain it and make informed judgements. This lesson focuses on that meaning, rather than on how organisations manage or share knowledge.",
+        "exercise": "Choose an everyday subject you know well. In two or three sentences, define what you know, explain how you learned it and describe what makes your understanding deeper than simply recalling a fact.",
+        "question": "Which statement best describes the meaning of knowledge?",
         "options": [
-          "Check relevant account states, system changes and policy before selecting or escalating an authorised response.",
-          "Use the incident count as sufficient evidence and reset affected accounts.",
-          "Follow last year's troubleshooting sequence because it succeeded in a similar incident."
+          "Understanding developed through learning or experience that helps someone make sense of a subject.",
+          "Having a large collection of documents, whether or not they are understood.",
+          "Remembering a fact without knowing what it means."
         ],
         "correct": 0,
-        "feedback": "Knowledge combines evidence, context and judgement; counts alone do not identify a cause.",
-        "objective": "Explain knowledge as understanding used to interpret situations, exercise judgement and support action.",
+        "feedback": "Knowledge involves understanding, not just access to information or memorised words.",
+        "objective": "Define knowledge and explain how understanding differs from simply having information.",
         "sections": [
           {
-            "heading": "Understanding knowledge",
-            "text": "Knowledge develops through education, observation, experience, investigation, collaboration and reflection. Information provides evidence; experience helps recognise patterns; context establishes relevance; understanding supports interpretation; judgement helps select an appropriate action. These factors interact rather than form a fixed sequence. Knowledge is fallible: evidence, uncertainty and authority must still be checked."
+            "heading": "What knowledge means",
+            "text": "Knowledge is more than possessing facts or being able to repeat a statement. It involves understanding what something means and being able to make sense of it. People acquire knowledge through learning, observation, reflection and experience. For example, knowing why a machine stops is different from merely seeing that it has stopped."
           },
           {
-            "heading": "Information is not necessarily knowledge",
-            "text": "A technician who receives a manual has access to information but may not yet understand the equipment or recognise unusual faults. Studying the manual, observing a demonstration, practising under supervision and receiving feedback develop capability. The manual remains valuable as a reference. A document repository alone cannot substitute for learning, practice or organisational support."
+            "heading": "How knowledge develops",
+            "text": "Learning introduces ideas and explanations. Experience provides opportunities to observe how those ideas work in practice. Reflection helps people connect what they have learned with what they have seen. Together these can deepen understanding. Experience alone, however, can also reinforce mistaken beliefs unless it is checked against evidence."
           },
           {
-            "heading": "Knowledge in organisations",
-            "text": "Knowledge resides in people, documented guidance, routines, systems, relationships and organisational memory. A procedure may describe what to do, while decision records explain why it was chosen and experienced colleagues recognise exceptions. When a specialist leaves without transferring expertise, the organisation may retain documents but lose important understanding. This is a knowledge continuity risk."
+            "heading": "Knowing versus having information",
+            "text": "A person can read a set of instructions without understanding the reasons behind them. The instructions are information available to that person. Knowledge develops when they understand the meaning, can explain the principle and recognise when it applies. This distinction is about the meaning of knowing, not about document systems or knowledge management."
           },
           {
-            "heading": "Business value",
-            "text": "Reliable knowledge can reduce repeated work, improve service consistency, support decisions, strengthen risk controls, accelerate employee development and enable innovation. It also provides useful context for AI-supported retrieval. These benefits depend on currency, relevance, authorised access and appropriate application; they are not automatic outcomes of storing more information."
+            "heading": "Knowledge and judgement",
+            "text": "Understanding helps people interpret a situation, but knowledge has limits. Someone may know a general rule while still needing further evidence about a particular case. Good judgement includes recognising what is known, what remains uncertain and when a conclusion should be reconsidered."
           },
           {
-            "heading": "your company case study",
-            "text": "At your company, service desk advisers repeatedly escalate routine incidents despite having manuals and incident histories. Management proposes more documentation. Investigation reveals that advisers cannot reliably interpret symptoms, select the applicable procedure or recognise escalation conditions. your company combines reviewed guidance, coached demonstrations, supervised practice and feedback. It evaluates whether advisers can explain their reasoning and resolve suitable cases without bypassing security controls.",
-            "decisionGuide": {
-              "situation": "A dashboard records a higher number of incidents after a platform migration.",
-              "check": "Check whether counting rules, affected groups and system conditions changed before interpreting the trend.",
-              "action": "If the evidence is insufficient to identify a cause, record competing explanations and investigate before changing procedures.",
-              "evidence": "The difference between an observed increase and a justified diagnosis."
-            }
-          },
-          {
-            "heading": "Worked example: from observation to action",
-            "text": "A log records a denied sign-in. This observation does not establish a password problem. An adviser checks the application, account status, relevant policy and other evidence, distinguishes facts from assumptions, and selects an authorised response or escalates. The adviser documents the reasoning so others can learn from the case."
-          },
-          {
-            "heading": "Practical workbook",
-            "text": "Choose a workplace task or your company's service desk. Record the activity, available information, required understanding, experience and judgement, continuity risks and improvement opportunities. Identify one documented source and one skill that needs practice. Explain how a colleague could demonstrate successful application and when they should escalate."
-          },
-          {
-            "heading": "Self-check and reflection",
-            "text": "Explain why a manual alone does not establish competency. Identify a continuity risk. Describe how your company should improve capability. Explain why experience does not guarantee a correct decision. Compare your answers with the principles above: practice and feedback, transfer of expertise, validated guidance, and checking evidence and context."
-          },
-          {
-            "heading": "Further reading",
-            "text": "Suggested background reading: Davenport and Prusak, Working Knowledge (1998); Nonaka and Takeuchi, The Knowledge-Creating Company (1995); Polanyi, The Tacit Dimension (1966); ISO 30401:2018, Knowledge management systems — Requirements. These are background references, not direct quotations or claims of compliance."
+            "heading": "A simple example",
+            "text": "A learner memorises that water freezes at about 0°C under ordinary atmospheric pressure. That is a fact they can recall. When they understand how temperature and conditions affect freezing, and can explain why a puddle becomes ice, they demonstrate a deeper form of knowledge. The example illustrates meaning and understanding rather than workplace processes."
           }
         ],
         "estimatedMinutes": 40,
-        "workedExample": "A novice sees a support log marked 'login denied' and treats it as proof of a password error. An experienced colleague checks the application, account status and policy before deciding what evidence is missing.",
-        "reflectionPrompt": "Ask which interpretation is supported, what context is absent, and who is authorised to act.",
-        "successCriteria": "A useful explanation must distinguish an observation from a justified conclusion and identify its limits.",
+        "workedExample": "A person can memorise the steps of a recipe. Understanding why heat, timing and ingredients change the result shows knowledge beyond repeating the instructions.",
+        "reflectionPrompt": "What does it mean to understand something rather than merely remember it? What would show that your understanding is incomplete?",
+        "successCriteria": "A clear answer defines knowledge, explains the contribution of learning or experience, and distinguishes understanding from simple recall.",
         "keyTakeaways": [
-          "Knowledge enables interpretation and action; information access alone does not establish competency.",
-          "Experience, context, evidence and judgement interact, and conclusions remain open to validation.",
-          "Organisations should combine reliable guidance with practice, knowledge transfer and feedback."
+          "Knowledge means understanding gained through learning or experience.",
+          "Being given information is not the same as understanding its meaning.",
+          "Knowledge can inform judgement while remaining incomplete or open to revision."
         ],
-        "learningObjectives": "Explain knowledge in an organisational context; distinguish information from applied understanding; recognise the roles of experience, context and judgement; identify organisational value and knowledge continuity risks.",
+        "learningObjectives": "Define knowledge in clear language; explain the roles of learning, experience and understanding; distinguish knowing from merely receiving information; recognise that knowing something does not mean being certain about everything.",
         "prerequisites": "No prior specialist knowledge is required. Bring an example of a decision that depends on evidence, experience and context.",
         "quizQuestions": [
           {
-            "question": "An adviser sees several failed sign-ins after a software release and concludes that passwords must be reset. What demonstrates applied knowledge rather than an assumption?",
+            "question": "Which statement best describes the meaning of knowledge?",
             "options": [
-              "Check relevant account states, system changes and policy before selecting or escalating an authorised response.",
-              "Use the incident count as sufficient evidence and reset affected accounts.",
-              "Follow last year's troubleshooting sequence because it succeeded in a similar incident."
+              "Understanding developed through learning or experience that helps someone make sense of a subject.",
+              "Having a large collection of documents, whether or not they are understood.",
+              "Remembering a fact without knowing what it means."
             ],
             "correct": 0,
-            "feedback": "Knowledge combines evidence, context and judgement; counts alone do not identify a cause."
+            "feedback": "Knowledge involves understanding, not just access to information or memorised words."
           }
         ],
         "assessmentEditorialStatus": "scenario_review_v2"
