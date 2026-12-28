@@ -1489,7 +1489,13 @@
           },
           {
             "heading": "your company case study",
-            "text": "At your company, service desk advisers repeatedly escalate routine incidents despite having manuals and incident histories. Management proposes more documentation. Investigation reveals that advisers cannot reliably interpret symptoms, select the applicable procedure or recognise escalation conditions. your company combines reviewed guidance, coached demonstrations, supervised practice and feedback. It evaluates whether advisers can explain their reasoning and resolve suitable cases without bypassing security controls."
+            "text": "At your company, service desk advisers repeatedly escalate routine incidents despite having manuals and incident histories. Management proposes more documentation. Investigation reveals that advisers cannot reliably interpret symptoms, select the applicable procedure or recognise escalation conditions. your company combines reviewed guidance, coached demonstrations, supervised practice and feedback. It evaluates whether advisers can explain their reasoning and resolve suitable cases without bypassing security controls.",
+            "decisionGuide": {
+              "situation": "A dashboard records a higher number of incidents after a platform migration.",
+              "check": "Check whether counting rules, affected groups and system conditions changed before interpreting the trend.",
+              "action": "If the evidence is insufficient to identify a cause, record competing explanations and investigate before changing procedures.",
+              "evidence": "The difference between an observed increase and a justified diagnosis."
+            }
           },
           {
             "heading": "Worked example: from observation to action",
@@ -1565,7 +1571,13 @@
           },
           {
             "heading": "Apply the idea",
-            "text": "Picture a new employee following a troubleshooting guide. The guide identifies standard checks; a mentor explains why a symptom may indicate a different cause and when to escalate. Ask which parts should become reviewed instructions and which require demonstration or supervision."
+            "text": "Picture a new employee following a troubleshooting guide. The guide identifies standard checks; a mentor explains why a symptom may indicate a different cause and when to escalate. Ask which parts should become reviewed instructions and which require demonstration or supervision.",
+            "decisionGuide": {
+              "situation": "A mentor makes the right diagnosis but cannot explain which cues mattered.",
+              "check": "Ask the mentor to compare two similar cases and describe the evidence that changed the decision.",
+              "action": "Convert repeatable checks into reviewed guidance and practise exception decisions with feedback.",
+              "evidence": "Whether the learner recognises an exception and can explain why it changes the action."
+            }
           },
           {
             "heading": "Apply it to your team",
@@ -1648,7 +1660,13 @@
           },
           {
             "heading": "Apply the idea",
-            "text": "Consider two access procedures for different countries. A colleague finds the first through search, but the article lacks a region label. Before using it, they should check scope, ownership and current policy. Add those details to the content and identify an escalation path when applicability remains uncertain."
+            "text": "Consider two access procedures for different countries. A colleague finds the first through search, but the article lacks a region label. Before using it, they should check scope, ownership and current policy. Add those details to the content and identify an escalation path when applicability remains uncertain.",
+            "decisionGuide": {
+              "situation": "A seemingly relevant access procedure applies to another country.",
+              "check": "Verify audience, region, owner and effective date against the authoritative policy.",
+              "action": "Do not apply the procedure outside its confirmed scope; request a validated route.",
+              "evidence": "A reader can identify the scope and explain when the guidance must not be used."
+            }
           },
           {
             "heading": "Apply it to your team",
@@ -1731,7 +1749,13 @@
           },
           {
             "heading": "Apply the idea",
-            "text": "Imagine that a long-serving colleague is leaving. Identify what the team might lose beyond files: relationships, decision criteria, exceptions and tacit troubleshooting skills. Plan a combination of shadowing, scenario practice, approved documentation and named owners so capability does not depend on one person."
+            "text": "Imagine that a long-serving colleague is leaving. Identify what the team might lose beyond files: relationships, decision criteria, exceptions and tacit troubleshooting skills. Plan a combination of shadowing, scenario practice, approved documentation and named owners so capability does not depend on one person.",
+            "decisionGuide": {
+              "situation": "A single employee holds all the know-how for a business-critical recovery process.",
+              "check": "Identify routine steps, hidden decision criteria, dependent contacts and uncommon failure modes.",
+              "action": "Combine an owned runbook with a deputy's supervised practice and tested escalation route.",
+              "evidence": "A second employee can complete the standard task and safely recognise a nonstandard case."
+            }
           },
           {
             "heading": "Apply it to your team",
@@ -1805,7 +1829,13 @@
           },
           {
             "heading": "Apply the idea",
-            "text": "A failed login might indicate an incorrect credential, an expired account or a service issue. Before deciding, gather relevant evidence and check the approved procedure. Record which conclusions are supported, which remain hypotheses and when a specialist should take over."
+            "text": "A failed login might indicate an incorrect credential, an expired account or a service issue. Before deciding, gather relevant evidence and check the approved procedure. Record which conclusions are supported, which remain hypotheses and when a specialist should take over.",
+            "decisionGuide": {
+              "situation": "Three failed sign-ins are recorded in a single minute.",
+              "check": "Establish the time window, accounts, applications, lockout state and possible changes.",
+              "action": "Treat the event as a signal, not proof of incorrect credentials; follow the authorised investigation pathway.",
+              "evidence": "A conclusion states what evidence supports it and what remains a hypothesis."
+            }
           },
           {
             "heading": "your company application",
@@ -1884,7 +1914,13 @@
           },
           {
             "heading": "Apply the idea",
-            "text": "After an incident, ask the team what evidence they used, which decisions were difficult and whether any existing guidance was misleading. Validate proposed improvements with the responsible owner, revise the material and give colleagues a practical chance to apply the new learning."
+            "text": "After an incident, ask the team what evidence they used, which decisions were difficult and whether any existing guidance was misleading. Validate proposed improvements with the responsible owner, revise the material and give colleagues a practical chance to apply the new learning.",
+            "decisionGuide": {
+              "situation": "A workaround solved an incident but was not tested outside that case.",
+              "check": "Separate the observation from the assumed cause, then check safety, scope and responsible approval.",
+              "action": "Document a proposed method only after validation; provide a stop condition and rollback or escalation route.",
+              "evidence": "A colleague can reproduce the approved outcome under defined conditions."
+            }
           },
           {
             "heading": "your company application",
@@ -2696,7 +2732,13 @@
           },
           {
             "heading": "Example: an access request",
-            "text": "Poor brief: “Write something about access management.” Better brief: “Help a new employee request standard application access using approved steps, without bypassing manager approval.” The second brief identifies the reader, action, scope and control; it can be tested by asking a new employee to follow it."
+            "text": "Poor brief: “Write something about access management.” Better brief: “Help a new employee request standard application access using approved steps, without bypassing manager approval.” The second brief identifies the reader, action, scope and control; it can be tested by asking a new employee to follow it.",
+            "decisionGuide": {
+              "situation": "Stakeholders request a 20-page guide while users only struggle with one form.",
+              "check": "Observe a representative user, name the precise task and confirm the approved route.",
+              "action": "Write a targeted, testable instruction before adding a broader document.",
+              "evidence": "The reader can find, follow and verify the intended task without coaching."
+            }
           },
           {
             "heading": "Avoid solution-first writing",
@@ -2760,7 +2802,13 @@
           },
           {
             "heading": "Rewrite a vague instruction",
-            "text": "Before: “Following the appropriate validation activities, the requisite information should be submitted to the relevant platform.” After: “Check the employee ID and requested role. Open **Access requests**, enter both fields and select **Submit**.” The revised version names the checks, destination and action."
+            "text": "Before: “Following the appropriate validation activities, the requisite information should be submitted to the relevant platform.” After: “Check the employee ID and requested role. Open **Access requests**, enter both fields and select **Submit**.” The revised version names the checks, destination and action.",
+            "decisionGuide": {
+              "situation": "A sentence is short but hides who has authority to approve an exception.",
+              "check": "Identify the acting role, decision condition and approval owner.",
+              "action": "Use plain language that retains the control, instead of shortening away essential meaning.",
+              "evidence": "A reader can state who does what and when the procedure must stop."
+            }
           },
           {
             "heading": "Be concise without omitting safeguards",
@@ -2825,7 +2873,13 @@
           },
           {
             "heading": "Describe a verifiable result",
-            "text": "End with an outcome that a reader can check: “The system displays a request reference and status **Pending approval**.” Explain what to do if it does not. This makes the instruction testable and helps support agents distinguish completion from a partially submitted form."
+            "text": "End with an outcome that a reader can check: “The system displays a request reference and status **Pending approval**.” Explain what to do if it does not. This makes the instruction testable and helps support agents distinguish completion from a partially submitted form.",
+            "decisionGuide": {
+              "situation": "A procedure says 'Save the request' but gives no result to inspect.",
+              "check": "Check the system's actual post-save status, reference and error behaviour.",
+              "action": "Add the expected confirmation and a safe route for failure or rejection.",
+              "evidence": "A new reader can distinguish submitted from incomplete requests."
+            }
           },
           {
             "heading": "Keep the article from becoming a screen transcript",
@@ -2890,7 +2944,13 @@
           },
           {
             "heading": "Capture and annotate safely",
-            "text": "Use approved demonstration data, crop irrelevant windows and remove names, email addresses, record numbers, tokens and sensitive customer information. Make callouts specific and legible, with enough context to identify the control. Do not rely on colour alone. Label the relevant system version and check the image at mobile size and high zoom."
+            "text": "Use approved demonstration data, crop irrelevant windows and remove names, email addresses, record numbers, tokens and sensitive customer information. Make callouts specific and legible, with enough context to identify the control. Do not rely on colour alone. Label the relevant system version and check the image at mobile size and high zoom.",
+            "decisionGuide": {
+              "situation": "A screenshot is already outdated after a routine interface update.",
+              "check": "Check whether the image communicates necessary spatial information not already present in text.",
+              "action": "Replace or remove the image, preserve accessible steps and record the interface version.",
+              "evidence": "The instruction still works without the image and the remaining picture is accurate."
+            }
           },
           {
             "heading": "Build a screenshot maintenance rule",
@@ -2955,7 +3015,13 @@
           },
           {
             "heading": "Respect source permissions and authority",
-            "text": "A highly relevant result is not appropriate if it exposes restricted material to an unauthorised user. Check the publication location, access model, owner and approval status before adding an article to an enterprise index. Do not copy a privileged runbook into a public help page just to make it easier to find."
+            "text": "A highly relevant result is not appropriate if it exposes restricted material to an unauthorised user. Check the publication location, access model, owner and approval status before adding an article to an enterprise index. Do not copy a privileged runbook into a public help page just to make it easier to find.",
+            "decisionGuide": {
+              "situation": "Search results show an old duplicate above the approved access article.",
+              "check": "Inspect search language, metadata, source permissions and which version users select.",
+              "action": "Improve the authoritative page's title and synonyms, then retire or redirect the duplicate.",
+              "evidence": "A representative user finds the correct version and completes the intended task."
+            }
           },
           {
             "heading": "Test representative search tasks",
@@ -3020,7 +3086,13 @@
           },
           {
             "heading": "Support zoom and mobile screens",
-            "text": "Keep paragraphs focused and avoid giant tables or full-width images containing tiny text. Recheck the page with enlarged text and narrow viewports. The instructions should remain in a sensible reading order even when columns stack or images move."
+            "text": "Keep paragraphs focused and avoid giant tables or full-width images containing tiny text. Recheck the page with enlarged text and narrow viewports. The instructions should remain in a sensible reading order even when columns stack or images move.",
+            "decisionGuide": {
+              "situation": "The only instruction for submitting a request is 'click the green button'.",
+              "check": "Identify the semantic button name, action and expected system response.",
+              "action": "Write 'Select Submit request' and provide useful alt text for any informative image.",
+              "evidence": "A keyboard-only or screen-reader user can complete the same task."
+            }
           },
           {
             "heading": "Respect different experience and language needs",
@@ -3085,7 +3157,13 @@
           },
           {
             "heading": "Manage screenshots as dependencies",
-            "text": "If the interface changes, identify every article and image that shows the affected control. Update the textual instruction and then the image, caption and alt text. Avoid uncontrolled copies of screenshots in different repositories; they can preserve incorrect steps long after the live interface changes."
+            "text": "If the interface changes, identify every article and image that shows the affected control. Update the textual instruction and then the image, caption and alt text. Avoid uncontrolled copies of screenshots in different repositories; they can preserve incorrect steps long after the live interface changes.",
+            "decisionGuide": {
+              "situation": "A writer updates a procedure after a release but the image still shows an old menu.",
+              "check": "Identify linked images, owners and previous approved versions affected by the change.",
+              "action": "Revalidate the complete task, update its dependent visuals and retire obsolete copies.",
+              "evidence": "The owner can trace what changed and the representative test still passes."
+            }
           },
           {
             "heading": "Retire and redirect obsolete content",
@@ -3150,7 +3228,13 @@
           },
           {
             "heading": "Prepare search and governance metadata",
-            "text": "Add natural synonyms from user questions, process or product tags, owner, audience, status and source reference. Check access rights. Confirm the page will be indexed as searchable text in the intended system rather than relying on OCR of the screenshot."
+            "text": "Add natural synonyms from user questions, process or product tags, owner, audience, status and source reference. Check access rights. Confirm the page will be indexed as searchable text in the intended system rather than relying on OCR of the screenshot.",
+            "decisionGuide": {
+              "situation": "A draft succeeds for standard access requests but fails an identity-check exception.",
+              "check": "Test both routine and authorised exception scenarios with someone unfamiliar with the draft.",
+              "action": "Publish only after adding stop conditions, escalation guidance and accountable approval.",
+              "evidence": "The user can recognise when not to continue, without contacting the author."
+            }
           },
           {
             "heading": "Test ordinary and exceptional scenarios",
