@@ -579,7 +579,7 @@ function render(){
    const detail=document.createElement("details");detail.className="academy-context-example";
    detail.append(el("summary","Explore a worked example"));
    const content=document.createElement("div");content.className="academy-context-example-body";
-   for(const paragraph of example.split(/\\n\\s*\\n/).map(x=>x.trim()).filter(Boolean))content.append(el("p",paragraph));
+   for(const paragraph of example.split(/\n\s*\n/).map(x=>x.trim()).filter(Boolean))content.append(el("p",paragraph));
    detail.append(content);contextSection.append(detail);
   }
  }
