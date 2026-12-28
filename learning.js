@@ -410,6 +410,58 @@ Object.assign(lessonFigures,{
   caption:"A successful action in one ticket is not automatically safe guidance for every future case."
  }
 });
+
+Object.assign(lessonFigures,{
+ "content-writing-fundamentals:Plain language and clear structure":{
+  title:"Choose a structure that matches the reader's task",kind:"cards",
+  labels:["Numbered steps","Bulleted options","Comparison table"],
+  descriptions:["Use when actions must be completed in a particular sequence.","Use for independent items or conditions that do not require a fixed order.","Use when readers must compare distinct alternatives by the same criteria."],
+  examples:["Submit, then verify the request.","Prerequisites for an account.","Text guidance versus a screenshot."],
+  caption:"Structure should clarify relationships. It cannot replace an explicit approval condition or an accessible instruction."
+ },
+ "content-writing-fundamentals:Make content findable in systems and search":{
+  title:"The path from a real query to a trustworthy answer",kind:"flow",
+  labels:["User language","Search signals","Authoritative result","Scope check","Task outcome"],
+  descriptions:["Capture the words users actually type.","Use titles, synonyms and relevant metadata.","Return the approved source rather than competing copies.","Verify version, audience and permissions.","Check whether the user resolved the intended task."],
+  caption:"A high ranking is only useful when the result is authoritative, applicable and usable."
+ },
+ "content-writing-fundamentals:Accessibility and inclusive content design":{
+  title:"Accessible instructions work through more than one route",kind:"cards",
+  labels:["Semantic headings","Text-first actions","Meaningful alternatives","Keyboard pathway"],
+  descriptions:["Express the reading order and hierarchy of the task.","Name the action and result without relying on colour or position.","Describe information conveyed by images and diagrams.","Ensure controls, links and steps can be reached without a mouse."],
+  caption:"Accessibility is tested through task completion—not just by including alternative text."
+ },
+ "content-writing-fundamentals:Quality, ownership and maintenance":{
+  title:"A maintained knowledge article has an operating cycle",kind:"flow",
+  labels:["Author","Validate","Publish","Monitor","Revise"],
+  descriptions:["Write against the real user task.","Confirm process accuracy and usability.","Release an approved, traceable version.","Watch for changes, failed searches and user feedback.","Update the text and dependent visuals, then retest."],
+  caption:"Ownership and change triggers keep guidance reliable after the initial publication."
+ },
+ "content-writing-fundamentals:Build and review a complete knowledge article":{
+  title:"The publication-readiness checklist",kind:"flow",
+  labels:["Task scope","Safe steps","Exceptions","Findability","Validation"],
+  descriptions:["Confirm reader, prerequisites and intended result.","Use observable actions and verifiable outcomes.","Describe stop conditions and escalation.","Include search language, metadata and access rules.","Run routine and exception tests with owner approval."],
+  caption:"An article is ready when a representative user can complete the authorised task, including handling exceptions."
+ },
+ "knowledge-basics:Meaning of knowledge":{
+  title:"From a recorded event to a responsible action",kind:"flow",
+  labels:["Observation","Context","Interpretation","Decision","Verification"],
+  descriptions:["A log records an unsuccessful sign-in.","Check which account, system and policy apply.","Consider multiple plausible explanations.","Select an authorised next step or escalate.","Confirm the outcome and record evidence."],
+  caption:"Information becomes useful when it supports justified, contextual decisions rather than immediate assumptions."
+ },
+ "km-practice:Value and measurement":{
+  title:"Measure the work outcome—not just use of the portal",kind:"flow",
+  labels:["Baseline","Activity","Application","Outcome","Decision"],
+  descriptions:["Record the current task result.","Observe article use and search.","Check how guidance is applied.","Compare correctness, effort and risk.","Improve, expand or stop based on the evidence."],
+  caption:"A rise in content traffic is not proof of improved task performance."
+ },
+ "support-knowledge:Make knowledge findable during a live interaction":{
+  title:"From a support query to an actionable result",kind:"flow",
+  labels:["Request","Search terms","Relevant guidance","Scope","Decision"],
+  descriptions:["Understand the customer's real task.","Use the words agents or customers recognise.","Identify the current approved answer.","Check case type, authority and conditions.","Act within scope or escalate safely."],
+  caption:"Retrieval quality includes choosing the correct source and knowing when not to use it."
+ }
+});
 function makeTextbookFigure(courseId,lessonTitle){
  const spec=lessonFigures[courseId+":"+lessonTitle];if(!spec)return null;
  const figure=document.createElement("figure");figure.className="academy-textbook-figure academy-figure-"+spec.kind;
