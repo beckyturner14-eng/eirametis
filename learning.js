@@ -79,7 +79,7 @@ const courseColour=c=>disciplineColours[c.discipline]||"other";
   const add=(term,definition)=>{
    const name=String(term||"").trim();
    // Terminology must describe a single concept, never a lesson title or sentence.
-   if(!/^[A-Za-z][A-Za-z-]*$/.test(name)||name.length<3||!definition||terms.some(x=>x[0].toLowerCase()===name.toLowerCase()))return;
+   if(!/^[A-Za-z][A-Za-z-]*(?:\\s+[A-Za-z][A-Za-z-]*)?$/.test(name)||name.length<3||!definition||terms.some(x=>x[0].toLowerCase()===name.toLowerCase()))return;
    terms.push([name,firstSentence(definition)]);
   };
   const explicit=Array.isArray(lesson.keyTerms)?lesson.keyTerms.filter(x=>x&&x.term&&x.definition):[];
@@ -95,7 +95,7 @@ const courseColour=c=>disciplineColours[c.discipline]||"other";
   const glossary=[...Object.values(academyGlossary).flat()];
   const ranked=[];
   for(const [term,definition] of glossary){
-   if(!/^[A-Za-z][A-Za-z-]*$/.test(term))continue;
+   if(!/^[A-Za-z][A-Za-z-]*(?:\\s+[A-Za-z][A-Za-z-]*)?$/.test(term))continue;
    const key=term.toLowerCase();
    const rx=new RegExp("(^|[^a-z0-9])"+key.replace(/[^\w]/g,"\$&")+"(?=$|[^a-z0-9])","i");
    if(!rx.test(text))continue;
@@ -104,7 +104,7 @@ const courseColour=c=>disciplineColours[c.discipline]||"other";
   }
   ranked.sort((a,b)=>b.score-a.score||a.term.length-b.term.length);
   if(!terms.length)for(const item of ranked){if(terms.length>=2)break;add(item.term,item.definition)}
-  // Where no vocabulary entry exists, choose a short, relevant single-word concept.
+  // Where no vocabulary entry exists, choose a short, relevant concept (one or two words).
   if(!terms.length){
    const words=title.match(/[A-Za-z][A-Za-z-]{3,}/g)||[];
    const stop=new Set(["what","with","from","into","your","company","using","about","through","building","understand","understanding","practice","practical","meaning","creating","learning"]);
