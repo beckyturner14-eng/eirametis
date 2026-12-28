@@ -612,7 +612,7 @@ function render(){
  const detailedObjectives=current.learningObjectives||(current.sections||[]).find(s=>/^learning objectives?$/i.test(s.heading||""))?.text;
  const objectiveText=String(detailedObjectives||current.objective||"").trim();
  const primer=buildLessonPrimer(c,current);
- parts.push(el("h3","Before you begin"));
+ parts.push(el("h3","Key concepts and terminology"));
  const primerIntro=el("p",primer.intro);primerIntro.className="academy-primer-intro";parts.push(primerIntro);
  const glossaryHeading=el("h4","Key terms");glossaryHeading.className="academy-primer-subheading";parts.push(glossaryHeading);
  const glossaryList=document.createElement("dl");glossaryList.className="academy-primer-terms";
