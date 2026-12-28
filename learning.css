@@ -2896,3 +2896,32 @@
   font-size:clamp(1.34rem,5vw,1.7rem)!important;
  }
 }
+
+
+/* Continuous lesson reading: all teaching sections in one scrollable document. */
+#classroom #lesson .academy-reading-body > .academy-reading-section[data-section]{
+ display:block;
+ width:100%;
+ box-sizing:border-box;
+ margin:0 0 34px!important;
+ padding:0 0 26px!important;
+ border-bottom:1px solid #e8e8f1;
+}
+#classroom #lesson .academy-reading-body > .academy-reading-section[data-section]:last-of-type{
+ border-bottom:0;
+}
+#classroom #lesson .academy-reading-body > .academy-reading-section[data-section] > h3{
+ margin:0 0 16px!important;
+ line-height:1.35;
+}
+#classroom #lesson .academy-reading-body > .academy-reading-section[data-section] > p,
+#classroom #lesson .academy-reading-body > .academy-reading-section[data-section] > ul,
+#classroom #lesson .academy-reading-body > .academy-reading-section[data-section] > ol{
+ margin-bottom:13px;
+}
+@media(max-width:620px){
+ #classroom #lesson .academy-reading-body > .academy-reading-section[data-section]{
+  margin-bottom:26px!important;
+  padding-bottom:21px!important;
+ }
+}
