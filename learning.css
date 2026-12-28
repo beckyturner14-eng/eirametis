@@ -2473,3 +2473,67 @@
   margin-bottom:11px!important;
  }
 }
+
+
+/* Lesson reading tab navigation: eliminate the oversized blank footer shown below Next. */
+#classroom #lesson .academy-learning-part{
+ display:flex;
+ flex-direction:column;
+ height:auto;
+ min-height:0;
+ margin-bottom:11px;
+}
+#classroom #lesson .academy-learning-part-content{
+ flex:0 0 auto;
+ padding-bottom:6px;
+}
+#classroom #lesson .academy-learning-part>.academy-learning-step-actions{
+ display:flex;
+ flex:0 0 auto;
+ align-items:center;
+ justify-content:flex-end;
+ gap:8px;
+ min-height:0;
+ height:auto;
+ margin:0;
+ padding:8px 13px;
+ border-top:1px solid #e8e7f0;
+ background:#f7f8fc;
+}
+#classroom #lesson .academy-learning-part>.academy-learning-step-actions:has(.academy-learning-back){
+ justify-content:space-between;
+}
+#classroom #lesson .academy-learning-part>.academy-learning-step-actions button{
+ display:inline-flex;
+ justify-content:center;
+ align-items:center;
+ width:auto;
+ min-width:0;
+ min-height:40px;
+ margin:0;
+ padding:8px 13px;
+ line-height:1.28;
+}
+#classroom #lesson .academy-learning-part>.academy-learning-step-actions .academy-learning-forward{
+ margin-left:auto;
+}
+#classroom #lesson .academy-reading-body>.academy-learning-part:last-of-type{
+ margin-bottom:0;
+}
+#classroom #lesson .academy-reading-body{
+ padding-bottom:10px!important;
+}
+@media(max-width:620px){
+ #classroom #lesson .academy-learning-part{
+  margin-bottom:9px;
+ }
+ #classroom #lesson .academy-learning-part>.academy-learning-step-actions{
+  padding:7px 10px;
+  gap:7px;
+ }
+ #classroom #lesson .academy-learning-part>.academy-learning-step-actions button{
+  min-height:40px;
+  padding:8px 10px;
+  font-size:.78rem;
+ }
+}
