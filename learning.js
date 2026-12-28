@@ -662,7 +662,7 @@ function render(){
   if(!section)continue;
   const heading=section.querySelector(":scope > h3");
   if(!heading)continue;
-  const subject=heading.textContent.replace(/^\\d+[.)]\\s*/,"").trim().toLowerCase();
+  const subject=heading.textContent.replace(/^\d+[.)]\s*/,"").trim().toLowerCase();
   const isExample=/example|case study|scenario|illustrat|at your company|your company|in practice/.test(subject);
   const isCaution=/mistake|pitfall|limitation|risk|safeguard|avoid|exception|watch for/.test(subject);
   const isMethod=/method|how to|step.by.step|process|practice|apply|build|design|create|implement|test|evaluate|measure|improve|validate|use evidence/.test(subject);
