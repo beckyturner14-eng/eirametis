@@ -56,7 +56,7 @@ function matchesCourse(c,{query,discipline,level}){
   &&(!query||[c.title,c.description,c.discipline,c.level].filter(Boolean).join(" ").toLocaleLowerCase().includes(query));
 }
 
-const nextLesson=i=>Math.max(0,Array.from({length:totalFor(i)},(_,n)=>n).find(n=>!isPassed(i,n))??0);
+const nextLesson=i=>{const n=Array.from({length:totalFor(i)},(_,k)=>k).find(k=>!isPassed(i,k));return n===undefined?Math.max(0,totalFor(i)-1):n};
 const freeTotal=()=>courses.filter(c=>c.preview).reduce((n,c)=>n+c.lessons.length,0);
 const displayDiscipline=s=>s.replace(/\b[a-z]/g,ch=>ch.toUpperCase());
 const disciplineColours={
@@ -136,9 +136,10 @@ function renderStats(){
  const freeCourses=courses.filter(c=>c.preview);
  const completed=freeCourses.filter(c=>courseComplete(courses.indexOf(c))).length;
  const freeLessons=freeCourses.reduce((s,c)=>s+c.lessons.reduce((n,_,i)=>n+(passed[c.id+"-"+i]===true?1:0),0),0);
+  const completedFinals=freeCourses.filter(c=>finalPassed(c)).length;
  $("course-count").textContent=completed+"/"+freeCourses.length+" free";
  $("lesson-count").textContent=freeLessons+"/"+freeTotal();
- $("percent").textContent=(freeTotal()?Math.round(freeLessons/freeTotal()*100):0)+"%";
+ $("percent").textContent=(freeTotal()?Math.round((freeLessons+completedFinals)/(freeTotal()+freeCourses.length)*100):0)+"%";
 }
 function picker(){
  const select=$("academy-course-select"),current=courses[ci];
@@ -209,8 +210,8 @@ function catalogue(){
    const courseStatus=courseComplete(i)?"✓ Course completed · Final passed":lessonsFinished?"Lessons complete · Final assessment required":c.preview?count(i)+"/"+c.lessons.length+" lessons passed":c.lessonCount+" lessons · "+(available?(memberStatus==="approved"?"Available to study":"Approved members"):"Member syllabus · Lessons in development");
    card.append(el("p",courseStatus));
   const bar=document.createElement("progress");const progress=courseProgress(i);bar.max=progress.total||1;bar.value=c.preview||memberStatus==="approved"?progress.done:0;bar.hidden=!c.preview&&!(available&&memberStatus==="approved");bar.setAttribute("aria-label",c.title+" study progress");card.append(bar);
-  const title=c.preview?(count(i)?"Continue course":"Start learning"):!available?"View course status":memberStatus==="approved"?(count(i)?"Continue course":"Start learning"):memberStatus==="pending"?"Awaiting approval":"Sign in to study";
-  card.append(button(title,()=>open(i,available&&memberStatus==="approved"?nextLesson(i):0)));
+  const title=lessonsFinished&&!courseComplete(i)?"Take final assessment":courseComplete(i)?"Review completed course":c.preview?(count(i)?"Continue course":"Start learning"):!available?"View course status":memberStatus==="approved"?(count(i)?"Continue course":"Start learning"):memberStatus==="pending"?"Awaiting approval":"Sign in to study";
+  card.append(button(title,()=>open(i,(c.preview||available&&memberStatus==="approved")?nextLesson(i):0)));
   if(c.discipline==="Key user training"){const a=el("a","View lesson curriculum ↗");a.className="academy-course-pathway-link";a.href="academy/key-user-training-pathway.html#"+encodeURIComponent(c.id);card.append(a)}
   if(c.discipline==="Technical Content"){const a=el("a","View lesson curriculum ↗");a.className="academy-course-pathway-link";a.href="academy/content-creation-pathway.html#"+encodeURIComponent(c.id);card.append(a)}
   if(c.discipline==="Knowledge management"){const a=el("a","View lesson curriculum ↗");a.className="academy-course-pathway-link";a.href="academy/knowledge-management-pathway.html#"+encodeURIComponent(c.id);card.append(a)}
@@ -674,7 +675,10 @@ function render(){
  feedback.textContent=isPassed(ci,li)?"Lesson completed.":"";
  // A final assessment is a distinct, scored practice test, never a certified qualification.
  if(li===total-1){
-  const fallback=c.lessons.filter(l=>l.question&&Array.isArray(l.options)&&l.options.length>=3&&Number.isInteger(Number(l.correct))).map(l=>({question:l.question,options:l.options,correct:Number(l.correct),feedback:l.feedback||""}));
+  const fallback=c.lessons.flatMap(l=>{
+   if(l.question&&Array.isArray(l.options)&&l.options.length>=3)return [{question:l.question,options:l.options,correct:Number(l.correct),feedback:l.feedback||""}];
+   return Array.isArray(l.quizQuestions)?l.quizQuestions.filter(q=>q.question&&Array.isArray(q.options)&&q.options.length>=3).map(q=>({question:q.question,options:q.options,correct:Number(q.correct),feedback:q.feedback||""})):[];
+  });
   const curated=current.courseAssessment;
   const spec=curated&&Array.isArray(curated.questions)&&curated.questions.length>=3?curated:{title:c.title+" — Final Assessment",description:"Apply learning from the complete course. An assessment score of at least 80% is required.",passPercent:80,questions:fallback,assessmentVersion:"2026-12-28-v1"};
   const panel=document.createElement("section");panel.className="academy-final-assessment";panel.id="academy-course-final";
@@ -762,7 +766,11 @@ function render(){
  }
 }
 
-function resume(){let c=courses.findIndex(x=>x.preview&&x.lessons.some((_,i)=>passed[x.id+"-"+i]!==true));if(c<0)c=courses.findIndex(x=>x.preview);const l=courses[c].lessons.findIndex((_,i)=>passed[courses[c].id+"-"+i]!==true);open(c,Math.max(0,l))}
+function resume(){
+ let i=courses.findIndex(c=>c.preview&&!courseComplete(courses.indexOf(c)));
+ if(i<0)i=courses.findIndex(c=>c.preview);
+ open(i,nextLesson(i));
+}
 for(const d of [...new Set(courses.map(c=>c.discipline))].sort()){const o=el("option",displayDiscipline(d));o.value=d;$("discipline").append(o)}
 $("academy-member-toggle").addEventListener("click",showSignIn);
 $("academy-member-signout").addEventListener("click",async()=>{if(client)await client.auth.signOut();authUser=null;memberStatus=null;lastViewed=null;memberPassed.clear();memberLoaded.clear();memberFinals.clear();for(const c of courses)if(!c.preview)c.lessons=[];pendingCourse=null;const form=$("academy-inline-signin");form.hidden=true;gateMessage("Signed out. Free courses remain available.");memberGate();catalogue();const fallback=courses.findIndex(c=>c.preview);if(!$("classroom").hidden)await open(fallback,0)});
@@ -778,7 +786,7 @@ $("academy-inline-signin").addEventListener("submit",async e=>{
  }catch{gateMessage("Could not reach the sign-in service.","error")}finally{submit.disabled=false}
 });
 $("academy-course-select").addEventListener("change",e=>{const i=courses.findIndex(c=>c.id===e.target.value);if(i>=0)open(i,0)});
-$("resume").addEventListener("click",()=>{const c=courses[ci];if(c&&!c.preview){const next=c.lessons.findIndex((_,i)=>!isPassed(ci,i));open(ci,Math.max(0,next))}else resume()});
+$("resume").addEventListener("click",()=>{const c=courses[ci];if(c&&!c.preview){open(ci,nextLesson(ci))}else resume()});
 $("resume-top").addEventListener("click",resume);
 $("previous").addEventListener("click",()=>{if(li>0){li--;save();render()}});
 $("next").addEventListener("click",()=>{if(li+1<courses[ci].lessons.length){li++;save();render();$("lesson").scrollIntoView({block:"start",behavior:"auto"})}});
