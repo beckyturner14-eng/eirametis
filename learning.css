@@ -2382,3 +2382,94 @@
   font-size:.8rem;
  }
 }
+
+
+/* Refined section 1: one concise introduction and a clean, unboxed term list. */
+#classroom #lesson .academy-learning-part .academy-reading-section[data-section]:has(.academy-primer-terms){
+ box-sizing:border-box;
+ margin:0 0 25px;
+ padding:17px 19px 16px;
+ border:1px solid #e0def0;
+ border-left:3px solid #7161c6;
+ border-radius:11px;
+ background:linear-gradient(115deg,#f9f8ff 0%,#fff 88%);
+ box-shadow:none;
+}
+#classroom #lesson .academy-reading-section:has(.academy-primer-terms)>h3{
+ margin:0 0 9px;
+ font-size:clamp(1.03rem,1.35vw,1.18rem);
+ line-height:1.35;
+}
+#classroom #lesson .academy-learning-part .academy-reading-section[data-section]>.academy-primer-intro{
+ max-width:76ch;
+ margin:0 0 13px!important;
+ padding:0;
+ color:#475167;
+ font-size:.91rem;
+ font-weight:450;
+ line-height:1.57;
+}
+#classroom #lesson .academy-reading-section .academy-primer-subheading{
+ margin:0 0 7px;
+ padding-top:11px;
+ border-top:1px solid #e5e3ef;
+ color:#534695;
+ font-size:.69rem;
+ font-weight:800;
+ letter-spacing:.08em;
+ line-height:1.35;
+}
+#classroom #lesson .academy-primer-terms{
+ display:grid;
+ grid-template-columns:repeat(2,minmax(0,1fr));
+ gap:0 18px;
+ margin:0;
+ padding:0;
+ align-items:start;
+}
+#classroom #lesson .academy-primer-terms>.academy-primer-term{
+ min-width:0;
+ margin:0;
+ padding:10px 0 9px;
+ background:transparent;
+ border:0;
+ border-bottom:1px solid #eeedf4;
+ border-radius:0;
+ box-shadow:none;
+}
+#classroom #lesson .academy-primer-terms>.academy-primer-term dt{
+ margin:0 0 4px;
+ color:#342b70;
+ font-size:.85rem;
+ font-weight:750;
+ line-height:1.35;
+}
+#classroom #lesson .academy-primer-terms>.academy-primer-term dd{
+ margin:0;
+ color:#4d566b;
+ font-size:.81rem;
+ line-height:1.53;
+}
+#classroom #lesson .academy-primer-terms>.academy-primer-term:last-child{
+ border-bottom-color:transparent;
+}
+@media(min-width:621px){
+ #classroom #lesson .academy-primer-terms>.academy-primer-term:nth-last-child(2):nth-child(odd){
+  border-bottom-color:transparent;
+ }
+}
+@media(max-width:620px){
+ #classroom #lesson .academy-learning-part .academy-reading-section[data-section]:has(.academy-primer-terms){
+  margin-bottom:21px;
+  padding:13px 14px;
+ }
+ #classroom #lesson .academy-primer-terms{
+  grid-template-columns:minmax(0,1fr);
+ }
+ #classroom #lesson .academy-primer-terms>.academy-primer-term{
+  padding:9px 0;
+ }
+ #classroom #lesson .academy-learning-part .academy-reading-section[data-section]>.academy-primer-intro{
+  margin-bottom:11px!important;
+ }
+}
