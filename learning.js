@@ -315,7 +315,7 @@ const lessonFigures={
   labels:["Discover","Strategise","Architect","Develop","Activate","Govern","Optimise"],
   caption:"A continuous improvement cycle: feedback and governance can send a team back to earlier stages."
  },
- "support-knowledge:Where support knowledge breaks down":{
+ "support-knowledge:Where Does Support Knowledge Break Down?":{
   title:"Six places where support knowledge can break down",kind:"cards",
   labels:["Availability","Findability","Clarity","Trust & currency","Applicability","Process fit"],
   caption:"Use these lenses to investigate a real support task. More than one failure point may be present."
@@ -435,7 +435,7 @@ Object.assign(lessonFigures,{
   descriptions:["Prerequisites and permissions.","Clear steps in task order.","What to do when conditions differ.","Where to stop or escalate.","How to confirm success."],
   caption:"Well-written procedures communicate boundaries and results, not just clicks."
  },
- "support-knowledge:Where support knowledge breaks down":{
+ "support-knowledge:Where Does Support Knowledge Break Down?":{
   title:"Six points of failure in support knowledge",kind:"cards",
   labels:["Availability","Findability","Clarity","Trust & currency","Applicability","Process fit"],
   descriptions:["Guidance is absent or inaccessible.","Search language fails to surface it.","Instructions are confusing or incomplete.","Ownership or validity is uncertain.","The advice does not match the situation.","Access, approval or workflow prevents completion."],
