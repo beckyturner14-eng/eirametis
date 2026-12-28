@@ -485,7 +485,7 @@ function render(){
  if(practice||reflect){
   const area=document.createElement("section");area.className="academy-apply-panel";area.setAttribute("aria-label","Apply your learning");
   const heading=document.createElement("div");heading.className="academy-apply-panel-heading";
-  heading.append(el("span","YOUR TURN"),el("h3","Apply your learning"),el("p","Practice the idea and check your understanding. Expand only what you need."));
+  heading.append(el("h3","Apply your learning"));
   area.append(heading);
   const disclosures=document.createElement("div");disclosures.className="academy-apply-items";
   if(practice)disclosures.append(practice);
