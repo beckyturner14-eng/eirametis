@@ -616,6 +616,7 @@ function render(){
  const repeatedMemberSection=s=>!c.preview&&(current.sections||[]).length>=7&&/^(why the concept matters|why it matters in practice|apply this at your company)$/i.test(String(s.heading||"").trim());
  const teachingSections=Array.isArray(current.sections)?current.sections.filter(s=>
   (s.text||s.bullets?.length||s.steps?.length)&&s.text!==current.body
+  &&!/^key takeaways?$/i.test(String(s.heading||"").trim())
   &&!repeatedMemberSection(s)
   &&!/^learning objectives?$/i.test(s.heading||"")
   &&!(/^(put it into practice|practical exercise|check your work|apply the idea|practical workbook|self-check and reflection|reflect and apply)$/i.test(String(s.heading||"").trim()))
@@ -648,7 +649,7 @@ function render(){
 
  const activityPattern=/^(put it into practice|practical exercise|check your work|apply the idea|practical workbook|self-check and reflection|reflect and apply)$/i;
  const activitySections=Array.isArray(current.sections)?current.sections.filter(s=>activityPattern.test(String(s.heading||"").trim())&&(s.text||s.bullets?.length||s.steps?.length)):[];
- if(Array.isArray(current.sections))for(const s of current.sections)if((s.text||s.bullets?.length||s.steps?.length)&&s.text!==current.body&&!repeatedMemberSection(s)&&!/^learning objectives?$/i.test(s.heading||"")&&!activityPattern.test(String(s.heading||"").trim())){
+ if(Array.isArray(current.sections))for(const s of current.sections)if((s.text||s.bullets?.length||s.steps?.length)&&s.text!==current.body&&!/^key takeaways?$/i.test(String(s.heading||"").trim())&&!repeatedMemberSection(s)&&!/^learning objectives?$/i.test(s.heading||"")&&!activityPattern.test(String(s.heading||"").trim())){
   parts.push(el("h3",s.heading||"Topic"));
   if(s===teachingSections[0])appendLessonContext(s);
   // Preserve inline emphasis in authored learning material without injecting HTML.
@@ -713,8 +714,7 @@ function render(){
   }
  }
  // Reflection appears within the shared course activity below.
- const takeaways=current.keyTakeaways||current.takeaways;
- if(Array.isArray(takeaways)&&takeaways.length){const ul=document.createElement("ul");ul.className="academy-takeaways";for(const t of takeaways)ul.append(el("li",t));parts.push(el("h3","Key takeaways"),ul)}
+ // Key takeaways are intentionally omitted: learners progress directly to the knowledge check.
  // Preserve the original lesson wording while giving each topic a readable section.
  const lessonHead=document.createElement("header");lessonHead.className="academy-reading-header";
  if(!c.preview){const note=el("p","Member lesson · Draft content pending editorial review");note.className="academy-lesson-draft-note";parts.splice(1,0,note)}
