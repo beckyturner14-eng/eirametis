@@ -713,20 +713,46 @@ function render(){
    const retry=button("Start a new attempt",()=>{form.reset();entries.forEach(({field,detail})=>{field.classList.remove("is-correct","is-incorrect");detail.hidden=true;detail.textContent=""});outcome.hidden=true;submit.textContent="Submit final assessment";submit.disabled=false;form.querySelector("input")?.focus()});
    retry.className="academy-final-retry";retry.hidden=true;actions.append(retry);form.append(actions);
    const outcome=el("p","");outcome.className="academy-final-result";outcome.setAttribute("role","status");outcome.hidden=true;form.append(outcome);
-   form.addEventListener("submit",event=>{
-    event.preventDefault();
+   let submitting=false;
+   form.addEventListener("submit",async event=>{
+    event.preventDefault();if(submitting)return;
     const selections=entries.map(({field},i)=>field.querySelector('input[name="academy-final-q-'+i+'"]:checked'));
-    if(selections.some(x=>!x)){outcome.hidden=false;outcome.textContent="Please answer all the questions before submitting.";return}
-    const score=entries.reduce((sum,{field,detail,q},i)=>{
-     const correct=Number(selections[i].value)===q.correct;
+    if(selections.some(x=>!x)){outcome.hidden=false;outcome.textContent="Answer every question before submitting.";return}
+    const answers=selections.map(x=>Number(x.value));
+    submitting=true;submit.disabled=true;
+    let score=0,passedTest=false;
+    if(c.preview){
+     score=entries.reduce((n,{q},i)=>n+(answers[i]===Number(q.correct)?1:0),0);
+     passedTest=score>=passAt;
+     const best=Math.max(score,freeFinals[c.id]?.correct||0);
+     freeFinals[c.id]={correct:best,total:entries.length,passed:best>=passAt,date:new Date().toISOString()};
+     save();
+    }else{
+     const userId=authUser?.id;
+     if(!client||!userId||memberStatus!=="approved"){outcome.hidden=false;outcome.textContent="Approved member access is required.";submitting=false;submit.disabled=false;return}
+     const response=await client.rpc("submit_academy_final_assessment",{p_course_id:c.id,p_answers:answers});
+     if(response.error||authUser?.id!==userId){
+      outcome.hidden=false;outcome.textContent="Your assessment was not saved: "+(response.error?.message||"Your session changed.")+" Please retry.";
+      submitting=false;submit.disabled=false;return;
+     }
+     score=Number(response.data?.score)||0;passedTest=response.data?.passed===true;
+     const prior=memberFinals.get(c.id);
+     memberFinals.set(c.id,{course_id:c.id,best_score:Math.max(score,prior?.best_score||0),last_score:score,question_count:entries.length,passed_at:response.data?.courseComplete?(prior?.passed_at||new Date().toISOString()):null});
+    }
+    entries.forEach(({field,detail,q},i)=>{
+     const correct=answers[i]===Number(q.correct);
      field.classList.toggle("is-correct",correct);field.classList.toggle("is-incorrect",!correct);
      detail.hidden=false;detail.textContent=(correct?"Correct. ":"Review: ")+(q.feedback||"Review this topic before your next attempt.");
-     return sum+(correct?1:0);
-    },0);
-    const passedTest=score>=passAt;
-    outcome.hidden=false;outcome.textContent="Your score: "+score+"/"+entries.length+" ("+Math.round(score/entries.length*100)+"%). "+(passedTest?"Passed the course practice assessment.":"Not yet passed. Review the explanations and try again.");
-    submit.textContent="Resubmit answers";retry.hidden=false;
-    try{localStorage.setItem(resultKey,JSON.stringify({correct:score,passed:passedTest,date:new Date().toISOString()}))}catch{}
+    });
+    outcome.hidden=false;outcome.textContent="Score: "+score+"/"+entries.length+" ("+Math.round(score/entries.length*100)+"%). "+(passedTest?"Passed. ":"Below 80%. ")+(courseComplete(ci)?"Course complete ✓":"A passing final assessment is still required.");
+    submit.textContent="Assessment submitted";retry.hidden=false;submitting=false;
+    const state=courseProgress(ci),complete=courseComplete(ci);
+    $("course-progress-percent").textContent=Math.round(state.done/state.total*100)+"%";
+    $("course-progress-bar").value=state.done;
+    $("course-progress-count").textContent=completed+" of "+total+" lessons · Final assessment "+(complete?"passed":"required");
+    $("course-completion").textContent=complete?"Course completed ✓ · Final assessment passed at 80% or higher.":"All lessons complete. Pass the final assessment at 80% or higher to complete this course.";
+    const finalNav=$("academy-course-final-nav");if(finalNav&&complete)finalNav.textContent="✓ Final assessment passed";
+    renderStats();catalogue();
    });
    panel.append(form);
    const note=el("p",c.preview?"Free-course results are stored in this browser. You need a passing final result to complete this course.":"Member assessment scores are saved to your Academy account. Assessments are educational and not accredited qualifications.");
