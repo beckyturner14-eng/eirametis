@@ -30,3 +30,14 @@ Draft -> SME accuracy check -> instructional design check -> quiz review -> edit
 
 ## Pilot scope
 The eight lessons of Change Management Basics have been rewritten as `written_v2` draft lessons in Supabase. The catalogue retains `contentStatus: written_v1` for current frontend compatibility; use `editorialVersion: substantive_draft_v2` to distinguish them from generic first drafts. Neither label implies editorial approval. Apply this standard to further courses only after checking this pilot in the rendered Learning Hub.
+
+
+## Mandatory end-of-course assessment and completion rule
+
+- Every Academy course requires completion of every lesson **and** a passing final course assessment; lesson completion alone is not course completion.
+- Final assessment pass threshold: **at least 80% correct** (round up to the next whole correct answer). Learners may retry failed attempts.
+- The end-of-course assessment opens after all lessons are marked complete and appears as a required checkpoint in course navigation.
+- Free-course assessment results are retained on the learner's current browser/device with existing free-course progress; signed-in member results are recorded per account in Supabase.
+- The current Academy-wide baseline final assessment uses the course's existing lesson questions. The Change Management Basics course additionally has a specifically authored 12-question final. Before describing other finals as independent or editorially approved examinations, replace the reused baseline items with distinct, scenario-based final questions and review their distractors.
+- Review status, assessment version and learner visibility must be checked when modifying question banks. A course must never show 100% complete without a recorded pass.
+- These are educational Academy assessments, not independently proctored or externally accredited certifications.
