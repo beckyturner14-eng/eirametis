@@ -811,7 +811,7 @@ function render(){
  ].includes(current.title)){
   const pyramid=document.createElement("figure");pyramid.className="academy-dikw-pyramid";
   const picture=document.createElement("img");
-  picture.src="academy/visuals/dikw-pyramid.svg";
+  picture.src="academy/visuals/dikw-pyramid.svg?v=clean-layout-20261228";
   picture.alt="DIKW pyramid: Data as recorded observations, Information as contextualised data, Knowledge as validated understanding, and Wisdom as considered judgement. A feedback loop shows how actions generate new evidence.";
   picture.loading="lazy";picture.decoding="async";picture.width=1000;picture.height=730;
   const caption=el("figcaption","The DIKW pyramid illustrates the four concepts. Decisions also generate new observations, so the relationship is not strictly one-way.");
