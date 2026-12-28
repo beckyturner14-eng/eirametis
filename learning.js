@@ -879,7 +879,12 @@ function render(){
  if(quizQuestions.length){
   const heading=el("h3","Lesson knowledge check"),summary=el("p",quizQuestions.length+" questions · Answer every question correctly to complete this lesson.");
   summary.className="academy-assessment-description";
-  quiz.append(heading,summary);
+  const quizHeader=document.createElement("header");quizHeader.className="academy-knowledge-check-header";
+  const quizHeaderText=document.createElement("div");quizHeaderText.className="academy-knowledge-check-header-text";
+  const quizEyebrow=el("span","ASSESSMENT");quizEyebrow.className="academy-knowledge-check-eyebrow";
+  quizHeaderText.append(quizEyebrow,heading,summary);
+  quizHeader.append(quizHeaderText);
+  quiz.append(quizHeader);
   const assessment=document.createElement("form");assessment.className="academy-assessment-form";
   const blocks=[];
   quizQuestions.forEach((q,qi)=>{
