@@ -11,7 +11,7 @@ let courses=[],kmVideoPlans=[];
 try{
  const [a,b]=await Promise.all([
  fetch("knowledge/learning-index.json?v=lesson1-chapter1",{cache:"no-store"}),
- fetch("knowledge/learning-public.json?v=course-content-cleanup1",{cache:"no-store"})
+ fetch("knowledge/learning-public.json?v=focused-meaning-and-terms-20261228",{cache:"no-store"})
  ]);
  if(!a.ok||!b.ok)throw Error("Course catalogue unavailable");
  const index=await a.json(),free=await b.json();
