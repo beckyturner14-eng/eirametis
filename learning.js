@@ -75,8 +75,8 @@ const courseColour=c=>disciplineColours[c.discipline]||"other";
    return {term,definition,score:(occurs(heading)?20:0)+(occurs(context)?5:0),position:i};
   }).sort((a,b)=>b.score-a.score||a.position-b.position);
   const selected=explicit.length?explicit.slice(0,4):matches.slice(0,3).map(x=>[x.term,x.definition]);
-  const firstParagraph=String(lesson.body||"").split(/\\n\\s*\\n/)[0].trim();
-  const firstSentence=firstParagraph.match(/^.{20,260}?[.!?](?=\\s|$)/)?.[0]||"";
+  const firstParagraph=String(lesson.body||"").split(/\n\s*\n/)[0].trim();
+  const firstSentence=firstParagraph.match(/^.{20,260}?[.!?](?=\s|$)/)?.[0]||"";
   const templated=/is studied here as part of|is taught here within|not as an isolated definition/i.test(firstSentence);
   const intro=firstSentence&&!templated?firstSentence:
    "This lesson introduces "+String(lesson.title||"the topic").toLocaleLowerCase()+" in the context of "+course.title+". "+(lesson.objective||"Use the key terms below to follow the concepts and examples.");
@@ -419,7 +419,7 @@ function render(){
 
  if(current.body){
  const bodyParts=String(current.body).split(/\n\s*\n/).map(x=>x.trim()).filter(Boolean);
- for(const paragraph of bodyParts){const p=el("p",paragraph);p.className="academy-chapter-opening";parts.push(p)}
+ for(const paragraph of bodyParts){const text=paragraph.startsWith(primer.intro)?paragraph.slice(primer.intro.length).trim():paragraph;if(!text)continue;const p=el("p",text);p.className="academy-chapter-opening";parts.push(p)}
 }
  const activityPattern=/^(put it into practice|practical exercise|check your work|apply the idea|practical workbook|self-check and reflection|reflect and apply)$/i;
  const activitySections=Array.isArray(current.sections)?current.sections.filter(s=>activityPattern.test(String(s.heading||"").trim())&&(s.text||s.bullets?.length||s.steps?.length)):[];
