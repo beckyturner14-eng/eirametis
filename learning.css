@@ -973,3 +973,21 @@
 @media(max-width:600px){
   #classroom #lesson .academy-apply-panel .academy-apply-panel-heading{padding:9px 11px!important}
 }
+
+
+/* Required course completion checkpoint, distinct from individual lesson progress. */
+#classroom #lesson-nav .academy-final-nav{
+ display:block;width:100%;margin:12px 0 0;
+ padding:13px 15px;min-height:44px;
+ border:1px solid #32888d;border-left:4px solid #16838e;
+ border-radius:9px;background:#e8f6f5;color:#145861;
+ font-weight:800;text-align:left;line-height:1.35;
+}
+#classroom #lesson-nav .academy-final-nav:hover:not(:disabled){background:#d7f0ee;border-color:#1d737b}
+#classroom #lesson-nav .academy-final-nav:disabled{
+ opacity:.72;cursor:not-allowed;background:#f3f5f7;
+ border-color:#cdd8dd;color:#52636e;
+}
+#classroom #lesson-nav .academy-final-nav:focus-visible{outline:3px solid #49c9e8;outline-offset:3px}
+#classroom #course-completion{font-weight:700;line-height:1.55}
+#classroom .academy-final-heading small{color:#236f78;letter-spacing:.11em}
