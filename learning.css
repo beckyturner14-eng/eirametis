@@ -3615,3 +3615,40 @@
 @media(prefers-reduced-motion:reduce){
  #classroom .academy-final-start{scroll-behavior:auto}
 }
+
+
+/* Accessible DIKW pyramid: inline with the comparison and feedback lessons. */
+#classroom #lesson .academy-dikw-pyramid{
+ box-sizing:border-box;
+ width:100%;
+ max-width:860px;
+ margin:22px 0 15px!important;
+ padding:13px;
+ border:1px solid #e0e6ed;
+ border-radius:12px;
+ background:#fff;
+ box-shadow:0 2px 9px rgba(27,39,66,.035);
+}
+#classroom #lesson .academy-dikw-pyramid img{
+ display:block;
+ width:100%;
+ max-width:100%;
+ height:auto;
+ aspect-ratio:1000/730;
+ object-fit:contain;
+}
+#classroom #lesson .academy-dikw-pyramid figcaption{
+ margin:7px 10px 4px;
+ color:#5e697c;
+ font:normal .83rem/1.6 system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+@media(max-width:620px){
+ #classroom #lesson .academy-dikw-pyramid{
+  padding:6px;
+  margin:16px 0 11px!important;
+ }
+ #classroom #lesson .academy-dikw-pyramid figcaption{
+  font-size:.78rem;
+  margin:7px 7px 5px;
+ }
+}
