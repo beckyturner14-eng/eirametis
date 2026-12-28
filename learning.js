@@ -313,16 +313,118 @@ const lessonFigures={
   caption:"An illustration of increasing interpretation, not a rigid hierarchy that applies to every situation."
  }
 };
+
+// Curated concept diagrams are added only where the visual relationship helps understanding.
+Object.assign(lessonFigures,{
+ "knowledge-basics:Meaning of knowledge":{
+  title:"How observations become usable knowledge",kind:"flow",
+  labels:["Data","Information","Knowledge","Judgement","Action"],
+  descriptions:[
+   "Individual facts or observations.",
+   "Facts organised with relevant context.",
+   "Interpreting evidence using understanding and experience.",
+   "Deciding what the evidence supports and what remains uncertain.",
+   "Taking an appropriate, authorised next step."
+  ],
+  examples:["Failed login recorded","Which account, system and time?","What explanations fit the evidence?","Verify identity and check relevant controls","Resolve safely or escalate"],
+  caption:"A conceptual model, not an automatic conversion. Context, evidence and judgement determine whether an action is warranted."
+ },
+ "knowledge-basics:Data, Information, Knowledge and Judgement":{
+  title:"Data → Information → Knowledge → Judgement",kind:"flow",
+  labels:["Data","Information","Knowledge","Judgement"],
+  descriptions:["Raw recorded facts.","Facts organised to answer a question.","Understanding what evidence means in context.","A reasoned choice that considers uncertainty and authority."],
+  examples:["A log reports an unsuccessful sign-in","The event occurred after account lockout","The failure may reflect a policy control, not a wrong password","Check authorised recovery conditions before acting"],
+  caption:"Different stages can overlap. A record by itself does not establish a diagnosis or authorise action."
+ },
+ "knowledge-basics:Context and validity":{
+  title:"When can this knowledge be trusted?",kind:"cards",
+  labels:["Source","Context","Currency","Scope","Authority"],
+  descriptions:["Where did the claim originate?","Which conditions affect its meaning?","Is it still current?","To which task or situation does it apply?","Who may approve or use the guidance?"],
+  caption:"Trust depends on evidence and suitability for the actual decision, not simply on whether information is available."
+ },
+ "knowledge-basics:Individual and collective knowledge":{
+  title:"From individual expertise to shared capability",kind:"flow",
+  labels:["Experience","Explain","Validate","Share","Apply"],
+  descriptions:["Recognise useful know-how.","Describe decisions, context and exceptions.","Test accuracy with another specialist.","Use guidance, coaching and peer exchange.","Observe whether others can perform the task."],
+  caption:"Collective capability requires more than storing an expert's notes: others must be able to apply and question them."
+ },
+ "knowledge-basics:Creating, Learning and Sharing Knowledge":{
+  title:"Learning and knowledge reinforcement loop",kind:"flow",
+  labels:["Observe","Explain","Practice","Feedback","Refine"],
+  descriptions:["Identify a real learning need.","Make principles and evidence understandable.","Try a relevant task or scenario.","Check the result and reasoning.","Update the guidance or skill."],
+  caption:"Learning improves when people practise and use feedback to correct their understanding."
+ },
+ "km:Knowledge as capability":{
+  title:"What turns knowledge into capability?",kind:"flow",
+  labels:["Find","Understand","Decide","Apply","Verify"],
+  descriptions:["Locate a trusted source.","Check meaning and context.","Choose an authorised response.","Perform the task.","Confirm the outcome and capture feedback."],
+  caption:"A repository is an input. Capability is demonstrated by reliable performance in real work."
+ },
+ "km:Knowledge lifecycle":{
+  title:"The seven-stage knowledge lifecycle",kind:"flow",
+  labels:["Discover","Strategise","Architect","Develop","Activate","Govern","Optimise"],
+  descriptions:["Understand user needs and gaps.","Prioritise outcomes and resources.","Define structures and relationships.","Create and validate content.","Make knowledge available in work.","Maintain ownership and controls.","Improve using evidence and feedback."],
+  caption:"The stages are connected and iterative. Governance applies throughout, not only after publication."
+ },
+ "km-practice:People, process and technology":{
+  title:"Three connected conditions for effective KM",kind:"cards",
+  labels:["People","Processes","Technology"],
+  descriptions:["Contribute expertise, exercise judgement and provide feedback.","Define ownership, quality checks, review and authorised actions.","Support capture, findability, access and reuse."],
+  caption:"Each element supports the others. Better software cannot make unvalidated guidance reliable."
+ },
+ "km-practice:Explicit and tacit knowledge":{
+  title:"Complementary ways knowledge is shared",kind:"cards",
+  labels:["Explicit knowledge","Tacit knowledge"],
+  descriptions:["Documented steps, policies, diagrams and decision records.","Experience, pattern recognition, practical skill and judgement."],
+  examples:["Transfer through reviewed guidance.","Transfer through practice, observation and feedback."],
+  caption:"Some work needs both an instruction and the ability to recognise exceptions."
+ },
+ "content-writing-fundamentals:Start with the reader and the task":{
+  title:"Five questions before drafting guidance",kind:"flow",
+  labels:["Reader","Task","Moment","Authority","Outcome"],
+  descriptions:["Who needs the content?","What must they do?","When and where will they need it?","Which actions and rules are approved?","What does successful completion look like?"],
+  caption:"A useful instruction is designed around the reader's work, not around an available template."
+ },
+ "content-writing-fundamentals:Plain text versus screenshots":{
+  title:"Choose the right form of instruction",kind:"cards",
+  labels:["Text-first steps","Annotated screenshots","Both together"],
+  descriptions:["Best for searchable, accessible, maintainable sequences and decisions.","Useful when location or visual recognition is essential.","Use concise text for the action and an image only where it resolves ambiguity."],
+  caption:"Screenshots supplement—not replace—accessible instructions and descriptive text."
+ },
+ "content-writing-fundamentals:Write step-by-step system instructions":{
+  title:"An instruction that supports safe task completion",kind:"flow",
+  labels:["Before","Action","Decision","Exception","Check"],
+  descriptions:["Prerequisites and permissions.","Clear steps in task order.","What to do when conditions differ.","Where to stop or escalate.","How to confirm success."],
+  caption:"Well-written procedures communicate boundaries and results, not just clicks."
+ },
+ "support-knowledge:Where support knowledge breaks down":{
+  title:"Six points of failure in support knowledge",kind:"cards",
+  labels:["Availability","Findability","Clarity","Trust & currency","Applicability","Process fit"],
+  descriptions:["Guidance is absent or inaccessible.","Search language fails to surface it.","Instructions are confusing or incomplete.","Ownership or validity is uncertain.","The advice does not match the situation.","Access, approval or workflow prevents completion."],
+  caption:"Diagnose the actual failure before adding articles or changing a tool."
+ },
+ "support-knowledge:Turn resolved tickets into trusted knowledge":{
+  title:"From a resolved case to reusable guidance",kind:"flow",
+  labels:["Select case","Verify facts","Structure steps","Validate","Test","Publish"],
+  descriptions:["Choose a repeatable, useful scenario.","Separate observation from assumption.","Include applicability, actions and exceptions.","Check with the accountable expert.","Ask someone new to try it.","Assign ownership and a review trigger."],
+  caption:"A successful action in one ticket is not automatically safe guidance for every future case."
+ }
+});
 function makeTextbookFigure(courseId,lessonTitle){
  const spec=lessonFigures[courseId+":"+lessonTitle];if(!spec)return null;
  const figure=document.createElement("figure");figure.className="academy-textbook-figure academy-figure-"+spec.kind;
  figure.setAttribute("aria-label",spec.title);
  const head=el("div","FIGURE · "+spec.title);head.className="academy-figure-heading";figure.append(head);
- const diagram=document.createElement("div");diagram.className="academy-figure-diagram";
+ const diagram=document.createElement("ol");diagram.className="academy-figure-diagram";
  for(let i=0;i<spec.labels.length;i++){
-  const item=document.createElement("div");item.className="academy-figure-item";
+  const item=document.createElement("li");item.className="academy-figure-item";
+  const top=document.createElement("div");top.className="academy-figure-item-top";
   const number=el("span",String(i+1).padStart(2,"0"));number.className="academy-figure-number";
-  item.append(number,el("span",spec.labels[i]));diagram.append(item);
+  const name=el("strong",spec.labels[i]);name.className="academy-figure-name";
+  top.append(number,name);item.append(top);
+  if(spec.descriptions?.[i]){const desc=el("p",spec.descriptions[i]);desc.className="academy-figure-description";item.append(desc)}
+  if(spec.examples?.[i]){const example=el("small",spec.examples[i]);example.className="academy-figure-example";item.append(example)}
+  diagram.append(item);
  }
  figure.append(diagram);
  const caption=el("figcaption",spec.caption);figure.append(caption);
@@ -543,9 +645,15 @@ function render(){
  // Place teaching figures after the introduction and objectives, before the main teaching sections.
  const figure=makeTextbookFigure(c.id,current.title);
  if(figure){
-  const firstChapter=lessonBody.querySelector(".academy-reading-section:not(.academy-reading-intro):not(.academy-reading-objective)");
-  if(firstChapter)lessonBody.insertBefore(figure,firstChapter);
-  else lessonBody.append(figure);
+  const concept=lessonBody.querySelector(".academy-reading-section.academy-core-concept");
+  const teaching=lessonBody.querySelector('.academy-reading-section[data-section="2"]');
+  const target=concept||teaching;
+  if(target)target.append(figure);
+  else{
+   const firstChapter=lessonBody.querySelector(".academy-reading-section:not(.academy-reading-intro):not(.academy-reading-objective)");
+   if(firstChapter)lessonBody.insertBefore(figure,firstChapter);
+   else lessonBody.append(figure);
+  }
  }
  // Compact learning steps: one visible part at a time, keeping all lesson content and assessments.
  // Editorial treatment for teaching sections 2 and 3: lead concept, then application.
