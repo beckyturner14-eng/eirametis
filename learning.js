@@ -548,6 +548,41 @@ function render(){
   else lessonBody.append(figure);
  }
  // Compact learning steps: one visible part at a time, keeping all lesson content and assessments.
+ // Editorial treatment for teaching sections 2 and 3: lead concept, then application.
+ // Retain original authored paragraphs and lists; add the existing worked example only once.
+ const coreSection=lessonBody.querySelector('.academy-reading-section[data-section="2"]');
+ const contextSection=lessonBody.querySelector('.academy-reading-section[data-section="3"]');
+ if(coreSection){
+  coreSection.classList.add("academy-core-concept");
+  const heading=coreSection.querySelector("h3");
+  if(heading){
+   const label=el("span","CORE CONCEPT");
+   label.className="academy-section-eyebrow";
+   coreSection.insertBefore(label,heading);
+  }
+  const opening=coreSection.querySelector("p");
+  if(opening)opening.classList.add("academy-core-lead");
+ }
+ if(contextSection){
+  contextSection.classList.add("academy-context-lesson");
+  const heading=contextSection.querySelector("h3");
+  if(heading){
+   const label=el("span","IN CONTEXT");
+   label.className="academy-section-eyebrow";
+   contextSection.insertBefore(label,heading);
+  }
+  const opening=contextSection.querySelector("p");
+  if(opening)opening.classList.add("academy-context-lead");
+  const example=String(current.workedExample||"").trim();
+  const alreadyShown=example&&contextSection.textContent.includes(example.slice(0,Math.min(90,example.length)));
+  if(example.length>35&&!alreadyShown){
+   const detail=document.createElement("details");detail.className="academy-context-example";
+   detail.append(el("summary","Explore a worked example"));
+   const content=document.createElement("div");content.className="academy-context-example-body";
+   for(const paragraph of example.split(/\\n\\s*\\n/).map(x=>x.trim()).filter(Boolean))content.append(el("p",paragraph));
+   detail.append(content);contextSection.append(detail);
+  }
+ }
  const narrativeSections=[...lessonBody.querySelectorAll(".academy-reading-section[data-section]")];
  const groupSize=Math.max(2,Math.ceil(narrativeSections.length/3));
  const groupLabels=["Understand","Explore","Apply"];
