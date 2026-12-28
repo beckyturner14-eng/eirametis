@@ -1,54 +1,33 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="730" viewBox="0 0 1000 730" role="img" aria-labelledby="dikw-title dikw-description">
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="640" viewBox="0 0 1000 640" role="img" aria-labelledby="dikw-title dikw-description">
 <title id="dikw-title">Data, Information, Knowledge and Wisdom pyramid</title>
-<desc id="dikw-description">A four-tier pyramid with Data at the base, Information above it, Knowledge on the third level and Wisdom at the top. A return arrow beneath the pyramid shows how decisions create new evidence and learning. The model is a learning lens, not a rigid one-way pipeline.</desc>
+<desc id="dikw-description">A clear four-tier pyramid, from Data at the bottom, through Information and Knowledge, to Wisdom at the top. Data means recorded observations; Information adds context; Knowledge is validated understanding; Wisdom is sound judgement. A feedback arrow shows how decisions generate new evidence.</desc>
 <defs><style>
- text{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;fill:#1e344a} .tier-title{font-size:31px;font-weight:750;letter-spacing:-.7px} .tier-copy{font-size:18px;font-weight:450} .subtitle{font-size:19px;fill:#57667a} .icon{fill:none;stroke-width:3.5;stroke-linecap:round;stroke-linejoin:round} 
+text{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;fill:#25344b}
+.tier{font-weight:760;letter-spacing:-.7px;font-size:30px}
+.detail{font-weight:440;font-size:17px}
 </style></defs>
-<rect width="1000" height="730" rx="18" fill="#ffffff"/>
-<rect x="407" y="23" width="186" height="38" rx="19" fill="#e1eff4"/>
-<text x="500" y="49" text-anchor="middle" font-size="17" font-weight="700">Learning Hub</text>
-<text x="500" y="115" text-anchor="middle" font-size="44" font-weight="750" letter-spacing="-1.7">The DIKW Model</text>
-<text x="500" y="150" text-anchor="middle" class="subtitle">From observations to better decisions</text>
-<!-- The stepped trapezoids form a continuous pyramid silhouette -->
-<path d="M500 185 Q509 185 519 197 L640 333 L360 333 L481 197 Q491 185 500 185 Z" fill="#e9ddf1" stroke="#ded0ec" stroke-width="1.5"/>
-<path d="M352 340 L648 340 L741 447 L259 447 Z" fill="#e0e1f3" stroke="#d4d7ea" stroke-width="1.5"/>
-<path d="M253 454 L747 454 L826 555 L174 555 Z" fill="#d2efec" stroke="#bce2de" stroke-width="1.5"/>
-<path d="M169 562 L831 562 L894 650 Q903 664 884 664 L116 664 Q97 664 106 650 Z" fill="#bfdef2" stroke="#a8d1ec" stroke-width="1.5"/>
-<!-- wisdom -->
-<g class="icon" stroke="#654783" transform="translate(480 208)">
- <path d="M20 0 V52 M-14 11 H54 M-14 11 L-31 31 M-14 11 L3 31 M54 11 L37 31 M54 11 L71 31"/>
- <path d="M-31 31 Q-14 46 3 31 M37 31 Q54 46 71 31 M-7 54 H47"/>
-</g>
-<text x="500" y="278" text-anchor="middle" class="tier-title" fill="#58417a">Wisdom</text>
-<text x="500" y="301" text-anchor="middle" class="tier-copy" font-size="16">Sound judgement and</text>
-<text x="500" y="322" text-anchor="middle" class="tier-copy" font-size="16">proportionate action</text>
-<!-- knowledge -->
-<g class="icon" stroke="#595a91" transform="translate(379 370)">
- <path d="M39 -17 C15 -17 9 2 11 15 L2 27 H12 V44 H35 V34 M38 -5 C27 -7 23 0 23 10 C23 22 39 25 45 14 C50 2 43 -4 38 -5Z"/>
- <path d="M37 1 V17 M29 9 H45"/>
-</g>
-<text x="476" y="385" class="tier-title">Knowledge</text>
-<text x="476" y="411" class="tier-copy">Validated understanding</text>
-<text x="476" y="433" class="tier-copy">and know-how</text>
-<!-- information -->
-<g class="icon" stroke="#227f83" transform="translate(320 471)">
- <rect x="0" y="0" width="48" height="60" rx="5"/><path d="M10 44 V52 M23 32 V52 M36 20 V52"/>
-</g>
-<text x="401" y="492" class="tier-title">Information</text>
-<text x="401" y="521" class="tier-copy">Data given context and meaning</text>
-<!-- data -->
-<g class="icon" stroke="#225d82" transform="translate(238 579)">
- <ellipse cx="22" cy="5" rx="27" ry="9"/><path d="M-5 5 V50 C-5 67 49 67 49 50 V5 M-5 20 C-5 37 49 37 49 20 M-5 35 C-5 52 49 52 49 35"/>
-</g>
-<text x="355" y="614" class="tier-title">Data</text>
-<text x="355" y="641" class="tier-copy">Recorded observations</text>
-<!-- learning loop -->
-<path d="M825 675 C808 706 748 704 709 704 L303 704 C259 704 208 705 191 676" fill="none" stroke="#5babb1" stroke-width="5" stroke-linecap="round"/>
-<path d="M181 685 L191 668 L201 685 M815 685 L825 668 L835 685" fill="none" stroke="#5babb1" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
-<rect x="331" y="680" width="338" height="43" rx="21" fill="#def1f1"/>
-<text x="500" y="697" text-anchor="middle" font-size="15" font-weight="750">Feedback loop</text>
-<text x="500" y="715" text-anchor="middle" font-size="12.5">Decisions create new evidence and learning</text>
-<text x="746" y="272" font-size="17" fill="#6a607c" font-style="italic">A learning lens,</text>
-<text x="746" y="295" font-size="17" fill="#6a607c" font-style="italic">not a rigid</text>
-<text x="746" y="318" font-size="17" fill="#6a607c" font-style="italic">one-way pipeline.</text>
+<rect width="1000" height="640" rx="14" fill="#ffffff"/>
+<text x="500" y="46" text-anchor="middle" font-size="27" font-weight="760" letter-spacing="-.5">Data · Information · Knowledge · Wisdom</text>
+<text x="500" y="75" text-anchor="middle" font-size="16" fill="#667388">How evidence informs understanding and responsible decisions</text>
+<!-- Four precisely aligned tiers, widening toward the base. -->
+<path d="M500 111 Q506 111 514 121 L618 232 H382 L486 121 Q494 111 500 111 Z" fill="#e9e4f2" stroke="#d8cee9" stroke-width="1.5"/>
+<path d="M376 242 H624 L714 340 H286 Z" fill="#e2e5f3" stroke="#cfd5e9" stroke-width="1.5"/>
+<path d="M280 350 H720 L803 449 H197 Z" fill="#d9f0ee" stroke="#bce3de" stroke-width="1.5"/>
+<path d="M190 459 H810 L887 549 Q893 558 879 558 H121 Q107 558 113 549 Z" fill="#d9eaf6" stroke="#bed7eb" stroke-width="1.5"/>
+<!-- All tier headings use centered typography and consistent vertical rhythm. -->
+<text class="tier" x="500" y="175" text-anchor="middle" fill="#564270">Wisdom</text>
+<text class="detail" x="500" y="200" text-anchor="middle">Sound judgement</text>
+<text class="detail" x="500" y="223" text-anchor="middle">and proportionate action</text>
+<text class="tier" x="500" y="285" text-anchor="middle">Knowledge</text>
+<text class="detail" x="500" y="313" text-anchor="middle">Validated understanding and know-how</text>
+<text class="tier" x="500" y="392" text-anchor="middle">Information</text>
+<text class="detail" x="500" y="421" text-anchor="middle">Data given context and meaning</text>
+<text class="tier" x="500" y="501" text-anchor="middle">Data</text>
+<text class="detail" x="500" y="529" text-anchor="middle">Recorded observations</text>
+<!-- Lightweight feedback line, outside the pyramid to preserve whitespace. -->
+<path d="M789 578 C754 610 646 609 575 609 H425 C354 609 246 610 211 578" fill="none" stroke="#67a6ac" stroke-width="3.5" stroke-linecap="round"/>
+<path d="M204 588 L211 576 L223 584 M777 584 L789 576 L796 588" fill="none" stroke="#67a6ac" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="352" y="583" width="296" height="42" rx="21" fill="#f1faf9"/>
+<text x="500" y="601" text-anchor="middle" font-size="14" font-weight="740" fill="#246971">Feedback loop</text>
+<text x="500" y="618" text-anchor="middle" font-size="12" fill="#4d6870">Decisions generate new evidence</text>
 </svg>
