@@ -68,63 +68,50 @@ const courseColour=c=>disciplineColours[c.discipline]||"other";
   const sections=Array.isArray(lesson.sections)?lesson.sections:[];
   const title=String(lesson.title||"").trim();
   const objective=String(lesson.objective||"").trim();
-  const paragraphs=String(lesson.body||"").split(/\n\s*\n/).map(x=>x.trim()).filter(x=>x&&x.toLowerCase()!==title.toLowerCase());
-  const source=paragraphs.find(x=>x.length>35&&!/^this topic belongs|^this lesson covers/i.test(x))
-   ||sections.map(s=>String(s.text||"").trim()).find(x=>x.length>35)||objective;
+  const paragraphs=String(lesson.body||"").split(/\\n\\s*\\n/).map(x=>x.trim()).filter(Boolean);
   const firstSentence=value=>{
-   const clean=String(value||"").replace(/\s+/g," ").trim();
-   return clean.match(/^.{20,320}?[.!?](?=\s|$)/)?.[0]||clean.slice(0,280);
+   const clean=String(value||"").replace(/\\s+/g," ").trim();
+   return clean.match(/^.{20,320}?[.!?](?=\\s|$)/)?.[0]||clean.slice(0,280);
   };
-  const introductoryText=firstSentence(source);
-  const genericHeading=h=>/^(understand|understanding|explore|apply|practice|practical|worked example|example|scenario|lesson|case study|core concept|deeper understanding|how to apply|quality|risk|reflect|further reading|business value|learning objectives|common mistake|a knowledge challenge)/i.test(h);
+  const introductoryText=firstSentence(paragraphs.find(x=>x.length>35)||sections.find(x=>x.text)?.text||objective);
   const terms=[];
   const add=(term,definition)=>{
-   const key=String(term||"").trim().toLowerCase();
-   if(key.length<3||!definition||terms.some(x=>x[0].toLowerCase()===key))return;
-   terms.push([String(term).trim(),firstSentence(definition)]);
+   const name=String(term||"").trim();
+   // Terminology must describe a single concept, never a lesson title or sentence.
+   if(!/^[A-Za-z][A-Za-z-]*$/.test(name)||name.length<3||!definition||terms.some(x=>x[0].toLowerCase()===name.toLowerCase()))return;
+   terms.push([name,firstSentence(definition)]);
   };
-  // Define the unique topic of the lesson with a sentence taken from this lesson.
-  add(title,introductoryText||objective);
-  for(const section of sections){
-   if(terms.length>=3)break;
-   const heading=String(section.heading||"").replace(/^\d+[.)]\s*/,"").trim();
-   const body=String(section.text||"").trim();
-   if(heading.length>=5&&heading.length<=58&&!genericHeading(heading)&&heading.toLowerCase()!==title.toLowerCase()&&body.length>=45)
-    add(heading,body);
+  const explicit=Array.isArray(lesson.keyTerms)?lesson.keyTerms.filter(x=>x&&x.term&&x.definition):[];
+  for(const item of explicit)add(item.term,item.definition);
+  if(course.id==="knowledge-basics"&&title.toLowerCase()==="meaning of knowledge"){
+   terms.length=0;
+   add("Knowledge","Knowledge is understanding developed through learning or experience that enables someone to interpret a situation.");
+   add("Understanding","Understanding is the ability to grasp the meaning of information and explain what it means.");
+   add("Judgement","Judgement is the ability to evaluate what is known and decide how to respond.");
   }
-  // Glossary terms are eligible only if used in this lesson, not merely in its discipline.
-  const text=(title+" "+objective+" "+paragraphs.join(" ")+" "+sections.slice(0,5).map(s=>s.text||"").join(" ")).toLowerCase();
-  const currentIndex=course.lessons.indexOf(lesson);
-  const prior=course.lessons.slice(0,Math.max(0,currentIndex));
+  const text=(title+" "+objective+" "+paragraphs.join(" ")+" "+sections.map(s=>s.text||"").join(" ")).toLowerCase();
   const glossary=[...Object.values(academyGlossary).flat()];
   const ranked=[];
-  const visited=new Set();
+  const prior=course.lessons.slice(0,Math.max(0,course.lessons.indexOf(lesson)));
   for(const [term,definition] of glossary){
+   if(!/^[A-Za-z][A-Za-z-]*$/.test(term))continue;
    const key=term.toLowerCase();
-   if(visited.has(key))continue;visited.add(key);
-   const escaped=key.replace(/[^\w\s]/g,"\\$&");
-   const rx=new RegExp("(^|[^a-z0-9])"+escaped+"(?=$|[^a-z0-9])","i");
+   const rx=new RegExp("(^|[^a-z0-9])"+key.replace(/[^\\w]/g,"\\$&")+"(?=$|[^a-z0-9])","i");
    if(!rx.test(text))continue;
-   if(prior.some(previous=>{
-    const context=(String(previous.title||"")+" "+String(previous.objective||"")+" "+
-      String(previous.body||"")+" "+(previous.sections||[]).slice(0,5).map(s=>s.text||"").join(" ")).toLowerCase();
-    return rx.test(context);
-   }))continue;
-   const score=(title.toLowerCase().includes(key)?20:0)+(objective.toLowerCase().includes(key)?8:0);
+   if(prior.some(previous=>rx.test((String(previous.title||"")+" "+String(previous.objective||"")+" "+String(previous.body||"")).toLowerCase())))continue;
+   const score=(title.toLowerCase().includes(key)?30:0)+(objective.toLowerCase().includes(key)?12:0);
    ranked.push({term,definition,score});
   }
-  ranked.sort((x,y)=>y.score-x.score||y.term.length-x.term.length);
+  ranked.sort((a,b)=>b.score-a.score||a.term.length-b.term.length);
   for(const item of ranked){if(terms.length>=3)break;add(item.term,item.definition)}
-  const explicit=Array.isArray(lesson.keyTerms)?lesson.keyTerms.filter(x=>x&&x.term&&x.definition):[];
-  for(const item of explicit){
-   const at=terms.findIndex(x=>x[0].toLowerCase()===String(item.term).toLowerCase());
-   if(at>=0)terms[at]=[String(item.term),String(item.definition)];
-   else if(terms.length<3)add(item.term,item.definition);
+  // Where no vocabulary entry exists, choose a short, relevant single-word concept.
+  if(!terms.length){
+   const words=title.match(/[A-Za-z][A-Za-z-]{3,}/g)||[];
+   const stop=new Set(["what","with","from","into","your","company","using","about","through","building","understand","understanding","practice","practical","meaning","creating","learning"]);
+   const word=words.find(w=>!stop.has(w.toLowerCase()))||words[0];
+   if(word)add(word,objective||introductoryText);
   }
-  const templated=/is studied here as part of|is taught here within|not as an isolated definition/i.test(introductoryText);
-  const intro=introductoryText&&!templated?introductoryText:
-   "This lesson examines "+title.toLowerCase()+" through the decisions and examples in "+course.title+". "+objective;
-  return {intro,terms:terms.slice(0,3)};
+  return {intro:introductoryText,terms:terms.slice(0,3)};
  }
 
 function save(){
