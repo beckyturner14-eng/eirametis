@@ -310,6 +310,24 @@ async function loadMemberCourse(i){
 
 /* Textbook figures are built from the existing lesson concepts; no media download required. */
 const lessonFigures={
+ "data-information:Comparing Data, Information, Knowledge and Wisdom":{
+  title:"One event viewed through four different lenses",kind:"cards",
+  labels:["Data","Information","Knowledge","Wisdom"],
+  descriptions:["Recorded observations: 35 failed sign-ins.","Context: failures rose after an update.","Verified understanding: what can explain the pattern.","Judgement: which response is justified and safe."],
+  caption:"Each concept answers a different question about the same event. The relationship is iterative, not a guarantee of linear progress."
+ },
+ "data-information:How the Four Concepts Interact: Feedback and Change":{
+  title:"The feedback cycle linking evidence and action",kind:"flow",
+  labels:["Observe","Interpret","Test","Decide","Review"],
+  descriptions:["Collect relevant data.","Understand patterns in context.","Challenge explanations using knowledge.","Choose a proportionate response.","Use the outcome to refine understanding."],
+  caption:"New observations can change an earlier interpretation, while existing knowledge guides what to measure next."
+ },
+ "data-information:Applying the DIKW Model to a Real Decision":{
+  title:"From a recorded event to a responsible action",kind:"flow",
+  labels:["Observation","Context","Interpretation","Decision","Verification"],
+  descriptions:["Record the event accurately.","Compare with baseline and conditions.","Test plausible explanations.","Choose an authorised response.","Confirm outcomes and record evidence."],
+  caption:"Evidence becomes more useful when it supports justified, contextual decisions and is revisited after action."
+ },
  "km:Knowledge lifecycle":{
   title:"The seven-stage knowledge lifecycle",kind:"flow",
   labels:["Discover","Strategise","Architect","Develop","Activate","Govern","Optimise"],
