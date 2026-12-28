@@ -266,7 +266,7 @@ function catalogue(){
   card.append(content);
   const available=!c.preview&&c.contentStatus==="written_v1";
   const lessonsFinished=count(i)===totalFor(i)&&totalFor(i)>0;
-   const courseStatus=courseComplete(i)?"✓ Course completed · Final passed":lessonsFinished?"Lessons complete · Final assessment required":c.preview?count(i)+"/"+c.lessons.length+" lessons passed":c.lessonCount+" lessons · "+(available?(memberStatus==="approved"?"Available to study":"Approved members"):"Member syllabus · Lessons in development");
+   const courseStatus=courseComplete(i)?"✓ Course completed · Final passed":lessonsFinished?"Lessons complete · Final assessment required":c.preview?count(i)+"/"+c.lessons.length+" lessons passed":available?count(i)+"/"+totalFor(i)+" lessons passed":c.lessonCount+" lessons · Member syllabus · Lessons in development";
    card.append(el("p",courseStatus));
   const bar=document.createElement("progress");const progress=courseProgress(i);bar.max=progress.total||1;bar.value=c.preview||memberStatus==="approved"?progress.done:0;bar.hidden=!c.preview&&!(available&&memberStatus==="approved");bar.setAttribute("aria-label",c.title+" study progress");card.append(bar);
   const title=lessonsFinished&&!courseComplete(i)?"Take final assessment":courseComplete(i)?"Review completed course":c.preview?(count(i)?"Continue course":"Start learning"):!available?"View course status":memberStatus==="approved"?(count(i)?"Continue course":"Start learning"):memberStatus==="pending"?"Awaiting approval":"Sign in to study";
