@@ -2811,3 +2811,37 @@
   padding-bottom:8px;
  }
 }
+
+
+/* Extra breathing room between distinct lesson sections, without changing reader width. */
+#classroom #lesson .academy-learning-part > .academy-learning-part-content{
+ padding-top:20px;
+ padding-bottom:16px;
+}
+#classroom #lesson .academy-learning-part .academy-reading-section[data-section],
+#classroom #lesson .academy-learning-part .academy-reading-section.academy-core-concept,
+#classroom #lesson .academy-learning-part .academy-reading-section.academy-context-lesson,
+#classroom #lesson .academy-learning-part .academy-reading-section.academy-enriched-section,
+#classroom #lesson .academy-learning-part .academy-reading-section[data-feature],
+#classroom #lesson .academy-learning-part .academy-reading-section[data-section]:has(.academy-primer-terms){
+ margin-bottom:42px;
+ padding-bottom:29px;
+}
+#classroom #lesson .academy-learning-part .academy-reading-section[data-section] > h3{
+ margin-bottom:17px;
+}
+@media(max-width:620px){
+ #classroom #lesson .academy-learning-part > .academy-learning-part-content{
+  padding-top:15px;
+  padding-bottom:10px;
+ }
+ #classroom #lesson .academy-learning-part .academy-reading-section[data-section],
+ #classroom #lesson .academy-learning-part .academy-reading-section.academy-core-concept,
+ #classroom #lesson .academy-learning-part .academy-reading-section.academy-context-lesson,
+ #classroom #lesson .academy-learning-part .academy-reading-section.academy-enriched-section,
+ #classroom #lesson .academy-learning-part .academy-reading-section[data-feature],
+ #classroom #lesson .academy-learning-part .academy-reading-section[data-section]:has(.academy-primer-terms){
+  margin-bottom:31px;
+  padding-bottom:23px;
+ }
+}
