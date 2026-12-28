@@ -3634,7 +3634,7 @@
  width:100%;
  max-width:100%;
  height:auto;
- aspect-ratio:1000/730;
+ aspect-ratio:1000/640;
  object-fit:contain;
 }
 #classroom #lesson .academy-dikw-pyramid figcaption{
@@ -3651,4 +3651,18 @@
   font-size:.78rem;
   margin:7px 7px 5px;
  }
+}
+
+/* Refined DIKW visual: maintain a quiet single-panel figure. */
+#classroom #lesson .academy-dikw-pyramid{
+ padding:12px!important;
+ max-width:860px;
+ border-color:#e4e9ef!important;
+ box-shadow:none!important;
+ background:#fff!important;
+}
+#classroom #lesson .academy-dikw-pyramid figcaption{
+ padding-top:10px;
+ border-top:1px solid #eef0f4;
+ color:#627083;
 }
