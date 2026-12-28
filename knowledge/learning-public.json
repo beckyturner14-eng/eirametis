@@ -2323,7 +2323,6 @@
           }
         ],
         "estimatedMinutes": 30,
-        "prerequisites": "No prior technical-writing experience is required.",
         "workedExample": "Noventra's onboarding team receives repeated questions about first-day application access. The writer watches a new starter attempt the task, confirms the current approval rule with the process owner and writes a brief for a focused request article rather than starting with a collection of screenshots.",
         "reflectionPrompt": "Think of a business-system article you have used. How would the principles in “Start with the reader and the task” change it?",
         "keyTakeaways": [
