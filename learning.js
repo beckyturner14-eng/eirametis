@@ -961,14 +961,30 @@ function render(){
    const notice=el("p","Complete "+remaining+" remaining lesson"+(remaining===1?"":"s")+" to unlock this required assessment. Course completion requires at least 80%.");notice.className="academy-final-locked";panel.append(notice);
   }else if(Array.isArray(spec.questions)&&spec.questions.length>=3){
    const passAt=Math.ceil(spec.questions.length*.8);
-   const meta=el("p",spec.questions.length+" questions · "+passAt+" correct to pass (80% minimum) · Retakes allowed.");
-   meta.className="academy-final-meta";panel.append(meta);
+   const overview=document.createElement("div");overview.className="academy-final-overview";
+   const meta=document.createElement("div");meta.className="academy-final-meta";
+   const addFact=(icon,label)=>{
+    const chip=document.createElement("span");chip.className="academy-final-fact";
+    const mark=el("span",icon);mark.className="academy-final-fact-icon";mark.setAttribute("aria-hidden","true");
+    chip.append(mark,el("span",label));meta.append(chip);
+   };
+   addFact("? ",spec.questions.length+" questions");
+   addFact("✓",passAt+" correct to pass (80% minimum)");
+   addFact("↻","Retakes allowed");
+   overview.append(meta);
+   const start=button("Start final assessment",()=>{
+    form.hidden=false;start.hidden=true;
+    form.querySelector("input")?.focus({preventScroll:true});
+    form.scrollIntoView({block:"start",behavior:"smooth"});
+   });
+   start.className="academy-final-start";
+   overview.append(start);panel.append(overview);
    const previous=c.preview?freeFinals[c.id]:memberFinals.get(c.id);
    if(previous&&Number.isInteger(previous.best_score??previous.correct)){
     const prior=el("p","Best recorded score: "+(previous.best_score??previous.correct)+"/"+spec.questions.length+" · "+(finalPassed(c)?"Passed":"Not yet passed")+".");
     prior.className="academy-final-previous";panel.append(prior);
    }
-   const form=document.createElement("form");form.className="academy-final-form";
+   const form=document.createElement("form");form.className="academy-final-form";form.hidden=true;
    const entries=[];
    spec.questions.forEach((q,qi)=>{
     const field=document.createElement("fieldset");field.className="academy-final-question";
