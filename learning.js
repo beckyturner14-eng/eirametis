@@ -581,7 +581,7 @@ function render(){
   parts.push(el("h3",s.heading||"Topic"));
   // Preserve inline emphasis in authored learning material without injecting HTML.
   const appendTeachingInline=(node,value)=>{
-   const bits=String(value).split(/(\\*\\*[^*]+\\*\\*)/g);
+   const bits=String(value).split(/(\*\*[^*]+\*\*)/g);
    for(const bit of bits){
     if(bit.startsWith("**")&&bit.endsWith("**")&&bit.length>4)node.append(el("strong",bit.slice(2,-2)));
     else if(bit)node.append(document.createTextNode(bit));
