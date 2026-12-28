@@ -68,10 +68,10 @@ const courseColour=c=>disciplineColours[c.discipline]||"other";
   const sections=Array.isArray(lesson.sections)?lesson.sections:[];
   const title=String(lesson.title||"").trim();
   const objective=String(lesson.objective||"").trim();
-  const paragraphs=String(lesson.body||"").split(/\\n\\s*\\n/).map(x=>x.trim()).filter(Boolean);
+  const paragraphs=String(lesson.body||"").split(/\n\s*\n/).map(x=>x.trim()).filter(Boolean);
   const firstSentence=value=>{
-   const clean=String(value||"").replace(/\\s+/g," ").trim();
-   return clean.match(/^.{20,320}?[.!?](?=\\s|$)/)?.[0]||clean.slice(0,280);
+   const clean=String(value||"").replace(/\s+/g," ").trim();
+   return clean.match(/^.{20,320}?[.!?](?=\s|$)/)?.[0]||clean.slice(0,280);
   };
   const introductoryText=firstSentence(paragraphs.find(x=>x.length>35)||sections.find(x=>x.text)?.text||objective);
   const terms=[];
@@ -96,7 +96,7 @@ const courseColour=c=>disciplineColours[c.discipline]||"other";
   for(const [term,definition] of glossary){
    if(!/^[A-Za-z][A-Za-z-]*$/.test(term))continue;
    const key=term.toLowerCase();
-   const rx=new RegExp("(^|[^a-z0-9])"+key.replace(/[^\\w]/g,"\\$&")+"(?=$|[^a-z0-9])","i");
+   const rx=new RegExp("(^|[^a-z0-9])"+key.replace(/[^\w]/g,"\$&")+"(?=$|[^a-z0-9])","i");
    if(!rx.test(text))continue;
    if(prior.some(previous=>rx.test((String(previous.title||"")+" "+String(previous.objective||"")+" "+String(previous.body||"")).toLowerCase())))continue;
    const score=(title.toLowerCase().includes(key)?30:0)+(objective.toLowerCase().includes(key)?12:0);
