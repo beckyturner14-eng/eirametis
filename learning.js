@@ -673,29 +673,27 @@ function render(){
  }
  feedback.textContent=isPassed(ci,li)?"Lesson completed.":"";
  // A final assessment is a distinct, scored practice test, never a certified qualification.
- if(li===total-1&&current.courseAssessment){
-  const spec=current.courseAssessment;
+ if(li===total-1){
+  const fallback=c.lessons.filter(l=>l.question&&Array.isArray(l.options)&&l.options.length>=3&&Number.isInteger(Number(l.correct))).map(l=>({question:l.question,options:l.options,correct:Number(l.correct),feedback:l.feedback||""}));
+  const curated=current.courseAssessment;
+  const spec=curated&&Array.isArray(curated.questions)&&curated.questions.length>=3?curated:{title:c.title+" — Final Assessment",description:"Apply learning from the complete course. An assessment score of at least 80% is required.",passPercent:80,questions:fallback,assessmentVersion:"2026-12-28-v1"};
   const panel=document.createElement("section");panel.className="academy-final-assessment";panel.id="academy-course-final";
   const header=document.createElement("header");header.className="academy-final-heading";
-  header.append(el("small","END OF COURSE · KNOWLEDGE ASSESSMENT"),el("h3",spec.title||"Final course assessment"));
+  header.append(el("small","REQUIRED · END-OF-COURSE ASSESSMENT"),el("h3",spec.title||"Final course assessment"));
   header.append(el("p",spec.description||"Apply your learning to the course as a whole."));panel.append(header);
   const readyForTest=completed===total;
   if(!readyForTest){
    const remaining=total-completed;
-   const notice=el("p","Complete "+remaining+" remaining lesson"+(remaining===1?"":"s")+" to unlock this assessment.");notice.className="academy-final-locked";panel.append(notice);
-  }else if(Array.isArray(spec.questions)&&spec.questions.length){
-   const passAt=Math.ceil(spec.questions.length*(Number(spec.passPercent)||80)/100);
-   const meta=el("p",spec.questions.length+" questions · "+passAt+" correct to pass · Retakes allowed · Practice assessment, not an accredited qualification.");
+   const notice=el("p","Complete "+remaining+" remaining lesson"+(remaining===1?"":"s")+" to unlock this required assessment. Course completion requires at least 80%.");notice.className="academy-final-locked";panel.append(notice);
+  }else if(Array.isArray(spec.questions)&&spec.questions.length>=3){
+   const passAt=Math.ceil(spec.questions.length*.8);
+   const meta=el("p",spec.questions.length+" questions · "+passAt+" correct to pass (80% minimum) · Retakes allowed.");
    meta.className="academy-final-meta";panel.append(meta);
-   const accountKey=authUser?.id||"guest";
-   const resultKey="eirametis-final-result:"+accountKey+":"+c.id+":"+(spec.assessmentVersion||"v1");
-   try{
-    const previous=JSON.parse(localStorage.getItem(resultKey)||"null");
-    if(previous&&Number.isInteger(previous.correct)){
-     const prior=el("p","Last result in this browser: "+previous.correct+"/"+spec.questions.length+" · "+(previous.passed?"Passed":"Not yet passed")+".");
-     prior.className="academy-final-previous";panel.append(prior);
-    }
-   }catch{}
+   const previous=c.preview?freeFinals[c.id]:memberFinals.get(c.id);
+   if(previous&&Number.isInteger(previous.best_score??previous.correct)){
+    const prior=el("p","Best recorded score: "+(previous.best_score??previous.correct)+"/"+spec.questions.length+" · "+(finalPassed(c)?"Passed":"Not yet passed")+".");
+    prior.className="academy-final-previous";panel.append(prior);
+   }
    const form=document.createElement("form");form.className="academy-final-form";
    const entries=[];
    spec.questions.forEach((q,qi)=>{
@@ -712,7 +710,7 @@ function render(){
    });
    const actions=document.createElement("div");actions.className="academy-final-actions";
    const submit=el("button","Submit final assessment");submit.type="submit";actions.append(submit);
-   const retry=button("Start a new attempt",()=>{form.reset();entries.forEach(({field,detail})=>{field.classList.remove("is-correct","is-incorrect");detail.hidden=true;detail.textContent=""});outcome.hidden=true;submit.textContent="Submit final assessment";form.querySelector("input")?.focus()});
+   const retry=button("Start a new attempt",()=>{form.reset();entries.forEach(({field,detail})=>{field.classList.remove("is-correct","is-incorrect");detail.hidden=true;detail.textContent=""});outcome.hidden=true;submit.textContent="Submit final assessment";submit.disabled=false;form.querySelector("input")?.focus()});
    retry.className="academy-final-retry";retry.hidden=true;actions.append(retry);form.append(actions);
    const outcome=el("p","");outcome.className="academy-final-result";outcome.setAttribute("role","status");outcome.hidden=true;form.append(outcome);
    form.addEventListener("submit",event=>{
@@ -731,7 +729,7 @@ function render(){
     try{localStorage.setItem(resultKey,JSON.stringify({correct:score,passed:passedTest,date:new Date().toISOString()}))}catch{}
    });
    panel.append(form);
-   const note=el("p","Assessment scores are stored only in this browser and are not an independently verified qualification or certificate.");
+   const note=el("p",c.preview?"Free-course results are stored in this browser. You need a passing final result to complete this course.":"Member assessment scores are saved to your Academy account. Assessments are educational and not accredited qualifications.");
    note.className="academy-final-note";panel.append(note);
   }
   quiz.after(panel);
