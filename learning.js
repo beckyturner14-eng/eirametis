@@ -804,6 +804,21 @@ function render(){
   const takeaways=lessonBody.querySelector(".academy-reading-takeaways");
   if(takeaways)lessonBody.insertBefore(area,takeaways);else lessonBody.append(area);
  }
+ // Visual model for the DIKW comparison and interaction lessons.
+ if(c.id==="data-information"&&[
+  "Comparing Data, Information, Knowledge and Wisdom",
+  "How the Four Concepts Interact: Feedback and Change"
+ ].includes(current.title)){
+  const pyramid=document.createElement("figure");pyramid.className="academy-dikw-pyramid";
+  const picture=document.createElement("img");
+  picture.src="academy/visuals/dikw-pyramid.svg";
+  picture.alt="DIKW pyramid: Data as recorded observations, Information as contextualised data, Knowledge as validated understanding, and Wisdom as considered judgement. A feedback loop shows how actions generate new evidence.";
+  picture.loading="lazy";picture.decoding="async";picture.width=1000;picture.height=730;
+  const caption=el("figcaption","The DIKW pyramid illustrates the four concepts. Decisions also generate new observations, so the relationship is not strictly one-way.");
+  pyramid.append(picture,caption);
+  const target=lessonBody.querySelector('.academy-reading-section[data-section="2"]');
+  if(target)target.append(pyramid);else lessonBody.append(pyramid);
+ }
  // Place teaching figures after the introduction and objectives, before the main teaching sections.
  const figure=makeTextbookFigure(c.id,current.title);
  if(figure){
