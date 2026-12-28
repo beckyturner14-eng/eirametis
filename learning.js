@@ -655,6 +655,26 @@ function render(){
    else lessonBody.append(figure);
   }
  }
+ // Sections 4–8 share the established lesson card treatment, using headings to
+ // distinguish explanation, examples, practical methods and cautions without rewriting text.
+ for(let sectionNumber=4;sectionNumber<=8;sectionNumber++){
+  const section=lessonBody.querySelector('.academy-reading-section[data-section="'+sectionNumber+'"]');
+  if(!section)continue;
+  const heading=section.querySelector(":scope > h3");
+  if(!heading)continue;
+  const subject=heading.textContent.replace(/^\\d+[.)]\\s*/,"").trim().toLowerCase();
+  const isExample=/example|case study|scenario|illustrat|at your company|your company|in practice/.test(subject);
+  const isCaution=/mistake|pitfall|limitation|risk|safeguard|avoid|exception|watch for/.test(subject);
+  const isMethod=/method|how to|step.by.step|process|practice|apply|build|design|create|implement|test|evaluate|measure|improve|validate|use evidence/.test(subject);
+  const kind=isExample?"example":isCaution?"caution":isMethod?"method":"insight";
+  const label={example:"WORKED EXAMPLE",caution:"IMPORTANT CONSIDERATION",method:"PRACTICAL METHOD",insight:"DEEPER INSIGHT"}[kind];
+  section.classList.add("academy-enriched-section","academy-enriched-"+kind);
+  const eyebrow=el("span",label);
+  eyebrow.className="academy-section-eyebrow";
+  section.insertBefore(eyebrow,heading);
+  const lead=section.querySelector(":scope > p");
+  if(lead)lead.classList.add("academy-enriched-lead");
+ }
  // Compact learning steps: one visible part at a time, keeping all lesson content and assessments.
  // Editorial treatment for teaching sections 2 and 3: lead concept, then application.
  // Retain original authored paragraphs and lists; add the existing worked example only once.
