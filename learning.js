@@ -613,8 +613,7 @@ function render(){
  const objectiveText=String(detailedObjectives||current.objective||"").trim();
  const primer=buildLessonPrimer(c,current);
  parts.push(el("h3","Key concepts and terminology"));
- const primerIntro=el("p",primer.intro);primerIntro.className="academy-primer-intro";parts.push(primerIntro);
- const glossaryHeading=el("h4","Key terms");glossaryHeading.className="academy-primer-subheading";parts.push(glossaryHeading);
+ // Section 1 is exclusively the glossary: no opening prose or duplicate subheading.
  const glossaryList=document.createElement("dl");glossaryList.className="academy-primer-terms";
  for(const [term,definition] of primer.terms){
   const item=document.createElement("div");item.className="academy-primer-term";
@@ -622,14 +621,46 @@ function render(){
  }
  parts.push(glossaryList);
 
- if(current.body){
- const bodyParts=String(current.body).split(/\n\s*\n/).map(x=>x.trim()).filter(Boolean);
- for(const paragraph of bodyParts){const text=paragraph.startsWith(primer.intro)?paragraph.slice(primer.intro.length).trim():paragraph;if(!text)continue;const p=el("p",text);p.className="academy-chapter-opening";parts.push(p)}
-}
+
+ // Introduce context within section 2, rather than beneath the terminology.
+ // Preserve authored body paragraphs without duplicating text already in the first teaching section.
+ const bodyParts=String(current.body||"").split(/\n\s*\n/).map(x=>x.trim()).filter(Boolean);
+ const teachingSections=Array.isArray(current.sections)?current.sections.filter(s=>
+  (s.text||s.bullets?.length||s.steps?.length)&&s.text!==current.body
+  &&!/^learning objectives?$/i.test(s.heading||"")
+  &&!(/^(put it into practice|practical exercise|check your work|apply the idea|practical workbook|self-check and reflection|reflect and apply)$/i.test(String(s.heading||"").trim()))
+ ):[];
+ const appendLessonContext=(firstSection)=>{
+  const existing=String(firstSection?.text||"").replace(/\s+/g," ").trim().toLowerCase();
+  const heading=String(current.title||"").trim().toLowerCase();
+  const candidates=[];
+  if(primer.intro&&!existing.includes(String(primer.intro).replace(/\s+/g," ").trim().toLowerCase())){
+   candidates.push(primer.intro);
+  }
+  for(const body of bodyParts){
+   if(body.toLowerCase()===heading)continue;
+   // Do not show the same sentence twice when an intro already extracts it.
+   let extra=body.startsWith(primer.intro)?body.slice(primer.intro.length).trim():body;
+   if(!extra||existing.includes(extra.replace(/\s+/g," ").trim().toLowerCase()))continue;
+   if(candidates.some(t=>t.includes(extra)))continue;
+   candidates.push(extra);
+  }
+  for(const text of candidates){
+   const paragraph=el("p",text);
+   paragraph.className="academy-chapter-opening";
+   parts.push(paragraph);
+  }
+ };
+ if(!teachingSections.length){
+  parts.push(el("h3","Lesson context"));
+  appendLessonContext(null);
+ }
+
  const activityPattern=/^(put it into practice|practical exercise|check your work|apply the idea|practical workbook|self-check and reflection|reflect and apply)$/i;
  const activitySections=Array.isArray(current.sections)?current.sections.filter(s=>activityPattern.test(String(s.heading||"").trim())&&(s.text||s.bullets?.length||s.steps?.length)):[];
  if(Array.isArray(current.sections))for(const s of current.sections)if((s.text||s.bullets?.length||s.steps?.length)&&s.text!==current.body&&!/^learning objectives?$/i.test(s.heading||"")&&!activityPattern.test(String(s.heading||"").trim())){
   parts.push(el("h3",s.heading||"Topic"));
+  if(s===teachingSections[0])appendLessonContext(s);
   // Preserve inline emphasis in authored learning material without injecting HTML.
   const appendTeachingInline=(node,value)=>{
    const bits=String(value).split(/(\*\*[^*]+\*\*)/g);
