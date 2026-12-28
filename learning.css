@@ -2563,3 +2563,192 @@
   padding:9px 12px!important;
  }
 }
+
+
+/* Academy editorial reading refinement: one visual hierarchy, not nested colourful cards.
+   Preserve diagrams, content, topic separation, navigation and existing reader width. */
+#classroom #lesson .academy-learning-part{
+ background:#fff;
+ border-color:#e4e6ed;
+ box-shadow:0 2px 9px rgba(27,35,67,.035);
+}
+#classroom #lesson .academy-learning-part > header.academy-learning-part-heading{
+ background:#fafaff;
+ border-bottom:1px solid #e8e9f0;
+}
+#classroom #lesson .academy-learning-part-number{
+ background:#eeeafa;
+ color:#5b4b9d;
+ border-radius:8px;
+}
+#classroom #lesson .academy-learning-part > .academy-learning-part-content{
+ padding:10px 17px 7px;
+}
+/* Lesson sections use clean editorial rules instead of multiple tinted containers. */
+#classroom #lesson .academy-learning-part .academy-reading-section[data-section],
+#classroom #lesson .academy-learning-part .academy-reading-section.academy-core-concept,
+#classroom #lesson .academy-learning-part .academy-reading-section.academy-context-lesson,
+#classroom #lesson .academy-learning-part .academy-reading-section.academy-enriched-section,
+#classroom #lesson .academy-learning-part .academy-reading-section[data-feature]{
+ position:relative;
+ box-sizing:border-box;
+ width:100%;
+ padding:3px 0 17px;
+ margin:0 0 20px;
+ border:0!important;
+ border-bottom:1px solid #e9ebf1!important;
+ border-radius:0;
+ background:transparent!important;
+ box-shadow:none!important;
+}
+#classroom #lesson .academy-learning-part .academy-reading-section[data-section]:last-child{
+ margin-bottom:3px;
+ padding-bottom:7px;
+ border-bottom:0!important;
+}
+#classroom #lesson .academy-learning-part .academy-reading-section[data-section]>h3{
+ margin:0 0 10px;
+ color:#272c42;
+ font-size:clamp(1.04rem,1.3vw,1.2rem);
+ font-weight:745;
+ line-height:1.4;
+}
+/* Keep a single informative title; remove repetitive ALL CAPS category labels. */
+#classroom #lesson .academy-learning-part .academy-reading-section>.academy-section-eyebrow,
+#classroom #lesson .academy-learning-part .academy-reading-section[data-feature]::before{
+ display:none!important;
+ content:none!important;
+}
+#classroom #lesson .academy-learning-part .academy-reading-section[data-section] p{
+ max-width:76ch;
+ color:#424d61;
+ font-size:clamp(.94rem,1.11vw,1.01rem);
+ line-height:1.7;
+ margin:8px 0 12px;
+}
+#classroom #lesson .academy-learning-part .academy-reading-section[data-section] p+p{
+ margin-top:13px!important;
+}
+#classroom #lesson .academy-learning-part .academy-reading-section[data-section]>.academy-core-lead,
+#classroom #lesson .academy-learning-part .academy-reading-section[data-section]>.academy-context-lead,
+#classroom #lesson .academy-learning-part .academy-reading-section[data-section]>.academy-enriched-lead{
+ font-weight:475;
+ padding:0;
+ margin:6px 0 12px;
+ border:0;
+ line-height:1.7;
+}
+#classroom #lesson .academy-learning-part .academy-reading-section ul,
+#classroom #lesson .academy-learning-part .academy-reading-section ol{
+ margin:11px 0 14px;
+ padding-left:22px;
+}
+#classroom #lesson .academy-learning-part .academy-reading-section li{
+ line-height:1.65;
+ margin:7px 0;
+}
+/* The first section remains identifiable but shares the restrained typography. */
+#classroom #lesson .academy-learning-part .academy-reading-section[data-section]:has(.academy-primer-terms){
+ padding:3px 0 17px;
+ margin:0 0 20px;
+ background:transparent!important;
+ border:0!important;
+ border-bottom:1px solid #e9ebf1!important;
+ border-radius:0;
+}
+#classroom #lesson .academy-primer-terms{
+ gap:0 20px;
+}
+#classroom #lesson .academy-primer-terms>.academy-primer-term dt{
+ color:#3e3a72;
+}
+#classroom #lesson .academy-primer-terms>.academy-primer-term dd{
+ color:#525b69;
+}
+/* Diagrams remain useful, but they no longer contain multiple competing card effects. */
+#classroom #lesson .academy-textbook-figure{
+ background:#f7f9fc;
+ border:1px solid #e3e7ed;
+ border-radius:10px;
+ box-shadow:none;
+ padding:12px 14px;
+ margin:16px 0 7px;
+}
+#classroom #lesson .academy-figure-heading{
+ color:#515a79;
+ letter-spacing:.045em;
+ margin-bottom:10px;
+}
+#classroom #lesson .academy-figure-item,
+#classroom #lesson .academy-figure-cards .academy-figure-item{
+ border:1px solid #e0e5ed;
+ border-top:2px solid #9990c9;
+ border-radius:7px;
+ box-shadow:none;
+ background:#fff;
+ padding:10px 11px;
+}
+#classroom #lesson .academy-figure-flow .academy-figure-item:nth-child(even){
+ border-top-color:#6cabb4;
+}
+#classroom #lesson .academy-figure-number{
+ background:#f0eef8;
+ color:#5a5088;
+}
+/* Keep worked examples and evidence guides distinct, without card-on-card saturation. */
+#classroom #lesson .academy-context-example{
+ background:#fafcfd;
+ border-color:#dde7ec;
+ box-shadow:none;
+}
+#classroom #lesson .academy-context-example summary{
+ color:#336b75;
+}
+#classroom #lesson .academy-decision-guide{
+ background:#f8fafc;
+ border:1px solid #e1e6ec;
+ box-shadow:none;
+ padding:12px 13px;
+ margin:15px 0 5px;
+}
+#classroom #lesson .academy-decision-guide h4{
+ color:#354969;
+}
+#classroom #lesson .academy-decision-guide-grid{
+ gap:0 18px;
+}
+#classroom #lesson .academy-decision-guide-step{
+ padding:11px 0;
+ background:transparent;
+ border:0;
+ border-top:1px solid #e1e6ec;
+ border-radius:0;
+ box-shadow:none;
+}
+#classroom #lesson .academy-decision-guide-step:nth-child(even){
+ border-top-color:#e1e6ec;
+}
+#classroom #lesson .academy-decision-guide-step dt{
+ color:#485780;
+}
+/* Compact navigation bar still sits directly against the content card. */
+#classroom #lesson .academy-learning-part>.academy-learning-step-actions{
+ background:#fafaff;
+ border-top-color:#e8e9f0;
+}
+@media(max-width:620px){
+ #classroom #lesson .academy-learning-part>.academy-learning-part-content{
+  padding:9px 12px 6px;
+ }
+ #classroom #lesson .academy-learning-part .academy-reading-section[data-section],
+ #classroom #lesson .academy-learning-part .academy-reading-section[data-section]:has(.academy-primer-terms){
+  margin-bottom:17px;
+  padding:2px 0 14px;
+ }
+ #classroom #lesson .academy-textbook-figure{
+  padding:10px;
+ }
+ #classroom #lesson .academy-decision-guide-grid{
+  gap:0;
+ }
+}
