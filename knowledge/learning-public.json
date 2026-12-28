@@ -22,30 +22,6 @@
         "objective": "Explain knowledge as a capability, rather than a collection of files.",
         "sections": [
           {
-            "heading": "Understand the concept",
-            "text": "A knowledge asset only becomes valuable when someone can apply it to a task. Organisational capability depends on finding a trusted answer, understanding its context and using it appropriately."
-          },
-          {
-            "heading": "Apply it at work",
-            "text": "Begin with a real decision or task. Name the user, the moment of need, the risk of a wrong answer and the evidence of successful performance."
-          },
-          {
-            "heading": "Deeper understanding",
-            "text": "Capability means that people can use the right knowledge at the moment of need. A library of documents is an input, not a result. Compare two measures: how many articles were published, and how often employees complete the intended task safely and correctly. The second measure is closer to the business outcome. A useful knowledge initiative therefore begins by observing the work, defining what good performance looks like and identifying where guidance, coaching or system changes would help."
-          },
-          {
-            "heading": "Apply the idea",
-            "text": "In your company, a support adviser has several password-reset instructions but cannot tell which one is approved. A sensible intervention is to assign an owner, remove obsolete alternatives, test the approved instructions with advisers and track successful first-time resolution. The result should be evaluated by task performance and user confidence, not by the number of pages added."
-          },
-          {
-            "heading": "Apply it to your team",
-            "text": "At your company, a new support adviser can find the correct password-reset procedure and use it without escalating every routine query."
-          },
-          {
-            "heading": "Common mistake to avoid",
-            "text": "Do not assume more articles means better KM. Quality and use matter more than volume."
-          },
-          {
             "heading": "Connect capability to a defined task",
             "text": "Treat knowledge as a capability that enables a person or team to perform work reliably. Start with a task, decision or service outcome rather than a repository or technology request. Identify the user, the moment of need, the information or expertise required, the decision to be made and the consequences of an incorrect answer. This makes the value of knowledge visible in the work itself.\n\nA useful capability combines access to trusted information with the ability to interpret and apply it. A colleague may find a procedure but still need to understand its prerequisites, recognise an exception and know when to seek approval. The organisation must therefore consider guidance, skills, roles, systems and decision rights together."
           },
@@ -84,7 +60,13 @@
             "feedback": "Observed task performance distinguishes a missing skill or decision cue from problems of retrieval, content and access."
           }
         ],
-        "assessmentEditorialStatus": "scenario_review_v2"
+        "assessmentEditorialStatus": "scenario_review_v2",
+        "keyTerms": [
+          {
+            "term": "Capability",
+            "definition": "The ability to perform a task effectively by combining understanding, skill and reliable support."
+          }
+        ]
       },
       {
         "title": "Knowledge lifecycle",
@@ -100,30 +82,6 @@
         "exercise": "Using a similar situation in your own team, propose one concrete improvement and explain who would own it and how to measure success.",
         "objective": "Describe the seven stages and their continuous nature.",
         "sections": [
-          {
-            "heading": "Understand the concept",
-            "text": "Discover identifies user needs and knowledge gaps; Strategise chooses outcomes and priorities; Architect defines structure and relationships; Develop creates and validates guidance."
-          },
-          {
-            "heading": "Apply it at work",
-            "text": "Activate delivers knowledge where it is needed; Govern assigns ownership and quality controls; Optimise uses evidence and feedback to improve. Governance is relevant throughout, and teams may revisit earlier stages."
-          },
-          {
-            "heading": "Deeper understanding",
-            "text": "The seven stages answer different questions. Discover asks what users struggle with; Strategise identifies priorities; Architect determines how knowledge is structured; Develop produces and validates it; Activate makes it usable; Govern keeps it trustworthy; and Optimise examines evidence for improvements. These activities can overlap. A changed policy may trigger new discovery even when an article has already been published."
-          },
-          {
-            "heading": "Apply the idea",
-            "text": "Imagine a service-desk guide that passes editorial review but produces repeated failed searches. The team should not only rewrite a sentence. It should inspect search terms and user tasks, review metadata and navigation, test a revised article, then monitor whether staff find and apply it successfully. Record what changed and who approved it."
-          },
-          {
-            "heading": "Apply it to your team",
-            "text": "your company spots failed searches after launching an article, revisits discovery and architecture, and then updates the guidance."
-          },
-          {
-            "heading": "Common mistake to avoid",
-            "text": "The lifecycle is a decision aid, not a rigid waterfall or a substitute for user research."
-          },
           {
             "heading": "Understand the lifecycle as a connected operating cycle",
             "text": "The knowledge lifecycle describes how an organisation identifies a need, decides what matters, designs a structure, creates or improves knowledge, makes it available, governs its use and learns from outcomes. The stages are often described as Discover, Strategise, Architect, Develop, Activate, Govern and Optimise. They provide a useful way to organise work, but they are not a rigid sequence that every item must follow in exactly the same way.\n\nA new policy, failed search, user complaint or system release may send a team back to discovery or design. Governance and optimisation operate throughout the lifecycle, not only at the end. The model helps teams see what has to happen for knowledge to remain useful over time."
@@ -163,7 +121,13 @@
             "feedback": "Search failures are evidence that user needs or retrieval design should be revisited rather than treating approval as proof of findability."
           }
         ],
-        "assessmentEditorialStatus": "scenario_review_v2"
+        "assessmentEditorialStatus": "scenario_review_v2",
+        "keyTerms": [
+          {
+            "term": "Lifecycle",
+            "definition": "The stages through which knowledge is created, used, reviewed and retired."
+          }
+        ]
       },
       {
         "title": "Knowledge ownership",
@@ -179,30 +143,6 @@
         "exercise": "Using a similar situation in your own team, propose one concrete improvement and explain who would own it and how to measure success.",
         "objective": "Identify owners, contributors and reviewers for guidance.",
         "sections": [
-          {
-            "heading": "Understand the concept",
-            "text": "A knowledge owner is accountable for the accuracy and continued relevance of an asset or domain. A subject expert supplies technical knowledge; a writer improves usability; a reviewer checks the article against policy and reality."
-          },
-          {
-            "heading": "Apply it at work",
-            "text": "Assign explicit responsibility, review triggers and escalation routes. Record who approves changes and when an article should be revised after system or policy changes."
-          },
-          {
-            "heading": "Deeper understanding",
-            "text": "Ownership combines accountability, authority and an operating routine. The accountable owner decides whether guidance is still valid, but may depend on technical experts for accuracy, writers for clarity and frontline users for usability feedback. Specify who can approve publication, who responds to reported errors and which system or policy changes trigger a review. Without these decision rights, a named owner alone does little to prevent outdated instructions."
-          },
-          {
-            "heading": "Apply the idea",
-            "text": "For an account recovery article, a service-desk specialist can draft the procedure, security can validate the safeguards and a service owner can approve publication. Ask who is responsible if a recovery method changes tomorrow. The answer should identify a person or role, a review route and a way to remove the obsolete instructions."
-          },
-          {
-            "heading": "Apply it to your team",
-            "text": "In your company, IT security approves the account-recovery procedure while the service desk tests whether ordinary employees understand the steps."
-          },
-          {
-            "heading": "Common mistake to avoid",
-            "text": "Ownership must be meaningful: a name without time, authority or review routines is insufficient."
-          },
           {
             "heading": "Understand what meaningful ownership requires",
             "text": "Knowledge ownership is the accountability for keeping a resource or knowledge service accurate, appropriate and useful for its intended purpose. A name in a document footer is not enough. The owner needs a defined responsibility, sufficient time, access to the relevant experts, authority to coordinate review and a route to resolve disagreements. Without these conditions, ownership becomes a label rather than a working control.\n\nOwnership may be shared across roles, but the decision rights should remain clear. A business process owner may be accountable for the rule; a content owner may manage structure and review; a subject-matter expert may validate technical details; and a publisher may manage release. Distinguish these responsibilities so that no one assumes another person has approved the content."
@@ -242,7 +182,13 @@
             "feedback": "Editorial expertise cannot establish policy authority. The responsible process owner must resolve decision rights before publication."
           }
         ],
-        "assessmentEditorialStatus": "scenario_review_v2"
+        "assessmentEditorialStatus": "scenario_review_v2",
+        "keyTerms": [
+          {
+            "term": "Ownership",
+            "definition": "Accountability for the accuracy, approval and ongoing maintenance of knowledge."
+          }
+        ]
       },
       {
         "title": "Strategy and discovery",
@@ -258,30 +204,6 @@
         "feedback": "Discovery is driven by observed task failure and business outcomes; technology choices follow diagnosis.",
         "objective": "Plan a KM initiative using evidence and business priorities.",
         "sections": [
-          {
-            "heading": "Understand the concept",
-            "text": "Start by observing user tasks, collecting questions and analysing where knowledge work fails. Distinguish an unavailable answer from an outdated answer, poor navigation or a process defect."
-          },
-          {
-            "heading": "Apply it at work",
-            "text": "Turn evidence into a focused objective, priority order and baseline. Consider frequency, user impact and risk. Define what you will not tackle in the first phase."
-          },
-          {
-            "heading": "Deeper understanding",
-            "text": "Discovery is evidence gathering before solution design. Observe real tasks, interview representative users, analyse failed searches and review existing knowledge for contradictions. Separate what people say they need from what their work reveals. A strategy converts those observations into a small number of measurable outcomes, such as faster onboarding or fewer avoidable escalations, with a named sponsor and clear scope."
-          },
-          {
-            "heading": "Apply the idea",
-            "text": "A team asks for a new knowledge portal because advisers are slow to resolve access issues. Watch several advisers complete the task. If the delay is caused by conflicting policies and unclear approvals, improving ownership and the decision pathway may deliver more value than replacing the portal. Write the baseline and the expected change before launching a pilot."
-          },
-          {
-            "heading": "Apply it to your team",
-            "text": "your company prioritises access requests for its new application because they affect most new users during launch week."
-          },
-          {
-            "heading": "Common mistake to avoid",
-            "text": "Avoid choosing a platform or promising organisation-wide content migration before the underlying need is understood."
-          },
           {
             "heading": "Translate business priorities into knowledge outcomes",
             "text": "A knowledge strategy explains how knowledge will support organisational goals and which capabilities need investment. Begin with the business context: service priorities, operational risks, customer needs, transformation plans and the decisions people must make. Identify where knowledge contributes to the outcome and where other interventions may be required.\n\nExpress objectives in task and outcome terms. “Improve knowledge management” is too broad to guide investment. “Help new advisers resolve eligible access requests accurately while recognising exceptions” identifies a user, a task and a result that can be observed. Connect the objective to an accountable sponsor and the teams responsible for delivery and maintenance."
@@ -321,7 +243,13 @@
             "feedback": "Discovery is driven by observed task failure and business outcomes; technology choices follow diagnosis."
           }
         ],
-        "assessmentEditorialStatus": "scenario_review_v2"
+        "assessmentEditorialStatus": "scenario_review_v2",
+        "keyTerms": [
+          {
+            "term": "Strategy",
+            "definition": "A deliberate plan connecting knowledge priorities to business needs."
+          }
+        ]
       },
       {
         "title": "Architecture and development",
@@ -337,30 +265,6 @@
         "feedback": "Scope and structured relationships help readers select the authorised variant; merely adding copies increases ambiguity.",
         "objective": "Design structured, reusable, user-centred knowledge content.",
         "sections": [
-          {
-            "heading": "Understand the concept",
-            "text": "Architecture decides which content types exist and how they relate. A taxonomy groups topics; metadata records attributes such as audience, owner, system, version and review date."
-          },
-          {
-            "heading": "Apply it at work",
-            "text": "Develop articles for user tasks. Provide prerequisites, numbered actions, expected results, exceptions and escalation. Validate accuracy with experts and clarity with representative users."
-          },
-          {
-            "heading": "Deeper understanding",
-            "text": "Information architecture gives knowledge a predictable structure: article types, meaningful titles, controlled vocabulary, metadata and connections between related subjects. Content development then turns approved expertise into task-focused guidance. A useful procedure tells the reader when it applies, what is needed, which steps to follow, how to check the outcome and when to stop or escalate. Structure should follow user needs rather than departmental filing habits."
-          },
-          {
-            "heading": "Apply the idea",
-            "text": "Compare two access articles: one titled General information and another titled Request access to a business application. The second is easier to recognise during a task. Add an owner, audience, region and review trigger; test it using common search terms and ask a new employee to follow it without expert prompting."
-          },
-          {
-            "heading": "Apply it to your team",
-            "text": "your company uses separate article templates for 'request access' and 'fix an access problem', both tagged with the relevant application."
-          },
-          {
-            "heading": "Common mistake to avoid",
-            "text": "A large manual with poor headings and no task structure may be technically complete but hard to reuse."
-          },
           {
             "heading": "Design architecture around user journeys",
             "text": "Knowledge architecture is the structure that helps people understand what information exists, how it is organised and where to go next. It includes content types, information hierarchy, taxonomy, metadata, relationships, navigation and governance rules. Begin with the user's questions and tasks rather than mirroring the organisation chart or the structure of an old shared drive.\n\nMap the common journeys: what people search for, which terms they use, what they need to compare and what decision follows. A structure that makes sense to authors may not make sense to a new employee or frontline adviser. Test labels and navigation with representative users before applying them across a large collection."
@@ -400,7 +304,13 @@
             "feedback": "Scope and structured relationships help readers select the authorised variant; merely adding copies increases ambiguity."
           }
         ],
-        "assessmentEditorialStatus": "scenario_review_v2"
+        "assessmentEditorialStatus": "scenario_review_v2",
+        "keyTerms": [
+          {
+            "term": "Architecture",
+            "definition": "The structure used to organise and connect knowledge content."
+          }
+        ]
       },
       {
         "title": "Activation and adoption",
@@ -416,30 +326,6 @@
         "feedback": "Adoption is correct, sustained application in real tasks rather than exposure to the platform.",
         "objective": "Move published guidance into real use.",
         "sections": [
-          {
-            "heading": "Understand the concept",
-            "text": "Activation means delivering guidance where people already work and supporting adoption through communication, embedded links, training and key-user networks."
-          },
-          {
-            "heading": "Apply it at work",
-            "text": "Pilot the material with real learners. Ask users to complete a task using only the guidance. Provide a feedback route and respect role-based access controls."
-          },
-          {
-            "heading": "Deeper understanding",
-            "text": "Publishing is not the same as adoption. Guidance must appear where a person is already working, whether that is the service desk, onboarding process or approved workflow. Announce important changes, explain what employees should do differently and give people a way to report problems. Early users may need demonstrations and coaching even when the article is clear."
-          },
-          {
-            "heading": "Apply the idea",
-            "text": "Suppose your company publishes a revised incident handover checklist. First test it with the receiving team, make it available from the handover process and brief team leads on changes. During the first month, watch for missed items and requests for clarification. Adjust the checklist when evidence shows that staff cannot apply it reliably."
-          },
-          {
-            "heading": "Apply it to your team",
-            "text": "your company places help links inside the new application and trains key users to identify unclear steps."
-          },
-          {
-            "heading": "Common mistake to avoid",
-            "text": "Publishing a page is an output; successful use and improved performance are outcomes."
-          },
           {
             "heading": "Distinguish publication from activation",
             "text": "Publication makes a resource available; activation helps the intended audience discover, understand and use it in real work. A page can be live and still have no effect if users do not know it exists, cannot find it, do not trust it or cannot access it at the moment of need. Activation therefore needs to be planned alongside content development.\n\nIdentify who needs the guidance, when they need it and where they work. A frontline adviser may need an in-workflow link and a short demonstration; a manager may need a briefing on changed responsibilities; a new starter may need the guidance embedded in onboarding. Match the activation method to the audience and task."
@@ -479,7 +365,13 @@
             "feedback": "Adoption is correct, sustained application in real tasks rather than exposure to the platform."
           }
         ],
-        "assessmentEditorialStatus": "scenario_review_v2"
+        "assessmentEditorialStatus": "scenario_review_v2",
+        "keyTerms": [
+          {
+            "term": "Adoption",
+            "definition": "The sustained use of a new practice in everyday work."
+          }
+        ]
       },
       {
         "title": "Optimisation and measurement",
@@ -495,30 +387,6 @@
         "feedback": "Traffic can rise for good or bad reasons. Diagnose what readers found and whether they used it correctly.",
         "objective": "Measure KM outcomes and improve over time.",
         "sections": [
-          {
-            "heading": "Understand the concept",
-            "text": "A baseline captures performance before an intervention. Useful indicators include task success, search time, repeated support contacts and the proportion of guidance that passes quality checks."
-          },
-          {
-            "heading": "Apply it at work",
-            "text": "Compare like-for-like tasks after rollout and combine numbers with feedback. Establish an owner and review cadence; investigate search failures and content that is out of date."
-          },
-          {
-            "heading": "Deeper understanding",
-            "text": "Measurement begins with a specific question. If the goal is faster access to correct guidance, define a representative set of tasks, measure current completion time and success, and repeat the same test after changes. Search volume, page views or article counts may help diagnose usage, but they do not prove that employees solved a problem. Interpret results alongside content quality, user feedback and changing workload."
-          },
-          {
-            "heading": "Apply the idea",
-            "text": "A service desk reports more article views and claims success. Check whether escalations, errors and task times have actually improved. Compare equivalent cases over a sensible period, note any staffing or policy changes, and use the findings to prioritise the next content review. Avoid presenting a single metric as proof of impact."
-          },
-          {
-            "heading": "Apply it to your team",
-            "text": "your company checks monthly whether employees complete three critical application tasks unaided and records reasons when they cannot."
-          },
-          {
-            "heading": "Common mistake to avoid",
-            "text": "Metrics need interpretation: an increase in page views may reflect adoption, confusion or a new problem."
-          },
           {
             "heading": "Treat optimisation as a learning cycle",
             "text": "Optimisation is the ongoing process of checking whether knowledge continues to meet user and business needs, identifying weaknesses and making controlled improvements. It begins with a question about performance: can people find the right answer, apply it correctly and achieve the intended result? It does not begin with a dashboard or a target to increase page views.\n\nUse a repeatable cycle: define the outcome, establish a baseline, gather evidence, identify a cause, choose an improvement, test it, review the result and decide what to do next. Record the rationale so that future owners understand why a change was made."
@@ -558,7 +426,13 @@
             "feedback": "Traffic can rise for good or bad reasons. Diagnose what readers found and whether they used it correctly."
           }
         ],
-        "assessmentEditorialStatus": "scenario_review_v2"
+        "assessmentEditorialStatus": "scenario_review_v2",
+        "keyTerms": [
+          {
+            "term": "Optimisation",
+            "definition": "The repeated improvement of a process using evidence and feedback."
+          }
+        ]
       },
       {
         "title": "Knowledge Governance and Quality",
@@ -572,14 +446,6 @@
           {
             "heading": "Content quality",
             "text": "Define expectations for accuracy, clarity, findability, currency and audience fit, then test them with real user tasks."
-          },
-          {
-            "heading": "Deeper understanding",
-            "text": "Governance creates a repeatable route from proposal to approved, usable guidance. Distinguish the contributor who provides information, the reviewer who verifies it, the owner who remains accountable and the publisher who makes it available. Quality checks should cover accuracy, actionability, audience, accessibility, permissions and review dates. High-risk instructions may require additional approvals and shorter review cycles."
-          },
-          {
-            "heading": "Apply the idea",
-            "text": "A security procedure becomes inaccurate after an authentication change. The owner should assess impact, obtain expert verification, approve the corrected instructions and make the former version unavailable through ordinary search. Keep an audit trail that explains what changed and when the next review is due."
           },
           {
             "heading": "Access and risk",
@@ -637,7 +503,13 @@
             "feedback": "Accountability must result in validated, consistent guidance, especially where exceptions carry risk."
           }
         ],
-        "assessmentEditorialStatus": "scenario_review_v2"
+        "assessmentEditorialStatus": "scenario_review_v2",
+        "keyTerms": [
+          {
+            "term": "Governance",
+            "definition": "The responsibilities and controls that keep knowledge trustworthy."
+          }
+        ]
       },
       {
         "title": "Sustaining a KM Operating Model",
@@ -651,14 +523,6 @@
           {
             "heading": "Operating routines",
             "text": "Link content updates to service changes, incident reviews, staff onboarding, improvement requests and product releases."
-          },
-          {
-            "heading": "Deeper understanding",
-            "text": "An operating model explains how knowledge work continues after launch. It allocates time for maintenance, establishes intake and prioritisation routines, defines escalation paths and connects review work to organisational change. Roles should remain workable during staff absence or handover. Regular review meetings are only useful when they lead to recorded decisions and clear actions."
-          },
-          {
-            "heading": "Apply the idea",
-            "text": "Imagine a pilot knowledge base that depends on one enthusiastic editor. To make it sustainable, assign domain owners, define review triggers, provide backup coverage and add quality checks to normal service processes. Test the model by asking how a policy change would be discovered, approved, communicated and measured without relying on that one editor."
           },
           {
             "heading": "Resources and handover",
@@ -716,7 +580,13 @@
             "feedback": "A sustainable service requires genuine operational capacity and responsibilities after the project ends."
           }
         ],
-        "assessmentEditorialStatus": "scenario_review_v2"
+        "assessmentEditorialStatus": "scenario_review_v2",
+        "keyTerms": [
+          {
+            "term": "Operating model",
+            "definition": "The roles, routines and decisions through which a service operates."
+          }
+        ]
       }
     ]
   },
@@ -742,30 +612,6 @@
         "feedback": "The core need is effective knowledge use and task outcomes, not an assumed document or approval count.",
         "objective": "Define KM in relation to a practical workplace problem.",
         "sections": [
-          {
-            "heading": "Understand the concept",
-            "text": "Knowledge management is a coordinated way to enable people to create, find, share, apply and improve knowledge in support of organisational outcomes."
-          },
-          {
-            "heading": "Apply it at work",
-            "text": "The important distinction is between possessing information and enabling action. A knowledge base is one tool. A well-managed practice also needs people, ownership, processes and feedback."
-          },
-          {
-            "heading": "Deeper understanding",
-            "text": "The purpose of knowledge management is to make useful knowledge available and applicable when work requires it. This includes both documented material and opportunities for people to learn from each other. Begin with a performance gap: what work is difficult, where do employees hesitate and what happens when the wrong decision is made? The goal should be expressed as a better task or service outcome rather than simply a larger repository."
-          },
-          {
-            "heading": "Apply the idea",
-            "text": "If advisers repeat the same account questions, analyse the cause before writing more articles. They may lack reliable guidance, confidence in an existing answer or clear authority to act. Choose an intervention suited to the gap, then test whether people can answer correctly and escalate exceptional cases appropriately."
-          },
-          {
-            "heading": "Apply it to your team",
-            "text": "your company receives recurring access questions, but the useful outcome is not publishing an article: it is enabling employees to resolve approved tasks safely."
-          },
-          {
-            "heading": "Common mistake to avoid",
-            "text": "Do not treat KM as software procurement or a project to capture every document."
-          },
           {
             "heading": "Define knowledge management in practical terms",
             "text": "Knowledge management is the coordinated practice of enabling people to create, find, share, apply and improve knowledge in support of organisational objectives. It is not simply document storage or a technology implementation. It brings together people, processes, content, relationships and systems so that useful knowledge can be applied when work requires it.\n\nThe central question is practical: what do people need to know to complete a task or make a sound decision, and what prevents them from doing so today? This question keeps KM connected to business performance rather than turning it into an abstract repository project."
@@ -805,7 +651,13 @@
             "feedback": "The core need is effective knowledge use and task outcomes, not an assumed document or approval count."
           }
         ],
-        "assessmentEditorialStatus": "scenario_review_v2"
+        "assessmentEditorialStatus": "scenario_review_v2",
+        "keyTerms": [
+          {
+            "term": "Purpose",
+            "definition": "The reason knowledge management exists and the outcome it is intended to support."
+          }
+        ]
       },
       {
         "title": "People, process and technology",
@@ -821,30 +673,6 @@
         "feedback": "Technology can retrieve material, but process and people provide validity and confidence.",
         "objective": "Connect people, processes and technology to a shared goal.",
         "sections": [
-          {
-            "heading": "Understand the concept",
-            "text": "People contribute expertise and decide how to use it. Processes define how an answer is validated, published, reviewed and changed. Technology makes it findable and available."
-          },
-          {
-            "heading": "Apply it at work",
-            "text": "Test each dimension separately: can users interpret the guidance, is there an accountable review process, and does the system surface the right content? A weakness in any one can undermine the others."
-          },
-          {
-            "heading": "Deeper understanding",
-            "text": "People contribute experience, judgement and feedback; processes define responsibility and review; technology supports capture, discovery and access. Weakness in any one of these areas can undermine the others. A powerful search engine cannot decide which of two conflicting policies is approved. Equally, a trusted article may go unused if employees cannot find it in their workflow."
-          },
-          {
-            "heading": "Apply the idea",
-            "text": "Draw three columns headed People, Process and Technology for a routine support task. Note who knows the answer, how it is approved and where a colleague encounters it. Identify one gap in each column, then decide which change would improve safe task completion most. Avoid treating every gap as a software requirement."
-          },
-          {
-            "heading": "Apply it to your team",
-            "text": "your team's search can locate the reset article, but only a knowledgeable owner can ensure it matches the current security process."
-          },
-          {
-            "heading": "Common mistake to avoid",
-            "text": "More advanced technology does not compensate for inaccurate guidance."
-          },
           {
             "heading": "Understand the contribution of people",
             "text": "People create knowledge through experience, investigation, collaboration and reflection. They interpret information, exercise judgement, recognise exceptions and decide when to ask for help. They also contribute to the quality of organisational knowledge by reporting errors, sharing lessons and validating guidance. A system can store a procedure, but people are needed to determine whether it is accurate and applicable.\n\nSupport the people involved with clear roles, suitable skills, time to contribute and a culture where questions and corrections are welcomed. Avoid making knowledge sharing dependent on unpaid effort or a small group of enthusiastic experts. Recognise that expertise has boundaries and that some decisions require formal authority."
@@ -884,7 +712,13 @@
             "feedback": "Technology can retrieve material, but process and people provide validity and confidence."
           }
         ],
-        "assessmentEditorialStatus": "scenario_review_v2"
+        "assessmentEditorialStatus": "scenario_review_v2",
+        "keyTerms": [
+          {
+            "term": "People",
+            "definition": "The individuals who create, use, validate and share knowledge."
+          }
+        ]
       },
       {
         "title": "Knowledge flow",
@@ -900,30 +734,6 @@
         "feedback": "Mapping hand-off decisions reveals which contextual details must be retained for safe reuse.",
         "objective": "Trace the journey from knowledge creation to feedback.",
         "sections": [
-          {
-            "heading": "Understand the concept",
-            "text": "A useful knowledge flow moves from a question or experience to capture, validation, organisation, discovery, application and improvement."
-          },
-          {
-            "heading": "Apply it at work",
-            "text": "Look for breaks in the journey. An answer may be accurate but labelled with words nobody searches; people may apply it but have no way to report errors. Repair the bottleneck, not just the visible symptom."
-          },
-          {
-            "heading": "Deeper understanding",
-            "text": "Knowledge flow describes the journey from an observation or expert contribution to something another person can trust and apply. A contribution may be captured but not reviewed, approved but not discoverable, or read but not understood. Feedback closes the loop by revealing new questions and errors. The critical question is not only where knowledge is stored but where the flow breaks down."
-          },
-          {
-            "heading": "Apply the idea",
-            "text": "Trace a frequently repeated support question. Who first notices it? Who records a candidate answer? Who validates and publishes the guidance? How does the next adviser find it, and how can that adviser report a mistake? Mark any hand-off with no clear owner and propose a practical improvement."
-          },
-          {
-            "heading": "Apply it to your team",
-            "text": "your company tracks unsuccessful searches such as 'cannot get into account' and links them to the approved account-recovery guidance."
-          },
-          {
-            "heading": "Common mistake to avoid",
-            "text": "Do not remove necessary validation steps merely to increase publishing speed."
-          },
           {
             "heading": "Trace the journey from need to application",
             "text": "Knowledge flow describes how knowledge moves through an organisation and becomes available for use. A typical journey begins when someone encounters a task or question, searches for information or expertise, interprets what they find, makes a decision, acts and feeds the result back into the organisation. The flow may involve people, repositories, systems, meetings and formal approval routes.\n\nMap the journey from the user's perspective. Record the words they use, where they search, what resources they open, who they contact, what decision is made and how the outcome is recorded. Include the route for exceptions and the way useful learning is validated and shared."
@@ -963,7 +773,13 @@
             "feedback": "Mapping hand-off decisions reveals which contextual details must be retained for safe reuse."
           }
         ],
-        "assessmentEditorialStatus": "scenario_review_v2"
+        "assessmentEditorialStatus": "scenario_review_v2",
+        "keyTerms": [
+          {
+            "term": "Flow",
+            "definition": "The movement of knowledge from a need or source to practical use."
+          }
+        ]
       },
       {
         "title": "Value and measurement",
@@ -979,30 +795,6 @@
         "feedback": "Combine the activity signal with outcome evidence to test whether searches are helping users.",
         "objective": "Distinguish measures of activity from measures of value.",
         "sections": [
-          {
-            "heading": "Understand the concept",
-            "text": "Activity metrics count what the team produces: articles written, workshops held, or visits recorded. Outcome metrics describe whether users can achieve a goal more successfully."
-          },
-          {
-            "heading": "Apply it at work",
-            "text": "Choose a starting measure, a time period and a comparison method. Use task completion, time to approved answer, avoidable rework and staff feedback; look for unintended consequences."
-          },
-          {
-            "heading": "Deeper understanding",
-            "text": "Benefits should be defined before measurement starts. Possible outcomes include faster completion of routine tasks, fewer avoidable mistakes, improved consistency and quicker onboarding. Choose indicators that reflect those outcomes and combine them with user observation. For example, an increase in article views could mean improved discovery or simply more incidents; the metric needs context."
-          },
-          {
-            "heading": "Apply the idea",
-            "text": "Select five representative onboarding questions and record how often employees find the correct approved answer without help. After revising guidance, repeat the exercise with comparable users and tasks. Report both successes and remaining points of confusion, and avoid claiming that a short-term improvement proves permanent impact."
-          },
-          {
-            "heading": "Apply it to your team",
-            "text": "your company compares the proportion of password requests solved safely without repeat contact before and after the improved guidance."
-          },
-          {
-            "heading": "Common mistake to avoid",
-            "text": "A single metric cannot prove causation and a high page count is not evidence of impact."
-          },
           {
             "heading": "Define value before selecting measures",
             "text": "Knowledge value is the contribution that trusted knowledge makes to organisational work. It may appear as more accurate decisions, faster task completion, reduced rework, safer handling of exceptions, stronger continuity or improved customer experience. Begin by defining the outcome the organisation wants to improve and the users or processes affected.\n\nAvoid choosing a measure simply because it is easy to collect. Article counts, training attendance and page views describe activity or reach. They may help explain adoption, but they do not prove that a person understood the content or completed the task correctly. Link every measure to a question that someone needs to answer."
@@ -1042,7 +834,13 @@
             "feedback": "Combine the activity signal with outcome evidence to test whether searches are helping users."
           }
         ],
-        "assessmentEditorialStatus": "scenario_review_v2"
+        "assessmentEditorialStatus": "scenario_review_v2",
+        "keyTerms": [
+          {
+            "term": "Value",
+            "definition": "The useful result of applying knowledge to a real task."
+          }
+        ]
       },
       {
         "title": "Explicit and tacit knowledge",
@@ -1058,30 +856,6 @@
         "feedback": "Tacit judgement is best transferred through validated cues and practice, not an unqualified instruction.",
         "objective": "Identify explicit and tacit knowledge and suitable transfer methods.",
         "sections": [
-          {
-            "heading": "Understand the concept",
-            "text": "Explicit knowledge can be written or represented: procedures, checklists, diagrams and policies. Tacit knowledge includes experience and judgement built through practice."
-          },
-          {
-            "heading": "Apply it at work",
-            "text": "Choose the transfer method to fit the form of knowledge. Write stable repeatable steps; use shadowing, peer coaching, demonstrations and reflection to share judgement. Encourage people to explain why an exception occurs."
-          },
-          {
-            "heading": "Deeper understanding",
-            "text": "Explicit knowledge is available in records such as procedures and diagrams. Tacit knowledge includes learned judgement, pattern recognition and practical skill. Documentation can preserve steps and decision criteria, but not every nuance of experience. Organisations therefore need both maintainable guidance and methods such as mentoring, demonstrations and reflection to transfer capability."
-          },
-          {
-            "heading": "Apply the idea",
-            "text": "Ask a skilled support adviser to demonstrate how they recognise an unusual access incident. Record the observable decision points and verified escalation conditions, then test the draft guidance with a less experienced colleague. Keep expert coaching for situations that cannot safely be reduced to a fixed checklist."
-          },
-          {
-            "heading": "Apply it to your team",
-            "text": "A company-specific support specialist documents the approved steps, then mentors new colleagues on recognising unusual cases that require escalation."
-          },
-          {
-            "heading": "Common mistake to avoid",
-            "text": "Not every form of tacit expertise can be fully documented or converted into a simple rule."
-          },
           {
             "heading": "Understand explicit knowledge and its strengths",
             "text": "Explicit knowledge can be expressed in words, diagrams, tables, procedures, policies, decision records and other reusable resources. It is easier to store, search, review and share than knowledge that remains only in someone's experience. Explicit resources support consistency, onboarding and continuity, especially when they have clear ownership and version status.\n\nDocumentation still has limits. A procedure may explain the normal route but not every unusual condition. A reference table may provide a threshold but not the judgement needed when evidence is incomplete. Explicit knowledge is most useful when it preserves context and connects to the people and processes that apply it."
@@ -1121,7 +895,13 @@
             "feedback": "Tacit judgement is best transferred through validated cues and practice, not an unqualified instruction."
           }
         ],
-        "assessmentEditorialStatus": "scenario_review_v2"
+        "assessmentEditorialStatus": "scenario_review_v2",
+        "keyTerms": [
+          {
+            "term": "Tacit",
+            "definition": "Knowledge rooted in experience that is difficult to capture completely in words."
+          }
+        ]
       },
       {
         "title": "A knowledge challenge at your company",
@@ -1137,30 +917,6 @@
         "feedback": "Where authority is unresolved, document evidence and escalate rather than manufacturing a policy decision.",
         "objective": "Analyse a knowledge challenge in your company from problem through improvement.",
         "sections": [
-          {
-            "heading": "Understand the concept",
-            "text": "Think of a recurring support question in your company. Compare how your agents currently find answers, where the instructions differ and how you can verify the authorised procedure."
-          },
-          {
-            "heading": "Apply it at work",
-            "text": "The team confirms the authorised security process, creates a clear task-based article, assigns an owner, publishes the guidance in an accessible knowledge base and collects user feedback. This is a managed knowledge flow rather than a one-off upload."
-          },
-          {
-            "heading": "Deeper understanding",
-            "text": "A case study should distinguish symptoms, causes, intervention and outcome. In your company, repeated access questions are the symptom; inconsistent procedures, poor search labels or limited practice may be the cause. The response might include consolidating approved guidance, revising metadata and coaching advisers. Success requires evidence that appropriate cases are now handled correctly, without bypassing security requirements."
-          },
-          {
-            "heading": "Apply the idea",
-            "text": "Create a short case brief with four headings: Current problem, Evidence, Proposed intervention and Measures of success. Include at least one alternative explanation for the problem. State which team approves the guidance and which cases must still be escalated."
-          },
-          {
-            "heading": "Apply it to your team",
-            "text": "A new employee searches for 'reset password', follows the article and reports a confusing step, which the owner corrects."
-          },
-          {
-            "heading": "Common mistake to avoid",
-            "text": "Never suggest bypassing identity verification or sharing credentials as a shortcut to faster support."
-          },
           {
             "heading": "Describe the challenge from the user's perspective",
             "text": "Start by identifying the task people are trying to complete and the outcome they need. Record who is affected, when the problem occurs, what they search for, what information they receive and what happens next. Use interviews, observation and anonymised examples to understand the experience rather than relying only on a proposed solution.\n\nA recurring question may arise because guidance is missing, search language is poor, a process is unclear, a system is inaccessible or people lack the authority to act. Separate observed facts from assumptions and define the scope of the problem before selecting an intervention."
@@ -1200,7 +956,13 @@
             "feedback": "Where authority is unresolved, document evidence and escalate rather than manufacturing a policy decision."
           }
         ],
-        "assessmentEditorialStatus": "scenario_review_v2"
+        "assessmentEditorialStatus": "scenario_review_v2",
+        "keyTerms": [
+          {
+            "term": "Challenge",
+            "definition": "A specific problem that limits the availability or use of knowledge."
+          }
+        ]
       },
       {
         "title": "Putting KM into practice",
@@ -1216,30 +978,6 @@
         "feedback": "A controlled pilot tests realistic decisions and safeguards, not just speed or reach.",
         "objective": "Propose a small KM intervention with a success measure.",
         "sections": [
-          {
-            "heading": "Understand the concept",
-            "text": "Start with one recurring task and a clear audience. Describe what is going wrong, what approved knowledge already exists and what needs to change."
-          },
-          {
-            "heading": "Apply it at work",
-            "text": "Choose an intervention small enough to test: update a guide, improve its structure, create a mentoring session or add a feedback path. Assign an owner and decide what success will look like before launch."
-          },
-          {
-            "heading": "Deeper understanding",
-            "text": "A useful first KM project has a bounded scope, a real audience, an accountable owner and a clear completion measure. Interview people who perform the task, observe where they lose time and review the current sources they trust. Turn findings into a small set of changes, then test them under realistic conditions. Record decisions and feedback so improvements can be repeated."
-          },
-          {
-            "heading": "Apply the idea",
-            "text": "Choose one recurring task and write a pilot brief: the user group, the correct outcome, known risks, current obstacles, an approved source of truth and a simple test of success. Make the next action small enough that a responsible team could complete and review it."
-          },
-          {
-            "heading": "Apply it to your team",
-            "text": "For your team's new starters, a pilot might test a revised account-help article with five employees and compare successful completion against the baseline."
-          },
-          {
-            "heading": "Common mistake to avoid",
-            "text": "Begin with a manageable problem and iterate rather than launching a broad, unsupported content transformation."
-          },
           {
             "heading": "Choose a problem that is important and manageable",
             "text": "A practical KM initiative begins with a defined task or knowledge gap that matters to users and the organisation. Choose a problem with observable impact, a clear audience and a scope that can be investigated. Examples include repeated questions during onboarding, difficulty finding an approved procedure or a critical process that depends on one specialist.\n\nAvoid starting with a broad ambition such as “capture all organisational knowledge”. Identify the task, the users, the risk of failure and the decision that the initiative should improve. Confirm that the issue is genuinely related to knowledge and not solely a process, staffing or system problem."
@@ -1279,7 +1017,13 @@
             "feedback": "A controlled pilot tests realistic decisions and safeguards, not just speed or reach."
           }
         ],
-        "assessmentEditorialStatus": "scenario_review_v2"
+        "assessmentEditorialStatus": "scenario_review_v2",
+        "keyTerms": [
+          {
+            "term": "Pilot",
+            "definition": "A limited trial used to test a knowledge management improvement."
+          }
+        ]
       },
       {
         "title": "Building a Trustworthy Knowledge Base",
@@ -1293,14 +1037,6 @@
           {
             "heading": "Structure useful guidance",
             "text": "Provide a clear title, audience, prerequisites, steps, exceptions, escalation route and expected result, as appropriate."
-          },
-          {
-            "heading": "Deeper understanding",
-            "text": "Trust depends on more than writing style. Readers need to know whether an answer is suitable for their task, who approved it, what conditions apply and how current it is. Consistent titles, article types and metadata help discovery; clear steps and checkpoints help application. Feedback and ownership are essential because guidance can become inaccurate after systems or rules change."
-          },
-          {
-            "heading": "Apply the idea",
-            "text": "Take a procedure with a vague title and no owner. Rewrite its title around the user's task, add applicability and escalation conditions, and identify the authorising owner. Ask a new user to locate the instruction and complete a safe, representative task; record where they hesitate."
           },
           {
             "heading": "Build trust",
@@ -1366,7 +1102,13 @@
             "feedback": "Publication dates do not settle decision rights; accountable validation and version control are required."
           }
         ],
-        "assessmentEditorialStatus": "scenario_review_v2"
+        "assessmentEditorialStatus": "scenario_review_v2",
+        "keyTerms": [
+          {
+            "term": "Trust",
+            "definition": "Confidence that guidance is reliable and appropriate for its intended purpose."
+          }
+        ]
       },
       {
         "title": "From KM Pilot to Everyday Practice",
@@ -1380,14 +1122,6 @@
           {
             "heading": "Choose a bounded pilot",
             "text": "Select one workflow and user group, establish an outcome baseline and ensure the necessary experts can validate the knowledge."
-          },
-          {
-            "heading": "Deeper understanding",
-            "text": "A pilot establishes whether an approach works for a selected use case; an operating practice makes its benefits repeatable. Before expanding, check the quality of the evidence, whether owners can maintain the content and whether the organisation can support new users. Expansion may require additional review capacity, governance rules and local adaptations. A pilot that succeeds only through extraordinary effort may not scale."
-          },
-          {
-            "heading": "Apply the idea",
-            "text": "Review a hypothetical pilot that reduced time to find an approved answer. Ask whether the benefit was measured consistently, whether the article is still current and whether another team could adopt it without the original pilot group. Write a go, revise or stop recommendation with the main reason."
           },
           {
             "heading": "Support adoption",
@@ -1445,7 +1179,13 @@
             "feedback": "Sustainable operating capacity and evidence determine whether a pilot can scale safely."
           }
         ],
-        "assessmentEditorialStatus": "scenario_review_v2"
+        "assessmentEditorialStatus": "scenario_review_v2",
+        "keyTerms": [
+          {
+            "term": "Scale",
+            "definition": "Extending a tested practice into normal operations without losing quality."
+          }
+        ]
       }
     ]
   },
@@ -1515,7 +1255,13 @@
             "feedback": "Knowledge involves understanding, not just access to information or memorised words."
           }
         ],
-        "assessmentEditorialStatus": "scenario_review_v2"
+        "assessmentEditorialStatus": "scenario_review_v2",
+        "keyTerms": [
+          {
+            "term": "Knowledge",
+            "definition": "Understanding developed through learning or experience that makes a subject meaningful."
+          }
+        ]
       },
       {
         "title": "Explicit and tacit knowledge",
@@ -1538,32 +1284,6 @@
           {
             "heading": "Tacit knowledge",
             "text": "Tacit knowledge is more difficult to express fully. It often involves pattern recognition, practical skill, experience and judgement. People develop it through practice, observation, mentoring and reflection."
-          },
-          {
-            "heading": "Apply it at work",
-            "text": "Identify one repeatable step that should be documented and one judgement that requires practical coaching. Choose a method for each and explain how learners will demonstrate understanding."
-          },
-          {
-            "heading": "Deeper understanding",
-            "text": "Explicit and tacit knowledge are complementary rather than competing categories. A written checklist can make routine actions repeatable, while experience helps a practitioner interpret an unusual situation. Some tacit insights can be made more explicit through observation and explanation, but not all skill is captured by documentation. Learning therefore combines trustworthy reference material with guided practice and feedback."
-          },
-          {
-            "heading": "Apply the idea",
-            "text": "Picture a new employee following a troubleshooting guide. The guide identifies standard checks; a mentor explains why a symptom may indicate a different cause and when to escalate. Ask which parts should become reviewed instructions and which require demonstration or supervision.",
-            "decisionGuide": {
-              "situation": "A mentor makes the right diagnosis but cannot explain which cues mattered.",
-              "check": "Ask the mentor to compare two similar cases and describe the evidence that changed the decision.",
-              "action": "Convert repeatable checks into reviewed guidance and practise exception decisions with feedback.",
-              "evidence": "Whether the learner recognises an exception and can explain why it changes the action."
-            }
-          },
-          {
-            "heading": "Apply it to your team",
-            "text": "your company documents an approved account recovery process, while experienced specialists coach new advisers on identifying unusual cases that require escalation."
-          },
-          {
-            "heading": "Common mistake to avoid",
-            "text": "Do not treat every skill as something that can be captured completely in a document or assume personal experience is always accurate."
           },
           {
             "heading": "Recognise explicit knowledge and how it is represented",
@@ -1604,7 +1324,13 @@
             "feedback": "Tacit skill needs explanation, practice and feedback as well as validated explicit guidance."
           }
         ],
-        "assessmentEditorialStatus": "scenario_review_v2"
+        "assessmentEditorialStatus": "scenario_review_v2",
+        "keyTerms": [
+          {
+            "term": "Explicit",
+            "definition": "Knowledge that can be expressed in records, instructions or other shared forms."
+          }
+        ]
       },
       {
         "title": "Context and validity",
@@ -1627,32 +1353,6 @@
           {
             "heading": "Validity and reliability",
             "text": "Check who created or approved guidance, what evidence supports it, when it was reviewed, and whether the conditions of use have changed. Record uncertainty and provide an escalation route."
-          },
-          {
-            "heading": "Apply it at work",
-            "text": "Compare two procedures with different dates or operating environments. Identify which one applies to the current task and what further verification is needed."
-          },
-          {
-            "heading": "Deeper understanding",
-            "text": "Knowledge is useful only within suitable conditions. An answer may be accurate for one region, system version or user role and misleading elsewhere. Validation asks where the evidence came from, whether the source is authorised, how recent it is and what uncertainty remains. An experienced person's confidence is not a substitute for checking those conditions."
-          },
-          {
-            "heading": "Apply the idea",
-            "text": "Consider two access procedures for different countries. A colleague finds the first through search, but the article lacks a region label. Before using it, they should check scope, ownership and current policy. Add those details to the content and identify an escalation path when applicability remains uncertain.",
-            "decisionGuide": {
-              "situation": "A seemingly relevant access procedure applies to another country.",
-              "check": "Verify audience, region, owner and effective date against the authoritative policy.",
-              "action": "Do not apply the procedure outside its confirmed scope; request a validated route.",
-              "evidence": "A reader can identify the scope and explain when the guidance must not be used."
-            }
-          },
-          {
-            "heading": "Apply it to your team",
-            "text": "An access procedure written for the previous application version must be reviewed before staff use it after a migration."
-          },
-          {
-            "heading": "Common mistake to avoid",
-            "text": "Do not equate an answer's search ranking, confident tone or polished formatting with accuracy or authorisation."
           },
           {
             "heading": "Understand context as a condition of validity",
@@ -1693,7 +1393,13 @@
             "feedback": "A formerly correct procedure is not automatically applicable after a system change."
           }
         ],
-        "assessmentEditorialStatus": "scenario_review_v2"
+        "assessmentEditorialStatus": "scenario_review_v2",
+        "keyTerms": [
+          {
+            "term": "Context",
+            "definition": "The circumstances that determine whether knowledge is relevant and applicable."
+          }
+        ]
       },
       {
         "title": "Individual and collective knowledge",
@@ -1716,32 +1422,6 @@
           {
             "heading": "Sharing and continuity",
             "text": "Document repeatable guidance, use mentoring and shadowing for judgement-based work, and establish review and feedback practices. Identify critical expertise that is concentrated in one person."
-          },
-          {
-            "heading": "Apply it at work",
-            "text": "Map how a team handles an unfamiliar problem: who notices it, who has expertise, where approved guidance lives, how the answer is validated, and how others learn from the outcome."
-          },
-          {
-            "heading": "Deeper understanding",
-            "text": "An individual develops understanding through study and experience. A team develops collective knowledge when that understanding is shared, tested, combined with others' perspectives and embedded in routines or dependable records. Shared understanding can be stronger than a single person's memory, but it can also spread a mistaken assumption unless the team checks evidence and welcomes correction."
-          },
-          {
-            "heading": "Apply the idea",
-            "text": "Imagine that a long-serving colleague is leaving. Identify what the team might lose beyond files: relationships, decision criteria, exceptions and tacit troubleshooting skills. Plan a combination of shadowing, scenario practice, approved documentation and named owners so capability does not depend on one person.",
-            "decisionGuide": {
-              "situation": "A single employee holds all the know-how for a business-critical recovery process.",
-              "check": "Identify routine steps, hidden decision criteria, dependent contacts and uncommon failure modes.",
-              "action": "Combine an owned runbook with a deputy's supervised practice and tested escalation route.",
-              "evidence": "A second employee can complete the standard task and safely recognise a nonstandard case."
-            }
-          },
-          {
-            "heading": "Apply it to your team",
-            "text": "After a specialist leaves, your company uses validated runbooks, peer learning, accessible expertise directories and incident reviews to maintain continuity."
-          },
-          {
-            "heading": "Common mistake to avoid",
-            "text": "Do not assume publishing a repository automatically creates shared understanding or a culture in which people are comfortable asking questions."
           },
           {
             "heading": "Understand individual knowledge and collective capability",
@@ -1782,7 +1462,13 @@
             "feedback": "Continuity depends on demonstrated task capability and handling unusual cases, not only documented steps."
           }
         ],
-        "assessmentEditorialStatus": "scenario_review_v2"
+        "assessmentEditorialStatus": "scenario_review_v2",
+        "keyTerms": [
+          {
+            "term": "Collective",
+            "definition": "Knowledge held and developed through interactions among people."
+          }
+        ]
       },
       {
         "title": "Data, Information, Knowledge and Judgement",
@@ -1800,20 +1486,6 @@
           {
             "heading": "Limitations of simple hierarchies",
             "text": "The data–information–knowledge–wisdom model can support discussion, but real learning is not always linear; information and interpretation often evolve together."
-          },
-          {
-            "heading": "Deeper understanding",
-            "text": "A log entry records an observation; context explains where and when it occurred; knowledge helps interpret possible causes; judgement determines a responsible action under uncertainty. These activities interact, and the same record may support different conclusions in different circumstances. Avoid presenting the stages as a rigid ladder in which every observation automatically becomes correct knowledge."
-          },
-          {
-            "heading": "Apply the idea",
-            "text": "A failed login might indicate an incorrect credential, an expired account or a service issue. Before deciding, gather relevant evidence and check the approved procedure. Record which conclusions are supported, which remain hypotheses and when a specialist should take over.",
-            "decisionGuide": {
-              "situation": "Three failed sign-ins are recorded in a single minute.",
-              "check": "Establish the time window, accounts, applications, lockout state and possible changes.",
-              "action": "Treat the event as a signal, not proof of incorrect credentials; follow the authorised investigation pathway.",
-              "evidence": "A conclusion states what evidence supports it and what remains a hypothesis."
-            }
           },
           {
             "heading": "your company application",
@@ -1867,7 +1539,13 @@
             "feedback": "The data signals a change but does not establish cause or authorise a remedy."
           }
         ],
-        "assessmentEditorialStatus": "scenario_review_v2"
+        "assessmentEditorialStatus": "scenario_review_v2",
+        "keyTerms": [
+          {
+            "term": "Information",
+            "definition": "Facts given meaning through organisation or interpretation."
+          }
+        ]
       },
       {
         "title": "Creating, Learning and Sharing Knowledge",
@@ -1885,20 +1563,6 @@
           {
             "heading": "Validating what is shared",
             "text": "Before publishing an answer, check evidence and applicability, identify an owner and define how future changes or errors will be reported."
-          },
-          {
-            "heading": "Deeper understanding",
-            "text": "People learn through observation, explanation, practice, feedback and reflection. Sharing a tip can help others, but it should be checked for applicability and risk before it becomes official guidance. A learning culture encourages questions and treats mistakes as opportunities to improve processes without abandoning accountability."
-          },
-          {
-            "heading": "Apply the idea",
-            "text": "After an incident, ask the team what evidence they used, which decisions were difficult and whether any existing guidance was misleading. Validate proposed improvements with the responsible owner, revise the material and give colleagues a practical chance to apply the new learning.",
-            "decisionGuide": {
-              "situation": "A workaround solved an incident but was not tested outside that case.",
-              "check": "Separate the observation from the assumed cause, then check safety, scope and responsible approval.",
-              "action": "Document a proposed method only after validation; provide a stop condition and rollback or escalation route.",
-              "evidence": "A colleague can reproduce the approved outcome under defined conditions."
-            }
           },
           {
             "heading": "your company application",
@@ -1952,7 +1616,13 @@
             "feedback": "An isolated success is evidence to investigate, not proof that a workaround is repeatable and safe."
           }
         ],
-        "assessmentEditorialStatus": "scenario_review_v2"
+        "assessmentEditorialStatus": "scenario_review_v2",
+        "keyTerms": [
+          {
+            "term": "Learning",
+            "definition": "The process through which understanding or capability develops."
+          }
+        ]
       }
     ]
   },
@@ -2134,7 +1804,13 @@
           "Add a warning to the search page telling agents to use personal judgement."
         ],
         "correct": 0,
-        "assessmentEditorialStatus": "scenario_review_v2"
+        "assessmentEditorialStatus": "scenario_review_v2",
+        "keyTerms": [
+          {
+            "term": "Breakdown",
+            "definition": "A point where missing, unclear or outdated guidance prevents effective support."
+          }
+        ]
       },
       {
         "title": "Turn resolved tickets into trusted knowledge",
@@ -2241,7 +1917,13 @@
             "feedback": "Temporal sequence and repeated use do not establish cause or safety; both require validation."
           }
         ],
-        "assessmentEditorialStatus": "scenario_review_v2"
+        "assessmentEditorialStatus": "scenario_review_v2",
+        "keyTerms": [
+          {
+            "term": "Resolution",
+            "definition": "A verified solution to an issue that can inform future support cases."
+          }
+        ]
       },
       {
         "title": "Make knowledge findable during a live interaction",
@@ -2344,7 +2026,13 @@
             "feedback": "Improve retrieval with real query language while retaining governance and one trusted source."
           }
         ],
-        "assessmentEditorialStatus": "scenario_review_v2"
+        "assessmentEditorialStatus": "scenario_review_v2",
+        "keyTerms": [
+          {
+            "term": "Findability",
+            "definition": "How easily an adviser can locate useful guidance during a task."
+          }
+        ]
       },
       {
         "title": "Handle exceptions and escalate safely",
@@ -2447,7 +2135,13 @@
             "feedback": "Urgency does not override identity controls; the exception requires an authorised process."
           }
         ],
-        "assessmentEditorialStatus": "scenario_review_v2"
+        "assessmentEditorialStatus": "scenario_review_v2",
+        "keyTerms": [
+          {
+            "term": "Escalation",
+            "definition": "The transfer of an issue to someone with the required authority or expertise."
+          }
+        ]
       },
       {
         "title": "Coach agents and create a feedback loop",
@@ -2550,7 +2244,13 @@
             "feedback": "Evidence-based triage and closing the feedback loop improve content without bypassing validation."
           }
         ],
-        "assessmentEditorialStatus": "scenario_review_v2"
+        "assessmentEditorialStatus": "scenario_review_v2",
+        "keyTerms": [
+          {
+            "term": "Coaching",
+            "definition": "Guided practice and feedback that help advisers improve their work."
+          }
+        ]
       },
       {
         "title": "Measure improvement and present your team plan",
@@ -2675,7 +2375,13 @@
             "feedback": "Speed is not sufficient if repeat contacts suggest reduced task quality."
           }
         ],
-        "assessmentEditorialStatus": "scenario_review_v2"
+        "assessmentEditorialStatus": "scenario_review_v2",
+        "keyTerms": [
+          {
+            "term": "Measurement",
+            "definition": "The use of evidence to determine whether support knowledge is improving outcomes."
+          }
+        ]
       }
     ]
   },
@@ -2755,7 +2461,13 @@
             "feedback": "The content brief should solve the observed task failure with clear audience, scope and success criteria."
           }
         ],
-        "assessmentEditorialStatus": "scenario_review_v2"
+        "assessmentEditorialStatus": "scenario_review_v2",
+        "keyTerms": [
+          {
+            "term": "Audience",
+            "definition": "The people for whom a piece of guidance is written."
+          }
+        ]
       },
       {
         "title": "Plain language and clear structure",
@@ -2826,7 +2538,13 @@
             "feedback": "Plain language must retain decision rights and testable meaning, not merely shorten words."
           }
         ],
-        "assessmentEditorialStatus": "scenario_review_v2"
+        "assessmentEditorialStatus": "scenario_review_v2",
+        "keyTerms": [
+          {
+            "term": "Clarity",
+            "definition": "The quality of making content straightforward to read and understand."
+          }
+        ]
       },
       {
         "title": "Write step-by-step system instructions",
@@ -2897,7 +2615,13 @@
             "feedback": "An instruction must make outcomes and stop conditions visible, not only list actions."
           }
         ],
-        "assessmentEditorialStatus": "scenario_review_v2"
+        "assessmentEditorialStatus": "scenario_review_v2",
+        "keyTerms": [
+          {
+            "term": "Procedure",
+            "definition": "An ordered set of instructions for completing a task."
+          }
+        ]
       },
       {
         "title": "Plain text versus screenshots",
@@ -2968,7 +2692,13 @@
             "feedback": "Images are maintained dependencies; obsolete visual cues can undermine otherwise correct instructions."
           }
         ],
-        "assessmentEditorialStatus": "scenario_review_v2"
+        "assessmentEditorialStatus": "scenario_review_v2",
+        "keyTerms": [
+          {
+            "term": "Screenshot",
+            "definition": "A captured image of a screen used to illustrate a specific interface state."
+          }
+        ]
       },
       {
         "title": "Make content findable in systems and search",
@@ -3039,7 +2769,13 @@
             "feedback": "User-language titles and metadata improve discoverability without duplicate maintenance or keyword stuffing."
           }
         ],
-        "assessmentEditorialStatus": "scenario_review_v2"
+        "assessmentEditorialStatus": "scenario_review_v2",
+        "keyTerms": [
+          {
+            "term": "Metadata",
+            "definition": "Descriptive information that helps content be classified and found."
+          }
+        ]
       },
       {
         "title": "Accessibility and inclusive content design",
@@ -3110,7 +2846,13 @@
             "feedback": "Use semantic labels and textual instructions rather than location or colour as the only cue."
           }
         ],
-        "assessmentEditorialStatus": "scenario_review_v2"
+        "assessmentEditorialStatus": "scenario_review_v2",
+        "keyTerms": [
+          {
+            "term": "Accessibility",
+            "definition": "Designing content so people with different needs can use it."
+          }
+        ]
       },
       {
         "title": "Quality, ownership and maintenance",
@@ -3181,7 +2923,13 @@
             "feedback": "Editorial polish does not establish policy validity; authoritative review is essential."
           }
         ],
-        "assessmentEditorialStatus": "scenario_review_v2"
+        "assessmentEditorialStatus": "scenario_review_v2",
+        "keyTerms": [
+          {
+            "term": "Ownership",
+            "definition": "Accountability for a document's accuracy and maintenance."
+          }
+        ]
       },
       {
         "title": "Build and review a complete knowledge article",
@@ -3252,7 +3000,13 @@
             "feedback": "Task readiness includes relevant exceptions and safeguarding, not only the happy path."
           }
         ],
-        "assessmentEditorialStatus": "scenario_review_v2"
+        "assessmentEditorialStatus": "scenario_review_v2",
+        "keyTerms": [
+          {
+            "term": "Article",
+            "definition": "A self-contained piece of guidance written to help a user complete a task."
+          }
+        ]
       }
     ]
   }
