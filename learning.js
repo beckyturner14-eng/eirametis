@@ -806,6 +806,10 @@ function render(){
  }
  // Visual model for the DIKW comparison and interaction lessons.
  if(c.id==="data-information"&&[
+  "Data",
+  "Information",
+  "Knowledge",
+  "Wisdom and judgement",
   "Comparing Data, Information, Knowledge and Wisdom",
   "How the Four Concepts Interact: Feedback and Change"
  ].includes(current.title)){
