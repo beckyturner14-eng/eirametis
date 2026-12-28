@@ -2845,3 +2845,54 @@
   padding-bottom:23px;
  }
 }
+
+
+/* Lesson title panel: restrained editorial header; remove excessive blank height. */
+#classroom #lesson .academy-reading-header{
+ display:flex!important;
+ flex-direction:column;
+ align-items:flex-start;
+ justify-content:center;
+ min-height:0!important;
+ height:auto!important;
+ padding:19px clamp(18px,3vw,30px) 20px!important;
+ margin:0!important;
+ background:#fff!important;
+ border-bottom:1px solid #e6e8f0;
+ text-align:left!important;
+}
+#classroom #lesson .academy-reading-header .academy-lesson-label{
+ display:block;
+ margin:0 0 7px!important;
+ font-size:.72rem;
+ font-weight:750;
+ letter-spacing:.075em;
+ line-height:1.45;
+ color:#635c87;
+ text-align:left!important;
+}
+#classroom #lesson .academy-reading-header>h2{
+ margin:0!important;
+ padding:0!important;
+ max-width:100%;
+ font-family:inherit;
+ font-size:clamp(1.48rem,2.1vw,1.95rem)!important;
+ font-weight:740;
+ line-height:1.2!important;
+ letter-spacing:-.025em;
+ text-align:left!important;
+ color:#242840;
+}
+#classroom #lesson .academy-reading-header .academy-lesson-time{
+ margin:9px 0 0!important;
+ align-self:flex-start;
+ font-size:.78rem;
+}
+@media(max-width:620px){
+ #classroom #lesson .academy-reading-header{
+  padding:15px 15px 17px!important;
+ }
+ #classroom #lesson .academy-reading-header>h2{
+  font-size:clamp(1.34rem,5vw,1.7rem)!important;
+ }
+}
