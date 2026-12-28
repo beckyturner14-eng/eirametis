@@ -2247,117 +2247,33 @@
  }
 }
 
-
-/* Wider lesson workspace and gentler vertical rhythm; no changes to learning logic. */
-@media(min-width:1050px){
- #classroom{
-  padding-left:clamp(16px,2.1vw,38px)!important;
-  padding-right:clamp(16px,2.1vw,38px)!important;
- }
- #classroom .learning-layout{
-  grid-template-columns:235px minmax(0,1fr);
-  gap:20px;
- }
-}
-#classroom .academy-classroom-main,
-#classroom #lesson,
-#classroom #quiz,
-#classroom .academy-final-assessment{
- width:100%;
- max-width:none;
- min-width:0;
- box-sizing:border-box;
-}
-#classroom #lesson .academy-reading-body{
- padding-left:clamp(12px,1.65vw,20px)!important;
- padding-right:clamp(12px,1.65vw,20px)!important;
-}
-#classroom #lesson .academy-reading-body>.academy-reading-objective:first-child,
-#classroom #lesson .academy-reading-body>.academy-reading-intro,
-#classroom #lesson .academy-learning-part,
-#classroom #lesson .academy-learning-tabs,
-#classroom #lesson .academy-reading-body>.academy-apply-panel,
-#classroom #lesson .academy-reading-body>.academy-reading-takeaways,
-#classroom #lesson .academy-textbook-figure,
-#classroom #lesson .academy-learning-map{
- width:100%;
- max-width:none;
- box-sizing:border-box;
-}
-#classroom #lesson .academy-learning-part .academy-reading-section[data-section] p,
-#classroom #lesson .academy-learning-part .academy-enriched-section p,
-#classroom #lesson .academy-reading-section>p,
-#classroom #lesson .academy-reading-section>.academy-section-bullets,
-#classroom #lesson .academy-reading-section>.academy-section-steps{
- max-width:92ch;
-}
-#classroom #lesson .academy-reading-body>.academy-reading-objective:first-child{
- margin-bottom:19px;
-}
-#classroom #lesson .academy-learning-tabs{
- margin-top:12px;
- margin-bottom:17px;
-}
-#classroom #lesson .academy-learning-part{
- margin-bottom:19px;
-}
-#classroom #lesson .academy-learning-part-content{
- padding:8px 14px 12px;
-}
+/* Balanced vertical rhythm retained after restoring the prior lesson width. */
+#classroom #lesson .academy-reading-body>.academy-reading-objective:first-child{margin-bottom:19px}
+#classroom #lesson .academy-learning-tabs{margin-top:12px;margin-bottom:17px}
+#classroom #lesson .academy-learning-part{margin-bottom:19px}
+#classroom #lesson .academy-learning-part-content{padding-top:8px;padding-bottom:12px}
 #classroom #lesson .academy-learning-part .academy-reading-section[data-section]{
- margin-bottom:19px;
- padding-top:13px;
- padding-bottom:14px;
+ margin-bottom:19px;padding-top:13px;padding-bottom:14px
 }
 #classroom #lesson .academy-learning-part .academy-reading-section.academy-core-concept,
 #classroom #lesson .academy-learning-part .academy-reading-section.academy-context-lesson,
 #classroom #lesson .academy-learning-part .academy-reading-section.academy-enriched-section,
 #classroom #lesson .academy-learning-part .academy-reading-section[data-section]:has(.academy-primer-terms){
- margin-bottom:21px;
- padding:14px 17px;
+ margin-bottom:21px;padding-top:14px;padding-bottom:14px
 }
-#classroom #lesson .academy-reading-body>.academy-apply-panel{
- margin:13px 0 20px!important;
-}
-#classroom #lesson .academy-reading-body>.academy-reading-takeaways{
- margin-top:14px!important;
-}
-#classroom #quiz{
- margin-top:21px;
-}
-#classroom #quiz .academy-assessment-form{
- gap:19px;
-}
-#classroom .academy-final-form{
- gap:21px;
-}
-#classroom .academy-final-choices{
- gap:10px;
-}
-@media(max-width:900px){
- #classroom .learning-layout{
-  grid-template-columns:minmax(0,1fr);
-  gap:16px;
- }
-}
+#classroom #lesson .academy-reading-body>.academy-apply-panel{margin:13px 0 20px!important}
+#classroom #lesson .academy-reading-body>.academy-reading-takeaways{margin-top:14px!important}
+#classroom #quiz{margin-top:21px}
+#classroom #quiz .academy-assessment-form{gap:19px}
+#classroom .academy-final-form{gap:21px}
+#classroom .academy-final-choices{gap:10px}
 @media(max-width:620px){
- #classroom #lesson .academy-reading-body{
-  padding-left:10px!important;
-  padding-right:10px!important;
- }
- #classroom #lesson .academy-learning-part-content{
-  padding:7px 9px 10px;
- }
- #classroom #lesson .academy-learning-part .academy-reading-section[data-section]{
-  margin-bottom:16px;
- }
+ #classroom #lesson .academy-learning-part-content{padding-top:7px;padding-bottom:10px}
+ #classroom #lesson .academy-learning-part .academy-reading-section[data-section]{margin-bottom:16px}
  #classroom #lesson .academy-learning-part .academy-reading-section.academy-core-concept,
  #classroom #lesson .academy-learning-part .academy-reading-section.academy-context-lesson,
  #classroom #lesson .academy-learning-part .academy-reading-section.academy-enriched-section,
- #classroom #lesson .academy-learning-part .academy-reading-section[data-section]:has(.academy-primer-terms){
-  margin-bottom:17px;
-  padding:12px;
- }
+ #classroom #lesson .academy-learning-part .academy-reading-section[data-section]:has(.academy-primer-terms){margin-bottom:17px}
  #classroom #quiz .academy-assessment-form{gap:16px}
  #classroom .academy-final-form{gap:17px}
 }
