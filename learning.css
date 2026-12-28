@@ -2875,7 +2875,7 @@
  margin:0!important;
  padding:0!important;
  max-width:100%;
- font-family:inherit;
+ font-family:system-ui,-apple-system,"Segoe UI",sans-serif!important;
  font-size:clamp(1.48rem,2.1vw,1.95rem)!important;
  font-weight:740;
  line-height:1.2!important;
