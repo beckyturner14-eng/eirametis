@@ -527,11 +527,19 @@ function render(){
  const activitySections=Array.isArray(current.sections)?current.sections.filter(s=>activityPattern.test(String(s.heading||"").trim())&&(s.text||s.bullets?.length||s.steps?.length)):[];
  if(Array.isArray(current.sections))for(const s of current.sections)if((s.text||s.bullets?.length||s.steps?.length)&&s.text!==current.body&&!/^learning objectives?$/i.test(s.heading||"")&&!activityPattern.test(String(s.heading||"").trim())){
   parts.push(el("h3",s.heading||"Topic"));
+  // Preserve inline emphasis in authored learning material without injecting HTML.
+  const appendTeachingInline=(node,value)=>{
+   const bits=String(value).split(/(\\*\\*[^*]+\\*\\*)/g);
+   for(const bit of bits){
+    if(bit.startsWith("**")&&bit.endsWith("**")&&bit.length>4)node.append(el("strong",bit.slice(2,-2)));
+    else if(bit)node.append(document.createTextNode(bit));
+   }
+  };
   // Keep explanatory prose as paragraphs; only render actual list items as lists.
   const appendTextBlocks=(value)=>{
    for(const block of String(value).split(/\n\s*\n/).map(x=>x.trim()).filter(Boolean)){
     let paragraphLines=[],listItems=[],listType=null;
-    const flushParagraph=()=>{if(paragraphLines.length){parts.push(el("p",paragraphLines.join(" ")));paragraphLines=[]}};
+    const flushParagraph=()=>{if(paragraphLines.length){const p=document.createElement("p");appendTeachingInline(p,paragraphLines.join(" "));parts.push(p);paragraphLines=[]}};
     const flushList=()=>{if(listItems.length){const list=document.createElement(listType==="ordered"?"ol":"ul");list.className=listType==="ordered"?"academy-section-steps":"academy-section-bullets";for(const item of listItems)list.append(el("li",item));parts.push(list);listItems=[];listType=null}};
     for(const rawLine of block.split(/\r?\n/)){
      const line=rawLine.trim();
@@ -567,6 +575,18 @@ function render(){
    parts.push(list);
   }
   if(s.closing)appendTextBlocks(s.closing);
+  if(s.decisionGuide&&["situation","check","action","evidence"].every(key=>typeof s.decisionGuide[key]==="string"&&s.decisionGuide[key].trim())){
+   const guide=document.createElement("aside");guide.className="academy-decision-guide";
+   guide.setAttribute("aria-label","Applying this concept: evidence to action");
+   guide.append(el("h4","From situation to decision"));
+   const list=document.createElement("dl");list.className="academy-decision-guide-grid";
+   const labels=[["situation","01 · Situation"],["check","02 · Check the evidence"],["action","03 · Reasoned action"],["evidence","04 · What good looks like"]];
+   for(const [key,label] of labels){
+    const item=document.createElement("div");item.className="academy-decision-guide-step";
+    item.append(el("dt",label),el("dd",s.decisionGuide[key]));list.append(item);
+   }
+   guide.append(list);parts.push(guide);
+  }
  }
  // Reflection appears within the shared course activity below.
  const takeaways=current.keyTakeaways||current.takeaways;
