@@ -2537,3 +2537,29 @@
   font-size:.78rem;
  }
 }
+
+
+/* Fix inherited global section padding responsible for 80px blank strips in lesson cards. */
+#classroom #lesson .academy-reading-body > section.academy-learning-part{
+ padding:0!important;
+}
+#classroom #lesson .academy-learning-part > header.academy-learning-part-heading{
+ box-sizing:border-box;
+ width:100%;
+ margin:0;
+ padding:10px 15px!important;
+ flex:none;
+}
+#classroom #lesson .academy-learning-part > .academy-learning-part-content{
+ margin:0;
+ padding-top:8px;
+ padding-bottom:7px;
+}
+#classroom #lesson .academy-learning-part > .academy-learning-step-actions{
+ margin:0;
+}
+@media(max-width:620px){
+ #classroom #lesson .academy-learning-part > header.academy-learning-part-heading{
+  padding:9px 12px!important;
+ }
+}
