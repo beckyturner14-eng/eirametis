@@ -2752,3 +2752,62 @@
   gap:0;
  }
 }
+
+
+/* Comfortable editorial spacing between lesson topics; retain the minimal visual style. */
+#classroom #lesson .academy-learning-part > .academy-learning-part-content{
+ padding-top:16px;
+ padding-bottom:12px;
+}
+#classroom #lesson .academy-learning-part .academy-reading-section[data-section],
+#classroom #lesson .academy-learning-part .academy-reading-section.academy-core-concept,
+#classroom #lesson .academy-learning-part .academy-reading-section.academy-context-lesson,
+#classroom #lesson .academy-learning-part .academy-reading-section.academy-enriched-section,
+#classroom #lesson .academy-learning-part .academy-reading-section[data-feature],
+#classroom #lesson .academy-learning-part .academy-reading-section[data-section]:has(.academy-primer-terms){
+ margin:0 0 32px;
+ padding:5px 0 25px;
+}
+#classroom #lesson .academy-learning-part .academy-reading-section[data-section]:last-child{
+ margin-bottom:5px;
+ padding-bottom:9px;
+}
+#classroom #lesson .academy-learning-part .academy-reading-section[data-section] > h3{
+ margin-bottom:14px;
+}
+#classroom #lesson .academy-learning-part .academy-reading-section[data-section] p{
+ margin-top:10px;
+ margin-bottom:15px;
+}
+#classroom #lesson .academy-learning-part .academy-reading-section[data-section] p+p{
+ margin-top:16px!important;
+}
+#classroom #lesson .academy-learning-part .academy-reading-section ul,
+#classroom #lesson .academy-learning-part .academy-reading-section ol{
+ margin-top:14px;
+ margin-bottom:18px;
+}
+#classroom #lesson .academy-learning-part .academy-textbook-figure,
+#classroom #lesson .academy-learning-part .academy-decision-guide{
+ margin-top:20px;
+ margin-bottom:12px;
+}
+@media(max-width:620px){
+ #classroom #lesson .academy-learning-part > .academy-learning-part-content{
+  padding-top:12px;
+  padding-bottom:8px;
+ }
+ #classroom #lesson .academy-learning-part .academy-reading-section[data-section],
+ #classroom #lesson .academy-learning-part .academy-reading-section.academy-core-concept,
+ #classroom #lesson .academy-learning-part .academy-reading-section.academy-context-lesson,
+ #classroom #lesson .academy-learning-part .academy-reading-section.academy-enriched-section,
+ #classroom #lesson .academy-learning-part .academy-reading-section[data-feature],
+ #classroom #lesson .academy-learning-part .academy-reading-section[data-section]:has(.academy-primer-terms){
+  margin-bottom:25px;
+  padding:4px 0 20px;
+ }
+ #classroom #lesson .academy-learning-part .academy-reading-section[data-section]:last-child{
+  margin-bottom:4px;
+  padding-bottom:8px;
+ }
+}
