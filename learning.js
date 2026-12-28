@@ -717,7 +717,7 @@ function render(){
  // Key takeaways are intentionally omitted: learners progress directly to the knowledge check.
  // Preserve the original lesson wording while giving each topic a readable section.
  const lessonHead=document.createElement("header");lessonHead.className="academy-reading-header";
- if(!c.preview){const note=el("p","Member lesson · Draft content pending editorial review");note.className="academy-lesson-draft-note";parts.splice(1,0,note)}
+ if(!c.preview&&!current.editorialRevision){const note=el("p","Member lesson · Topic-specific editorial review pending");note.className="academy-lesson-draft-note";parts.splice(1,0,note)}
  const lessonBody=document.createElement("div");lessonBody.className="academy-reading-body";
  let activeSection=null,sectionNumber=0;
  for(const node of parts){
