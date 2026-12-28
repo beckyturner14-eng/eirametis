@@ -1546,3 +1546,39 @@
   margin:8px 0;padding:13px 14px 14px;
  }
 }
+
+
+/* Editorially reviewed decision guides in the later lesson sections. */
+#classroom #lesson .academy-decision-guide{
+ margin:14px 0 3px;padding:13px;
+ border:1px solid #d5e6e9;border-radius:11px;
+ background:linear-gradient(110deg,#f4fbfb,#f9f9ff);
+}
+#classroom #lesson .academy-decision-guide h4{
+ margin:0 0 11px;color:#245b69;
+ font:780 .87rem/1.35 system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+#classroom #lesson .academy-decision-guide-grid{
+ display:grid;grid-template-columns:repeat(2,minmax(0,1fr));
+ gap:8px;margin:0;
+}
+#classroom #lesson .academy-decision-guide-step{
+ min-width:0;padding:11px 12px;border:1px solid #dce7eb;
+ border-top:3px solid #387e94;border-radius:8px;background:#fff;
+}
+#classroom #lesson .academy-decision-guide-step:nth-child(even){border-top-color:#6e5bc7}
+#classroom #lesson .academy-decision-guide-step dt{
+ margin:0 0 6px;color:#295b70;
+ font:760 .73rem/1.35 system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+#classroom #lesson .academy-decision-guide-step dd{
+ margin:0;color:#3e485f;font:.83rem/1.55 system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+#classroom #lesson .academy-reading-section p strong{
+ font-weight:760;color:#2c3451;
+}
+@media(max-width:600px){
+ #classroom #lesson .academy-decision-guide{padding:10px}
+ #classroom #lesson .academy-decision-guide-grid{grid-template-columns:1fr;gap:6px}
+ #classroom #lesson .academy-decision-guide-step{padding:10px 11px}
+}
