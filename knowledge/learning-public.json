@@ -1635,7 +1635,7 @@
     "related": "knowledge-hub.html",
     "lessons": [
       {
-        "title": "Where support knowledge breaks down",
+        "title": "Where Support Knowledge Breaks Down?",
         "body": "A support team can have a large knowledge base and still struggle to answer a straightforward question. The problem is not always a lack of content. An answer may be difficult to find, unclear, out of date, written for the wrong audience or disconnected from the process an agent is expected to follow.\n\nThis lesson treats knowledge as part of service delivery. You will follow a support request from the moment someone needs help through to the action taken, then identify where knowledge helps or hinders the work. The aim is to diagnose the problem before deciding whether to write, rewrite, reorganise or remove content.",
         "objective": "Identify the moments when your support agents cannot find, trust or apply knowledge, and distinguish knowledge gaps from process problems.",
         "estimatedMinutes": 40,
