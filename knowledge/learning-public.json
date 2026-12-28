@@ -583,8 +583,8 @@
         "assessmentEditorialStatus": "scenario_review_v2",
         "keyTerms": [
           {
-            "term": "Operating model",
-            "definition": "The roles, routines and decisions through which a service operates."
+            "term": "Operations",
+            "definition": "The coordinated roles, routines and decisions that keep a knowledge management service running."
           }
         ]
       }
