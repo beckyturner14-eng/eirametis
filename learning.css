@@ -930,3 +930,46 @@
   #classroom #lesson .academy-apply-panel .academy-apply-panel-heading{padding:7px 10px!important}
   #classroom #lesson .academy-apply-items{padding:5px 6px 6px!important}
 }
+
+
+/* Visible but space-efficient lesson application: restrained teal emphasis. */
+#classroom #lesson .academy-reading-body>.academy-apply-panel{
+  border:1px solid #8cc9ce!important;
+  border-left:4px solid #16838e!important;
+  box-shadow:0 2px 9px rgba(18,107,117,.1);
+  background:#f7fbfb;
+}
+#classroom #lesson .academy-apply-panel .academy-apply-panel-heading{
+  background:linear-gradient(90deg,#d9f0f1 0%,#e9f7f8 100%)!important;
+  border-bottom:1px solid #b8dfe2!important;
+  padding:9px 13px!important;
+}
+#classroom #lesson .academy-apply-panel .academy-apply-panel-heading h3{
+  color:#145661!important;
+  font-weight:800!important;
+}
+#classroom #lesson .academy-apply-panel .academy-apply-panel-heading h3::before{
+  content:"✎";
+  display:inline-block;
+  margin-right:9px;
+  color:#16838e;
+  font-size:1.13em;
+  vertical-align:-.02em;
+}
+#classroom #lesson .academy-apply-items{background:#f7fbfb;gap:5px!important}
+#classroom #lesson .academy-apply-detail{
+  border-color:#cfe4e6;
+  background:#fff;
+}
+#classroom #lesson .academy-apply-detail summary{
+  color:#215d65;
+  font-weight:750;
+}
+#classroom #lesson .academy-apply-detail[open] summary{
+  background:#e9f5f6;
+  border-bottom-color:#cfe4e6;
+}
+#classroom #lesson .academy-apply-detail summary:hover{background:#eff8f8}
+@media(max-width:600px){
+  #classroom #lesson .academy-apply-panel .academy-apply-panel-heading{padding:9px 11px!important}
+}
