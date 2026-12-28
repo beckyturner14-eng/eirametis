@@ -19,10 +19,11 @@ try{
 }catch{$("catalogue-count").textContent="Course catalogue unavailable. Please refresh.";return}
 try{const r=await fetch("academy/km-video-curriculum.json?v=90",{cache:"no-store"});if(r.ok){const data=await r.json();kmVideoPlans=Array.isArray(data.courses)?data.courses:[]}}catch{}
 const client=window.supabase?.createClient?.(apiUrl,publishableKey,{auth:{persistSession:true,autoRefreshToken:true,detectSessionInUrl:true}});
-let passed={},ci=0,li=0,authUser=null,memberStatus=null,memberPassed=new Set(),pendingCourse=null,memberLoaded=new Set(),loadingCourse=false;
+let passed={},freeFinals={},memberFinals=new Map(),ci=0,li=0,authUser=null,memberStatus=null,memberPassed=new Set(),pendingCourse=null,memberLoaded=new Set(),loadingCourse=false;
 try{
  const saved=JSON.parse(localStorage.getItem(localKey)||localStorage.getItem("eirametis-learning-v1")||"{}");
  passed=saved.passed||{};
+  freeFinals=saved.freeFinals||{};
  ci=courses[saved.ci]?.preview?saved.ci:0;
  li=courses[ci]?.lessons[saved.li]?saved.li:0;
 }catch{}
@@ -42,6 +43,9 @@ const memberKey=(id,n)=>id+"|"+n;
 const isPassed=(c,n)=>courses[c].preview?passed[courses[c].id+"-"+n]===true:memberPassed.has(memberKey(courses[c].id,n));
 const totalFor=c=>courses[c].preview?courses[c].lessons.length:(memberLoaded.has(courses[c].id)?courses[c].lessons.length:Number(courses[c].lessonCount)||0);
 const count=c=>Array.from({length:totalFor(c)},(_,i)=>isPassed(c,i)?1:0).reduce((a,b)=>a+b,0);
+ const finalPassed=c=>c.preview?freeFinals[c.id]?.passed===true:Boolean(memberFinals.get(c.id)?.passed_at);
+ const courseComplete=i=>totalFor(i)>0&&count(i)===totalFor(i)&&finalPassed(courses[i]);
+ const courseProgress=i=>({total:totalFor(i)+1,done:count(i)+(courseComplete(i)?1:0)});
 const ready=c=>!c.preview&&c.contentStatus==="written_v1";
 function courseFilters(){
  return {query:$("course-search").value.trim().toLocaleLowerCase(),discipline:$("discipline").value,level:$("level").value};
@@ -60,7 +64,7 @@ const disciplineColours={
 const courseColour=c=>disciplineColours[c.discipline]||"other";
 function save(){
  saveMemberPosition();
- try{localStorage.setItem(localKey,JSON.stringify({passed,ci:courses[ci]?.preview?ci:0,li:courses[ci]?.preview?li:0}))}
+ try{localStorage.setItem(localKey,JSON.stringify({passed,freeFinals,ci:courses[ci]?.preview?ci:0,li:courses[ci]?.preview?li:0}))}
  catch{const note=$("storage-note");if(note)note.textContent="Free-course progress lasts only for this session."}
 }
 function gateMessage(text,state="info"){
@@ -97,7 +101,7 @@ async function refreshAuth(){
  }catch{gateMessage("Could not verify the member session. Please try signing in again.","error")}
  const oldId=authUser?.id;
  if(!user||oldId&&oldId!==user.id){
-  memberPassed.clear();memberLoaded.clear();
+  memberPassed.clear();memberLoaded.clear();memberFinals.clear();
   for(const c of courses)if(!c.preview)c.lessons=[];
  }
  authUser=user;memberStatus=null;lastViewed=null;
@@ -110,10 +114,13 @@ async function refreshAuth(){
     const p=await client.from("academy_learner_progress").select("course_id,lesson_index").eq("user_id",user.id).limit(2000);
     if(p.error)throw p.error;
     memberPassed=new Set((p.data||[]).map(x=>memberKey(x.course_id,x.lesson_index)));
+     const finals=await client.from("academy_course_assessment_results").select("course_id,best_score,last_score,question_count,passed_at").eq("user_id",user.id).limit(1000);
+     if(finals.error)throw finals.error;
+     memberFinals=new Map((finals.data||[]).map(row=>[row.course_id,row]));
     const resume=await client.from("academy_learner_resume").select("course_id,lesson_index").eq("user_id",user.id).maybeSingle();
     if(!resume.error)lastViewed=resume.data;
    }else{
-    memberPassed.clear();memberLoaded.clear();
+    memberPassed.clear();memberLoaded.clear();memberFinals.clear();
     for(const c of courses)if(!c.preview)c.lessons=[];
    }
   }catch{memberStatus="unavailable";gateMessage("We could not confirm approval status. Please retry.","error")}
@@ -127,7 +134,7 @@ async function refreshAuth(){
 }
 function renderStats(){
  const freeCourses=courses.filter(c=>c.preview);
- const completed=freeCourses.filter(c=>c.lessons.every((_,i)=>passed[c.id+"-"+i]===true)).length;
+ const completed=freeCourses.filter(c=>courseComplete(courses.indexOf(c))).length;
  const freeLessons=freeCourses.reduce((s,c)=>s+c.lessons.reduce((n,_,i)=>n+(passed[c.id+"-"+i]===true?1:0),0),0);
  $("course-count").textContent=completed+"/"+freeCourses.length+" free";
  $("lesson-count").textContent=freeLessons+"/"+freeTotal();
@@ -198,8 +205,10 @@ function catalogue(){
    content.append(metadata,heading,el("p",c.description));
   card.append(content);
   const available=!c.preview&&c.contentStatus==="written_v1";
-  card.append(el("p",c.preview?count(i)+"/"+c.lessons.length+" lessons passed":c.lessonCount+" lessons · "+(available?(memberStatus==="approved"?"Available to study":"Approved members"):"Member syllabus · Lessons in development")));
-  const bar=document.createElement("progress");bar.max=c.lessonCount||1;bar.value=c.preview||memberStatus==="approved"?count(i):0;bar.hidden=!c.preview&&!(available&&memberStatus==="approved");bar.setAttribute("aria-label",c.title+" study progress");card.append(bar);
+  const lessonsFinished=count(i)===totalFor(i)&&totalFor(i)>0;
+   const courseStatus=courseComplete(i)?"✓ Course completed · Final passed":lessonsFinished?"Lessons complete · Final assessment required":c.preview?count(i)+"/"+c.lessons.length+" lessons passed":c.lessonCount+" lessons · "+(available?(memberStatus==="approved"?"Available to study":"Approved members"):"Member syllabus · Lessons in development");
+   card.append(el("p",courseStatus));
+  const bar=document.createElement("progress");const progress=courseProgress(i);bar.max=progress.total||1;bar.value=c.preview||memberStatus==="approved"?progress.done:0;bar.hidden=!c.preview&&!(available&&memberStatus==="approved");bar.setAttribute("aria-label",c.title+" study progress");card.append(bar);
   const title=c.preview?(count(i)?"Continue course":"Start learning"):!available?"View course status":memberStatus==="approved"?(count(i)?"Continue course":"Start learning"):memberStatus==="pending"?"Awaiting approval":"Sign in to study";
   card.append(button(title,()=>open(i,available&&memberStatus==="approved"?nextLesson(i):0)));
   if(c.discipline==="Key user training"){const a=el("a","View lesson curriculum ↗");a.className="academy-course-pathway-link";a.href="academy/key-user-training-pathway.html#"+encodeURIComponent(c.id);card.append(a)}
@@ -345,19 +354,23 @@ function renderCourseResources(c){
 function render(){
  const c=courses[ci];if(!c)return;
  renderStats();catalogue();picker();
- const completed=count(ci),total=c.lessons.length,pct=total?Math.round(completed/total*100):0;
- $("course-progress-percent").textContent=pct+"%";
- $("course-progress-bar").max=total||1;$("course-progress-bar").value=completed;
- $("course-progress-count").textContent=completed+" of "+total+" lessons completed";
+ const completed=count(ci),total=c.lessons.length,progress=courseProgress(ci),courseDone=courseComplete(ci);
+ $("course-progress-percent").textContent=(progress.total?Math.round(progress.done/progress.total*100):0)+"%";
+ $("course-progress-bar").max=progress.total||1;$("course-progress-bar").value=progress.done;
+ $("course-progress-count").textContent=completed+" of "+total+" lessons · Final assessment "+(courseDone?"passed":completed===total?"required":"pending");
  renderCourseResources(c);
  const nav=$("lesson-nav");
  nav.replaceChildren(...c.lessons.map((x,i)=>{const b=button((isPassed(ci,i)?"✓ ":"")+(i+1)+". "+x.title,()=>{li=i;save();render()});b.setAttribute("aria-pressed",String(li===i));return b}));
+ if(total){const finalNav=button(courseDone?"✓ Final assessment passed":"Final assessment · 80% to pass",()=>{
+  li=total-1;save();render();$("academy-course-final")?.scrollIntoView({block:"start",behavior:"smooth"});
+ });finalNav.id="academy-course-final-nav";finalNav.className="academy-final-nav";finalNav.disabled=completed!==total;
+ finalNav.title=completed===total?"Open final course assessment":"Complete all lessons to unlock the final assessment";nav.append(finalNav);}
  $("reset-learning").hidden=!c.preview;
  const video=$("academy-video"),lesson=$("lesson"),quiz=$("quiz"),feedback=$("feedback");
  video.replaceChildren();lesson.replaceChildren();quiz.replaceChildren();feedback.textContent="";
  $("academy-course-final")?.remove();
  $("previous").disabled=li===0||total===0;$("next").disabled=total===0||li===total-1;
- $("course-completion").textContent=total&&completed===total?"All written lessons studied — this is not a verified qualification.":"";
+ $("course-completion").textContent=courseDone?"Course completed ✓ · Final assessment passed at 80% or higher.":completed===total&&total>0?"All lessons complete. Pass the final assessment at 80% or higher to complete this course.":"Course completion requires all lessons and a passing final assessment.";
  $("related").href=c.related||"knowledge-hub.html";
  if(!total){
   lesson.append(el("h2",c.title),el("p",c.contentStatus==="written_v1"?"This course is temporarily unavailable. Please refresh to try again.":"The course syllabus is available, but its full member lessons have not been released yet."));
@@ -728,7 +741,7 @@ function render(){
 function resume(){let c=courses.findIndex(x=>x.preview&&x.lessons.some((_,i)=>passed[x.id+"-"+i]!==true));if(c<0)c=courses.findIndex(x=>x.preview);const l=courses[c].lessons.findIndex((_,i)=>passed[courses[c].id+"-"+i]!==true);open(c,Math.max(0,l))}
 for(const d of [...new Set(courses.map(c=>c.discipline))].sort()){const o=el("option",displayDiscipline(d));o.value=d;$("discipline").append(o)}
 $("academy-member-toggle").addEventListener("click",showSignIn);
-$("academy-member-signout").addEventListener("click",async()=>{if(client)await client.auth.signOut();authUser=null;memberStatus=null;lastViewed=null;memberPassed.clear();memberLoaded.clear();for(const c of courses)if(!c.preview)c.lessons=[];pendingCourse=null;const form=$("academy-inline-signin");form.hidden=true;gateMessage("Signed out. Free courses remain available.");memberGate();catalogue();const fallback=courses.findIndex(c=>c.preview);if(!$("classroom").hidden)await open(fallback,0)});
+$("academy-member-signout").addEventListener("click",async()=>{if(client)await client.auth.signOut();authUser=null;memberStatus=null;lastViewed=null;memberPassed.clear();memberLoaded.clear();memberFinals.clear();for(const c of courses)if(!c.preview)c.lessons=[];pendingCourse=null;const form=$("academy-inline-signin");form.hidden=true;gateMessage("Signed out. Free courses remain available.");memberGate();catalogue();const fallback=courses.findIndex(c=>c.preview);if(!$("classroom").hidden)await open(fallback,0)});
 $("academy-inline-signin").addEventListener("submit",async e=>{
  e.preventDefault();if(!client){gateMessage("Secure sign-in unavailable. Please refresh.","error");return}
  const submit=$("academy-inline-submit");submit.disabled=true;gateMessage("Checking account…");
@@ -745,7 +758,7 @@ $("resume").addEventListener("click",()=>{const c=courses[ci];if(c&&!c.preview){
 $("resume-top").addEventListener("click",resume);
 $("previous").addEventListener("click",()=>{if(li>0){li--;save();render()}});
 $("next").addEventListener("click",()=>{if(li+1<courses[ci].lessons.length){li++;save();render();$("lesson").scrollIntoView({block:"start",behavior:"auto"})}});
-$("reset-learning").addEventListener("click",()=>{if(confirm("Reset free-course progress on this browser? Member account progress will remain unchanged.")){passed={};save();render()}});
+$("reset-learning").addEventListener("click",()=>{if(confirm("Reset free-course progress on this browser? Member account progress will remain unchanged.")){passed={};freeFinals={};save();render()}});
 ["course-search","discipline","level"].forEach(x=>$(x).addEventListener(x==="course-search"?"input":"change",catalogue));
 memberGate();picker();renderStats();catalogue();
 const params=new URLSearchParams(location.search),requested=params.get("discipline");
